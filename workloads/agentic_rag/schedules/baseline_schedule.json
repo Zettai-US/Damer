@@ -1,0 +1,162 @@
+{
+  "schema": "arvm-jit-schedule-v1",
+  "backend": "agentic_rag_arvm",
+  "signals": {
+    "retrieval_top_k": 4,
+    "document_cache_pressure": 0.25,
+    "tool_call_count": 1,
+    "decode_rounds": 1,
+    "cxl_queue_depth": 21,
+    "row_dataflow_backend_ready": true
+  },
+  "actions": [
+    "pack_context_before_decode",
+    "prefetch_passages_to_cxl",
+    "solidify_repeated_tool_templates",
+    "route_decode_to_concordia_row_dataflow"
+  ],
+  "baseline_us": 29.8,
+  "arvm_us": 14.354,
+  "modeled_speedup": 2.076,
+  "overlap_savings_us": 0.227,
+  "resource_totals_us": {
+    "cxl_memory": 5.2,
+    "row_dataflow": 4.448,
+    "tool_gateway": 4.933
+  },
+  "edges": [
+    {
+      "id": "e0",
+      "stage": "query_embedding",
+      "transform": "Move",
+      "source": "cxl_memory",
+      "destination": "arvm_embedding",
+      "bytes": 64,
+      "baseline_us": 1.63,
+      "arvm_us": 0.65,
+      "resource": "cxl_memory"
+    },
+    {
+      "id": "e1",
+      "stage": "retrieval_index_probe",
+      "transform": "Move",
+      "source": "cxl_memory",
+      "destination": "arvm_vector_index",
+      "bytes": 256,
+      "baseline_us": 1.87,
+      "arvm_us": 0.89,
+      "resource": "cxl_memory"
+    },
+    {
+      "id": "e2",
+      "stage": "document_fetch",
+      "transform": "Move",
+      "source": "cxl_memory",
+      "destination": "arvm_document_cache",
+      "bytes": 384,
+      "baseline_us": 2.03,
+      "arvm_us": 0.906,
+      "resource": "cxl_memory"
+    },
+    {
+      "id": "e3",
+      "stage": "rerank",
+      "transform": "Move",
+      "source": "cxl_memory",
+      "destination": "systolic_array_16x16",
+      "bytes": 64,
+      "baseline_us": 1.63,
+      "arvm_us": 0.65,
+      "resource": "cxl_memory"
+    },
+    {
+      "id": "e4",
+      "stage": "context_pack",
+      "transform": "Persist",
+      "source": "arvm_context_packer",
+      "destination": "cxl_memory",
+      "bytes": 128,
+      "baseline_us": 1.81,
+      "arvm_us": 0.704,
+      "resource": "cxl_memory"
+    },
+    {
+      "id": "e5",
+      "stage": "planner_decode",
+      "transform": "Move",
+      "source": "cxl_memory",
+      "destination": "concordia_row_dataflow_qwen35",
+      "bytes": 64,
+      "baseline_us": 2.43,
+      "arvm_us": 1.062,
+      "resource": "row_dataflow"
+    },
+    {
+      "id": "e6",
+      "stage": "planner_decode",
+      "transform": "Persist",
+      "source": "concordia_row_dataflow_qwen35",
+      "destination": "cxl_memory",
+      "bytes": 64,
+      "baseline_us": 2.53,
+      "arvm_us": 1.162,
+      "resource": "row_dataflow"
+    },
+    {
+      "id": "e7",
+      "stage": "tool_dispatch",
+      "transform": "Call",
+      "source": "arvm_dispatch",
+      "destination": "tool_gateway",
+      "bytes": 64,
+      "baseline_us": 7.55,
+      "arvm_us": 4.933,
+      "resource": "tool_gateway"
+    },
+    {
+      "id": "e8",
+      "stage": "tool_result_ingest",
+      "transform": "Move",
+      "source": "cxl_memory",
+      "destination": "arvm_result_adapter",
+      "bytes": 64,
+      "baseline_us": 1.63,
+      "arvm_us": 0.65,
+      "resource": "cxl_memory"
+    },
+    {
+      "id": "e9",
+      "stage": "tool_result_ingest",
+      "transform": "Persist",
+      "source": "arvm_result_adapter",
+      "destination": "cxl_memory",
+      "bytes": 64,
+      "baseline_us": 1.73,
+      "arvm_us": 0.75,
+      "resource": "cxl_memory"
+    },
+    {
+      "id": "e10",
+      "stage": "answer_synthesis",
+      "transform": "Move",
+      "source": "cxl_memory",
+      "destination": "concordia_row_dataflow_qwen35",
+      "bytes": 64,
+      "baseline_us": 2.43,
+      "arvm_us": 1.062,
+      "resource": "row_dataflow"
+    },
+    {
+      "id": "e11",
+      "stage": "answer_synthesis",
+      "transform": "Persist",
+      "source": "concordia_row_dataflow_qwen35",
+      "destination": "cxl_memory",
+      "bytes": 64,
+      "baseline_us": 2.53,
+      "arvm_us": 1.162,
+      "resource": "row_dataflow"
+    }
+  ],
+  "note": "Modeled scheduler cost only; not FPGA routed timing or end-to-end answer latency."
+}

@@ -1,0 +1,13 @@
+{
+  "simulator_base_commit": "e2d44bf7038e4841498be80765728bf9bd476b01",
+  "damer_base_commit": "0e35d816d5b92e2e619fd702c23e40df3fe923ba",
+  "sha256": {
+    "CMakeLists.txt": "1a42cd373d679c9e98f036733d65e316c3911662caf0c8b1be1a216c000c976a",
+    "src/main_server.cc": "76bac2ab2d4d375e35a157d7f79c76be0393fa08cdbc5e918bad40f4f2dfcb13",
+    "include/nic_compute.h": "19c084ced54a333101df1b11537ac5a2cf9a444fb857a31f27f7406652dc5944",
+    "src/nic_compute.cpp": "48705589f25ac562b9f59d4ad1ddc79c252e2c649d6b154df12a49b880ef3e19",
+    "src/nic_server.inc": "8387be2a8ec52e52e1bcadd85897ada047e00ce70750e6811a3b604a46fd6933",
+    "tests/test_nic_compute.cpp": "8378272b97ca52319f74ea9928d9871065bb7785012a14b0e9d3ec0d9a107d81"
+  },
+  "scope": "Only the new functional NIC extension; unrelated dirty files excluded."
+}

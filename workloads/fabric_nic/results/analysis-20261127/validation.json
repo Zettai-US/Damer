@@ -1,0 +1,16 @@
+{
+  "status": "validated",
+  "campaigns": 1400,
+  "requests": 7448,
+  "independent_blocks_per_cell": 7,
+  "outliers_excluded": 0,
+  "ci": "95% percentile bootstrap of campaign medians; 10,000 resamples, seed 427",
+  "speedup": "median paired ratio within randomized repetition; publication and validation included",
+  "bytes": "application protocol headers and payload; excludes TCP/IP framing and retransmissions",
+  "limitations": [
+    "Functional CPU/TCP execution, not measured hardware CXL NIC throughput",
+    "Synthetic data, not captured KV tensors or token-serving requests",
+    "Source/result caches use host RAM; no SSD or HBM pressure experiment",
+    "Remote clients run together; their results are not pooled across hosts"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "agentic-rag-dataflow-verification-v1",
+  "backend": "agentic_rag_arvm",
+  "artifacts": {
+    "backend": "/root/Damer/workloads/agentic_rag/generated/agentic_rag_arvm_backend.json",
+    "software_mlir": "/root/Damer/workloads/agentic_rag/generated/agentic_rag_arvm_software.mlir",
+    "hardware_mlir": "/root/Damer/workloads/agentic_rag/generated/agentic_rag_arvm.circt-trace.mlir"
+  },
+  "expected": {
+    "stages": 9,
+    "request_flits": 11,
+    "response_flits": 20,
+    "software_static_bytes": 1984,
+    "cxl_transactions": 21,
+    "hardware_boundaries": 46
+  },
+  "passes": {
+    "software": {
+      "command": [
+        "/root/Damer/build/tools/cxl-data-movement-opt/cxl-data-movement-opt",
+        "--cxl-sw-data-movement",
+        "/root/Damer/workloads/agentic_rag/generated/agentic_rag_arvm_software.mlir"
+      ],
+      "returncode": 0,
+      "summary": {
+        "allocs": 0,
+        "copies": 0,
+        "dynamic_or_unknown_movements": 0,
+        "generic_touches": 0,
+        "loads": 20,
+        "static_bytes": 1984,
+        "stores": 11
+      },
+      "stderr": ""
+    },
+    "hardware": {
+      "command": [
+        "/root/Damer/build/tools/cxl-data-movement-opt/cxl-data-movement-opt",
+        "--cxl-hw-data-movement",
+        "/root/Damer/workloads/agentic_rag/generated/agentic_rag_arvm.circt-trace.mlir"
+      ],
+      "returncode": 0,
+      "summary": {
+        "boundaries": 46,
+        "dynamic_or_unknown_movements": 0,
+        "endpoints": 9,
+        "modules": 1,
+        "paths": 1,
+        "static_bytes": 3712
+      },
+      "stderr": ""
+    }
+  },
+  "checks": {
+    "software_pass_ran": true,
+    "hardware_pass_ran": true,
+    "software_loads_match": true,
+    "software_stores_match": true,
+    "software_bytes_match": true,
+    "hardware_boundaries_match": true,
+    "passed": true
+  },
+  "dataflow_compiler": {
+    "status": "available",
+    "build_script": "/root/Concordia/fpga/qwen35_iq1s_fused_batch/build_row_dataflow.sh",
+    "rtl_cosim_tcl": "/root/Concordia/fpga/qwen35_iq1s_fused_batch/verify_row_pipeline.tcl",
+    "prerequisites": {
+      "build_dir": "/tmp/damer-agentic-rag-row-dataflow",
+      "build_script_exists": true,
+      "verify_tcl_exists": true,
+      "source_exists": true,
+      "vitis_settings_exists": true,
+      "xrt_setup_exists": true,
+      "platform_exists": true,
+      "platform": "/opt/xilinx/platforms/xilinx_u250_gen3x16_xdma_4_1_202210_1/xilinx_u250_gen3x16_xdma_4_1_202210_1.xpfm"
+    }
+  }
+}

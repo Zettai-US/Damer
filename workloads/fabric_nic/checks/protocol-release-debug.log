@@ -1,0 +1,28 @@
+test_cache_keys_and_invalidation (__main__.NicTests.test_cache_keys_and_invalidation) ... ok
+test_cached_capacity (__main__.NicTests.test_cached_capacity) ... ok
+test_compiler_binding_and_rejection (__main__.NicTests.test_compiler_binding_and_rejection) ... ok
+test_empty_filter_and_cache (__main__.NicTests.test_empty_filter_and_cache) ... ok
+test_independent_oracles (__main__.NicTests.test_independent_oracles) ... ok
+test_limits_and_unknown_kernel (__main__.NicTests.test_limits_and_unknown_kernel) ... ok
+test_snapshot_during_publication (__main__.NicTests.test_snapshot_during_publication) ... ok
+test_truncated_upload_not_published (__main__.NicTests.test_truncated_upload_not_published) ... ok
+test_version_and_size (__main__.NicTests.test_version_and_size) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.116s
+
+OK
+test_cache_keys_and_invalidation (__main__.NicTests.test_cache_keys_and_invalidation) ... ok
+test_cached_capacity (__main__.NicTests.test_cached_capacity) ... ok
+test_compiler_binding_and_rejection (__main__.NicTests.test_compiler_binding_and_rejection) ... ok
+test_empty_filter_and_cache (__main__.NicTests.test_empty_filter_and_cache) ... ok
+test_independent_oracles (__main__.NicTests.test_independent_oracles) ... ok
+test_limits_and_unknown_kernel (__main__.NicTests.test_limits_and_unknown_kernel) ... ok
+test_snapshot_during_publication (__main__.NicTests.test_snapshot_during_publication) ... ok
+test_truncated_upload_not_published (__main__.NicTests.test_truncated_upload_not_published) ... ok
+test_version_and_size (__main__.NicTests.test_version_and_size) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.119s
+
+OK

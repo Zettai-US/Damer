@@ -1,0 +1,29 @@
+CXLController:
+Configured memory capacity: 128GB
+  Local memory capacity: 64GB
+  CXL expander capacity: 64GB
+  Page Type: PAGE
+  Global Counter:
+    Local: 0
+    Remote: 0
+    HITM: 0
+Topology:
+Switch id=0:
+  Events:
+    Load: 0
+    Store: 0
+    Conflict: 0
+  Expander endpoint=1 internal_id=0 capacity=64GB read_bw=25GB/s write_bw=25GB/s read_lat=200ns write_lat=250ns:
+    Events:
+      Load: 0
+      Store: 0
+      Migrate in: 0
+      Migrate out: 0
+      Hit Old: 0
+
+Statistics:
+  Number of Switches: 1
+  Number of Endpoints: 1
+  Number of Threads created: 0
+  Memory Freed: 0 bytes
+

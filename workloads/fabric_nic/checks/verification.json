@@ -1,0 +1,10 @@
+{
+  "release_and_debug_builds": "pass",
+  "protocol_tests_per_build": 9,
+  "native_tests": "failure, publication, cache capacity; pass in Release and Debug",
+  "legacy_switch_runtime": "pass in Release and Debug",
+  "clang_format": "new C++ files pass",
+  "clang_tidy": "no user-code diagnostics in nic_compute.cpp",
+  "legacy_demo_scripts": "run_demo.sh and run_protocol_demo.sh listed by AGENTS.md are absent in this checkout; targeted protocol and switch-runtime tests used",
+  "patch_reverse_check": "pass"
+}

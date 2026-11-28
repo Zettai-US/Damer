@@ -1,0 +1,465 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index dba35fb..e0df6e5 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -119,9 +119,16 @@ target_include_directories(cxlmemsim_server_lib PUBLIC include src ${spdlog_INCL
+ target_link_libraries(cxlmemsim_server_lib cxlmemsim spdlog::spdlog_header_only ${RT_LIB} ${RDMA_LIBS})
+ 
+ # Build server (uses server library + main)
++find_package(ZLIB REQUIRED)
++add_library(cxl_nic_kernels SHARED src/nic_compute.cpp)
++target_include_directories(cxl_nic_kernels PUBLIC include)
++target_link_libraries(cxl_nic_kernels PUBLIC ZLIB::ZLIB)
++add_executable(test_nic_compute tests/test_nic_compute.cpp)
++target_link_libraries(test_nic_compute PRIVATE cxl_nic_kernels)
++add_test(NAME test_nic_compute COMMAND test_nic_compute)
+ add_executable(cxlmemsim_server src/main_server.cc)
+ target_include_directories(cxlmemsim_server PRIVATE include src ${spdlog_INCLUDE_DIR})
+-target_link_libraries(cxlmemsim_server cxlmemsim_server_lib cxlmemsim spdlog::spdlog_header_only ${RT_LIB} ${ATOMIC_LIB})
++target_link_libraries(cxlmemsim_server cxlmemsim_server_lib cxlmemsim cxl_nic_kernels spdlog::spdlog_header_only ${RT_LIB} ${ATOMIC_LIB})
+ 
+ # Build legacy CXLMemSim. Linux uses perf/ptrace monitoring; other platforms
+ # build a no-PMU compatibility mode.
+diff --git a/src/main_server.cc b/src/main_server.cc
+index e0d8fce..0c6a9b2 100644
+--- a/src/main_server.cc
++++ b/src/main_server.cc
+@@ -17,6 +17,8 @@
+ #include "policy.h"
+ #include "shm_communication.h"
+ #include "switch_runtime.h"
++#include "nic_compute.h"
++#include <netinet/tcp.h>
+ #include <algorithm>
+ #include <arpa/inet.h>
+ #include <atomic>
+@@ -341,6 +343,7 @@ private:
+     std::atomic<uint64_t> switch_hwjit_requests{0};
+     std::atomic<uint64_t> total_latency_ns{0}; // accumulated latency for avg calculation
+     SwitchRuntime switch_runtime;
++    NicExecutor nic_executor;
+ 
+     // LSA (Label Storage Area) - shared across all QEMU guests
+     std::vector<uint8_t> lsa_data_;
+@@ -421,6 +424,7 @@ private:
+ 
+     // Request handling
+     void handle_request(int client_fd, int thread_id, ServerRequest &req, ServerResponse &resp);
++    bool handle_nic_frame(int fd, int thread_id, const ServerRequest &req);
+     void handle_atomic_request(int thread_id, ServerRequest &req, ServerResponse &resp);
+     bool is_capacity_management_op(uint8_t op_type) const;
+     void handle_capacity_management_request(int thread_id, const ServerRequest &req, ServerResponse &resp);
+@@ -2701,8 +2705,12 @@ void ThreadPerConnectionServer::handle_atomic_request(int thread_id, ServerReque
+     total_latency_ns += total_latency;
+ }
+ 
++#include "nic_server.inc"
++
+ void ThreadPerConnectionServer::handle_client(int client_fd, int thread_id) {
+     // Thread ID is now passed as parameter
++    int no_delay = 1;
++    setsockopt(client_fd, IPPROTO_TCP, TCP_NODELAY, &no_delay, sizeof(no_delay));
+ 
+     // Get client information for debugging
+     struct sockaddr_in client_addr;
+@@ -2756,6 +2764,14 @@ void ThreadPerConnectionServer::handle_client(int client_fd, int thread_id) {
+             break;
+         }
+ 
++        // Bounded bulk NIC frames use the same backing/coherency implementation.
++        // Both plain transfer and computation return a bulk payload, so a
++        // per-cacheline TCP framing disadvantage is not attributed to compute.
++        if (req.op_type == OP_NIC_PUT || req.op_type == OP_NIC_EXEC) {
++            if (!handle_nic_frame(client_fd, thread_id, req)) break;
++            continue;
++        }
++
+         // Validate op_type before processing
+         if (req.op_type > OP_MAX) {
+             SPDLOG_WARN(
+diff --git a/include/nic_compute.h b/include/nic_compute.h
+new file mode 100644
+index 0000000..d7ab966
+--- /dev/null
++++ b/include/nic_compute.h
+@@ -0,0 +1,50 @@
++// Functional computational-NIC executor; wall time is not hardware timing.
++#pragma once
++#include <cstdint>
++#include <functional>
++#include <map>
++#include <memory>
++#include <mutex>
++#include <shared_mutex>
++#include <vector>
++
++constexpr uint8_t OP_NIC_PUT = 64;
++constexpr uint8_t OP_NIC_EXEC = 65;
++constexpr uint64_t NIC_SLOT_BYTES = 8ULL << 20;
++constexpr uint64_t NIC_OUTPUT_BYTES = 9ULL << 20;
++enum NicKernel : uint32_t { NIC_MOVE, NIC_ZLIB, NIC_CRC32, NIC_SUM64, NIC_FILTER32 };
++struct NicResult {
++    uint8_t status = 0;
++    uint64_t input_bytes = 0, lines = 0, read_ns = 0, kernel_ns = 0;
++    uint64_t scalar = 0, epoch = 0, cache_hit = 0;
++    std::vector<uint8_t> output;
++};
++using NicRead = std::function<bool(uint64_t, uint8_t *, size_t, uint64_t &)>;
++using NicWrite = std::function<bool(uint64_t, const uint8_t *, size_t, uint64_t &)>;
++uint64_t nic_now_ns();
++bool nic_kernel_valid(uint64_t op, uint64_t bytes, uint64_t parameter);
++
++// This same function is linked into the server and the host-reference library.
++extern "C" int nic_transform(uint32_t op, const uint8_t *input, uint64_t bytes, uint64_t parameter, uint8_t *output,
++                             uint64_t capacity, uint64_t *output_bytes, uint64_t *scalar);
++
++class NicExecutor {
++    struct Object {
++        std::shared_mutex mutex;
++        std::mutex cache_mutex;
++        uint64_t epoch = 0, bytes = 0;
++        bool ready = false, cached = false;
++        uint64_t cache_op = 0, cache_parameter = 0, cache_scalar = 0;
++        std::vector<uint8_t> cache;
++    };
++    std::mutex registry_mutex_, budget_mutex_;
++    std::map<uint64_t, std::shared_ptr<Object>> objects_;
++    uint64_t cache_bytes_ = 0;
++    static constexpr uint64_t cache_budget_ = 32ULL << 20;
++    std::shared_ptr<Object> object(uint64_t address, bool create);
++
++public:
++    NicResult put(uint64_t address, uint64_t epoch, const std::vector<uint8_t> &input, const NicWrite &write);
++    NicResult execute(uint64_t address, uint64_t bytes, uint64_t epoch, uint64_t op, uint64_t parameter, uint64_t flags,
++                      uint64_t output_limit, const NicRead &read);
++};
+diff --git a/src/nic_compute.cpp b/src/nic_compute.cpp
+new file mode 100644
+index 0000000..3679119
+--- /dev/null
++++ b/src/nic_compute.cpp
+@@ -0,0 +1,184 @@
++#include "nic_compute.h"
++#include <algorithm>
++#include <bit>
++#include <chrono>
++#include <cstring>
++#include <limits>
++#include <zlib.h>
++
++static_assert(std::endian::native == std::endian::little,
++              "The experimental TCP descriptor ABI currently requires little endian hosts");
++
++uint64_t nic_now_ns() {
++    return std::chrono::duration_cast<std::chrono::nanoseconds>(std::chrono::steady_clock::now().time_since_epoch())
++        .count();
++}
++bool nic_kernel_valid(uint64_t op, uint64_t bytes, uint64_t parameter) {
++    return bytes && bytes <= NIC_SLOT_BYTES && op <= NIC_FILTER32 && (op != NIC_SUM64 || bytes % 8 == 0) &&
++           (op != NIC_FILTER32 || (bytes % 4 == 0 && parameter <= UINT32_MAX));
++}
++extern "C" int nic_transform(uint32_t op, const uint8_t *input, uint64_t bytes, uint64_t parameter, uint8_t *output,
++                             uint64_t capacity, uint64_t *output_bytes, uint64_t *scalar) {
++    *output_bytes = 0;
++    *scalar = 0;
++    if (!nic_kernel_valid(op, bytes, parameter))
++        return 1;
++    uint64_t needed = op == NIC_ZLIB ? compressBound(bytes) : (op == NIC_SUM64 ? 8 : bytes);
++    if (capacity < needed)
++        return 2;
++    if (op == NIC_ZLIB) {
++        uLongf length = capacity;
++        if (compress2(output, &length, input, bytes, 1) != Z_OK)
++            return 3;
++        *output_bytes = length;
++    } else if (op == NIC_SUM64) {
++        uint64_t sum = 0, word;
++        for (uint64_t i = 0; i < bytes; i += 8) {
++            std::memcpy(&word, input + i, 8);
++            sum += word; // Deliberately modulo 2^64, identical on both paths.
++        }
++        std::memcpy(output, &sum, 8);
++        *output_bytes = 8;
++        *scalar = sum;
++    } else if (op == NIC_FILTER32) {
++        uint32_t word;
++        for (uint64_t i = 0; i < bytes; i += 4) {
++            std::memcpy(&word, input + i, 4);
++            if (word < parameter) {
++                std::memcpy(output + *output_bytes, input + i, 4);
++                *output_bytes += 4;
++            }
++        }
++    } else {
++        std::memcpy(output, input, bytes);
++        *output_bytes = bytes;
++        if (op == NIC_CRC32)
++            *scalar = crc32(0, input, bytes);
++    }
++    return 0;
++}
++
++std::shared_ptr<NicExecutor::Object> NicExecutor::object(uint64_t address, bool create) {
++    std::lock_guard lock(registry_mutex_);
++    auto it = objects_.find(address);
++    if (it != objects_.end())
++        return it->second;
++    if (!create || objects_.size() >= 64)
++        return nullptr;
++    auto value = std::make_shared<Object>();
++    objects_.emplace(address, value);
++    return value;
++}
++
++NicResult NicExecutor::put(uint64_t address, uint64_t epoch, const std::vector<uint8_t> &input, const NicWrite &write) {
++    NicResult r;
++    if (address % NIC_SLOT_BYTES || !epoch || input.empty() || input.size() > NIC_SLOT_BYTES) {
++        r.status = 1;
++        return r;
++    }
++    auto o = object(address, true);
++    if (!o) {
++        r.status = 7;
++        return r;
++    }
++    std::unique_lock pin(o->mutex);
++    if (epoch <= o->epoch) {
++        r.status = 2;
++        return r;
++    }
++    // Once mutation starts, neither a failed write nor an old cache can publish.
++    o->ready = false;
++    o->epoch = epoch;
++    {
++        std::lock_guard budget(budget_mutex_);
++        cache_bytes_ -= o->cache.size();
++        o->cache.clear();
++        o->cache.shrink_to_fit();
++        o->cached = false;
++    }
++    auto start = nic_now_ns();
++    if (!write(address, input.data(), input.size(), r.lines)) {
++        r.status = 4;
++        return r;
++    }
++    r.read_ns = nic_now_ns() - start;
++    o->bytes = input.size();
++    o->ready = true; // Publication follows all cacheline writes.
++    r.input_bytes = input.size();
++    r.epoch = epoch;
++    return r;
++}
++
++NicResult NicExecutor::execute(uint64_t address, uint64_t bytes, uint64_t epoch, uint64_t op, uint64_t parameter,
++                               uint64_t flags, uint64_t output_limit, const NicRead &read) {
++    NicResult r;
++    if (address % NIC_SLOT_BYTES || !nic_kernel_valid(op, bytes, parameter) || flags > 1 || !output_limit ||
++        output_limit > NIC_OUTPUT_BYTES) {
++        r.status = 1;
++        return r;
++    }
++    auto o = object(address, false);
++    if (!o) {
++        r.status = 3;
++        return r;
++    }
++    std::shared_lock pin(o->mutex); // PUT waits until the source snapshot is finished.
++    if (!o->ready || o->epoch != epoch || o->bytes != bytes) {
++        r.status = 2;
++        return r;
++    }
++    r.input_bytes = bytes;
++    r.epoch = epoch;
++    std::unique_lock cache(o->cache_mutex, std::defer_lock);
++    if (flags) {
++        cache.lock();
++        if (o->cached && o->cache_op == op && o->cache_parameter == parameter) {
++            if (o->cache.size() > output_limit) {
++                r.status = 5;
++                return r;
++            }
++            r.output = o->cache;
++            r.scalar = o->cache_scalar;
++            r.cache_hit = 1;
++            return r;
++        }
++    }
++    uint64_t bound = op == NIC_ZLIB ? compressBound(bytes) : (op == NIC_SUM64 ? 8 : bytes);
++    if (bound > output_limit) {
++        r.status = 5;
++        return r;
++    }
++    std::vector<uint8_t> input(bytes);
++    auto start = nic_now_ns();
++    if (!read(address, input.data(), bytes, r.lines)) {
++        r.status = 4;
++        return r;
++    }
++    r.read_ns = nic_now_ns() - start;
++    r.output.resize(bound);
++    uint64_t actual = 0;
++    start = nic_now_ns();
++    r.status = nic_transform(op, input.data(), bytes, parameter, r.output.data(), bound, &actual, &r.scalar);
++    r.kernel_ns = nic_now_ns() - start;
++    if (r.status) {
++        r.output.clear();
++        return r;
++    }
++    r.output.resize(actual);
++    if (flags) {
++        std::lock_guard budget(budget_mutex_);
++        if (cache_bytes_ - o->cache.size() + actual > cache_budget_) {
++            r.status = 7;
++            r.output.clear();
++            return r;
++        }
++        cache_bytes_ = cache_bytes_ - o->cache.size() + actual;
++        // Replacing a large result with a small one must release its capacity.
++        std::vector<uint8_t>(r.output).swap(o->cache);
++        o->cache_op = op;
++        o->cache_parameter = parameter;
++        o->cache_scalar = r.scalar;
++        o->cached = true;
++    }
++    return r;
++}
+diff --git a/src/nic_server.inc b/src/nic_server.inc
+new file mode 100644
+index 0000000..5cc2e2a
+--- /dev/null
++++ b/src/nic_server.inc
+@@ -0,0 +1,69 @@
++// Included after the server class definition. Extended frames are TCP-only.
++static bool nic_receive_exact(int fd, void *buffer, size_t bytes) {
++    size_t done = 0;
++    while (done < bytes) {
++        ssize_t n = recv(fd, static_cast<uint8_t *>(buffer) + done, bytes - done, 0);
++        if (n < 0 && errno == EINTR)
++            continue;
++        if (n <= 0)
++            return false;
++        done += n;
++    }
++    return true;
++}
++static bool nic_send_exact(int fd, const void *buffer, size_t bytes) {
++    size_t done = 0;
++    while (done < bytes) {
++        ssize_t n = send(fd, static_cast<const uint8_t *>(buffer) + done, bytes - done, MSG_NOSIGNAL);
++        if (n < 0 && errno == EINTR)
++            continue;
++        if (n <= 0)
++            return false;
++        done += n;
++    }
++    return true;
++}
++bool ThreadPerConnectionServer::handle_nic_frame(int fd, int thread_id, const ServerRequest &req) {
++    ServerResponse resp{};
++    NicResult r;
++    auto info = shm_manager->get_shm_info();
++    uint64_t capacity = info.num_cachelines * SHM_CACHELINE_SIZE;
++    // Reject invalid framing by closing: do not reinterpret leftover PUT bytes.
++    if (!req.size || req.size > NIC_SLOT_BYTES)
++        return false;
++    std::vector<uint8_t> incoming;
++    if (req.op_type == OP_NIC_PUT) {
++        incoming.resize(req.size);
++        if (!nic_receive_exact(fd, incoming.data(), incoming.size()))
++            return false;
++    }
++    double fabric_ns = 0;
++    bool range = req.addr >= info.base_addr && req.addr - info.base_addr < capacity &&
++                 req.size <= capacity - (req.addr - info.base_addr);
++    if (!range || req.addr % NIC_SLOT_BYTES || reject_fenced_client(thread_id, resp) ||
++        !check_switch_range_access(thread_id, req, req.addr, req.size, req.op_type == OP_NIC_PUT, false, resp,
++                                   fabric_ns)) {
++        r.status = 1;
++    } else if (req.op_type == OP_NIC_PUT) {
++        r = nic_executor.put(req.addr, req.expected, incoming,
++                             [&](uint64_t a, const uint8_t *p, size_t n, uint64_t &lines) {
++                                 return switch_write_bytes(a, p, n, thread_id, req.timestamp, lines);
++                             });
++    } else {
++        uint64_t args[8];
++        memcpy(args, req.data, sizeof(args));
++        r = nic_executor.execute(req.addr, req.size, req.expected, req.value, args[0], args[1], args[2],
++                                 [&](uint64_t a, uint8_t *p, size_t n, uint64_t &lines) {
++                                     return switch_read_bytes(a, p, n, thread_id, req.timestamp, lines);
++                                 });
++    }
++    resp.status = r.status;
++    resp.old_value = r.output.size();
++    // This field is diagnostic model accounting; never sleep or call it E2E.
++    resp.latency_ns = static_cast<uint64_t>(fabric_ns);
++    uint64_t fields[8] = {r.input_bytes, r.output.size(), r.lines, r.read_ns,
++                          r.kernel_ns,   r.scalar,        r.epoch, r.cache_hit};
++    memcpy(resp.data, fields, sizeof(fields));
++    return nic_send_exact(fd, &resp, sizeof(resp)) &&
++           (r.output.empty() || nic_send_exact(fd, r.output.data(), r.output.size()));
++}
+diff --git a/tests/test_nic_compute.cpp b/tests/test_nic_compute.cpp
+new file mode 100644
+index 0000000..4f176f0
+--- /dev/null
++++ b/tests/test_nic_compute.cpp
+@@ -0,0 +1,59 @@
++#include "nic_compute.h"
++#include <algorithm>
++#include <cstdlib>
++#include <iostream>
++#include <vector>
++
++static void require(bool value, const char *message) {
++    if (!value) {
++        std::cerr << message << '\n';
++        std::exit(1);
++    }
++}
++
++int main() {
++    NicExecutor executor;
++    std::vector<uint8_t> backing(NIC_SLOT_BYTES, 7);
++    int reads = 0;
++    auto read = [&](uint64_t, uint8_t *p, size_t n, uint64_t &lines) {
++        ++reads;
++        std::copy_n(backing.data(), n, p);
++        lines = (n + 63) / 64;
++        return true;
++    };
++    auto write = [&](uint64_t, const uint8_t *p, size_t n, uint64_t &lines) {
++        std::copy_n(p, n, backing.data());
++        lines = (n + 63) / 64;
++        return true;
++    };
++    std::vector<uint8_t> input(1024, 3);
++    require(executor.put(0, 1, input, write).status == 0, "publish");
++    require(executor.execute(0, 1024, 1, NIC_MOVE, 0, 1, 1024, read).status == 0, "fill");
++    require(executor.execute(0, 1024, 1, NIC_MOVE, 0, 1, 1024, read).cache_hit == 1, "hit");
++    require(reads == 1, "hit reread source");
++    auto fail_write = [](uint64_t, const uint8_t *, size_t, uint64_t &) { return false; };
++    require(executor.put(0, 2, input, fail_write).status == 4, "failed publication");
++    require(executor.execute(0, 1024, 1, NIC_MOVE, 0, 1, 1024, read).status == 2, "old version visible");
++    require(executor.execute(0, 1024, 2, NIC_MOVE, 0, 1, 1024, read).status == 2, "failed version visible");
++    require(executor.put(0, 2, input, write).status == 2, "poisoned epoch reused");
++    require(executor.put(0, 3, input, write).status == 0, "recovery publication");
++    auto fail_read = [](uint64_t, uint8_t *, size_t, uint64_t &) { return false; };
++    require(executor.execute(0, 1024, 3, NIC_MOVE, 0, 1, 1024, fail_read).status == 4, "read failure");
++    require(executor.execute(0, 1024, 3, NIC_MOVE, 0, 1, 1024, read).cache_hit == 0, "failed read cached");
++    input.resize(NIC_SLOT_BYTES, 3);
++    for (uint64_t i = 0; i < 4; ++i) {
++        require(executor.put(i * NIC_SLOT_BYTES, 4, input, write).status == 0, "budget publication");
++        require(executor.execute(i * NIC_SLOT_BYTES, input.size(), 4, NIC_MOVE, 0, 1, NIC_OUTPUT_BYTES, read).status ==
++                    0,
++                "budget fill");
++    }
++    require(executor.put(4 * NIC_SLOT_BYTES, 4, input, write).status == 0, "fifth publication");
++    require(executor.execute(4 * NIC_SLOT_BYTES, input.size(), 4, NIC_MOVE, 0, 1, NIC_OUTPUT_BYTES, read).status == 7,
++            "unbounded cache");
++    require(executor.execute(0, input.size(), 4, NIC_SUM64, 0, 1, NIC_OUTPUT_BYTES, read).status == 0, "shrink cache");
++    require(executor.execute(NIC_SLOT_BYTES, input.size(), 4, NIC_SUM64, 0, 1, NIC_OUTPUT_BYTES, read).status == 0,
++            "shrink second cache");
++    require(executor.execute(4 * NIC_SLOT_BYTES, input.size(), 4, NIC_MOVE, 0, 1, NIC_OUTPUT_BYTES, read).status == 0,
++            "reuse cache budget");
++    std::cout << "NIC executor failure, version, and cache-budget tests passed\n";
++}

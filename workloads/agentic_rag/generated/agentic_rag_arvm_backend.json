@@ -1,0 +1,386 @@
+{
+  "schema": "damer-agentic-rag-backend-v1",
+  "name": "agentic_rag_arvm",
+  "kind": "arVM-dataflow-backend",
+  "abi": {
+    "flit_bits": 512,
+    "flit_bytes": 64,
+    "command_path": "host->cxl->device",
+    "completion_path": "device->cxl->host",
+    "software_memory_space": "cxl"
+  },
+  "dataflow_compiler": {
+    "name": "concordia-row-dataflow",
+    "source_dir": "/root/Concordia/fpga/qwen35_iq1s_fused_batch",
+    "build_script": "/root/Concordia/fpga/qwen35_iq1s_fused_batch/build_row_dataflow.sh",
+    "rtl_cosim_tcl": "/root/Concordia/fpga/qwen35_iq1s_fused_batch/verify_row_pipeline.tcl",
+    "production_source": "/root/Concordia/fpga/qwen35_iq1s_fused_batch/qwen35_iq1s_fused_batch.cpp",
+    "source_sha256": "a45d9d1e20a7dad1f6e91cb4004d832a3472457b2612fc8f38ac65e784ddd8af",
+    "compile_only_env": {
+      "QWEN35_IQ1S_COMPILE_ONLY": "1",
+      "QWEN35_IQ1S_ROW_DATAFLOW": "1"
+    }
+  },
+  "semantic_movement_graph": {
+    "schema": "semantic-movement-graph-v1",
+    "base": "fabric_ext-style-cross-device-policy",
+    "nodes": [
+      {
+        "id": "host",
+        "kind": "host_memory"
+      },
+      {
+        "id": "cxl_memory",
+        "kind": "cxl_memory_pool"
+      },
+      {
+        "id": "arvm_runtime",
+        "kind": "agent_runtime"
+      },
+      {
+        "id": "tool_gateway",
+        "kind": "external_tool_gateway"
+      },
+      {
+        "id": "qwen_row_dataflow",
+        "kind": "concordia_row_dataflow_backend"
+      },
+      {
+        "id": "arvm_embedding",
+        "kind": "backend"
+      },
+      {
+        "id": "arvm_vector_index",
+        "kind": "backend"
+      },
+      {
+        "id": "arvm_document_cache",
+        "kind": "backend"
+      },
+      {
+        "id": "systolic_array_16x16",
+        "kind": "backend"
+      },
+      {
+        "id": "arvm_context_packer",
+        "kind": "backend"
+      },
+      {
+        "id": "concordia_row_dataflow_qwen35",
+        "kind": "backend"
+      },
+      {
+        "id": "arvm_dispatch",
+        "kind": "backend"
+      },
+      {
+        "id": "arvm_result_adapter",
+        "kind": "backend"
+      }
+    ],
+    "edges": [
+      {
+        "id": "e0",
+        "stage": "query_embedding",
+        "source": "cxl_memory",
+        "destination": "arvm_embedding",
+        "bytes": 64,
+        "stride": 64,
+        "reuse_distance": "agent-loop",
+        "read_write_ratio": "read-only",
+        "ordering": "epoch-bounded",
+        "alias_set": "agentic_rag.query_embedding",
+        "ownership": "cxl_memory->arvm",
+        "transform": "Move"
+      },
+      {
+        "id": "e1",
+        "stage": "retrieval_index_probe",
+        "source": "cxl_memory",
+        "destination": "arvm_vector_index",
+        "bytes": 256,
+        "stride": 64,
+        "reuse_distance": "agent-loop",
+        "read_write_ratio": "read-only",
+        "ordering": "epoch-bounded",
+        "alias_set": "agentic_rag.retrieval_index_probe",
+        "ownership": "cxl_memory->arvm",
+        "transform": "Move"
+      },
+      {
+        "id": "e2",
+        "stage": "document_fetch",
+        "source": "cxl_memory",
+        "destination": "arvm_document_cache",
+        "bytes": 384,
+        "stride": 64,
+        "reuse_distance": "agent-loop",
+        "read_write_ratio": "read-only",
+        "ordering": "epoch-bounded",
+        "alias_set": "agentic_rag.document_fetch",
+        "ownership": "cxl_memory->arvm",
+        "transform": "Move"
+      },
+      {
+        "id": "e3",
+        "stage": "rerank",
+        "source": "cxl_memory",
+        "destination": "systolic_array_16x16",
+        "bytes": 64,
+        "stride": 64,
+        "reuse_distance": "agent-loop",
+        "read_write_ratio": "read-only",
+        "ordering": "epoch-bounded",
+        "alias_set": "agentic_rag.rerank",
+        "ownership": "cxl_memory->arvm",
+        "transform": "Move"
+      },
+      {
+        "id": "e4",
+        "stage": "context_pack",
+        "source": "arvm_context_packer",
+        "destination": "cxl_memory",
+        "bytes": 128,
+        "stride": 64,
+        "reuse_distance": "next-agent-step",
+        "read_write_ratio": "0:128",
+        "ordering": "exactly-once-completion",
+        "alias_set": "agentic_rag.context_pack",
+        "ownership": "arvm->cxl_memory",
+        "transform": "Persist"
+      },
+      {
+        "id": "e5",
+        "stage": "planner_decode",
+        "source": "cxl_memory",
+        "destination": "concordia_row_dataflow_qwen35",
+        "bytes": 64,
+        "stride": 64,
+        "reuse_distance": "agent-loop",
+        "read_write_ratio": "64:64",
+        "ordering": "epoch-bounded",
+        "alias_set": "agentic_rag.planner_decode",
+        "ownership": "cxl_memory->arvm",
+        "transform": "Move"
+      },
+      {
+        "id": "e6",
+        "stage": "planner_decode",
+        "source": "concordia_row_dataflow_qwen35",
+        "destination": "cxl_memory",
+        "bytes": 64,
+        "stride": 64,
+        "reuse_distance": "next-agent-step",
+        "read_write_ratio": "64:64",
+        "ordering": "exactly-once-completion",
+        "alias_set": "agentic_rag.planner_decode",
+        "ownership": "arvm->cxl_memory",
+        "transform": "Persist"
+      },
+      {
+        "id": "e7",
+        "stage": "tool_dispatch",
+        "source": "arvm_dispatch",
+        "destination": "tool_gateway",
+        "bytes": 64,
+        "stride": 64,
+        "reuse_distance": "non-reusable",
+        "read_write_ratio": "call-response",
+        "ordering": "exactly-once-completion",
+        "alias_set": "agentic_rag.tool_dispatch",
+        "ownership": "arvm",
+        "transform": "Call"
+      },
+      {
+        "id": "e8",
+        "stage": "tool_result_ingest",
+        "source": "cxl_memory",
+        "destination": "arvm_result_adapter",
+        "bytes": 64,
+        "stride": 64,
+        "reuse_distance": "agent-loop",
+        "read_write_ratio": "64:64",
+        "ordering": "epoch-bounded",
+        "alias_set": "agentic_rag.tool_result_ingest",
+        "ownership": "cxl_memory->arvm",
+        "transform": "Move"
+      },
+      {
+        "id": "e9",
+        "stage": "tool_result_ingest",
+        "source": "arvm_result_adapter",
+        "destination": "cxl_memory",
+        "bytes": 64,
+        "stride": 64,
+        "reuse_distance": "next-agent-step",
+        "read_write_ratio": "64:64",
+        "ordering": "exactly-once-completion",
+        "alias_set": "agentic_rag.tool_result_ingest",
+        "ownership": "arvm->cxl_memory",
+        "transform": "Persist"
+      },
+      {
+        "id": "e10",
+        "stage": "answer_synthesis",
+        "source": "cxl_memory",
+        "destination": "concordia_row_dataflow_qwen35",
+        "bytes": 64,
+        "stride": 64,
+        "reuse_distance": "agent-loop",
+        "read_write_ratio": "64:64",
+        "ordering": "epoch-bounded",
+        "alias_set": "agentic_rag.answer_synthesis",
+        "ownership": "cxl_memory->arvm",
+        "transform": "Move"
+      },
+      {
+        "id": "e11",
+        "stage": "answer_synthesis",
+        "source": "concordia_row_dataflow_qwen35",
+        "destination": "cxl_memory",
+        "bytes": 64,
+        "stride": 64,
+        "reuse_distance": "next-agent-step",
+        "read_write_ratio": "64:64",
+        "ordering": "exactly-once-completion",
+        "alias_set": "agentic_rag.answer_synthesis",
+        "ownership": "arvm->cxl_memory",
+        "transform": "Persist"
+      }
+    ]
+  },
+  "jit_schedule_policy": {
+    "schema": "arvm-jit-schedule-policy-v1",
+    "signals": [
+      "retrieval_top_k",
+      "document_cache_pressure",
+      "tool_call_count",
+      "decode_rounds",
+      "cxl_queue_depth",
+      "row_dataflow_backend_ready"
+    ],
+    "actions": [
+      "prefetch_passages_to_cxl",
+      "defer_or_batch_tool_calls",
+      "pack_context_before_decode",
+      "route_decode_to_concordia_row_dataflow",
+      "solidify_repeated_tool_templates",
+      "fallback_to_host_when_backend_unavailable"
+    ],
+    "consistency": {
+      "telemetry": "eventual",
+      "schedule_hints": "bounded-staleness-epoch",
+      "context_ownership": "epoch-atomic-handoff",
+      "tool_commands": "exactly-once-completion"
+    }
+  },
+  "expected": {
+    "stages": 9,
+    "request_flits": 11,
+    "response_flits": 20,
+    "software_static_bytes": 1984,
+    "cxl_transactions": 21,
+    "hardware_boundaries": 46
+  },
+  "stages": [
+    {
+      "name": "query_embedding",
+      "op": "embed_query",
+      "backend": "arvm.embedding",
+      "request_flits": 1,
+      "response_flits": 1,
+      "cxl_reads": 1,
+      "cxl_writes": 0,
+      "external_calls": 0,
+      "dataflow_actor": "embedding_actor"
+    },
+    {
+      "name": "retrieval_index_probe",
+      "op": "vector_search",
+      "backend": "arvm.vector_index",
+      "request_flits": 2,
+      "response_flits": 4,
+      "cxl_reads": 4,
+      "cxl_writes": 0,
+      "external_calls": 0,
+      "dataflow_actor": "retrieval_probe_actor"
+    },
+    {
+      "name": "document_fetch",
+      "op": "fetch_passages",
+      "backend": "arvm.document_cache",
+      "request_flits": 1,
+      "response_flits": 6,
+      "cxl_reads": 6,
+      "cxl_writes": 0,
+      "external_calls": 0,
+      "dataflow_actor": "passage_fetch_actor"
+    },
+    {
+      "name": "rerank",
+      "op": "cross_encoder_rerank",
+      "backend": "systolic_array_16x16",
+      "request_flits": 1,
+      "response_flits": 1,
+      "cxl_reads": 1,
+      "cxl_writes": 0,
+      "external_calls": 0,
+      "dataflow_actor": "rerank_tensor_actor"
+    },
+    {
+      "name": "context_pack",
+      "op": "pack_context_window",
+      "backend": "arvm.context_packer",
+      "request_flits": 2,
+      "response_flits": 1,
+      "cxl_reads": 0,
+      "cxl_writes": 2,
+      "external_calls": 0,
+      "dataflow_actor": "context_pack_actor"
+    },
+    {
+      "name": "planner_decode",
+      "op": "plan_next_action",
+      "backend": "concordia_row_dataflow_qwen35",
+      "request_flits": 1,
+      "response_flits": 2,
+      "cxl_reads": 1,
+      "cxl_writes": 1,
+      "external_calls": 0,
+      "dataflow_actor": "qwen35_gate_up_down_actor"
+    },
+    {
+      "name": "tool_dispatch",
+      "op": "invoke_tool",
+      "backend": "arvm.dispatch",
+      "request_flits": 1,
+      "response_flits": 1,
+      "cxl_reads": 0,
+      "cxl_writes": 0,
+      "external_calls": 1,
+      "dataflow_actor": "arvm_call_actor"
+    },
+    {
+      "name": "tool_result_ingest",
+      "op": "ingest_tool_result",
+      "backend": "arvm.result_adapter",
+      "request_flits": 1,
+      "response_flits": 2,
+      "cxl_reads": 1,
+      "cxl_writes": 1,
+      "external_calls": 0,
+      "dataflow_actor": "tool_result_actor"
+    },
+    {
+      "name": "answer_synthesis",
+      "op": "synthesize_answer",
+      "backend": "concordia_row_dataflow_qwen35",
+      "request_flits": 1,
+      "response_flits": 2,
+      "cxl_reads": 1,
+      "cxl_writes": 1,
+      "external_calls": 0,
+      "dataflow_actor": "qwen35_decode_actor"
+    }
+  ]
+}

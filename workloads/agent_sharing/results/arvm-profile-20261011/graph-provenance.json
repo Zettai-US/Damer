@@ -2,45 +2,45 @@
   "episode": "w2-dataflow-r1",
   "selection": "median-duration 2-worker dataflow episode",
   "rendered_nodes": {
-    "task:synthesis": {
+    "task:draft-1": {
       "kind": "task",
-      "label": "synthesis"
-    },
-    "object:review-0@1": {
-      "kind": "object",
-      "label": "review-0 v1"
-    },
-    "object:review-1@1": {
-      "kind": "object",
-      "label": "review-1 v1"
+      "label": "Draft 1"
     },
     "object:corpus@0": {
       "kind": "object",
       "label": "corpus v0"
     },
-    "object:answer@1": {
+    "object:draft-1@1": {
       "kind": "object",
-      "label": "answer v1"
+      "label": "draft-1 v1"
     },
     "task:review-1": {
       "kind": "task",
       "label": "Peer 1"
     },
-    "object:draft-1@1": {
-      "kind": "object",
-      "label": "draft-1 v1"
-    },
     "object:draft-0@1": {
       "kind": "object",
       "label": "draft-0 v1"
+    },
+    "object:review-1@1": {
+      "kind": "object",
+      "label": "review-1 v1"
     },
     "task:review-0": {
       "kind": "task",
       "label": "Peer 0"
     },
-    "task:draft-1": {
+    "object:review-0@1": {
+      "kind": "object",
+      "label": "review-0 v1"
+    },
+    "task:synthesis": {
       "kind": "task",
-      "label": "Draft 1"
+      "label": "synthesis"
+    },
+    "object:answer@1": {
+      "kind": "object",
+      "label": "answer v1"
     },
     "task:draft-0": {
       "kind": "task",
@@ -49,23 +49,13 @@
   },
   "rendered_edges": [
     {
-      "source": "object:review-0@1",
-      "destination": "task:synthesis",
-      "reads": 1
-    },
-    {
-      "source": "object:review-1@1",
-      "destination": "task:synthesis",
-      "reads": 1
-    },
-    {
       "source": "object:corpus@0",
-      "destination": "task:synthesis",
+      "destination": "task:draft-1",
       "reads": 1
     },
     {
-      "source": "task:synthesis",
-      "destination": "object:answer@1",
+      "source": "task:draft-1",
+      "destination": "object:draft-1@1",
       "reads": 1
     },
     {
@@ -109,13 +99,23 @@
       "reads": 1
     },
     {
-      "source": "object:corpus@0",
-      "destination": "task:draft-1",
+      "source": "object:review-0@1",
+      "destination": "task:synthesis",
       "reads": 1
     },
     {
-      "source": "task:draft-1",
-      "destination": "object:draft-1@1",
+      "source": "object:review-1@1",
+      "destination": "task:synthesis",
+      "reads": 1
+    },
+    {
+      "source": "object:corpus@0",
+      "destination": "task:synthesis",
+      "reads": 1
+    },
+    {
+      "source": "task:synthesis",
+      "destination": "object:answer@1",
       "reads": 1
     },
     {
