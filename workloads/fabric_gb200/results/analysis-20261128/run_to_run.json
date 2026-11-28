@@ -5,17 +5,17 @@
     "task": "fetch",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.9956757549929223,
         0.8211964965552622,
         1.0888076063240193
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.0529881320904022,
         1.0308246879635454,
         1.1565679501524375
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.1043648572603506,
         0.6997019408129066,
         1.214669525362502
@@ -28,17 +28,17 @@
     "task": "fetch",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.946681487428245,
         0.8465699126570332,
         1.008393910000183
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.0266434220254594,
         0.9820820409185274,
         1.191274327711528
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.0606343758588723,
         0.7968344977369263,
         1.3740423281037382
@@ -51,17 +51,17 @@
     "task": "fetch",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2808414303945532,
         1.1747031191044541,
         1.6460817068491813
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.411423295809657,
         1.3517674486459994,
         1.4720845723168616
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.3104365102326656,
         1.044945065024951,
         1.9065966986381842
@@ -74,17 +74,17 @@
     "task": "sum",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.5146640593407898,
         1.3655186137548698,
         3.9415373623128453
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.10872154271957,
         1.5012560995087554,
         2.5353244851992462
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         2.0535998501569948,
         1.6072480181200453,
         2.2408267612087887
@@ -97,17 +97,17 @@
     "task": "sum",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         2.288042475143012,
         1.4161292004189738,
         3.4891537282723504
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.412181948836954,
         1.5347233878917539,
         3.682862651891281
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         2.490608594868835,
         1.6825694350049831,
         3.026094863634326
@@ -120,17 +120,17 @@
     "task": "sum",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.7331495989157402,
         1.1412489553804055,
         2.3799149066124365
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.0298214805077306,
         1.680165946294602,
         2.5385010993573713
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.648347037279652,
         1.445684651171321,
         2.0314298718825157
@@ -143,17 +143,17 @@
     "task": "filter",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2415622280249408,
         1.1062723104437093,
         1.3877737650782098
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.24753976410492,
         1.1921730181209271,
         1.4301118553231915
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.2111269724156508,
         1.062875039175949,
         1.4594986993513663
@@ -166,17 +166,17 @@
     "task": "filter",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.8531335350874198,
         1.708027483389143,
         2.142599126839597
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.0717173893456895,
         1.6180920712798612,
         2.451701102231233
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.8524064869340928,
         1.6509115598990904,
         2.233672488360002
@@ -189,17 +189,17 @@
     "task": "filter",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.7574589115675516,
         1.6552698525306355,
         2.077872002120048
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.3590756333945944,
         1.6862439667141642,
         2.6450704661727515
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.7437187850812494,
         1.5713380086672688,
         2.7307691946972787
@@ -212,17 +212,17 @@
     "task": "compressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.30615479018453884,
         0.24727164290946801,
         0.3383234268783793
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.2981651512446642,
         0.2605575153570651,
         0.35029753462166174
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.3287444721921906,
         0.3033317056228633,
         0.3935750559992933
@@ -235,17 +235,17 @@
     "task": "compressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.5934681666557711,
         0.48252837728647163,
         0.6928172158034176
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.6838866236365759,
         0.6019767373232064,
         0.6913091507931743
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.67020687333603,
         0.6291715084432759,
         0.7267218056595716
@@ -258,17 +258,17 @@
     "task": "compressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2417910904392064,
         1.1936490388887966,
         1.5283391570245741
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.2063946854340042,
         1.1363307199323336,
         1.6597350963964563
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.371344891758945,
         1.2304195815900383,
         1.4944415508416877
@@ -281,17 +281,17 @@
     "task": "incompressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.08221772702218352,
         0.06606355283077125,
         0.09271240593076653
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.06270828551455979,
         0.05978233364494518,
         0.09572093583981936
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.08683719309398896,
         0.07478897895873969,
         0.09362027412345937
@@ -304,17 +304,17 @@
     "task": "incompressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.24790474393419892,
         0.19496829536743082,
         0.27811647182806554
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.2050641729857326,
         0.19239544991583069,
         0.2966559642140747
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.25976858568564,
         0.22181160935929223,
         0.26677196077792215
@@ -327,17 +327,17 @@
     "task": "incompressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2111597797299214,
         1.1383062839497464,
         1.52060345589151
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.3868409136293334,
         1.1679935516041506,
         1.416425545754708
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.298496271945769,
         1.2113534787809868,
         1.4850468548515305
@@ -350,17 +350,17 @@
     "task": "fetch",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.9115107907491149,
         0.7639239213040407,
         1.2145051252423416
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.085432591866953,
         0.9517463295041929,
         1.2222027882608621
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.1180992273563661,
         0.9442394287599287,
         1.2649171698405326
@@ -373,17 +373,17 @@
     "task": "fetch",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.9267007530930917,
         0.8069384053257777,
         1.0242521950392216
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.9634151155062387,
         0.8118514928725781,
         1.1557567081947835
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.9800250462861069,
         0.8472560430645694,
         1.1453239743322445
@@ -396,17 +396,17 @@
     "task": "fetch",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.145281396111581,
         0.9879706027419884,
         1.2878370668227495
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.435933474532765,
         1.165816706093371,
         1.5847317301808115
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.2197661737090641,
         1.1242081695798842,
         1.7250492619352162
@@ -419,17 +419,17 @@
     "task": "sum",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.7307750528625265,
         1.5853888958526405,
         3.244089074562946
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.5751962667706887,
         1.7940168697212326,
         3.2519533561808776
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.7302109336622882,
         1.4768122635771368,
         1.8330152290374442
@@ -442,17 +442,17 @@
     "task": "sum",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.8853938133239256,
         1.5610115565327136,
         2.960095490195374
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.8890490903604436,
         2.0576272109046836,
         4.027302710400355
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.83747809176486,
         1.6394684171889748,
         2.4884220958801677
@@ -465,17 +465,17 @@
     "task": "sum",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.5023218102423697,
         1.198048565262229,
         2.083200771107726
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.8540307885366616,
         1.4028958167588985,
         3.075672146419131
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.5878858095615884,
         1.362620297113982,
         1.7625126032562746
@@ -488,17 +488,17 @@
     "task": "filter",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.0021946172668512,
         0.8393803606513746,
         1.0945622316154988
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.197154345016369,
         0.9717489109139715,
         1.3746949041175487
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.9489262689209574,
         0.7889290691293599,
         1.0839453069369789
@@ -511,17 +511,17 @@
     "task": "filter",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.450071573301666,
         1.279252381913137,
         1.7286608025290229
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.8268349791378782,
         1.4331808001152282,
         2.0534879199684717
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.2612222780303974,
         1.1034079789833047,
         1.5778534339458816
@@ -534,17 +534,17 @@
     "task": "filter",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.7118915124534162,
         1.2943893257915462,
         2.1250780947496746
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.604857166666968,
         1.5264602275259327,
         2.873682402097149
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.4873648738494238,
         1.200517347022841,
         1.83772955672631
@@ -557,17 +557,17 @@
     "task": "compressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.3315562843220626,
         0.32343558710946696,
         0.355918609247485
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.3568786695944157,
         0.3059565392655429,
         0.39606688465153256
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.3355440254832034,
         0.30224502013292426,
         0.34802104318175403
@@ -580,17 +580,17 @@
     "task": "compressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.6886728504061725,
         0.6093765071728124,
         0.7174068116578632
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.6614310943253242,
         0.5257555360862061,
         0.7193849879736673
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.6302966284997733,
         0.570844173929738,
         0.6640052832154631
@@ -603,17 +603,17 @@
     "task": "compressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.4608584190093579,
         1.39407498941828,
         1.6064349130178712
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.333029091849356,
         1.1842123361241823,
         1.5979903976747163
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.2868527201820557,
         1.1120117245285253,
         1.47447685674735
@@ -626,17 +626,17 @@
     "task": "incompressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.09234654722809113,
         0.07334819819566096,
         0.11078433965610092
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.0822755070289532,
         0.07119761334646689,
         0.09998183372132517
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.0837491065769598,
         0.07659925058725234,
         0.09021145996906985
@@ -649,17 +649,17 @@
     "task": "incompressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.27722834125512874,
         0.22533104028287507,
         0.31518056831986524
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.2612342815754326,
         0.23518935419668183,
         0.30281848819638707
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.25855592384260345,
         0.23641536435076105,
         0.2725668916025006
@@ -672,17 +672,17 @@
     "task": "incompressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.426549707104873,
         1.1401325236775457,
         1.797308144232684
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.4295908776529092,
         1.323677165851893,
         1.5774725314947908
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.314073045401509,
         1.1211747145718447,
         1.54535756663435
@@ -695,17 +695,17 @@
     "task": "fetch",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.8220136639550738,
         0.7228481553988897,
         1.1020333127071746
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.9866690367004772,
         0.8583978130912637,
         1.0659795232763993
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.1488945979096905,
         0.9197815401748515,
         1.504377030572388
@@ -718,17 +718,17 @@
     "task": "fetch",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.934671554101361,
         0.7990036245083402,
         1.1189648039022724
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.9670079697034413,
         0.7898965354450042,
         1.118079596083328
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.0859036500943948,
         1.0523643271904464,
         1.4724116607697821
@@ -741,17 +741,17 @@
     "task": "fetch",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2325878078404933,
         1.0043607644568364,
         1.5382302638177008
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.388666930448669,
         1.1883210402129571,
         1.5488088731027265
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.6015237853243218,
         1.5036725677457345,
         1.68478874691286
@@ -764,17 +764,17 @@
     "task": "sum",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.601979345862841,
         1.3807119575101854,
         2.78284473237954
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.833709570398076,
         1.4723558836407942,
         2.988071440594383
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.8512276427917378,
         1.5662942482985056,
         2.803041722462544
@@ -787,17 +787,17 @@
     "task": "sum",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.7392086743575157,
         1.3169355886238567,
         2.376842645936404
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.83467276125526,
         1.6685276422965512,
         4.1310478340892915
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         2.4593488042908094,
         1.6993747001050772,
         4.739235470731851
@@ -810,17 +810,17 @@
     "task": "sum",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2957354399093022,
         0.8411892115768328,
         1.639611909215784
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.8210139744614204,
         1.194687022079649,
         2.681213209540654
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.9957839901349563,
         1.422714597718794,
         3.072563981129157
@@ -833,17 +833,17 @@
     "task": "filter",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2953303352389876,
         1.0516575560417143,
         1.369206307493488
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.3128958264016266,
         1.2442368715310506,
         1.423379777566385
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.3390399439773215,
         1.23690656767335,
         1.540978150436174
@@ -856,17 +856,17 @@
     "task": "filter",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.7376329345499073,
         1.599216192917061,
         2.01043641896605
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.1593295272226047,
         1.5694815114329472,
         2.3027070583828704
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.8832000728063687,
         1.5572152833809367,
         2.329689157674597
@@ -879,17 +879,17 @@
     "task": "filter",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.9333794120997396,
         1.5670661688868788,
         2.127011251607117
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.1589674898838647,
         1.6516693718860966,
         2.6275822074827158
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         2.0535293190974535,
         1.5448567676579341,
         2.7438437636606374
@@ -902,17 +902,17 @@
     "task": "compressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.3149400774885641,
         0.309879946217163,
         0.3935462812382822
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.31136636809741414,
         0.3047665658208659,
         0.36009204888792323
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.30315037789562893,
         0.24616045182265758,
         0.3609405126326603
@@ -925,17 +925,17 @@
     "task": "compressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.7041797874293149,
         0.5741323718801696,
         0.8090114303085534
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.6275323217940538,
         0.6084433572230077,
         0.8414531780849455
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.5793733121059745,
         0.459843157050118,
         0.7975198072870127
@@ -948,17 +948,17 @@
     "task": "compressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.3252867651220481,
         1.1246956457486237,
         1.4210047916404474
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.4147300679642476,
         1.226221931031045,
         1.831637847429855
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.3861410117521302,
         1.141152057097862,
         1.6547902456682202
@@ -971,17 +971,17 @@
     "task": "incompressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.07547555642756044,
         0.06207247639351286,
         0.08983135369243438
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.07120002604939926,
         0.06321883910129356,
         0.10690220659180127
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.07508986706109463,
         0.06770142171997427,
         0.09769518180014175
@@ -994,17 +994,17 @@
     "task": "incompressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.24317885597465,
         0.2044125509803834,
         0.269505664973686
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.23731324725320618,
         0.20499434132653835,
         0.34273801001926985
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.24315349703021688,
         0.21604371227055844,
         0.2925689502817874
@@ -1017,17 +1017,17 @@
     "task": "incompressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.1220337885919824,
         0.9918079364612358,
         1.447311639360133
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.470744996207013,
         1.2508459133870586,
         1.6463255139489157
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.4046943857814402,
         1.14085342434452,
         1.4836539752423115
@@ -1040,17 +1040,17 @@
     "task": "fetch",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.9992769796946791,
         0.9595886112712444,
         1.100991238313768
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.9290971283216735,
         0.9100713164737619,
         0.9522286479318395
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.995869123720381,
         0.8630720522263778,
         1.1772724894120887
@@ -1063,17 +1063,17 @@
     "task": "fetch",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.9353416296611394,
         0.776306319784215,
         0.967815242316305
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.8983590813502239,
         0.8165227743160198,
         1.1004959676068893
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.0877816407934326,
         1.0266239614252213,
         1.3703183634503604
@@ -1086,17 +1086,17 @@
     "task": "fetch",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2759392331395294,
         0.9734220090925636,
         1.5895303129045393
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.313619347792057,
         1.0282474585910688,
         1.4503049947858861
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.3592419655882657,
         1.1966854279196615,
         1.6080403263564285
@@ -1109,17 +1109,17 @@
     "task": "sum",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.6785770042392751,
         1.6050616898481087,
         2.0268064570807534
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.6954018180429236,
         1.8777180636972608,
         3.300590508726642
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         2.5014626403452223,
         1.5647411936735394,
         4.816999106194758
@@ -1132,17 +1132,17 @@
     "task": "sum",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         2.11518699532888,
         1.719549256368389,
         2.485498528130844
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         2.9341557808623904,
         1.8546643742675337,
         3.7806340672376826
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         2.8918979884655407,
         1.6869690247861222,
         4.727280502284024
@@ -1155,17 +1155,17 @@
     "task": "sum",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.5894311507212469,
         1.517866364102893,
         1.6977552412327053
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.7374007618153304,
         1.5179169743682137,
         2.6814890218773724
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         2.0716907179036226,
         1.2185054735728214,
         2.714815444736259
@@ -1178,17 +1178,17 @@
     "task": "filter",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.122891191729182,
         0.9032764636004872,
         1.239020766290024
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.9764010940346615,
         0.8644472966699389,
         1.2323726291467805
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.106743196625446,
         0.9976229768320706,
         1.3925778398706856
@@ -1201,17 +1201,17 @@
     "task": "filter",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.4559241407589134,
         1.2710721403965275,
         1.7680724722858359
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.7095191291632361,
         1.4539030942439148,
         1.9695228226807957
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.5642416087246827,
         1.2887505729656703,
         1.7580733150354868
@@ -1224,17 +1224,17 @@
     "task": "filter",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.7103086840957697,
         1.3386729398912531,
         2.1346524366800153
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.8296656044886146,
         1.7033417232328343,
         1.9471005392917207
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.758992230906971,
         1.461678647124558,
         2.145135243574027
@@ -1247,17 +1247,17 @@
     "task": "compressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.340702053236947,
         0.2831435012030467,
         0.4086487373662555
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.33368949648453305,
         0.2943189603830995,
         0.35663121847824814
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.33890146699696616,
         0.27939864995412816,
         0.3635801645806664
@@ -1270,17 +1270,17 @@
     "task": "compressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.6442781067339962,
         0.5820514042877019,
         0.7399941724417756
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.6199085165633953,
         0.5793675954771704,
         0.6609550253146369
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.6392566914706839,
         0.5172324343085876,
         0.6688831854141629
@@ -1293,17 +1293,17 @@
     "task": "compressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.3136395702154124,
         1.2504139815831443,
         1.4865846827749976
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.2177441474113184,
         1.0950917381586083,
         1.4933235494133557
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.3590031271238887,
         1.1620065862060387,
         1.5193297674590578
@@ -1316,17 +1316,17 @@
     "task": "incompressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.09131751023290205,
         0.07546031163013543,
         0.09691023795515824
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.07872449797408004,
         0.0732265406341148,
         0.0935321353189745
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.08371618961693542,
         0.07149640353432424,
         0.08938181066717557
@@ -1339,17 +1339,17 @@
     "task": "incompressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.2747178246882789,
         0.22481015708230626,
         0.2892276929796977
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.24913716685515208,
         0.21928785287031025,
         0.29744629884723595
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.25226684967483964,
         0.2321860784990158,
         0.27491862700191755
@@ -1362,17 +1362,17 @@
     "task": "incompressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.4029509078842708,
         1.122867832042835,
         1.5633866746477623
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.4012229902699473,
         1.0883990208799261,
         1.8347141332101282
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.28777947037758,
         1.1073879984077155,
         1.5071265383031944
@@ -1385,17 +1385,17 @@
     "task": "fetch",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.0268310664141977,
         0.8782194292946703,
         1.117513376690802
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.9727581997435362,
         0.8791888809811005,
         1.0563518157880882
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.0779543964281024,
         0.8870810986092599,
         1.1845603413863592
@@ -1408,17 +1408,17 @@
     "task": "fetch",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.1836164795217525,
         1.0728318835154949,
         1.4238830996641534
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.1130848496917438,
         0.9636477118172925,
         1.201593866742332
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.2474738670433125,
         0.9595397155043311,
         1.3763483053657026
@@ -1431,17 +1431,17 @@
     "task": "fetch",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.345116155502728,
         1.0855342800996963,
         1.4780824908403536
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.2181000523226573,
         1.0306792922402803,
         1.4481031056880889
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.1925832946458605,
         1.0532192650039482,
         1.4107642345858697
@@ -1454,17 +1454,17 @@
     "task": "sum",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.170103136584466,
         0.973602422488171,
         1.1825981494242381
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.0806317385097084,
         0.9348456216184206,
         1.1992747039314933
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.1805523239527371,
         1.0882202841838293,
         1.2379475372312978
@@ -1477,17 +1477,17 @@
     "task": "sum",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2919937078614576,
         1.0066303114198005,
         1.4964243067728136
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.111691685526846,
         1.0015694443394079,
         1.4336995769730208
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.2259829898983798,
         1.0427092412880146,
         1.6295761578625465
@@ -1500,17 +1500,17 @@
     "task": "sum",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.239155692372933,
         1.1053026065135696,
         1.4748647907385755
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.113473967120258,
         0.9860500420981372,
         1.3089587856889855
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.217054215978468,
         1.0307596618639134,
         1.497568681103848
@@ -1523,17 +1523,17 @@
     "task": "filter",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.0051980839639714,
         0.9399667186291051,
         1.2132131924071503
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.0659977819666395,
         1.0250810666397592,
         1.1727201728104595
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.033499708987895,
         0.9342821781749522,
         1.1122979432531739
@@ -1546,17 +1546,17 @@
     "task": "filter",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.3355528307516047,
         1.1597577196285436,
         1.453523060772967
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.2390310335595465,
         1.113333389682452,
         1.444400164734263
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.2793792977972598,
         0.96803043542662,
         1.3759193446072542
@@ -1569,17 +1569,17 @@
     "task": "filter",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.4144339070264071,
         1.1686526206691046,
         1.453908844124014
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.3687460432640806,
         1.2618023325711747,
         1.4862638677138917
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.3652047582580562,
         1.1418253239467828,
         1.466505478888182
@@ -1592,17 +1592,17 @@
     "task": "compressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.6819421323071215,
         0.6143369340804145,
         0.7256140437782991
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.6270792230316158,
         0.5737403357168748,
         0.6827527712615742
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.6876101691326804,
         0.57361266151897,
         0.7469437923367226
@@ -1615,17 +1615,17 @@
     "task": "compressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.9759210942574887,
         0.8783634917903169,
         1.152341106229739
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.9976741783873802,
         0.8760573273101177,
         1.041952002904747
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.96623246136602,
         0.8528917869455973,
         0.9982874563394775
@@ -1638,17 +1638,17 @@
     "task": "compressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2502692399304505,
         1.086105477014568,
         1.447248192635919
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.0916179256345404,
         1.0049841895104208,
         1.2778104150681844
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.14229266070741,
         1.0563592093432481,
         1.2117034375053062
@@ -1661,17 +1661,17 @@
     "task": "incompressible",
     "policy": "compute",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.2671678660778944,
         0.23980821215749198,
         0.29192812092183273
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.24367815444597374,
         0.2328242902719471,
         0.2599885301476139
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.2621274945413089,
         0.25166525140984575,
         0.27760343556030587
@@ -1684,17 +1684,17 @@
     "task": "incompressible",
     "policy": "nic_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         0.6127840659828822,
         0.5536883486422595,
         0.6612564576368343
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         0.60607940400502,
         0.5573444744558272,
         0.6506863667325518
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         0.6426385987130538,
         0.6250841180929324,
         0.669406692709201
@@ -1707,17 +1707,17 @@
     "task": "incompressible",
     "policy": "host_cache",
     "paired_speedup_by_run": {
-      "workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
+      "../workloads/fabric_gb200/results/rtx5090-cxl-20261128": [
         1.2844181925590468,
         1.0616170705041628,
         1.419205450670262
       ],
-      "workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
+      "../workloads/fabric_gb200/results/pilot1-summary-20261128/summary.json": [
         1.2141133261311428,
         1.1285930710998842,
         1.2743063078168055
       ],
-      "workloads/fabric_gb200/results/pilot2-20261128": [
+      "../workloads/fabric_gb200/results/pilot2-20261128": [
         1.174383839999564,
         1.1040334640566565,
         1.455843020683062

@@ -286,12 +286,15 @@ def main():
 
     if args.probe:
         probe = json.loads(args.probe.read_text())
-        lines = []
+        # A complete tabular: \\input between booktabs rules is not expandable.
+        lines = ['\\begin{tabular}{@{}llrrr@{}}', '\\toprule',
+                 'Object & Tier & Cold read & Warm read & Cold write \\\\', '\\midrule']
         for size, label in (('65536', '64\\,KiB'), ('1048576', '1\\,MiB'), ('8388608', '8\\,MiB')):
             for row, tier_info in zip(probe['probe']['sizes'][size], probe['tiers']):
                 cells = [f"{row[m][0] / 1e3:.1f}" for m in ('cold_read_ns', 'warm_read_ns', 'cold_write_ns')]
                 lines.append(f"{label} & {KINDS[tier_info['kind']][0]} & " + ' & '.join(cells) + ' \\\\')
-        (args.output / 'tier_probe_rows.tex').write_text('\n'.join(lines) + '\n')
+        lines += ['\\bottomrule', '\\end{tabular}']
+        (args.output / 'tier_probe_table.tex').write_text('\n'.join(lines) + '\n')
 
     def measured_on(m):
         machine = m['machine']
