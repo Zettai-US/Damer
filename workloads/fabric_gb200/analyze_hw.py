@@ -217,6 +217,19 @@ def main():
                  [f"{remote_names['sources'][remote_tier]} to client {c}" for c in clients],
                  (10, 20, 50, 100, 200))
         save(fig, 'hw_remote_e2e')
+        if gpu_tiers:  # Compact four-panel form of the two figures above, on one shared axis.
+            fig, axes = plt.subplots(1, len(clients) + len(gpu_tiers), figsize=(7.0, 2.25), sharey=True,
+                                     squeeze=False)
+            policies(axes[0], [(c, remote_tier, 'host', 'remote') for c in clients] +
+                     [('local', n, 'gpu', 'size') for n in gpu_tiers],
+                     [f"{remote_names['short'][remote_tier]} to {c}" for c in clients] +
+                     [f"{names['short'][n]} to {names['gpu']}" for n in gpu_tiers],
+                     (.5, 1, 2, 5, 10, 20, 50, 100, 200))
+            for ax in axes[0]:
+                ax.set_xticks(range(5), ('Fetch', 'Sum', 'Filter', 'Low ent.', 'High ent.'), rotation=30,
+                              ha='right', fontsize=7.5)
+            fig.subplots_adjust(top=.76, bottom=.3, left=.075, right=.995, wspace=.06)
+            save(fig, 'hw_e2e')
 
     # Does the simulator's conclusion survive on real memory? Same payloads, same blocks.
     tier = tiers[0]
@@ -226,7 +239,7 @@ def main():
         panels.append(('(b) Remote clients', [(c, n, 'host') for c in clients for n in ('simulator', remote_tier)
                                               if n in remote_metadata['sources']], 'remote'))
     shades = ('#999999', '#0072B2', '#D55E00', '#CC79A7')
-    fig, axes = plt.subplots(1, len(panels), figsize=(7.0, 2.75), sharey=True, squeeze=False)
+    fig, axes = plt.subplots(1, len(panels), figsize=(7.0, 2.3), sharey=True, squeeze=False)
     for ax, (title, platforms, suite) in zip(axes[0], panels):
         for j, (client, source, endpoint) in enumerate(platforms):
             values = np.asarray([index[(client, source, endpoint, suite, t, 1048576, 1, 4, 'compute')]
@@ -244,7 +257,7 @@ def main():
         ax.legend(frameon=False, fontsize=7, loc='lower left', handletextpad=.3, borderaxespad=.2)
         ax.grid(axis='y', alpha=.2, linewidth=.5)
     axes[0][0].set_ylabel('Paired E2E speedup of\ncompute at tier over bulk')
-    fig.subplots_adjust(top=.9, bottom=.25, left=.11, right=.99, wspace=.07)
+    fig.subplots_adjust(top=.89, bottom=.29, left=.11, right=.99, wspace=.07)
     save(fig, 'hw_replication')
 
     # Artifact-only plot keeps the reuse sweep instead of selecting wins.
