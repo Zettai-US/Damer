@@ -1,0 +1,11 @@
+{
+  "name": "gb200",
+  "description": "GB200 compute node: aarch64 Grace host with Blackwell B200 GPUs (compute capability 10.0). Source tiers are the node's NUMA nodes.",
+  "cuda_architectures": "100",
+  "expect": {
+    "machine": "aarch64",
+    "min_gpus": 1,
+    "gpu_name_regex": "B200",
+    "gpu_compute_capability": "10.0"
+  }
+}

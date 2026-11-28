@@ -1,0 +1,22 @@
+{
+  "aarch64_cross_build": "pass",
+  "aarch64_native_test_under_qemu_user": "NIC executor failure, version, and cache-budget tests passed",
+  "aarch64_server_protocol_tests_under_qemu_user": {
+    "ran": 10,
+    "ok": true,
+    "client_and_reference_kernels": "x86-64"
+  },
+  "b200_device_code_build": "pass (compute capability 10.0)",
+  "toolchains": {
+    "aarch64": "aarch64-xilinx-linux-g++.real (GCC) 12.2.0",
+    "qemu": "qemu-aarch64 version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.2)",
+    "nvcc": "Cuda compilation tools, release 13.1, V13.1.115"
+  },
+  "not_established": [
+    "No instruction ran on a Grace CPU or a B200 GPU",
+    "No timing: qemu-user is a functional emulator",
+    "NUMA binding and placement reporting are not exercised under qemu-user",
+    "The B200 device image was compiled, not executed",
+    "The aarch64 CUDA consumer was not built; this toolchain has no aarch64 CUDA"
+  ]
+}

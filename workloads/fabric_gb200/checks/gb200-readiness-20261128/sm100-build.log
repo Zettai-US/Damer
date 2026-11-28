@@ -1,0 +1,52 @@
+Change Dir: '/root/Damer/build/fabric-gb200-sm100'
+
+Run Clean Command: /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile -j4 clean
+/usr/bin/gmake  -f CMakeFiles/Makefile2 clean
+gmake[1]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/gmake  -f CMakeFiles/cxl_nic_kernels.dir/build.make CMakeFiles/cxl_nic_kernels.dir/clean
+/usr/bin/gmake  -f CMakeFiles/tier_server.dir/build.make CMakeFiles/tier_server.dir/clean
+/usr/bin/gmake  -f CMakeFiles/tier_probe.dir/build.make CMakeFiles/tier_probe.dir/clean
+/usr/bin/gmake  -f CMakeFiles/test_nic_compute.dir/build.make CMakeFiles/test_nic_compute.dir/clean
+gmake[2]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/cmake -P CMakeFiles/cxl_nic_kernels.dir/cmake_clean.cmake
+gmake[2]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/cmake -P CMakeFiles/tier_server.dir/cmake_clean.cmake
+gmake[2]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/cmake -P CMakeFiles/tier_probe.dir/cmake_clean.cmake
+gmake[2]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/cmake -P CMakeFiles/test_nic_compute.dir/cmake_clean.cmake
+gmake[2]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+gmake[2]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/gmake  -f CMakeFiles/damer_gpu_consumer.dir/build.make CMakeFiles/damer_gpu_consumer.dir/clean
+gmake[2]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/cmake -P CMakeFiles/damer_gpu_consumer.dir/cmake_clean.cmake
+gmake[2]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+gmake[2]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+gmake[2]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+gmake[1]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile -j4 damer_gpu_consumer
+/usr/bin/cmake -S/root/Damer/workloads/fabric_gb200 -B/root/Damer/build/fabric-gb200-sm100 --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/gmake  -f CMakeFiles/Makefile2 damer_gpu_consumer
+gmake[1]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/cmake -S/root/Damer/workloads/fabric_gb200 -B/root/Damer/build/fabric-gb200-sm100 --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /root/Damer/build/fabric-gb200-sm100/CMakeFiles 2
+/usr/bin/gmake  -f CMakeFiles/Makefile2 CMakeFiles/damer_gpu_consumer.dir/all
+gmake[2]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/gmake  -f CMakeFiles/damer_gpu_consumer.dir/build.make CMakeFiles/damer_gpu_consumer.dir/depend
+gmake[3]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+cd /root/Damer/build/fabric-gb200-sm100 && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /root/Damer/workloads/fabric_gb200 /root/Damer/workloads/fabric_gb200 /root/Damer/build/fabric-gb200-sm100 /root/Damer/build/fabric-gb200-sm100 /root/Damer/build/fabric-gb200-sm100/CMakeFiles/damer_gpu_consumer.dir/DependInfo.cmake "--color=" damer_gpu_consumer
+gmake[3]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/gmake  -f CMakeFiles/damer_gpu_consumer.dir/build.make CMakeFiles/damer_gpu_consumer.dir/build
+gmake[3]: Entering directory '/root/Damer/build/fabric-gb200-sm100'
+[ 50%] Building CUDA object CMakeFiles/damer_gpu_consumer.dir/native/gpu_consumer.cu.o
+/usr/local/cuda-13.1/bin/nvcc -forward-unknown-to-host-compiler -Ddamer_gpu_consumer_EXPORTS  -O3 -DNDEBUG -std=c++17 "--generate-code=arch=compute_100,code=[compute_100,sm_100]" -Xcompiler=-fPIC -MD -MT CMakeFiles/damer_gpu_consumer.dir/native/gpu_consumer.cu.o -MF CMakeFiles/damer_gpu_consumer.dir/native/gpu_consumer.cu.o.d -x cu -c /root/Damer/workloads/fabric_gb200/native/gpu_consumer.cu -o CMakeFiles/damer_gpu_consumer.dir/native/gpu_consumer.cu.o
+[100%] Linking CUDA shared library libdamer_gpu_consumer.so
+/usr/bin/cmake -E cmake_link_script CMakeFiles/damer_gpu_consumer.dir/link.txt --verbose=1
+/usr/bin/g++ -fPIC -shared -Wl,-soname,libdamer_gpu_consumer.so -o libdamer_gpu_consumer.so @CMakeFiles/damer_gpu_consumer.dir/objects1.rsp @CMakeFiles/damer_gpu_consumer.dir/linkLibs.rsp -L"/usr/local/cuda-13.1/targets/x86_64-linux/lib/stubs" -L"/usr/local/cuda-13.1/targets/x86_64-linux/lib"
+gmake[3]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+[100%] Built target damer_gpu_consumer
+gmake[2]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+/usr/bin/cmake -E cmake_progress_start /root/Damer/build/fabric-gb200-sm100/CMakeFiles 0
+gmake[1]: Leaving directory '/root/Damer/build/fabric-gb200-sm100'
+

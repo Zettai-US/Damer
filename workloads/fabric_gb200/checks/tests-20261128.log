@@ -1,0 +1,36 @@
+test_empty_filter_result (__main__.GpuEndpoint.test_empty_filter_result) ... ok
+test_every_policy_validates_on_the_device (__main__.GpuEndpoint.test_every_policy_validates_on_the_device) ... ok
+test_invalid_requests_leave_no_result (__main__.GpuEndpoint.test_invalid_requests_leave_no_result) ... ok
+test_kernels_match_independent_oracles (__main__.GpuEndpoint.test_kernels_match_independent_oracles) ... ok
+test_validation_reads_device_memory (__main__.GpuEndpoint.test_validation_reads_device_memory) ... ok
+test_cpuless_node_needs_cxl_evidence (__main__.Placement.test_cpuless_node_needs_cxl_evidence) ... ok
+test_unsatisfiable_binding_fails_closed (__main__.Placement.test_unsatisfiable_binding_fails_closed) ... ok
+test_gpu_destination_and_rejection (__main__.PlanBinding.test_gpu_destination_and_rejection) ... ok
+test_gb200_profile_accepts_only_a_gb200_node (__main__.Profiles.test_gb200_profile_accepts_only_a_gb200_node) ... ok
+test_required_tier_kind (__main__.Profiles.test_required_tier_kind) ... ok
+setUpClass (__main__.TierProtocol) ... skipped 'instantiated per tier below'
+test_cache_keys_and_invalidation (__main__.TierProtocol_cxl_node1.test_cache_keys_and_invalidation) ... ok
+test_cached_capacity (__main__.TierProtocol_cxl_node1.test_cached_capacity) ... ok
+test_compiler_binding_and_rejection (__main__.TierProtocol_cxl_node1.test_compiler_binding_and_rejection) ... ok
+test_empty_filter_and_cache (__main__.TierProtocol_cxl_node1.test_empty_filter_and_cache) ... ok
+test_independent_oracles (__main__.TierProtocol_cxl_node1.test_independent_oracles) ... ok
+test_limits_and_unknown_kernel (__main__.TierProtocol_cxl_node1.test_limits_and_unknown_kernel) ... ok
+test_snapshot_during_publication (__main__.TierProtocol_cxl_node1.test_snapshot_during_publication) ... ok
+test_store_is_resident_on_requested_node (__main__.TierProtocol_cxl_node1.test_store_is_resident_on_requested_node) ... ok
+test_truncated_upload_not_published (__main__.TierProtocol_cxl_node1.test_truncated_upload_not_published) ... ok
+test_version_and_size (__main__.TierProtocol_cxl_node1.test_version_and_size) ... ok
+test_cache_keys_and_invalidation (__main__.TierProtocol_dram_node0.test_cache_keys_and_invalidation) ... ok
+test_cached_capacity (__main__.TierProtocol_dram_node0.test_cached_capacity) ... ok
+test_compiler_binding_and_rejection (__main__.TierProtocol_dram_node0.test_compiler_binding_and_rejection) ... ok
+test_empty_filter_and_cache (__main__.TierProtocol_dram_node0.test_empty_filter_and_cache) ... ok
+test_independent_oracles (__main__.TierProtocol_dram_node0.test_independent_oracles) ... ok
+test_limits_and_unknown_kernel (__main__.TierProtocol_dram_node0.test_limits_and_unknown_kernel) ... ok
+test_snapshot_during_publication (__main__.TierProtocol_dram_node0.test_snapshot_during_publication) ... ok
+test_store_is_resident_on_requested_node (__main__.TierProtocol_dram_node0.test_store_is_resident_on_requested_node) ... ok
+test_truncated_upload_not_published (__main__.TierProtocol_dram_node0.test_truncated_upload_not_published) ... ok
+test_version_and_size (__main__.TierProtocol_dram_node0.test_version_and_size) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.602s
+
+OK (skipped=1)

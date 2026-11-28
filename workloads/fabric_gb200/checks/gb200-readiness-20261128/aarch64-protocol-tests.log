@@ -1,0 +1,16 @@
+setUpClass (__main__.TierProtocol) ... skipped 'instantiated per tier below'
+test_cache_keys_and_invalidation (__main__.TierProtocol_node_1.test_cache_keys_and_invalidation) ... ok
+test_cached_capacity (__main__.TierProtocol_node_1.test_cached_capacity) ... ok
+test_compiler_binding_and_rejection (__main__.TierProtocol_node_1.test_compiler_binding_and_rejection) ... ok
+test_empty_filter_and_cache (__main__.TierProtocol_node_1.test_empty_filter_and_cache) ... ok
+test_independent_oracles (__main__.TierProtocol_node_1.test_independent_oracles) ... ok
+test_limits_and_unknown_kernel (__main__.TierProtocol_node_1.test_limits_and_unknown_kernel) ... ok
+test_snapshot_during_publication (__main__.TierProtocol_node_1.test_snapshot_during_publication) ... ok
+test_store_is_resident_on_requested_node (__main__.TierProtocol_node_1.test_store_is_resident_on_requested_node) ... ok
+test_truncated_upload_not_published (__main__.TierProtocol_node_1.test_truncated_upload_not_published) ... ok
+test_version_and_size (__main__.TierProtocol_node_1.test_version_and_size) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.088s
+
+OK (skipped=1)

@@ -1,0 +1,253 @@
+{
+  "boundary": "Loopback TCP between a CPU tier executor and CPU/GPU consumers on one machine; no NIC, DPU, RDMA, or cross-host transfer",
+  "profile": {
+    "name": "rtx5090-cxl",
+    "description": "x86-64 workstation with one RTX 5090 (compute capability 12.0) and a CXL memory expander exposed as a CPU-less NUMA node.",
+    "cuda_architectures": "120",
+    "expect": {
+      "machine": "x86_64",
+      "min_gpus": 1,
+      "gpu_name_regex": "RTX 5090",
+      "gpu_compute_capability": "12.0",
+      "tier_kinds": [
+        "dram",
+        "cxl"
+      ]
+    }
+  },
+  "machine": {
+    "machine": "x86_64",
+    "cpu_model": "AMD Ryzen Threadripper 7960X 24-Cores",
+    "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           52 bits physical, 57 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  48\nOn-line CPU(s) list:                     0-47\nVendor ID:                               AuthenticAMD\nModel name:                              AMD Ryzen Threadripper 7960X 24-Cores\nCPU family:                              25\nModel:                                   24\nThread(s) per core:                      2\nCore(s) per socket:                      24\nSocket(s):                               1\nStepping:                                1\nFrequency boost:                         enabled\nCPU(s) scaling MHz:                      61%\nCPU max MHz:                             5364.3540\nCPU min MHz:                             420.1000\nBogoMIPS:                                8387.81\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpuid_fault cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd amd_ppin cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid overflow_recov succor smca fsrm flush_l1d debug_swap\nVirtualization:                          AMD-V\nL1d cache:                               768 KiB (24 instances)\nL1i cache:                               768 KiB (24 instances)\nL2 cache:                                24 MiB (24 instances)\nL3 cache:                                128 MiB (4 instances)\nNUMA node(s):                            2\nNUMA node0 CPU(s):                       0-47\nNUMA node1 CPU(s):                       \nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Mitigation; Safe RET\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP always-on; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Mitigation; Clear CPU buffers\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n",
+    "platform": "Linux-7.0.0-mk1+-x86_64-with-glibc2.43",
+    "hostname": "threadripper",
+    "nodes": [
+      {
+        "node": 0,
+        "kind": "dram",
+        "cpus": "0-47",
+        "mem_total_kb": 15635396,
+        "memory_blocks": 8,
+        "all_blocks_in_cxl_window": false
+      },
+      {
+        "node": 1,
+        "kind": "cxl",
+        "cpus": "",
+        "mem_total_kb": 127873684,
+        "memory_blocks": 64,
+        "all_blocks_in_cxl_window": true
+      }
+    ],
+    "cxl_memdevs": [
+      {
+        "name": "mem0",
+        "ram_bytes": 137438953472,
+        "firmware": "20.00.0.0609.00"
+      }
+    ],
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 5090",
+        "compute_capability": "12.0",
+        "memory_bytes": 33708376064
+      }
+    ]
+  },
+  "sources": {
+    "dram-node0": {
+      "port": 44169,
+      "kind": "dram",
+      "node": 0,
+      "command": [
+        "build/fabric-gb200-sm120/tier_server",
+        "--bind=127.0.0.1",
+        "--port=0",
+        "--capacity-mib=64",
+        "--numa-node=0"
+      ],
+      "placement": {
+        "port": 44169,
+        "capacity": 67108864,
+        "requested_node": 0,
+        "page_size": 4096,
+        "pages_by_node": {
+          "0": 16384
+        }
+      }
+    },
+    "cxl-node1": {
+      "port": 35197,
+      "kind": "cxl",
+      "node": 1,
+      "command": [
+        "build/fabric-gb200-sm120/tier_server",
+        "--bind=127.0.0.1",
+        "--port=0",
+        "--capacity-mib=64",
+        "--numa-node=1"
+      ],
+      "placement": {
+        "port": 35197,
+        "capacity": 67108864,
+        "requested_node": 1,
+        "page_size": 4096,
+        "pages_by_node": {
+          "1": 16384
+        }
+      }
+    },
+    "simulator": {
+      "port": 56077,
+      "kind": "simulator",
+      "node": null,
+      "command": [
+        "/root/CXLMemSim/build-relay-nic-20261127/cxlmemsim_server",
+        "--comm-mode=tcp",
+        "--port=56077",
+        "--capacity=64",
+        "--default_latency=200",
+        "--backing-file=/dev/shm/relay-nic-942d4b5acee441f1b809438687bbcc41",
+        "--topology=workloads/fabric_gb200/results/rtx5090-cxl-20261128/simulator/topology.txt"
+      ],
+      "placement": null
+    }
+  },
+  "configs": [
+    [
+      "dram-node0",
+      "host"
+    ],
+    [
+      "dram-node0",
+      "gpu"
+    ],
+    [
+      "cxl-node1",
+      "host"
+    ],
+    [
+      "cxl-node1",
+      "gpu"
+    ],
+    [
+      "simulator",
+      "host"
+    ]
+  ],
+  "repetitions": 8,
+  "consumer_devices": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "random_seed": 20261128,
+  "order": "randomly relabeled Williams square, four blocks per cycle",
+  "python": "3.14.4",
+  "zlib": "1.3.1",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "load_average_start": [
+    10.10791015625,
+    9.951171875,
+    10.60693359375
+  ],
+  "other_gpu_tenants_start": [
+    {
+      "used_mib": 27000
+    }
+  ],
+  "sources_sha256": {
+    "tools/damer_compile.py": "a29f3403eb715b9039848ead824aca4a26822fc5bab9f98c9a5d0861515a462e",
+    "workloads/fabric_gb200/analyze_hw.py": "365ec16970ae12054c2ff06df1a761bbd841afc126d20e9e6f3100f39839a0cd",
+    "workloads/fabric_gb200/campaign.py": "dac95e8affc8b20b44f0b94be46519bdb552b6fe88ff065bf039b762d2c02a24",
+    "workloads/fabric_gb200/gpu_consumer.py": "f40e52b2e7c18d7ae4493ecd2c6aaf77858c2376a913e8a36eeb74cfbaae9a83",
+    "workloads/fabric_gb200/hardware.py": "7682cfaefce3a2dd5aedb9625eabbe4588687cb15cb17ab3386b34981d18a5dc",
+    "workloads/fabric_gb200/native/gpu_consumer.cu": "4f67d48cd60bdfe2a477473e6b656658391f896c29809754da0912731b3f8cca",
+    "workloads/fabric_gb200/native/nic_compute.cpp": "48705589f25ac562b9f59d4ad1ddc79c252e2c649d6b154df12a49b880ef3e19",
+    "workloads/fabric_gb200/native/nic_compute.h": "19c084ced54a333101df1b11537ac5a2cf9a444fb857a31f27f7406652dc5944",
+    "workloads/fabric_gb200/native/test_nic_compute.cpp": "8378272b97ca52319f74ea9928d9871065bb7785012a14b0e9d3ec0d9a107d81",
+    "workloads/fabric_gb200/native/tier_memory.h": "34487c945797b2317ab2a1d623e62db5e5d1f4969ca4b06140b3e3b160a82c53",
+    "workloads/fabric_gb200/native/tier_probe.cpp": "cef785adc83d4fac7b5c9d954a75333d9b41a053ae5d65c772d8d90887a41241",
+    "workloads/fabric_gb200/native/tier_server.cpp": "3db8adcf068d89415705d679ae3d1e9325275f7e96b1d9f6177b3d1e49c68571",
+    "workloads/fabric_gb200/probe.py": "45a3501ccc213f39c7ac5cbc631d10e2532c78a7c6d8cc471decbca7dce0584c",
+    "workloads/fabric_gb200/test_hw.py": "bbf86e3534dc62157b4bd449c82053077980ce67ff26c1cff9a7f79c0e4b9684",
+    "workloads/fabric_nic/analyze.py": "df1736cf31a197fadc5dc60490c3f7036cd97357ced8d4b375858aba08e75466",
+    "workloads/fabric_nic/benchmark.py": "f0ad9146ee05ef1e48ea101ab83c1c75560814509a6a63a3d8146d1aef6badf8",
+    "workloads/fabric_nic/nic_client.py": "870f423fc0d488748a7d96afbfd67ff4b0b8c1789e887f16105e2e841aed8eae",
+    "workloads/fabric_nic/plan_adapter.py": "5ee6846bb5690dc8c23190bf7fd3a52d01c538b7f6cc025f56d02f5e21d91042",
+    "workloads/fabric_nic/remote_benchmark.py": "2d0a06c1f1620f436cf5dcb1eba824b1ecbc488253d3213ed0a2f305b9feea7b",
+    "workloads/fabric_nic/remote_worker.py": "5c21d0a7d7857a1283c010b869cbb912edc834ab87ba9d8ca47a01ad23eccce1",
+    "workloads/fabric_nic/simulator.py": "0dbe206e07ea7581619665afe04eb13a4581294d9d0e88a73c07beaf6b2d9400",
+    "workloads/fabric_nic/test_nic.py": "e78348c10975ead190254f699e8de95089e506a5361e67d6c4c5a70f6d72fcb7"
+  },
+  "binaries_sha256": {
+    "libcxl_nic_kernels.so": "8774e81a89dab001501906564c1b05ddf54a2b8ad7f007cfab5ebd5f8fac584d",
+    "libdamer_gpu_consumer.so": "5c65d711753db06595c7192280b3c590fcd4d7128409400fbbf20a49875dd939",
+    "test_nic_compute": "1ef1f635d3afd1cf60460b0ac1adc6fe059e00ef894332a10106959191d32af3",
+    "tier_server": "fd46125132a90282b7d1124385a11292829f57f9388347a86ff97a56a9a7e6d1"
+  },
+  "started_utc": "2026-11-28T22:54:49Z",
+  "completed_utc": "2026-11-28T22:55:46Z",
+  "load_average_end": [
+    10.130859375,
+    9.9765625,
+    10.5771484375
+  ],
+  "other_gpu_tenants_end": [
+    {
+      "used_mib": 27000
+    }
+  ],
+  "campaigns_sha256": "a6f747a01127fe62802246f8d9eb014d7800c32f3cbde9029a60ab66e3abe1b1"
+}

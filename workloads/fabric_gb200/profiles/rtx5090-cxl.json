@@ -1,0 +1,12 @@
+{
+  "name": "rtx5090-cxl",
+  "description": "x86-64 workstation with one RTX 5090 (compute capability 12.0) and a CXL memory expander exposed as a CPU-less NUMA node.",
+  "cuda_architectures": "120",
+  "expect": {
+    "machine": "x86_64",
+    "min_gpus": 1,
+    "gpu_name_regex": "RTX 5090",
+    "gpu_compute_capability": "12.0",
+    "tier_kinds": ["dram", "cxl"]
+  }
+}

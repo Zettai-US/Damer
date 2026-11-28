@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "kind": "damer.ebpf.middleware.plan",
+  "switchlet": "tier_host_fetch",
+  "frontend": "bpftime",
+  "nodes": [
+    {
+      "id": "src",
+      "kind": "cxl_memory_device",
+      "type": "memref<?xi8, \"cxl\">"
+    },
+    {
+      "id": "dst",
+      "kind": "host_memory",
+      "type": "memref<?xi8, \"host\">"
+    },
+    {
+      "id": "compute",
+      "kind": "host_memory"
+    }
+  ],
+  "edges": [
+    {
+      "id": "tier_host_fetch.edge0",
+      "kind": "move",
+      "actions": [
+        "move"
+      ],
+      "source": {
+        "arg": "src",
+        "node": "cxl_memory_device"
+      },
+      "destination": {
+        "arg": "dst",
+        "node": "host_memory"
+      },
+      "placement": "host_memory",
+      "properties": {
+        "bytes": 65536,
+        "stride": "contiguous",
+        "reuse_distance": "short",
+        "read_write_ratio": "1:0",
+        "ordering_requirement": "program_order",
+        "alias_set": "nic_object",
+        "ownership": "destination",
+        "ttl": 4,
+        "priority": 8
+      },
+      "effect": {
+        "max_rdma_ops": 1,
+        "bounded": true,
+        "blocking_waits": []
+      }
+    }
+  ],
+  "bpftime": {
+    "program_section": "damer/switchlet/tier_host_fetch",
+    "helpers": [
+      "damer_emit_edge",
+      "damer_submit_decision"
+    ],
+    "maps": [
+      "damer_edge_events",
+      "damer_node_state",
+      "damer_decisions"
+    ],
+    "runtime": "bpftime"
+  },
+  "verifier": {
+    "ok": true,
+    "diagnostics": [],
+    "effect_summary": {
+      "input_events": 1,
+      "emitted_edges": 1,
+      "max_helper_calls_per_event": 2,
+      "max_rdma_ops_per_event": 1,
+      "retry_ttl_required": true,
+      "epoch_atomic_update": true,
+      "no_blocking_waits": true
+    }
+  }
+}
