@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import statistics
+import subprocess
 import time
 import uuid
 from urllib.parse import urlsplit
@@ -118,6 +119,10 @@ def main():
         ttft='HTTP request start to first nonempty content or reasoning SSE delta at the client',
         tpot='first-to-last generation-delta interval / (server-reported completion tokens - 1); unavailable without usage',
         scope='Client and network timing; SSE chunk boundaries are not per-token device timestamps')
+    manifest['client_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    if manifest['source_commit'] is None:
+        revision=subprocess.run(['git','rev-parse','HEAD'],capture_output=True,text=True)
+        manifest['source_commit']=revision.stdout.strip() if revision.returncode==0 else None
     manifest.update(connection='Fresh HTTP connection per request; unique nonce at prompt start defeats shared prefix caching',
                     authorization='Bearer credential read from the named environment variable; value omitted')
     if args.plan_only:
@@ -152,6 +157,10 @@ def main():
                      aggregate_output_tokens_per_second=sum(known)*1e9/point_intervals[concurrency] if len(known)==len(valid) and valid else None)
         for metric in ('ttft_ns','tpot_ns','end_to_end_ns','output_tokens_per_second','decode_tokens_per_second'):
             values=[r[metric] for r in valid if r.get(metric) is not None]
+            point[metric]=dict(samples=len(values),median=statistics.median(values) if values else None,
+                               minimum=min(values) if values else None,maximum=max(values) if values else None)
+        for metric in ('prompt_tokens','completion_tokens'):
+            values=[r['usage'][metric] for r in valid if type((r.get('usage') or {}).get(metric)) is int]
             point[metric]=dict(samples=len(values),median=statistics.median(values) if values else None,
                                minimum=min(values) if values else None,maximum=max(values) if values else None)
         summary.append(point)

@@ -1,0 +1,150 @@
+{
+  "request": "024-sglang-inspect",
+  "source_commit": "e03b2e8",
+  "hosts": {
+    "spark-44d7": {
+      "ready": false,
+      "containers": [],
+      "note": "No running production serving container matched; retry after restoration.\n"
+    },
+    "spark-9773": {
+      "ready": false,
+      "containers": [],
+      "note": "No running production serving container matched; retry after restoration.\n"
+    },
+    "spark-d1d8": {
+      "ready": false,
+      "containers": [],
+      "note": "No running production serving container matched; retry after restoration.\n"
+    },
+    "spark-d5fe": {
+      "ready": false,
+      "containers": [
+        "kprog-arm64-check4-20261130\tkprog-qemu-arm64:24.04"
+      ],
+      "note": "No running production serving container matched; retry after restoration.\n"
+    }
+  },
+  "files": [
+    {
+      "path": "done",
+      "sha256": "689669886b3303fb34fe7504daa1c917fd29e27a8bf343be4b174f870c7ebc03"
+    },
+    {
+      "path": "request.sh",
+      "sha256": "1549bf11182505739fada0ff419d4682f633838cb8dacaab202ca520590c8999"
+    },
+    {
+      "path": "run-spark-44d7.log",
+      "sha256": "fd22ee7ef8535e3e41a93c39ed7ebf38daed0dcf616252ee63dc59da8bd9b44c"
+    },
+    {
+      "path": "run-spark-9773.log",
+      "sha256": "a0d3a1c8134c232e7e72a935145f35a6dc7dfaf8389430015af4cc81631fa31f"
+    },
+    {
+      "path": "run-spark-d1d8.log",
+      "sha256": "fd22ee7ef8535e3e41a93c39ed7ebf38daed0dcf616252ee63dc59da8bd9b44c"
+    },
+    {
+      "path": "run-spark-d5fe.log",
+      "sha256": "a0d3a1c8134c232e7e72a935145f35a6dc7dfaf8389430015af4cc81631fa31f"
+    },
+    {
+      "path": "spark-44d7/containers.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-44d7/memory.txt",
+      "sha256": "a8d46c2a288b3dd9d72f657d6277ea76bf93d5b08776b83dd1627f8aad4923c8"
+    },
+    {
+      "path": "spark-44d7/not-ready.txt",
+      "sha256": "4d11249f82edd9f95e51be479deea499fdddc5bd308ae09c5477bc73c6978526"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/checkout.txt",
+      "sha256": "8e8c3c8ca2d461c6d02c20e8b9c71956b1f158788df5a3258c20932f4832bcf1"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/container-id.txt",
+      "sha256": "6446994675df7f82c0496d264ebdc7b41874ce72b94e233b44600de797aeb88b"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/nccl-build.log",
+      "sha256": "f8c6dfadadb85c1293c3bf43d4b8cd70d22a6cfaa01ed55c2313fde5c33e28e4"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/nccl-source.json",
+      "sha256": "ac62354ce43ef35b1bf0d3429792c3e3ea6d451477f52f26b9a98f683d56f506"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/packages.log",
+      "sha256": "59664f98c803f5f643047cb38ab107a11bc91f8370568ecbdc5e450231d658d2"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/start.txt",
+      "sha256": "f30e3435ec5bcce70d5c15bc580eaa83ad9a6b04c2d28b5f984c05a738f8c440"
+    },
+    {
+      "path": "spark-9773/containers.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-9773/memory.txt",
+      "sha256": "cec3663ca3368b83437d87718b176a9d0d7d7938bb592631c304f263fdcf8123"
+    },
+    {
+      "path": "spark-9773/not-ready.txt",
+      "sha256": "4d11249f82edd9f95e51be479deea499fdddc5bd308ae09c5477bc73c6978526"
+    },
+    {
+      "path": "spark-d1d8/containers.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-d1d8/memory.txt",
+      "sha256": "6302c57b8b6afd43114427e719fb57a1e45b9720a350b124d57156b47b54f88c"
+    },
+    {
+      "path": "spark-d1d8/not-ready.txt",
+      "sha256": "4d11249f82edd9f95e51be479deea499fdddc5bd308ae09c5477bc73c6978526"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/checkout.txt",
+      "sha256": "8e8c3c8ca2d461c6d02c20e8b9c71956b1f158788df5a3258c20932f4832bcf1"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/container-id.txt",
+      "sha256": "20aa92b15e7d070374a8f6a43780ee36fb29e6bf3b1d1b84742ed9742f8b659c"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/nccl-build.log",
+      "sha256": "399a4cff1be5ba2c2c0c450729cb904fa9f0903c3759022f9447a671803f5241"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/nccl-source.json",
+      "sha256": "ac62354ce43ef35b1bf0d3429792c3e3ea6d451477f52f26b9a98f683d56f506"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/packages.log",
+      "sha256": "0b58fdf2595086a26f718433be32594dc301edd94b54b37221e55e01949d8565"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/start.txt",
+      "sha256": "f30e3435ec5bcce70d5c15bc580eaa83ad9a6b04c2d28b5f984c05a738f8c440"
+    },
+    {
+      "path": "spark-d5fe/containers.txt",
+      "sha256": "b580720a0b2a859c7f1da0d1a207763cb69a5a583e95fb30312bf747bf37f0f8"
+    },
+    {
+      "path": "spark-d5fe/memory.txt",
+      "sha256": "276286a090f4dae68950b05e901289f0da6a24a820198c4c329e61c510487036"
+    },
+    {
+      "path": "spark-d5fe/not-ready.txt",
+      "sha256": "4d11249f82edd9f95e51be479deea499fdddc5bd308ae09c5477bc73c6978526"
+    }
+  ]
+}
