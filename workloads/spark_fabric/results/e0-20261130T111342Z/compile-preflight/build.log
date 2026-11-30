@@ -1,0 +1,12 @@
+[1/12] Building CUDA object gpu_runtime/CMakeFiles/damer_launch.dir/launch_paths.cu.o
+[2/12] Building CUDA object CMakeFiles/p0_probe.dir/p0_probe.cu.o
+[3/12] Building CUDA object CMakeFiles/moe_decode.dir/moe_decode.cu.o
+[4/12] Linking CUDA executable CMakeFiles/moe_decode.dir/cmake_device_link.o
+[5/12] Building CUDA object CMakeFiles/transport_probe.dir/transport_probe.cu.o
+[6/12] Linking CUDA executable CMakeFiles/damer_launch.dir/cmake_device_link.o
+[7/12] Linking CUDA executable p0_probe
+[8/12] Linking CUDA executable transport_probe
+[9/12] Linking CUDA executable moe_decode
+[10/12] Linking CUDA executable gpu_runtime/damer_launch
+[11/12] Building CUDA object gpu_runtime/CMakeFiles/damer_gpu.dir/main.cu.o
+[12/12] Linking CUDA executable gpu_runtime/damer_gpu

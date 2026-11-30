@@ -118,3 +118,13 @@ The coordinator observation and rejected recovery request are retained in
 `results/p0-20261130T110938Z`. Original execution logs remain in
 `results/p0-20261130T110643Z`. E1 and E2 use the one-core descriptor proxy.
 No further GPU mapping or access to NIC UAR, doorbell or device MMIO is run.
+
+## E0 bring-up
+
+Request `005-e0-launch-paths` failed compilation before contracts or timings
+because CUDA 13 adds an edge-data argument to `cudaGraphAddNode`. Its native
+log and manifest are retained in `results/e0-20261130T111342Z`.
+The calls now supply that argument. CUDA 13.0.88 is installed in the Workspace
+container, and every target compiled locally with `sm_121` device code. This
+is an x86 host compilation check; it is not an ARM64 build or a GB10 run.
+No direct-submission probe is executed again.

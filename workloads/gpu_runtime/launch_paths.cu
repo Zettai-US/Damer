@@ -83,9 +83,9 @@ int main(int argc,char** argv) try {
     CU(cudaGraphConditionalHandleCreate(&branch,g,0,cudaGraphCondAssignDefault));
     auto init=add_kernel(g,nullptr,(void*)init_kernel,va);
     cudaGraphNodeParams p{};p.type=cudaGraphNodeTypeConditional;p.conditional.handle=loop;p.conditional.type=cudaGraphCondTypeWhile;p.conditional.size=1;
-    cudaGraphNode_t wn;CU(cudaGraphAddNode(&wn,g,&init,1,&p));auto body=p.conditional.phGraph_out[0];
+    cudaGraphNode_t wn;CU(cudaGraphAddNode(&wn,g,&init,nullptr,1,&p));auto body=p.conditional.phGraph_out[0];
     cudaGraphNodeParams q{};q.type=cudaGraphNodeTypeConditional;q.conditional.handle=branch;q.conditional.type=cudaGraphCondTypeIf;q.conditional.size=2;
-    cudaGraphNode_t bn;CU(cudaGraphAddNode(&bn,body,nullptr,0,&q));
+    cudaGraphNode_t bn;CU(cudaGraphAddNode(&bn,body,nullptr,nullptr,0,&q));
     for(int branch_value=0;branch_value<2;++branch_value) {
       void* ba[]={&v,&branch_value};
       add_kernel(q.conditional.phGraph_out[branch_value?0:1],nullptr,(void*)task_kernel,ba);
@@ -98,7 +98,7 @@ int main(int argc,char** argv) try {
       auto g=create();void* ba[]={&v,&branch};auto node=add_kernel(g,nullptr,(void*)task_kernel,ba);
       add_kernel(g,node,(void*)tail_schedule,va,1);next[branch]=instantiate(g,cudaGraphInstantiateFlagDeviceLaunch);
     }
-    CU(cudaMemcpyAsync(v.next,next,sizeof(next),cudaMemcpyHostToDevice,stream));
+    CU(cudaMemcpy(v.next,next,sizeof(next),cudaMemcpyHostToDevice));
     auto root=create();auto node=add_kernel(root,nullptr,(void*)init_kernel,va);add_kernel(root,node,(void*)tail_schedule,va,1);
     executable=instantiate(root,cudaGraphInstantiateFlagDeviceLaunch);
   }

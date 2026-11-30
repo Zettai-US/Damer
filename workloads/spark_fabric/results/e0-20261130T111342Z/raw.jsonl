@@ -1,0 +1,1 @@
+{"experiment": "e0", "request": "005-e0-launch-paths", "host": "spark-9773", "status": "build_failed", "valid": false, "reason": "CUDA 13 cudaGraphAddNode requires edge-data argument; no timing run attempted"}

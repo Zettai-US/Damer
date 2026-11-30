@@ -1,0 +1,36 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   d4a0a0e..7610e7e  main       -> origin/main
+Previous HEAD position was d4a0a0e Install container network inventory dependency and retain retry evidence
+HEAD is now at 7610e7e Close direct RDMA probe after host resets and select descriptor transport
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+[1/3] Building CUDA object gpu_runtime/CMakeFiles/damer_launch.dir/launch_paths.cu.o
+FAILED: gpu_runtime/CMakeFiles/damer_launch.dir/launch_paths.cu.o 
+/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler   -O3 -DNDEBUG "--generate-code=arch=compute_121,code=[compute_121,sm_121]" -lineinfo -MD -MT gpu_runtime/CMakeFiles/damer_launch.dir/launch_paths.cu.o -MF gpu_runtime/CMakeFiles/damer_launch.dir/launch_paths.cu.o.d -x cu -rdc=true -c /repo/workloads/gpu_runtime/launch_paths.cu -o gpu_runtime/CMakeFiles/damer_launch.dir/launch_paths.cu.o
+/repo/workloads/gpu_runtime/launch_paths.cu(86): error: argument of type "int" is incompatible with parameter of type "const cudaGraphEdgeData *"
+      cudaGraphNode_t wn;do { auto cuda_status_=(cudaGraphAddNode(&wn,g,&init,1,&p)); if(cuda_status_!=cudaSuccess) throw std::runtime_error(std::string("cudaGraphAddNode(&wn,g,&init,1,&p)")+": "+cudaGetErrorString(cuda_status_)); } while(0);auto body=p.conditional.phGraph_out[0];
+                                                                              ^
+
+/repo/workloads/gpu_runtime/launch_paths.cu(86): error: argument of type "cudaGraphNodeParams *" is incompatible with parameter of type "size_t" (aka "unsigned long")
+      cudaGraphNode_t wn;do { auto cuda_status_=(cudaGraphAddNode(&wn,g,&init,1,&p)); if(cuda_status_!=cudaSuccess) throw std::runtime_error(std::string("cudaGraphAddNode(&wn,g,&init,1,&p)")+": "+cudaGetErrorString(cuda_status_)); } while(0);auto body=p.conditional.phGraph_out[0];
+                                                                                ^
+
+/repo/workloads/gpu_runtime/launch_paths.cu(86): error: too few arguments in function call
+      cudaGraphNode_t wn;do { auto cuda_status_=(cudaGraphAddNode(&wn,g,&init,1,&p)); if(cuda_status_!=cudaSuccess) throw std::runtime_error(std::string("cudaGraphAddNode(&wn,g,&init,1,&p)")+": "+cudaGetErrorString(cuda_status_)); } while(0);auto body=p.conditional.phGraph_out[0];
+                                                                                  ^
+
+/repo/workloads/gpu_runtime/launch_paths.cu(88): error: argument of type "cudaGraphNodeParams *" is incompatible with parameter of type "size_t" (aka "unsigned long")
+      cudaGraphNode_t bn;do { auto cuda_status_=(cudaGraphAddNode(&bn,body,nullptr,0,&q)); if(cuda_status_!=cudaSuccess) throw std::runtime_error(std::string("cudaGraphAddNode(&bn,body,nullptr,0,&q)")+": "+cudaGetErrorString(cuda_status_)); } while(0);
+                                                                                     ^
+
+/repo/workloads/gpu_runtime/launch_paths.cu(88): error: too few arguments in function call
+      cudaGraphNode_t bn;do { auto cuda_status_=(cudaGraphAddNode(&bn,body,nullptr,0,&q)); if(cuda_status_!=cudaSuccess) throw std::runtime_error(std::string("cudaGraphAddNode(&bn,body,nullptr,0,&q)")+": "+cudaGetErrorString(cuda_status_)); } while(0);
+                                                                                       ^
+
+5 errors detected in the compilation of "/repo/workloads/gpu_runtime/launch_paths.cu".
+ninja: build stopped: subcommand failed.

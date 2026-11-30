@@ -1,0 +1,20 @@
+{
+  "scope": "Compilation only: x86_64 host with sm_121 device code; no GPU execution or timing",
+  "cuda_compiler": "13.0.88",
+  "cuda_runtime_headers": "13.0.96",
+  "targets": [
+    "p0_probe",
+    "damer_gpu",
+    "damer_launch",
+    "transport_probe",
+    "moe_decode"
+  ],
+  "source_sha256": {
+    "workloads/gpu_runtime/launch_paths.cu": "42a47d8db2fe557228eef4af3617d5625cc765c1e5a5e9951565c1cb28b44f65",
+    "workloads/spark_fabric/moe_decode.cu": "be2ae1ab3acf69afcd68c2566f3f9ffe4d6c3677f07d07f5fc29ce7b8690440b",
+    "workloads/spark_fabric/p0_probe.cu": "949c5186612dc579e82148d095afd0888c0a5be4d66ab130c67b9f6c321652cd",
+    "workloads/spark_fabric/transport_probe.cu": "7b8c9ad6ae3c76b75824afed5e72f26f47b1726a8a028f14e9ae765ee6ba9fb3",
+    "workloads/spark_fabric/rc_transport.cuh": "170036b5f79dd9630cf4427924582dab4f763610d4fd6a48e7b6f5fb1dce369e",
+    "workloads/spark_fabric/moe.cuh": "2d28dfe92a1e76bf04d3caf69523fc8ced9295cb98ea2e11e4b05ca6c217b81e"
+  }
+}
