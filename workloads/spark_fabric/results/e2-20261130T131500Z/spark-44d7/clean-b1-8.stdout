@@ -1,0 +1,50 @@
+spark-44d7:272:272 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+spark-44d7:272:272 [0] NCCL INFO cudaDriverVersion 13000
+spark-44d7:272:272 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to =enP7s7
+spark-44d7:272:272 [0] NCCL INFO Bootstrap: Using enP7s7:128.114.59.168<0>
+spark-44d7:272:272 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+spark-44d7:272:272 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+spark-44d7:272:272 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to =enP7s7
+spark-44d7:272:272 [0] NCCL INFO NCCL_IB_HCA set to rocep1s0f0,rocep1s0f1
+spark-44d7:272:272 [0] NCCL INFO NET/IB : Using [0]rocep1s0f0:1/RoCE [1]rocep1s0f1:1/RoCE [RO]; OOB enP7s7:128.114.59.168<0>
+spark-44d7:272:272 [0] NCCL INFO Initialized NET plugin IB
+spark-44d7:272:272 [0] NCCL INFO Assigned NET plugin IB to comm
+spark-44d7:272:272 [0] NCCL INFO Assigned GIN plugin GIN_IB_GDAKI to comm
+spark-44d7:272:272 [0] NCCL INFO Using network IB
+spark-44d7:272:272 [0] NCCL INFO NCCL_DMABUF_ENABLE set by environment to 0.
+spark-44d7:272:272 [0] NCCL INFO ncclCommInitRank comm 0xad79b4f78c40 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0xfbacfd5b0564302a - Init START
+spark-44d7:272:272 [0] NCCL INFO RAS client listening socket at 127.0.0.1<28028>
+spark-44d7:272:272 [0] NCCL INFO Bootstrap timings total 0.152761 (create 0.000033, send 0.000470, recv 0.149820, ring 0.001424, delay 0.000000)
+spark-44d7:272:272 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-44d7:272:272 [0] NCCL INFO comm 0xad79b4f78c40 rank 2 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+spark-44d7:272:272 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] 1/3/-1->2->0 [2] 1/3/-1->2->0 [3] 1/3/-1->2->0 [4] -1/-1/-1->2->1 [5] -1/-1/-1->2->1 [6] -1/-1/-1->2->1 [7] -1/-1/-1->2->1
+spark-44d7:272:272 [0] NCCL INFO P2P Chunksize set to 131072
+spark-44d7:272:272 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+spark-44d7:272:272 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-44d7:272:278 [0] NCCL INFO [Proxy Service] Device 0 CPU core 7
+spark-44d7:272:279 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 11
+spark-44d7:272:272 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+spark-44d7:272:272 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-44d7:272:272 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+spark-44d7:272:272 [0] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+spark-44d7:272:272 [0] NCCL INFO ncclCommInitRank comm 0xad79b4f78c40 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0xfbacfd5b0564302a - Init COMPLETE
+spark-44d7:272:272 [0] NCCL INFO Init timings - ncclCommInitRank: rank 2 nranks 4 total 0.34 (kernels 0.14, alloc 0.03, bootstrap 0.15, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+spark-44d7:272:280 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 3
+spark-44d7:272:272 [0] NCCL INFO Channel 04/1 : 1[0] -> 2[0] [receive] via NET/IB/2/Shared
+spark-44d7:272:272 [0] NCCL INFO Channel 05/1 : 1[0] -> 2[0] [receive] via NET/IB/2/Shared
+spark-44d7:272:272 [0] NCCL INFO Channel 04/1 : 2[0] -> 3[0] [send] via NET/IB/2/Shared
+spark-44d7:272:272 [0] NCCL INFO Channel 05/1 : 2[0] -> 3[0] [send] via NET/IB/2/Shared
+spark-44d7:272:278 [0] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+
+[2026-11-30 13:09:48] spark-44d7:272:278 [0] misc/ibvwrap.cc:307 NCCL WARN Call to ibv_modify_qp failed with 110 Connection timed out, on dev rocep1s0f0:1, curr state INIT, next state RTR, local GID index 3, local GID ::ffff:10.100.6.2, remote GID ::ffff:10.100.2.1
+spark-44d7:272:278 [0] NCCL INFO transport/net_ib.cc:1316 -> 2
+spark-44d7:272:278 [0] NCCL INFO transport/net_ib.cc:1815 -> 2
+spark-44d7:272:278 [0] NCCL INFO transport/net.cc:1023 -> 2
+spark-44d7:272:272 [0] NCCL INFO transport/net.cc:552 -> 2
+spark-44d7:272:272 [0] NCCL INFO transport.cc:231 -> 2
+spark-44d7:272:272 [0] NCCL INFO group.cc:140 -> 2
+spark-44d7:272:272 [0] NCCL INFO group.cc:76 -> 2 [Async thread]
+spark-44d7:272:272 [0] NCCL INFO group.cc:537 -> 2
+spark-44d7:272:272 [0] NCCL INFO group.cc:743 -> 2
+spark-44d7:272:272 [0] NCCL INFO group.cc:107 -> 2
+spark-44d7:272:272 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault

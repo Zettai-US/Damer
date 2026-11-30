@@ -1,0 +1,10 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   71aa8b4..bdb71f0  main       -> origin/main
+Previous HEAD position was 8e038f8 Reconcile experiment scope with completed native evidence
+HEAD is now at 951fa93 Record four-stage startup failure before pipeline measurements
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+ninja: no work to do.
+Failed pipeline cases: ['clean-b1-1', 'clean-b1-2', 'clean-b1-4', 'clean-b1-8', 'clean-b1-16', 'clean-b1-32']; evidence retained

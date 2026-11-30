@@ -1,0 +1,5 @@
+{"batch_per_microbatch": 32, "mode": "d", "interference": "clean", "reason": "request budget reached; not started"}
+{"batch_per_microbatch": 64, "mode": "b1", "interference": "clean", "reason": "request budget reached; not started"}
+{"batch_per_microbatch": 64, "mode": "d", "interference": "clean", "reason": "request budget reached; not started"}
+{"batch_per_microbatch": 128, "mode": "b1", "interference": "clean", "reason": "request budget reached; not started"}
+{"batch_per_microbatch": 128, "mode": "d", "interference": "clean", "reason": "request budget reached; not started"}
