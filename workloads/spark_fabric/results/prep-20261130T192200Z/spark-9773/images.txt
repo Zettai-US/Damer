@@ -1,0 +1,12 @@
+damer-exp:24.04 c79951fd44ec 3.29GB
+kprog-qemu-arm64:24.04 14ab557edf2e 209MB
+vllm-dsv41:overlay5 2180e2333ef1 23.1GB
+vllm-dsv41:overlay5-2180e233 2180e2333ef1 23.1GB
+ghcr.io/yunwei37/dgx-spark-4-ring-no-switch:deepseek-v41-overlay5-af4336e2-20261002 2180e2333ef1 23.1GB
+spark-manager/llmcompressor:0.12.0-vllm0.26.0 fed06418d3f9 25.6GB
+ubuntu:24.04 0560a88f379e 101MB
+vllm/vllm-openai:v0.26.0-aarch64-cu129-ubuntu2404 efaeb4793bb8 25.3GB
+nvcr.io/nvidia/nemo-automodel:26.06.00 ba646e94f156 28.1GB
+nvcr.io/nvidia/k8s/dcgm-exporter:4.2.3-4.1.3-ubuntu22.04 6fcabf6ba65f 391MB
+prom/node-exporter:v1.9.1 94b9e099be35 24.4MB
+gcr.io/cadvisor/cadvisor:v0.52.1 166b15296409 69.7MB

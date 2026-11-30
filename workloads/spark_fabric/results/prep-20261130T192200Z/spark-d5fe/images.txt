@@ -1,0 +1,17 @@
+damer-exp:24.04 e6a15a0d5a5d 3.29GB
+kprog-qemu-arm64:24.04 9d0a37c880ab 209MB
+vllm-dsv41:overlay5 c912c36af9cf 23.1GB
+vllm-dsv41:overlay4 5fa801e3d270 23.1GB
+vllm-dsv41:overlay3 081806d31587 23.1GB
+vllm-dsv41:overlay1 714a937591e1 22.1GB
+vllm/vllm-openai:deepseekv41-flash-0909-arm64 714a937591e1 22.1GB
+local/qwen38-sglang:qwen38-20260815 0076dffa60b7 38.6GB
+debian:bookworm-slim 61c44d586ac3 97.2MB
+ubuntu:24.04 0560a88f379e 101MB
+vllm/vllm-openai:v0.26.0-aarch64-cu129-ubuntu2404 efaeb4793bb8 25.3GB
+nvcr.io/nvidia/nemo-automodel:26.06.00 ba646e94f156 28.1GB
+alpine:3.22 2c15e55df5d6 8.54MB
+python:3.12-alpine 0634ddd6fbc8 53.2MB
+nvcr.io/nvidia/k8s/dcgm-exporter:4.2.3-4.1.3-ubuntu22.04 6fcabf6ba65f 391MB
+prom/node-exporter:v1.9.1 94b9e099be35 24.4MB
+gcr.io/cadvisor/cadvisor:v0.52.1 166b15296409 69.7MB
