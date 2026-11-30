@@ -1,0 +1,181 @@
+spark-9773:206:206 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+spark-9773:206:206 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to =enp1s0f1np1
+spark-9773:206:206 [0] NCCL INFO Bootstrap: Using enp1s0f1np1:10.100.0.2<0>
+spark-9773:206:206 [0] NCCL INFO cudaDriverVersion 13000
+spark-9773:206:206 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+spark-9773:206:206 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+spark-9773:206:206 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to =enp1s0f1np1
+spark-9773:206:206 [0] NCCL INFO NCCL_IB_HCA set to rocep1s0f1
+spark-9773:206:206 [0] NCCL INFO NET/IB : Using [0]rocep1s0f1:1/RoCE [RO]; OOB enp1s0f1np1:10.100.0.2<0>
+spark-9773:206:206 [0] NCCL INFO Initialized NET plugin IB
+spark-9773:206:206 [0] NCCL INFO Assigned NET plugin IB to comm
+spark-9773:206:206 [0] NCCL INFO Assigned GIN plugin GIN_IB_GDAKI to comm
+spark-9773:206:206 [0] NCCL INFO Using network IB
+spark-9773:206:206 [0] NCCL INFO NCCL_DMABUF_ENABLE set by environment to 0.
+spark-9773:206:206 [0] NCCL INFO ncclCommInitRank comm 0xc0a2b43462b0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0x597ef5952e9c797a - Init START
+spark-9773:206:206 [0] NCCL INFO RAS client listening socket at 127.0.0.1<28028>
+spark-9773:206:206 [0] NCCL INFO Bootstrap timings total 0.001964 (create 0.000030, send 0.000141, recv 0.000547, ring 0.000459, delay 0.000000)
+spark-9773:206:206 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-9773:206:206 [0] NCCL INFO comm 0xc0a2b43462b0 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+spark-9773:206:206 [0] NCCL INFO Channel 00/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 01/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 02/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 03/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 04/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 05/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 06/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 07/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1 [4] -1/-1/-1->0->1 [5] -1/-1/-1->0->1 [6] -1/-1/-1->0->1 [7] -1/-1/-1->0->1
+spark-9773:206:206 [0] NCCL INFO P2P Chunksize set to 131072
+spark-9773:206:206 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+spark-9773:206:206 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-9773:206:215 [0] NCCL INFO [Proxy Service] Device 0 CPU core 0
+spark-9773:206:216 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 0
+spark-9773:206:206 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+spark-9773:206:206 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-9773:206:206 [0] NCCL INFO Enabled NCCL Func/Proto/Algo Matrix:
+     Function |       LL     LL128    Simple   |          Tree           Ring  CollNetDirect   CollNetChain           NVLS       NVLSTree            PAT  
+    Broadcast |        1         2         1   |             0              1              0              0              0              0              0  
+       Reduce |        1         2         1   |             0              1              0              0              0              0              0  
+    AllGather |        1         2         1   |             0              1              0              0              0              0              0  
+ReduceScatter |        1         2         1   |             0              1              0              0              0              0              0  
+    AllReduce |        1         2         1   |             0              1              0              0              0              0              0  
+
+spark-9773:206:206 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+spark-9773:206:206 [0] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+spark-9773:206:206 [0] NCCL INFO CC Off, workFifoBytes 1048576
+spark-9773:206:206 [0] NCCL INFO ncclCommInitRank comm 0xc0a2b43462b0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0x597ef5952e9c797a - Init COMPLETE
+spark-9773:206:206 [0] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 2 total 0.21 (kernels 0.16, alloc 0.04, bootstrap 0.00, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+spark-9773:206:217 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 3
+spark-9773:206:206 [0] NCCL INFO Channel 04/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 05/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 04/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 05/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared
+spark-9773:206:215 [0] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+spark-9773:206:206 [0] NCCL INFO Initialized NET plugin IB
+spark-9773:206:206 [0] NCCL INFO Assigned NET plugin IB to comm
+spark-9773:206:206 [0] NCCL INFO Assigned GIN plugin GIN_IB_GDAKI to comm
+spark-9773:206:206 [0] NCCL INFO Using network IB
+spark-9773:206:206 [0] NCCL INFO ncclCommInitRank comm 0xc0a2b9f8d100 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0x85b30a10b54234ab - Init START
+spark-9773:206:206 [0] NCCL INFO Bootstrap timings total 0.006247 (create 0.000038, send 0.000141, recv 0.003479, ring 0.000543, delay 0.000000)
+spark-9773:206:206 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-9773:206:206 [0] NCCL INFO comm 0xc0a2b9f8d100 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+spark-9773:206:206 [0] NCCL INFO Channel 00/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 01/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 02/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 03/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 04/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 05/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 06/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 07/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1 [4] -1/-1/-1->0->1 [5] -1/-1/-1->0->1 [6] -1/-1/-1->0->1 [7] -1/-1/-1->0->1
+spark-9773:206:206 [0] NCCL INFO P2P Chunksize set to 131072
+spark-9773:206:206 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-9773:206:218 [0] NCCL INFO [Proxy Service] Device 0 CPU core 2
+spark-9773:206:219 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 11
+spark-9773:206:206 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-9773:206:206 [0] NCCL INFO Enabled NCCL Func/Proto/Algo Matrix:
+     Function |       LL     LL128    Simple   |          Tree           Ring  CollNetDirect   CollNetChain           NVLS       NVLSTree            PAT  
+    Broadcast |        1         2         1   |             0              1              0              0              0              0              0  
+       Reduce |        1         2         1   |             0              1              0              0              0              0              0  
+    AllGather |        1         2         1   |             0              1              0              0              0              0              0  
+ReduceScatter |        1         2         1   |             0              1              0              0              0              0              0  
+    AllReduce |        1         2         1   |             0              1              0              0              0              0              0  
+
+spark-9773:206:206 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+spark-9773:206:206 [0] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+spark-9773:206:206 [0] NCCL INFO CC Off, workFifoBytes 1048576
+spark-9773:206:206 [0] NCCL INFO ncclCommInitRank comm 0xc0a2b9f8d100 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0x85b30a10b54234ab - Init COMPLETE
+spark-9773:206:206 [0] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 2 total 0.02 (kernels 0.00, alloc 0.00, bootstrap 0.01, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.01, rest 0.00)
+spark-9773:206:220 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 16
+spark-9773:206:206 [0] NCCL INFO Channel 04/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 05/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 04/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 05/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Initialized NET plugin IB
+spark-9773:206:206 [0] NCCL INFO Assigned NET plugin IB to comm
+spark-9773:206:206 [0] NCCL INFO Assigned GIN plugin GIN_IB_GDAKI to comm
+spark-9773:206:206 [0] NCCL INFO Using network IB
+spark-9773:206:206 [0] NCCL INFO ncclCommInitRank comm 0xc0a2ba358c70 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0xf92bbbc9f276d610 - Init START
+spark-9773:206:206 [0] NCCL INFO Bootstrap timings total 0.001516 (create 0.000032, send 0.000126, recv 0.000644, ring 0.000031, delay 0.000000)
+spark-9773:206:206 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-9773:206:206 [0] NCCL INFO comm 0xc0a2ba358c70 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+spark-9773:206:206 [0] NCCL INFO Channel 00/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 01/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 02/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 03/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 04/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 05/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 06/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 07/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1 [4] -1/-1/-1->0->1 [5] -1/-1/-1->0->1 [6] -1/-1/-1->0->1 [7] -1/-1/-1->0->1
+spark-9773:206:206 [0] NCCL INFO P2P Chunksize set to 131072
+spark-9773:206:206 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-9773:206:221 [0] NCCL INFO [Proxy Service] Device 0 CPU core 0
+spark-9773:206:222 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 0
+spark-9773:206:206 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-9773:206:206 [0] NCCL INFO Enabled NCCL Func/Proto/Algo Matrix:
+     Function |       LL     LL128    Simple   |          Tree           Ring  CollNetDirect   CollNetChain           NVLS       NVLSTree            PAT  
+    Broadcast |        1         2         1   |             0              1              0              0              0              0              0  
+       Reduce |        1         2         1   |             0              1              0              0              0              0              0  
+    AllGather |        1         2         1   |             0              1              0              0              0              0              0  
+ReduceScatter |        1         2         1   |             0              1              0              0              0              0              0  
+    AllReduce |        1         2         1   |             0              1              0              0              0              0              0  
+
+spark-9773:206:206 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+spark-9773:206:206 [0] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+spark-9773:206:206 [0] NCCL INFO CC Off, workFifoBytes 1048576
+spark-9773:206:206 [0] NCCL INFO ncclCommInitRank comm 0xc0a2ba358c70 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0xf92bbbc9f276d610 - Init COMPLETE
+spark-9773:206:206 [0] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 2 total 0.01 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+spark-9773:206:223 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 2
+spark-9773:206:206 [0] NCCL INFO Channel 04/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 05/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 04/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 05/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Initialized NET plugin IB
+spark-9773:206:206 [0] NCCL INFO Assigned NET plugin IB to comm
+spark-9773:206:206 [0] NCCL INFO Assigned GIN plugin GIN_IB_GDAKI to comm
+spark-9773:206:206 [0] NCCL INFO Using network IB
+spark-9773:206:206 [0] NCCL INFO ncclCommInitRank comm 0xc0a2ba6a3170 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0xd59b1442f133bba8 - Init START
+spark-9773:206:206 [0] NCCL INFO Bootstrap timings total 0.001912 (create 0.000032, send 0.000119, recv 0.000590, ring 0.000268, delay 0.000000)
+spark-9773:206:206 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-9773:206:206 [0] NCCL INFO comm 0xc0a2ba6a3170 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+spark-9773:206:206 [0] NCCL INFO Channel 00/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 01/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 02/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 03/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 04/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 05/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 06/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Channel 07/08 : 0 1
+spark-9773:206:206 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1 [2] 1/-1/-1->0->-1 [3] 1/-1/-1->0->-1 [4] -1/-1/-1->0->1 [5] -1/-1/-1->0->1 [6] -1/-1/-1->0->1 [7] -1/-1/-1->0->1
+spark-9773:206:206 [0] NCCL INFO P2P Chunksize set to 131072
+spark-9773:206:206 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-9773:206:224 [0] NCCL INFO [Proxy Service] Device 0 CPU core 0
+spark-9773:206:225 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 0
+spark-9773:206:206 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-9773:206:206 [0] NCCL INFO Enabled NCCL Func/Proto/Algo Matrix:
+     Function |       LL     LL128    Simple   |          Tree           Ring  CollNetDirect   CollNetChain           NVLS       NVLSTree            PAT  
+    Broadcast |        1         2         1   |             0              1              0              0              0              0              0  
+       Reduce |        1         2         1   |             0              1              0              0              0              0              0  
+    AllGather |        1         2         1   |             0              1              0              0              0              0              0  
+ReduceScatter |        1         2         1   |             0              1              0              0              0              0              0  
+    AllReduce |        1         2         1   |             0              1              0              0              0              0              0  
+
+spark-9773:206:206 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+spark-9773:206:206 [0] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+spark-9773:206:206 [0] NCCL INFO CC Off, workFifoBytes 1048576
+spark-9773:206:206 [0] NCCL INFO ncclCommInitRank comm 0xc0a2ba6a3170 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0xd59b1442f133bba8 - Init COMPLETE
+spark-9773:206:206 [0] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 2 total 0.01 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+spark-9773:206:226 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 8
+spark-9773:206:206 [0] NCCL INFO Channel 04/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 05/1 : 1[0] -> 0[0] [receive] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 04/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared
+spark-9773:206:206 [0] NCCL INFO Channel 05/1 : 0[0] -> 1[0] [send] via NET/IB/0/Shared
+{"experiment":"e2-smoke","mode":"b2","stage":0,"stages":2,"batch_per_microbatch":4,"microbatches":4,"layers_per_stage":15,"trial":0,"stage0_loop_ns":12115642688,"local_wall_ms":12116.107219,"process_cpu_seconds":48.433299824,"proxy_cpu_seconds":0,"proxy_core":-1,"logical_weight_bytes":774604062720,"local_weight_gbs":63.9342115534,"host_submission_calls":4,"host_route_readbacks":0,"cublas_host_calls":0,"nccl_send_recv_calls":0,"rdma_payload_bytes":null,"proxy_descriptors":0,"wire_bytes":null,"state_error":0,"max_abs_error":0,"valid":true}
+{"experiment":"e2-smoke","mode":"b2","stage":0,"stages":2,"batch_per_microbatch":4,"microbatches":4,"layers_per_stage":15,"trial":1,"stage0_loop_ns":12064220352,"local_wall_ms":12064.728021,"process_cpu_seconds":48.230914768,"proxy_cpu_seconds":0,"proxy_core":-1,"logical_weight_bytes":774604062720,"local_weight_gbs":64.2067236936,"host_submission_calls":4,"host_route_readbacks":0,"cublas_host_calls":0,"nccl_send_recv_calls":0,"rdma_payload_bytes":null,"proxy_descriptors":0,"wire_bytes":null,"state_error":0,"max_abs_error":0,"valid":true}
+spark-9773:206:206 [0] NCCL INFO comm 0xc0a2b43462b0 rank 0 nranks 2 cudaDev 0 busId f01000 - Destroy COMPLETE
+spark-9773:206:206 [0] NCCL INFO comm 0xc0a2b9f8d100 rank 0 nranks 2 cudaDev 0 busId f01000 - Destroy COMPLETE
+spark-9773:206:206 [0] NCCL INFO comm 0xc0a2ba358c70 rank 0 nranks 2 cudaDev 0 busId f01000 - Destroy COMPLETE
+spark-9773:206:206 [0] NCCL INFO comm 0xc0a2ba6a3170 rank 0 nranks 2 cudaDev 0 busId f01000 - Destroy COMPLETE
+spark-9773:206:206 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault

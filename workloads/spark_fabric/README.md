@@ -320,8 +320,8 @@ cross-stage agreement are outside timing. Five trials provide observed
 percentiles, not a stable tail characterization. `run_e2.py` archives each
 case and inventories exact HCA/IP choices; `plot_e2.py` pairs all stages
 within a request, excludes failed or incomplete processes and plots only
-measured full-ring observations. This implementation has compiled locally;
-no native pipeline validation is claimed yet.
+measured full-ring observations. Request 013 passed native two-stage validation;
+four-stage performance still requires its own native result.
 
 E1 primary figures compare B1 with D; separate all-path figures explicitly
 label B2's capacity padding. Raw `weight_gbps` is an alias of measured
@@ -338,3 +338,12 @@ was budget-pending. Combined measured-data figures there include the clean
 and isolated-core results, with failed/partial processes excluded. The native
 reference passed every emitted sample. See that directory's README for
 placement, measured ratios and scope. E2 follows this committed result.
+
+## E2 two-stage native validation
+
+Request 013 passed all 24 stage observations (12 paired checks) in B1/B2/D,
+batches 1/4, two feedback rounds, 15 layers per stage and four microbatches.
+Every state and numerical reference passed with zero maximum absolute error.
+Both request processes and all case processes exited zero.
+[Native evidence](results/e2-20261130T124000Z/README.md) is retained;
+two-stage observations are excluded from PP=4 figures.
