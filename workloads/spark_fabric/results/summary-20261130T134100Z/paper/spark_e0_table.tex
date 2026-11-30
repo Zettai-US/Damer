@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrr}
+\toprule
+Path & Event ($\mu$s/task) & CPU ($\mu$s/task) \\
+\midrule
+conditional & 9.487 & 0.139 \\
+graph & 1.299 & 0.062 \\
+host & 18.598 & 20.633 \\
+persistent & 0.266 & 0.063 \\
+tail & 5.196 & 0.081 \\
+\bottomrule
+\end{tabular}
+\caption{E0 dynamic integer tasks: 256 elements and 256 tasks per submission; five trials. Event and process CPU medians use separate clocks.}
+\label{tab:spark-e0}
+\end{table}

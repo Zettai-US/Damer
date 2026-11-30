@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrrrrr}
+\toprule
+Batch & B1 ms & D ms & B1/D & CPU ratio & D proxy$^a$ \\
+\midrule
+1 & 296.388 & 272.928 & 1.086 & 3.14 & 222.40 \\
+2 & 465.624 & 447.682 & 1.040 & 3.01 & 182.52 \\
+4 & 763.765 & 745.949 & 1.024 & 2.91 & 151.98 \\
+8 & 1222.658 & 1213.319 & 1.008 & 2.86 & 123.94 \\
+16 & 1955.855 & 1936.755 & 1.010 & 2.86 & 99.11 \\
+32 & 3140.708 & 3079.378 & 1.020 & 2.90 & 78.35 \\
+64 & 4879.607 & 4779.490 & 1.021 & 2.96 & 60.80 \\
+128 & 7058.151 & 6943.867 & 1.016 & 3.28 & 44.31 \\
+\bottomrule
+\end{tabular}
+\caption{E2 same-RC, four stages and four microbatches; batch is per microbatch. CPU ratio is B1/D. $^a$Aggregate ms/token across four stages, included in process CPU.}
+\label{tab:spark-e2}
+\end{table}

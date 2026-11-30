@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrrrrr}
+\toprule
+Batch & B1 ms & D ms & B1/D & D CPU$^a$ & Proxy$^a$ \\
+\midrule
+1 & 133.194 & 81.393 & 1.636 & 164.10 & 163.62 \\
+2 & 214.293 & 143.088 & 1.498 & 143.71 & 143.46 \\
+4 & 316.467 & 241.421 & 1.311 & 121.04 & 120.91 \\
+8 & 464.363 & 397.856 & 1.167 & 99.60 & 99.51 \\
+16 & 733.566 & 645.182 & 1.137 & 80.74 & 80.68 \\
+32 & 1154.260 & 1069.688 & 1.079 & 66.91 & 66.86 \\
+64 & 1772.435 & 1743.838 & 1.016 & 54.53 & 54.50 \\
+128 & 2712.599 & 2866.638 & 0.946 & 44.46 & 44.44 \\
+256 & 4177.245 & 4758.134 & 0.878 & 36.50 & 36.48 \\
+\bottomrule
+\end{tabular}
+\caption{E1 clean EP=2, 60 layers; five steps per case. $^a$Aggregate ms/token across both ranks; proxy CPU is included in process CPU. B1 uses NCCL; D uses RC.}
+\label{tab:spark-e1}
+\end{table}

@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "path": "workloads/spark_fabric/results/summary-20261130T134100Z/report.json",
+      "sha256": "f28812045dda7b3700362d443a9068630ef58321f882dbda5b6c16fe2a5615dc"
+    },
+    {
+      "path": "workloads/spark_fabric/results/e0-20261130T111451Z/e0-summary.json",
+      "sha256": "a08ebd1bcb4cce075590ee038784b68f61b1e0e44e0eebb0306de87262504a4d"
+    },
+    {
+      "path": "/workspaces/repository/workloads/spark_fabric/export_paper.py",
+      "sha256": "3d56bdccf32d506e0a16f90e200598636911eea246a2e7fe67eb3c3bdee56f45"
+    }
+  ],
+  "scope": "Archived completed phase-one observations only; no new execution.",
+  "excluded": "Failed, partial, unpaired and unavailable comparisons.",
+  "e0_trials": 600,
+  "e1_completed_pairs": 345,
+  "e2_complete_loops": 80
+}
