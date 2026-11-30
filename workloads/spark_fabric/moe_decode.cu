@@ -25,7 +25,8 @@ int main(int argc,char** argv) try {
   CU(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync|cudaDeviceMapHost));
   spark::Bootstrap bootstrap(rank,local,peer);
   View v{nullptr,Layout(batch),rank,layers};
-  CU(cudaHostAlloc(&v.base,v.layout.bytes,cudaHostAllocMapped));std::memset(v.base,0,v.layout.bytes);
+  if(mode=="d") {CU(cudaHostAlloc(&v.base,v.layout.bytes,cudaHostAllocMapped));std::memset(v.base,0,v.layout.bytes);}
+  else {CU(cudaMalloc(&v.base,v.layout.bytes));CU(cudaMemset(v.base,0,v.layout.bytes));}
   CU(cudaMalloc(&v.routes,size_t(batch)*K*sizeof(int)));CU(cudaMalloc(&v.counts,(LOCAL+1)*sizeof(int)));
   CU(cudaMalloc(&v.tokens,size_t(LOCAL+1)*batch*sizeof(int)));CU(cudaMalloc(&v.cdf,E*sizeof(float)));CU(cudaMalloc(&v.state,sizeof(State)));
   auto cdf=zipf_cdf();CU(cudaMemcpy(v.cdf,cdf.data(),E*sizeof(float),cudaMemcpyHostToDevice));
@@ -135,5 +136,5 @@ int main(int argc,char** argv) try {
   }
   for(auto e:execs)CU(cudaGraphExecDestroy(e));for(auto g:graphs)CU(cudaGraphDestroy(g));
   proxy.reset();if(comm)NC(ncclCommDestroy(comm));
-  CU(cudaFree(v.routes));CU(cudaFree(v.counts));CU(cudaFree(v.tokens));CU(cudaFree(v.cdf));CU(cudaFree(v.state));CU(cudaFree(v.weights));CU(cudaFree(v.experts));CU(cudaFree(v.phases));CU(cudaFreeHost(v.base));CU(cudaEventDestroy(start));CU(cudaEventDestroy(stop));CU(cudaStreamDestroy(stream));return 0;
+  CU(cudaFree(v.routes));CU(cudaFree(v.counts));CU(cudaFree(v.tokens));CU(cudaFree(v.cdf));CU(cudaFree(v.state));CU(cudaFree(v.weights));CU(cudaFree(v.experts));CU(cudaFree(v.phases));if(mode=="d")CU(cudaFreeHost(v.base));else CU(cudaFree(v.base));CU(cudaEventDestroy(start));CU(cudaEventDestroy(stop));CU(cudaStreamDestroy(stream));return 0;
 } catch(const std::exception& e){std::cerr<<"moe_decode: "<<e.what()<<"\n";return 1;}
