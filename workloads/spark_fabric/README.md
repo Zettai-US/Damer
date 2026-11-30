@@ -270,3 +270,11 @@ reference rounding check in every mode. Raw failures, manifests, valid-only
 figures and a CPU reduction diagnostic are in
 [results/e1-20261130T115600Z](results/e1-20261130T115600Z/README.md).
 Failed cases are retained and excluded from the main comparison.
+
+The revised CPU reference sums gate/up inputs in FP64 then rounds to FP32
+for activation. This removes sequential FP32 reduction drift at a BF16
+activation rounding boundary. The output tolerance remains unchanged
+(`1e-6 + 1e-3 * abs(reference)`); native reruns are required for the failed
+batches. `reference_reduction` records the revision in each new sample.
+`OUTPUT_DIR` selects a separate artifact directory for multiple sweep
+placements within one bounded request.

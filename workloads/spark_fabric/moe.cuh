@@ -159,8 +159,8 @@ inline std::vector<float> reference(int batch,int step,int layers,const std::vec
   for(int t=0;t<batch;++t)for(int h=0;h<H;++h)values[size_t(t)*H+h]=float(h%31+1)/4096.f+float(step+1)*.000001f;
   for(int layer=0;layer<layers;++layer)for(int t=0;t<batch;++t) {
     int routes[K];route(step,layer,t,cdf.data(),routes);
-    float gs[4]={},us[7]={};
-    for(int h=0;h<H;++h){float value=bf16(values[size_t(t)*H+h]);for(int j=0;j<4;++j)gs[j]+=value*float(j+1)/256.f;for(int j=0;j<7;++j)us[j]+=value*float(j+1)/256.f;}
+    double gs[4]={},us[7]={};
+    for(int h=0;h<H;++h){double value=bf16(values[size_t(t)*H+h]);for(int j=0;j<4;++j)gs[j]+=value*double(j+1)/256.0;for(int j=0;j<7;++j)us[j]+=value*double(j+1)/256.0;}
     auto evaluate=[&](int e){float gate=gs[e%4],activation=(gate/(1.f+std::exp(-gate)))*us[e%7],out=0;
       for(int i=0;i<I;++i)out+=bf16(activation)*down_weight(e);return out;};
     float sum=0;for(int k=0;k<K;++k)sum+=evaluate(routes[k]);float shared=evaluate(E);
