@@ -1,0 +1,44 @@
+spark-d5fe:243:243 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+spark-d5fe:243:243 [0] NCCL INFO cudaDriverVersion 13000
+spark-d5fe:243:243 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to enp1s0f1np1
+spark-d5fe:243:243 [0] NCCL INFO Bootstrap: Using enp1s0f1np1:10.100.0.1<0>
+spark-d5fe:243:243 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+spark-d5fe:243:243 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+spark-d5fe:243:243 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to enp1s0f1np1
+spark-d5fe:243:243 [0] NCCL INFO NCCL_IB_HCA set to mlx5_1
+spark-d5fe:243:243 [0] NCCL INFO NET/IB : Using [0]mlx5_1:1/RoCE [RO]; OOB enp1s0f1np1:10.100.0.1<0>
+spark-d5fe:243:243 [0] NCCL INFO Initialized NET plugin IB
+spark-d5fe:243:243 [0] NCCL INFO Assigned NET plugin IB to comm
+spark-d5fe:243:243 [0] NCCL INFO Assigned GIN plugin GIN_IB_GDAKI to comm
+spark-d5fe:243:243 [0] NCCL INFO Using network IB
+spark-d5fe:243:243 [0] NCCL INFO NCCL_DMABUF_ENABLE set by environment to 0.
+spark-d5fe:243:243 [0] NCCL INFO ncclCommInitRank comm 0xac99c5882280 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0xe0f5352dd4895484 - Init START
+spark-d5fe:243:243 [0] NCCL INFO RAS client listening socket at 127.0.0.1<28028>
+spark-d5fe:243:243 [0] NCCL INFO Bootstrap timings total 0.003166 (create 0.000038, send 0.000713, recv 0.001633, ring 0.000263, delay 0.000000)
+spark-d5fe:243:243 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-d5fe:243:243 [0] NCCL INFO comm 0xac99c5882280 rank 1 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+spark-d5fe:243:243 [0] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] -1/-1/-1->1->0 [2] -1/-1/-1->1->0 [3] -1/-1/-1->1->0 [4] 0/-1/-1->1->-1 [5] 0/-1/-1->1->-1 [6] 0/-1/-1->1->-1 [7] 0/-1/-1->1->-1
+spark-d5fe:243:243 [0] NCCL INFO P2P Chunksize set to 131072
+spark-d5fe:243:243 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+spark-d5fe:243:243 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-d5fe:243:248 [0] NCCL INFO [Proxy Service] Device 0 CPU core 14
+spark-d5fe:243:249 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 8
+spark-d5fe:243:243 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+spark-d5fe:243:243 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-d5fe:243:243 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+spark-d5fe:243:243 [0] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+spark-d5fe:243:243 [0] NCCL INFO ncclCommInitRank comm 0xac99c5882280 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0xe0f5352dd4895484 - Init COMPLETE
+spark-d5fe:243:243 [0] NCCL INFO Init timings - ncclCommInitRank: rank 1 nranks 2 total 0.19 (kernels 0.15, alloc 0.03, bootstrap 0.00, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+spark-d5fe:243:250 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 4
+spark-d5fe:243:243 [0] NCCL INFO Channel 04/1 : 0[0] -> 1[0] [receive] via NET/IB/0/Shared
+spark-d5fe:243:243 [0] NCCL INFO Channel 05/1 : 0[0] -> 1[0] [receive] via NET/IB/0/Shared
+spark-d5fe:243:243 [0] NCCL INFO Channel 04/1 : 1[0] -> 0[0] [send] via NET/IB/0/Shared
+spark-d5fe:243:243 [0] NCCL INFO Channel 05/1 : 1[0] -> 0[0] [send] via NET/IB/0/Shared
+spark-d5fe:243:248 [0] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+{"experiment":"e1","mode":"b1","rank":1,"batch":64,"layers":60,"trial":0,"gpu_ms":5568.02490234,"device_step_ns":5568003648,"wall_ms":5568.334886,"process_cpu_seconds":5.525215984,"proxy_cpu_seconds":0,"proxy_core":-1,"proxy_descriptors":0,"rdma_payload_bytes":null,"host_submission_calls":5549,"host_route_readbacks":120,"nccl_send_recv_calls":38512,"wire_bytes":null,"state_error":0,"max_abs_error":1.86264514923e-09,"valid":true}
+{"experiment":"e1","mode":"b1","rank":1,"batch":64,"layers":60,"trial":1,"gpu_ms":5673.12792969,"device_step_ns":5673104864,"wall_ms":5673.491476,"process_cpu_seconds":5.630711648,"proxy_cpu_seconds":0,"proxy_core":-1,"proxy_descriptors":0,"rdma_payload_bytes":null,"host_submission_calls":5385,"host_route_readbacks":120,"nccl_send_recv_calls":38360,"wire_bytes":null,"state_error":0,"max_abs_error":3.72529029846e-09,"valid":true}
+{"experiment":"e1","mode":"b1","rank":1,"batch":64,"layers":60,"trial":2,"gpu_ms":5620.17089844,"device_step_ns":5620149120,"wall_ms":5620.597903,"process_cpu_seconds":5.57766288,"proxy_cpu_seconds":0,"proxy_core":-1,"proxy_descriptors":0,"rdma_payload_bytes":null,"host_submission_calls":5297,"host_route_readbacks":120,"nccl_send_recv_calls":38486,"wire_bytes":null,"state_error":0,"max_abs_error":3.72529029846e-09,"valid":true}
+{"experiment":"e1","mode":"b1","rank":1,"batch":64,"layers":60,"trial":3,"gpu_ms":5499.61181641,"device_step_ns":5499589536,"wall_ms":5499.927231,"process_cpu_seconds":5.455622464,"proxy_cpu_seconds":0,"proxy_core":-1,"proxy_descriptors":0,"rdma_payload_bytes":null,"host_submission_calls":5373,"host_route_readbacks":120,"nccl_send_recv_calls":38406,"wire_bytes":null,"state_error":0,"max_abs_error":3.72529029846e-09,"valid":true}
+{"experiment":"e1","mode":"b1","rank":1,"batch":64,"layers":60,"trial":4,"gpu_ms":5567.41455078,"device_step_ns":5567393120,"wall_ms":5568.026402,"process_cpu_seconds":5.53107888,"proxy_cpu_seconds":0,"proxy_core":-1,"proxy_descriptors":0,"rdma_payload_bytes":null,"host_submission_calls":5299,"host_route_readbacks":120,"nccl_send_recv_calls":38340,"wire_bytes":null,"state_error":0,"max_abs_error":1.86264514923e-09,"valid":true}
+spark-d5fe:243:243 [0] NCCL INFO comm 0xac99c5882280 rank 1 nranks 2 cudaDev 0 busId f01000 - Destroy COMPLETE
+spark-d5fe:243:243 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault

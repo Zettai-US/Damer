@@ -35,7 +35,7 @@ def main():
                 duplicates.append(dict(key=key, rank=row['rank'], source=str(path)))
                 ambiguous.add(key)
             pairs[key][row['rank']] = row
-    observations, unpaired = [], []
+    observations, partial, unpaired = [], [], []
     for key, ranks in sorted(pairs.items()):
         if key in ambiguous:
             continue
@@ -44,7 +44,7 @@ def main():
             continue
         request, label, mode, batch, trial = key
         latency_us = max(r['device_step_ns'] for r in ranks.values()) / 1000
-        observations.append(dict(request=request, label=label, mode=mode, batch=batch, trial=trial,
+        record = dict(request=request, label=label, mode=mode, batch=batch, trial=trial,
                                  interference=label.split('-')[0],
                                  latency_us=latency_us, tokens_per_second=batch * 1e6 / latency_us,
                                  process_cpu_us_per_token=sum(r['process_cpu_seconds'] for r in ranks.values()) * 1e6 / batch,
@@ -52,7 +52,8 @@ def main():
                                  host_calls_per_token=sum(r['host_submission_calls'] for r in ranks.values()) / batch,
                                  route_readbacks_per_token=sum(r['host_route_readbacks'] for r in ranks.values()) / batch,
                                  nccl_send_recv_calls_per_token=sum(r['nccl_send_recv_calls'] for r in ranks.values()) / batch,
-                                 both_processes_completed=all(r.get('process_returncode') == 0 for r in ranks.values())))
+                                 both_processes_completed=all(r.get('process_returncode') == 0 for r in ranks.values()))
+        (observations if record['both_processes_completed'] else partial).append(record)
     groups = defaultdict(list)
     for row in observations:
         groups[row['interference'], row['mode'], row['batch']].append(row)
@@ -70,7 +71,7 @@ def main():
         clean = index.get(('clean', row['mode'], row['batch']))
         if row['interference'] == 'stress' and clean:
             row['interference_latency_ratio'] = row['latency_us']['p50'] / clean['latency_us']['p50']
-    report = dict(observations=observations, summary=summary, failed_cases=failed, unpaired=unpaired, duplicate_rank_records=duplicates,
+    report = dict(observations=observations, partial_process_observations=partial, summary=summary, failed_cases=failed, unpaired=unpaired, duplicate_rank_records=duplicates,
                   host_calls_definition='Kernel and graph submissions; route readbacks and timed NCCL send/recv API calls listed separately',
                   latency_definition='Maximum of the two observed per-rank GPU globaltimer durations; no cross-host timestamp subtraction',
                   cpu_definition='Sum of measured rank CPU time divided by global batch; proxy CPU also listed separately',

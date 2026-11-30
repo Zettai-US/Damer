@@ -112,9 +112,13 @@ def main():
     ap.add_argument('--output', type=Path, required=True)
     ap.add_argument('--smoke-only', action='store_true')
     ap.add_argument('--batches', default='1,2,4,8,16,32,64,128,256')
+    ap.add_argument('--modes', default='b1,b2,d')
+    ap.add_argument('--case-timeout', type=int, default=150)
     ap.add_argument('--budget-seconds', type=int, default=1000)
     ap.add_argument('--interference', choices=('clean', 'stress'), default='clean')
     args = ap.parse_args()
+    if not set(args.modes.split(',')) <= {'b1', 'b2', 'd'} or args.case_timeout < 1:
+        ap.error('invalid modes or case timeout')
     args.output.mkdir(parents=True, exist_ok=True)
     rank = int(os.environ['RANK'])
     local, peer, device = (('10.100.0.2', '10.100.0.1', 'rocep1s0f1') if rank == 0
@@ -143,8 +147,8 @@ def main():
         control.exchange('ready')
         begin = time.monotonic()
         for batch in map(int, args.batches.split(',')):
-            for mode in ('b1', 'b2', 'd'):
-                should_run = time.monotonic() - begin <= args.budget_seconds - 150
+            for mode in args.modes.split(','):
+                should_run = time.monotonic() - begin <= args.budget_seconds - args.case_timeout
                 peer_decision = control.exchange(should_run if rank == 0 else None)
                 if rank != 0:
                     should_run = peer_decision
@@ -155,7 +159,7 @@ def main():
                     continue
                 label = f'{args.interference}-{mode}-{batch}'
                 success = run(['build/spark-fabric/moe_decode', *common, '--mode', mode, '--batch', str(batch),
-                     '--layers', '60', '--samples', '5'], args.output, label, 150)
+                     '--layers', '60', '--samples', '5'], args.output, label, args.case_timeout)
                 control.both(success)
     finally:
         if stress is not None:

@@ -1,0 +1,2834 @@
+{
+  "observations": [
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 441733.76,
+      "tokens_per_second": 2.2638070497486993,
+      "process_cpu_us_per_token": 628344.544,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1802.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 172.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 418155.072,
+      "tokens_per_second": 2.3914573012760205,
+      "process_cpu_us_per_token": 584020.2720000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1802.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 172.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 437662.816,
+      "tokens_per_second": 2.284863971628789,
+      "process_cpu_us_per_token": 621191.488,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1802.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 164.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 448588.512,
+      "tokens_per_second": 2.2292144654832358,
+      "process_cpu_us_per_token": 621952.128,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1802.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 148.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 446189.504,
+      "tokens_per_second": 2.241200187443226,
+      "process_cpu_us_per_token": 614039.408,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1802.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 168.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-128",
+      "mode": "b1",
+      "batch": 128,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 8006116.32,
+      "tokens_per_second": 15.987776705197808,
+      "process_cpu_us_per_token": 124169.463125,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 253.96875,
+      "route_readbacks_per_token": 1.875,
+      "nccl_send_recv_calls_per_token": 1200.8125,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-128",
+      "mode": "b1",
+      "batch": 128,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 8098571.648,
+      "tokens_per_second": 15.805256230783673,
+      "process_cpu_us_per_token": 125655.8545,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 254.125,
+      "route_readbacks_per_token": 1.875,
+      "nccl_send_recv_calls_per_token": 1200.65625,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-128",
+      "mode": "b1",
+      "batch": 128,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 8024175.424,
+      "tokens_per_second": 15.95179482456938,
+      "process_cpu_us_per_token": 124509.531,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 253.875,
+      "route_readbacks_per_token": 1.875,
+      "nccl_send_recv_calls_per_token": 1203.28125,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-128",
+      "mode": "b1",
+      "batch": 128,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 7977017.632,
+      "tokens_per_second": 16.046097163747625,
+      "process_cpu_us_per_token": 123800.95550000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 250.015625,
+      "route_readbacks_per_token": 1.875,
+      "nccl_send_recv_calls_per_token": 1199.875,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-128",
+      "mode": "b1",
+      "batch": 128,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 7949895.328,
+      "tokens_per_second": 16.100840919147256,
+      "process_cpu_us_per_token": 123288.95987499999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 251.078125,
+      "route_readbacks_per_token": 1.875,
+      "nccl_send_recv_calls_per_token": 1200.625,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 2457285.76,
+      "tokens_per_second": 6.5112492248357805,
+      "process_cpu_us_per_token": 302577.43299999996,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 614.125,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1203.25,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 2481914.016,
+      "tokens_per_second": 6.446637513166774,
+      "process_cpu_us_per_token": 305932.785,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 620.875,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1202.75,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 2510664.48,
+      "tokens_per_second": 6.372814897194068,
+      "process_cpu_us_per_token": 310022.622,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 620.5,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1201.5,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 2441747.744,
+      "tokens_per_second": 6.552683437228969,
+      "process_cpu_us_per_token": 300775.895,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 610.5,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1196.75,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 2517249.6,
+      "tokens_per_second": 6.3561436259638295,
+      "process_cpu_us_per_token": 310044.96400000004,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 622.875,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1189.75,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 682219.552,
+      "tokens_per_second": 2.9316075655363214,
+      "process_cpu_us_per_token": 639829.8319999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1397.0,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1200.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 680906.24,
+      "tokens_per_second": 2.937261964290414,
+      "process_cpu_us_per_token": 642646.8160000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1406.0,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1198.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 677328.896,
+      "tokens_per_second": 2.9527752496772264,
+      "process_cpu_us_per_token": 634109.064,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1389.0,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1200.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 671240.832,
+      "tokens_per_second": 2.9795565237604613,
+      "process_cpu_us_per_token": 630966.7119999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1377.0,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1186.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 666220.288,
+      "tokens_per_second": 3.0020100498650684,
+      "process_cpu_us_per_token": 635337.1599999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1393.0,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1196.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-256",
+      "mode": "b1",
+      "batch": 256,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 10965409.728,
+      "tokens_per_second": 23.346140851108196,
+      "process_cpu_us_per_token": 85019.5653125,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 169.796875,
+      "route_readbacks_per_token": 0.9375,
+      "nccl_send_recv_calls_per_token": 1199.5625,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-256",
+      "mode": "b1",
+      "batch": 256,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 10990932.8,
+      "tokens_per_second": 23.29192659607563,
+      "process_cpu_us_per_token": 85061.32181250001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 169.7109375,
+      "route_readbacks_per_token": 0.9375,
+      "nccl_send_recv_calls_per_token": 1200.359375,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-256",
+      "mode": "b1",
+      "batch": 256,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 10983519.552,
+      "tokens_per_second": 23.307647315416734,
+      "process_cpu_us_per_token": 84966.61050000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 170.6015625,
+      "route_readbacks_per_token": 0.9375,
+      "nccl_send_recv_calls_per_token": 1200.625,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-256",
+      "mode": "b1",
+      "batch": 256,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 10943351.648,
+      "tokens_per_second": 23.393198741519598,
+      "process_cpu_us_per_token": 84658.5655625,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 168.6015625,
+      "route_readbacks_per_token": 0.9375,
+      "nccl_send_recv_calls_per_token": 1200.46875,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-256",
+      "mode": "b1",
+      "batch": 256,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 10968193.472,
+      "tokens_per_second": 23.34021556544622,
+      "process_cpu_us_per_token": 84921.749125,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 169.6015625,
+      "route_readbacks_per_token": 0.9375,
+      "nccl_send_recv_calls_per_token": 1200.390625,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 3737347.36,
+      "tokens_per_second": 8.562222592015102,
+      "process_cpu_us_per_token": 231004.767,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 472.625,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1201.125,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 3776481.696,
+      "tokens_per_second": 8.473495326058108,
+      "process_cpu_us_per_token": 233940.38,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 478.5625,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1199.25,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 3818830.912,
+      "tokens_per_second": 8.379527854832657,
+      "process_cpu_us_per_token": 236424.45,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 475.125,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1199.75,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 3736173.44,
+      "tokens_per_second": 8.564912875136761,
+      "process_cpu_us_per_token": 231242.39,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 468.5625,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1196.25,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 3749311.488,
+      "tokens_per_second": 8.534900368352645,
+      "process_cpu_us_per_token": 231862.43499999997,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 470.25,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1192.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 1036889.088,
+      "tokens_per_second": 3.857693215496545,
+      "process_cpu_us_per_token": 499428.87200000003,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1041.0,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1197.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 1048526.144,
+      "tokens_per_second": 3.814878649320546,
+      "process_cpu_us_per_token": 507731.768,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1052.5,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1196.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 1050314.24,
+      "tokens_per_second": 3.8083840508532,
+      "process_cpu_us_per_token": 510519.56799999997,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1053.5,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1204.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 1034264.192,
+      "tokens_per_second": 3.8674837927677186,
+      "process_cpu_us_per_token": 498612.8,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1035.0,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1177.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 1045175.2,
+      "tokens_per_second": 3.8271095601962237,
+      "process_cpu_us_per_token": 505857.54800000007,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1048.5,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1174.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 5568379.488,
+      "tokens_per_second": 11.493469534165484,
+      "process_cpu_us_per_token": 172867.83875,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 355.125,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1203.5,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 5673578.4,
+      "tokens_per_second": 11.280358794372171,
+      "process_cpu_us_per_token": 175901.61725,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 357.59375,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1198.75,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 5620149.12,
+      "tokens_per_second": 11.387598199529624,
+      "process_cpu_us_per_token": 174220.51625000002,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 353.5625,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1202.6875,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 5499765.696,
+      "tokens_per_second": 11.636859375036183,
+      "process_cpu_us_per_token": 170628.88074999998,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 348.96875,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1200.1875,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 5567798.56,
+      "tokens_per_second": 11.494668729538233,
+      "process_cpu_us_per_token": 172607.35675,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 350.875,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1198.125,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 1632521.472,
+      "tokens_per_second": 4.900394963993466,
+      "process_cpu_us_per_token": 399026.294,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 809.0,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1202.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 1601271.456,
+      "tokens_per_second": 4.996029854915493,
+      "process_cpu_us_per_token": 393171.214,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 799.25,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1203.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 1618959.68,
+      "tokens_per_second": 4.941444866619532,
+      "process_cpu_us_per_token": 398315.338,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 804.25,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1196.5,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 1571938.944,
+      "tokens_per_second": 5.089256189329451,
+      "process_cpu_us_per_token": 386278.494,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 791.75,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1195.5,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 1636317.952,
+      "tokens_per_second": 4.889025381785948,
+      "process_cpu_us_per_token": 401074.482,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 808.75,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1186.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 1928550.368,
+      "tokens_per_second": 0.5185241809562113,
+      "process_cpu_us_per_token": 3861348.304,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 1957913.088,
+      "tokens_per_second": 0.5107479009813943,
+      "process_cpu_us_per_token": 3921568.112,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 1918962.496,
+      "tokens_per_second": 0.5211149264690996,
+      "process_cpu_us_per_token": 3843571.7120000003,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 1943326.528,
+      "tokens_per_second": 0.5145815618691539,
+      "process_cpu_us_per_token": 3890792.928,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 1889078.176,
+      "tokens_per_second": 0.529358717232886,
+      "process_cpu_us_per_token": 3784379.328,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 6969785.248,
+      "tokens_per_second": 2.295623097510967,
+      "process_cpu_us_per_token": 872134.5810000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 7560557.088,
+      "tokens_per_second": 2.116246172573044,
+      "process_cpu_us_per_token": 945968.347,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 7779678.176,
+      "tokens_per_second": 2.0566403439874117,
+      "process_cpu_us_per_token": 973591.691,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 7421681.76,
+      "tokens_per_second": 2.15584560446041,
+      "process_cpu_us_per_token": 928565.288,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 7406103.68,
+      "tokens_per_second": 2.160380233834372,
+      "process_cpu_us_per_token": 926616.186,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 2109430.72,
+      "tokens_per_second": 0.9481231030901076,
+      "process_cpu_us_per_token": 2111280.8479999998,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 2160879.424,
+      "tokens_per_second": 0.9255490971809077,
+      "process_cpu_us_per_token": 2162489.9439999997,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 2098595.904,
+      "tokens_per_second": 0.953018156657948,
+      "process_cpu_us_per_token": 2100616.568,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 2071551.904,
+      "tokens_per_second": 0.9654597580384836,
+      "process_cpu_us_per_token": 2074211.36,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 2089146.784,
+      "tokens_per_second": 0.9573286163122945,
+      "process_cpu_us_per_token": 2091463.6,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 13342536.16,
+      "tokens_per_second": 2.3983446337536476,
+      "process_cpu_us_per_token": 834537.422,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 14676462.88,
+      "tokens_per_second": 2.1803618665916593,
+      "process_cpu_us_per_token": 917948.3615,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 14611518.88,
+      "tokens_per_second": 2.1900529481436086,
+      "process_cpu_us_per_token": 913833.1710000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 12855048.512,
+      "tokens_per_second": 2.489294378790439,
+      "process_cpu_us_per_token": 804048.2715,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 13068806.944,
+      "tokens_per_second": 2.4485785226700796,
+      "process_cpu_us_per_token": 817571.941,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 3016446.112,
+      "tokens_per_second": 1.3260638020640363,
+      "process_cpu_us_per_token": 1510191.5,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 3020581.536,
+      "tokens_per_second": 1.3242483118985735,
+      "process_cpu_us_per_token": 1511962.584,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 3097076.96,
+      "tokens_per_second": 1.2915403949148232,
+      "process_cpu_us_per_token": 1550295.372,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 3074733.472,
+      "tokens_per_second": 1.3009257668757053,
+      "process_cpu_us_per_token": 1538957.396,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 3069060.992,
+      "tokens_per_second": 1.3033302402352518,
+      "process_cpu_us_per_token": 1535899.264,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 3794201.728,
+      "tokens_per_second": 2.1084804060265294,
+      "process_cpu_us_per_token": 949767.49,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 3816545.76,
+      "tokens_per_second": 2.096136271663621,
+      "process_cpu_us_per_token": 955020.598,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 4051834.048,
+      "tokens_per_second": 1.9744145256760526,
+      "process_cpu_us_per_token": 1013947.7420000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 4112590.048,
+      "tokens_per_second": 1.9452461603583593,
+      "process_cpu_us_per_token": 1029214.1880000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 4033375.168,
+      "tokens_per_second": 1.9834505015725827,
+      "process_cpu_us_per_token": 1009336.172,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 374654.56,
+      "tokens_per_second": 2.669125393802761,
+      "process_cpu_us_per_token": 750664.384,
+      "proxy_cpu_us_per_token": 750060.4319999999,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 374469.728,
+      "tokens_per_second": 2.67044282949355,
+      "process_cpu_us_per_token": 749995.088,
+      "proxy_cpu_us_per_token": 749363.392,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 376312.576,
+      "tokens_per_second": 2.6573653493844436,
+      "process_cpu_us_per_token": 753860.272,
+      "proxy_cpu_us_per_token": 753228.704,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 377434.688,
+      "tokens_per_second": 2.6494650115465803,
+      "process_cpu_us_per_token": 756206.4319999999,
+      "proxy_cpu_us_per_token": 755708.624,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 374150.368,
+      "tokens_per_second": 2.6727222141874254,
+      "process_cpu_us_per_token": 749495.2000000001,
+      "proxy_cpu_us_per_token": 748902.6560000001,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-128",
+      "mode": "d",
+      "batch": 128,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 8358015.136,
+      "tokens_per_second": 15.314640846804995,
+      "process_cpu_us_per_token": 130637.856125,
+      "proxy_cpu_us_per_token": 130585.2485,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-128",
+      "mode": "d",
+      "batch": 128,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 8421618.816,
+      "tokens_per_second": 15.198978105826443,
+      "process_cpu_us_per_token": 131635.961375,
+      "proxy_cpu_us_per_token": 131580.19525,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-128",
+      "mode": "d",
+      "batch": 128,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 8342986.976,
+      "tokens_per_second": 15.34222699474582,
+      "process_cpu_us_per_token": 130407.74425000002,
+      "proxy_cpu_us_per_token": 130352.85899999998,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-128",
+      "mode": "d",
+      "batch": 128,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 8289723.392,
+      "tokens_per_second": 15.440804710507765,
+      "process_cpu_us_per_token": 129568.32675,
+      "proxy_cpu_us_per_token": 129516.87449999999,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-128",
+      "mode": "d",
+      "batch": 128,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 8275311.424,
+      "tokens_per_second": 15.467695829401091,
+      "process_cpu_us_per_token": 129348.99924999998,
+      "proxy_cpu_us_per_token": 129297.0845,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 2455662.496,
+      "tokens_per_second": 6.515553349070654,
+      "process_cpu_us_per_token": 307114.695,
+      "proxy_cpu_us_per_token": 306977.68999999994,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 2480521.952,
+      "tokens_per_second": 6.450255353353954,
+      "process_cpu_us_per_token": 310238.00299999997,
+      "proxy_cpu_us_per_token": 310097.028,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 2509765.984,
+      "tokens_per_second": 6.375096364362869,
+      "process_cpu_us_per_token": 313897.928,
+      "proxy_cpu_us_per_token": 313756.249,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 2430741.024,
+      "tokens_per_second": 6.582354862991772,
+      "process_cpu_us_per_token": 304006.642,
+      "proxy_cpu_us_per_token": 303879.424,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 2508026.272,
+      "tokens_per_second": 6.379518499716896,
+      "process_cpu_us_per_token": 313647.75499999995,
+      "proxy_cpu_us_per_token": 313516.806,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 616997.344,
+      "tokens_per_second": 3.241505039606783,
+      "process_cpu_us_per_token": 617652.4480000001,
+      "proxy_cpu_us_per_token": 617243.0880000001,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 620694.784,
+      "tokens_per_second": 3.2221955968619835,
+      "process_cpu_us_per_token": 621312.408,
+      "proxy_cpu_us_per_token": 620925.128,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 613133.728,
+      "tokens_per_second": 3.2619311394332557,
+      "process_cpu_us_per_token": 613752.9280000001,
+      "proxy_cpu_us_per_token": 613380.632,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 608170.528,
+      "tokens_per_second": 3.2885513321026956,
+      "process_cpu_us_per_token": 608900.672,
+      "proxy_cpu_us_per_token": 608518.5040000001,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 613870.432,
+      "tokens_per_second": 3.2580165059977997,
+      "process_cpu_us_per_token": 614530.944,
+      "proxy_cpu_us_per_token": 614119.7359999999,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 3798686.272,
+      "tokens_per_second": 8.423964947005764,
+      "process_cpu_us_per_token": 237575.035,
+      "proxy_cpu_us_per_token": 237418.11200000002,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 3841250.592,
+      "tokens_per_second": 8.33062025858062,
+      "process_cpu_us_per_token": 240236.83800000002,
+      "proxy_cpu_us_per_token": 240079.00100000002,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 3898845.664,
+      "tokens_per_second": 8.20755750746229,
+      "process_cpu_us_per_token": 243840.281,
+      "proxy_cpu_us_per_token": 243681.7865,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 3787470.656,
+      "tokens_per_second": 8.448910343188148,
+      "process_cpu_us_per_token": 236882.0605,
+      "proxy_cpu_us_per_token": 236723.75499999998,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 3821465.664,
+      "tokens_per_second": 8.373750496165652,
+      "process_cpu_us_per_token": 239012.114,
+      "proxy_cpu_us_per_token": 238845.4915,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 987153.28,
+      "tokens_per_second": 4.052055624026291,
+      "process_cpu_us_per_token": 494000.408,
+      "proxy_cpu_us_per_token": 493740.18399999995,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 1001378.016,
+      "tokens_per_second": 3.994495521259776,
+      "process_cpu_us_per_token": 501150.836,
+      "proxy_cpu_us_per_token": 500874.176,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 1007125.024,
+      "tokens_per_second": 3.971701531268873,
+      "process_cpu_us_per_token": 503971.63200000004,
+      "proxy_cpu_us_per_token": 503716.688,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 986772.192,
+      "tokens_per_second": 4.0536205138622305,
+      "process_cpu_us_per_token": 493722.664,
+      "proxy_cpu_us_per_token": 493456.89999999997,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 996730.4,
+      "tokens_per_second": 4.013121301407081,
+      "process_cpu_us_per_token": 498796.16400000005,
+      "proxy_cpu_us_per_token": 498522.37600000005,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 5739470.528,
+      "tokens_per_second": 11.150854366753183,
+      "process_cpu_us_per_token": 179460.11975,
+      "proxy_cpu_us_per_token": 179354.90199999997,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 5833113.152,
+      "tokens_per_second": 10.97184270770683,
+      "process_cpu_us_per_token": 182390.69825,
+      "proxy_cpu_us_per_token": 182280.21825,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 5793349.344,
+      "tokens_per_second": 11.047150137128,
+      "process_cpu_us_per_token": 181137.92174999998,
+      "proxy_cpu_us_per_token": 181027.531,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 5678663.296,
+      "tokens_per_second": 11.270257922332009,
+      "process_cpu_us_per_token": 177552.70075000002,
+      "proxy_cpu_us_per_token": 177447.42299999998,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 5716300.224,
+      "tokens_per_second": 11.196052952448985,
+      "process_cpu_us_per_token": 178725.71949999998,
+      "proxy_cpu_us_per_token": 178615.822,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 1594821.152,
+      "tokens_per_second": 5.016236453829024,
+      "process_cpu_us_per_token": 398982.956,
+      "proxy_cpu_us_per_token": 398709.704,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 1572374.272,
+      "tokens_per_second": 5.087847176375066,
+      "process_cpu_us_per_token": 393394.12399999995,
+      "proxy_cpu_us_per_token": 393141.248,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 1591675.904,
+      "tokens_per_second": 5.026148840913784,
+      "process_cpu_us_per_token": 398224.27999999997,
+      "proxy_cpu_us_per_token": 397982.114,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 1544573.568,
+      "tokens_per_second": 5.179423088509048,
+      "process_cpu_us_per_token": 386444.88200000004,
+      "proxy_cpu_us_per_token": 386206.64999999997,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 4,
+      "interference": "clean",
+      "latency_us": 1609232.672,
+      "tokens_per_second": 4.97131343353685,
+      "process_cpu_us_per_token": 402597.81,
+      "proxy_cpu_us_per_token": 402340.172,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true
+    }
+  ],
+  "partial_process_observations": [
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-128",
+      "mode": "b2",
+      "batch": 128,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 58036183.488,
+      "tokens_per_second": 2.205520630529853,
+      "process_cpu_us_per_token": 907381.4437500001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": false
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-64",
+      "mode": "b2",
+      "batch": 64,
+      "trial": 0,
+      "interference": "clean",
+      "latency_us": 30482244.224,
+      "tokens_per_second": 2.09958294178386,
+      "process_cpu_us_per_token": 953642.6995,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": false
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-64",
+      "mode": "b2",
+      "batch": 64,
+      "trial": 1,
+      "interference": "clean",
+      "latency_us": 29713964.256,
+      "tokens_per_second": 2.153869455068648,
+      "process_cpu_us_per_token": 929580.914,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": false
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-64",
+      "mode": "b2",
+      "batch": 64,
+      "trial": 2,
+      "interference": "clean",
+      "latency_us": 26286300.384,
+      "tokens_per_second": 2.4347283210289894,
+      "process_cpu_us_per_token": 822105.67525,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": false
+    },
+    {
+      "request": "008-e1-clean",
+      "label": "clean-b2-64",
+      "mode": "b2",
+      "batch": 64,
+      "trial": 3,
+      "interference": "clean",
+      "latency_us": 28235430.56,
+      "tokens_per_second": 2.2666557134307075,
+      "process_cpu_us_per_token": 883078.7455,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": false
+    }
+  ],
+  "summary": [
+    {
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 1,
+      "samples": 5,
+      "latency_us": {
+        "p50": 441733.76,
+        "p99": 448492.55168
+      },
+      "tokens_per_second": {
+        "p50": 2.2638070497486993,
+        "p99": 2.3871935680901313
+      },
+      "process_cpu_us_per_token": {
+        "p50": 621191.488,
+        "p99": 628088.84736
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 1802.0,
+        "p99": 1802.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 240.0,
+        "p99": 240.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 168.0,
+        "p99": 172.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 2,
+      "samples": 5,
+      "latency_us": {
+        "p50": 677328.896,
+        "p99": 682167.01952
+      },
+      "tokens_per_second": {
+        "p50": 2.9527752496772264,
+        "p99": 3.001111908820884
+      },
+      "process_cpu_us_per_token": {
+        "p50": 635337.1599999999,
+        "p99": 642534.1366400002
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 1393.0,
+        "p99": 1405.64
+      },
+      "route_readbacks_per_token": {
+        "p50": 120.0,
+        "p99": 120.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1198.0,
+        "p99": 1200.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 4,
+      "samples": 5,
+      "latency_us": {
+        "p50": 1045175.2,
+        "p99": 1050242.71616
+      },
+      "tokens_per_second": {
+        "p50": 3.8271095601962237,
+        "p99": 3.8670921696768716
+      },
+      "process_cpu_us_per_token": {
+        "p50": 505857.54800000007,
+        "p99": 510408.056
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 1048.5,
+        "p99": 1053.46
+      },
+      "route_readbacks_per_token": {
+        "p50": 60.0,
+        "p99": 60.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1196.0,
+        "p99": 1203.72
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 8,
+      "samples": 5,
+      "latency_us": {
+        "p50": 1618959.68,
+        "p99": 1636166.0928
+      },
+      "tokens_per_second": {
+        "p50": 4.941444866619532,
+        "p99": 5.085527135952892
+      },
+      "process_cpu_us_per_token": {
+        "p50": 398315.338,
+        "p99": 400992.55448
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 804.25,
+        "p99": 808.99
+      },
+      "route_readbacks_per_token": {
+        "p50": 30.0,
+        "p99": 30.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1196.5,
+        "p99": 1202.96
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 16,
+      "samples": 5,
+      "latency_us": {
+        "p50": 2481914.016,
+        "p99": 2516986.1952
+      },
+      "tokens_per_second": {
+        "p50": 6.446637513166774,
+        "p99": 6.551026068733241
+      },
+      "process_cpu_us_per_token": {
+        "p50": 305932.785,
+        "p99": 310044.07032000006
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 620.5,
+        "p99": 622.795
+      },
+      "route_readbacks_per_token": {
+        "p50": 15.0,
+        "p99": 15.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1201.5,
+        "p99": 1203.23
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 32,
+      "samples": 5,
+      "latency_us": {
+        "p50": 3749311.488,
+        "p99": 3817136.94336
+      },
+      "tokens_per_second": {
+        "p50": 8.534900368352645,
+        "p99": 8.564805263811895
+      },
+      "process_cpu_us_per_token": {
+        "p50": 231862.43499999997,
+        "p99": 236325.0872
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 472.625,
+        "p99": 478.425
+      },
+      "route_readbacks_per_token": {
+        "p50": 7.5,
+        "p99": 7.5
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1199.25,
+        "p99": 1201.07
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 64,
+      "samples": 5,
+      "latency_us": {
+        "p50": 5568379.488,
+        "p99": 5671441.228800001
+      },
+      "tokens_per_second": {
+        "p50": 11.493469534165484,
+        "p99": 11.631171749216264
+      },
+      "process_cpu_us_per_token": {
+        "p50": 172867.83875,
+        "p99": 175834.37321000002
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 353.5625,
+        "p99": 357.495
+      },
+      "route_readbacks_per_token": {
+        "p50": 3.75,
+        "p99": 3.75
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1200.1875,
+        "p99": 1203.4675
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 128,
+      "samples": 5,
+      "latency_us": {
+        "p50": 8006116.32,
+        "p99": 8095595.79904
+      },
+      "tokens_per_second": {
+        "p50": 15.987776705197808,
+        "p99": 16.09865116893127
+      },
+      "process_cpu_us_per_token": {
+        "p50": 124169.463125,
+        "p99": 125610.00156
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 253.875,
+        "p99": 254.11875
+      },
+      "route_readbacks_per_token": {
+        "p50": 1.875,
+        "p99": 1.875
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1200.65625,
+        "p99": 1203.1825
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 256,
+      "samples": 5,
+      "latency_us": {
+        "p50": 10968193.472,
+        "p99": 10990636.27008
+      },
+      "tokens_per_second": {
+        "p50": 23.34021556544622,
+        "p99": 23.391316425903142
+      },
+      "process_cpu_us_per_token": {
+        "p50": 84966.61050000001,
+        "p99": 85059.65155250001
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 169.7109375,
+        "p99": 170.569375
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.9375,
+        "p99": 0.9375
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1200.390625,
+        "p99": 1200.61875
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 1,
+      "samples": 5,
+      "latency_us": {
+        "p50": 1928550.368,
+        "p99": 1957329.6256
+      },
+      "tokens_per_second": {
+        "p50": 0.5185241809562113,
+        "p99": 0.5290289656023345
+      },
+      "process_cpu_us_per_token": {
+        "p50": 3861348.304,
+        "p99": 3920337.10464
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 2.0,
+        "p99": 2.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 2,
+      "samples": 5,
+      "latency_us": {
+        "p50": 2098595.904,
+        "p99": 2158821.47584
+      },
+      "tokens_per_second": {
+        "p50": 0.953018156657948,
+        "p99": 0.965134512369436
+      },
+      "process_cpu_us_per_token": {
+        "p50": 2100616.568,
+        "p99": 2160441.58016
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 1.0,
+        "p99": 1.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 4,
+      "samples": 5,
+      "latency_us": {
+        "p50": 3069060.992,
+        "p99": 3096183.22048
+      },
+      "tokens_per_second": {
+        "p50": 1.3033302402352518,
+        "p99": 1.3259911824574178
+      },
+      "process_cpu_us_per_token": {
+        "p50": 1535899.264,
+        "p99": 1549841.85296
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 0.5,
+        "p99": 0.5
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 8,
+      "samples": 5,
+      "latency_us": {
+        "p50": 4033375.168,
+        "p99": 4110159.8079999997
+      },
+      "tokens_per_second": {
+        "p50": 1.9834505015725827,
+        "p99": 2.107986640652013
+      },
+      "process_cpu_us_per_token": {
+        "p50": 1009336.172,
+        "p99": 1028603.5301600001
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 0.25,
+        "p99": 0.25
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 16,
+      "samples": 5,
+      "latency_us": {
+        "p50": 7421681.76,
+        "p99": 7770913.33248
+      },
+      "tokens_per_second": {
+        "p50": 2.15584560446041,
+        "p99": 2.290213382963903
+      },
+      "process_cpu_us_per_token": {
+        "p50": 928565.288,
+        "p99": 972486.75724
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 0.125,
+        "p99": 0.125
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 32,
+      "samples": 5,
+      "latency_us": {
+        "p50": 13342536.16,
+        "p99": 14673865.120000001
+      },
+      "tokens_per_second": {
+        "p50": 2.3983446337536476,
+        "p99": 2.487665744545625
+      },
+      "process_cpu_us_per_token": {
+        "p50": 834537.422,
+        "p99": 917783.75388
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 0.0625,
+        "p99": 0.0625
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "batch": 1,
+      "samples": 5,
+      "latency_us": {
+        "p50": 374654.56,
+        "p99": 377389.80352
+      },
+      "tokens_per_second": {
+        "p50": 2.669125393802761,
+        "p99": 2.6726310387996706
+      },
+      "process_cpu_us_per_token": {
+        "p50": 750664.384,
+        "p99": 756112.5855999999
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 750060.4319999999,
+        "p99": 755609.4271999999
+      },
+      "host_calls_per_token": {
+        "p50": 2.0,
+        "p99": 2.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "batch": 2,
+      "samples": 5,
+      "latency_us": {
+        "p50": 613870.432,
+        "p99": 620546.8864
+      },
+      "tokens_per_second": {
+        "p50": 3.2580165059977997,
+        "p99": 3.287486524395918
+      },
+      "process_cpu_us_per_token": {
+        "p50": 614530.944,
+        "p99": 621166.0096000001
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 614119.7359999999,
+        "p99": 620777.8464
+      },
+      "host_calls_per_token": {
+        "p50": 1.0,
+        "p99": 1.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "batch": 4,
+      "samples": 5,
+      "latency_us": {
+        "p50": 996730.4,
+        "p99": 1006895.14368
+      },
+      "tokens_per_second": {
+        "p50": 4.013121301407081,
+        "p99": 4.053557918268793
+      },
+      "process_cpu_us_per_token": {
+        "p50": 498796.16400000005,
+        "p99": 503858.80016000004
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 498522.37600000005,
+        "p99": 503602.98752
+      },
+      "host_calls_per_token": {
+        "p50": 0.5,
+        "p99": 0.5
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "batch": 8,
+      "samples": 5,
+      "latency_us": {
+        "p50": 1591675.904,
+        "p99": 1608656.2112
+      },
+      "tokens_per_second": {
+        "p50": 5.026148840913784,
+        "p99": 5.175760052023689
+      },
+      "process_cpu_us_per_token": {
+        "p50": 398224.27999999997,
+        "p99": 402453.21584
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 397982.114,
+        "p99": 402194.95328
+      },
+      "host_calls_per_token": {
+        "p50": 0.25,
+        "p99": 0.25
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "batch": 16,
+      "samples": 5,
+      "latency_us": {
+        "p50": 2480521.952,
+        "p99": 2509696.3955200003
+      },
+      "tokens_per_second": {
+        "p50": 6.450255353353954,
+        "p99": 6.579682802434927
+      },
+      "process_cpu_us_per_token": {
+        "p50": 310238.00299999997,
+        "p99": 313887.92108
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 310097.028,
+        "p99": 313746.67128
+      },
+      "host_calls_per_token": {
+        "p50": 0.125,
+        "p99": 0.125
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "batch": 32,
+      "samples": 5,
+      "latency_us": {
+        "p50": 3821465.664,
+        "p99": 3896541.86112
+      },
+      "tokens_per_second": {
+        "p50": 8.373750496165652,
+        "p99": 8.447912527340852
+      },
+      "process_cpu_us_per_token": {
+        "p50": 239012.114,
+        "p99": 243696.14328
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 238845.4915,
+        "p99": 243537.67508
+      },
+      "host_calls_per_token": {
+        "p50": 0.0625,
+        "p99": 0.0625
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "batch": 64,
+      "samples": 5,
+      "latency_us": {
+        "p50": 5739470.528,
+        "p99": 5831522.59968
+      },
+      "tokens_per_second": {
+        "p50": 11.150854366753183,
+        "p99": 11.267289723536688
+      },
+      "process_cpu_us_per_token": {
+        "p50": 179460.11975,
+        "p99": 182340.58719
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 179354.90199999997,
+        "p99": 182230.11076
+      },
+      "host_calls_per_token": {
+        "p50": 0.03125,
+        "p99": 0.03125
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "batch": 128,
+      "samples": 5,
+      "latency_us": {
+        "p50": 8342986.976,
+        "p99": 8419074.6688
+      },
+      "tokens_per_second": {
+        "p50": 15.34222699474582,
+        "p99": 15.466620184645357
+      },
+      "process_cpu_us_per_token": {
+        "p50": 130407.74425000002,
+        "p99": 131596.03716500002
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 130352.85899999998,
+        "p99": 131540.39737999998
+      },
+      "host_calls_per_token": {
+        "p50": 0.015625,
+        "p99": 0.015625
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    }
+  ],
+  "failed_cases": [
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 124,
+      "host": "spark-9773",
+      "request": "008-e1-clean",
+      "label": "clean-b2-64",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "b2",
+        "--batch",
+        "64",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796038294.6095917,
+      "measured_rows": 4
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 124,
+      "host": "spark-9773",
+      "request": "008-e1-clean",
+      "label": "clean-b2-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "b2",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796038532.9035485,
+      "measured_rows": 1
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 124,
+      "host": "spark-d5fe",
+      "request": "008-e1-clean",
+      "label": "clean-b2-64",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "b2",
+        "--batch",
+        "64",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796038294.6120117,
+      "measured_rows": 4
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 124,
+      "host": "spark-d5fe",
+      "request": "008-e1-clean",
+      "label": "clean-b2-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "b2",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796038532.9062717,
+      "measured_rows": 1
+    }
+  ],
+  "unpaired": [],
+  "duplicate_rank_records": [],
+  "host_calls_definition": "Kernel and graph submissions; route readbacks and timed NCCL send/recv API calls listed separately",
+  "latency_definition": "Maximum of the two observed per-rank GPU globaltimer durations; no cross-host timestamp subtraction",
+  "cpu_definition": "Sum of measured rank CPU time divided by global batch; proxy CPU also listed separately",
+  "wire_bytes": null
+}

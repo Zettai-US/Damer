@@ -96,13 +96,12 @@ The prepared D path chooses an executable expert graph indexed by its live
 count. Both projection grids have exactly that many token rows. GPU-written
 descriptors carry dispatch and combine writes, and GPU-polled flags detect
 arrival. The descriptor proxy is used only if P0 fails to establish a working
-direct path. Expert and layer control remains on the GPU. This header has
-not yet been exercised on the Sparks and supplies no E1 result.
+direct path. Expert and layer control remains on the GPU. The small paired checks and full-layer observations below validate this
+path only for the documented synthetic arithmetic.
 
 Request `003-p0-inventory` lost both execution connections after native
 compilation (rc=255). Its available logs are retained in `results/p0-20261130T110643Z`.
-Probe status is unknown until remote files are recovered; this is not a
-direct-submission capability result.
+The coordinator subsequently confirmed host resets, as recorded below.
 
 ## P0 result: no — host reset
 
@@ -179,7 +178,8 @@ per global token, and proxy CPU separately. It records sample counts and
 observed p50/p99, plus matched clean/stress latency ratios. Five samples do
 not characterize a stable latency tail. NIC payload lengths are reported
 for the descriptor path only; physical wire bytes remain unmeasured.
-No full E1/E1b native run has completed yet.
+The first full-layer clean sweep is recorded below; the matched interference
+sweep remains pending.
 
 ## E0 result
 
@@ -215,3 +215,16 @@ compatibility limit, not an observed NCCL EP build or runtime failure.
 No B3 timing, correctness or build-success claim is made. The B1/B2 host
 NCCL paths and D's registered pinned-memory proxy passed the small paired
 checks independently of GIN.
+
+## E1 clean result and bounded continuation
+
+Request `008-e1-clean` retained 240 valid full-layer rank observations,
+including samples from two B2 cases killed at the 150-second timeout.
+Only 230 observations from completed paired cases enter primary figures
+(23 configurations, five trials). B1 completed batches 1..256, B2 1..32,
+and D 1..128. B2 64/128 timed out and B2/D 256 were not attempted before
+the request budget. Evidence and regenerated figures are in
+[results/e1-20261130T114031Z](results/e1-20261130T114031Z/README.md).
+Case timeouts and selectable modes now allow the remaining larger cases
+to run in bounded requests. Failed process samples remain separate from
+completed-case comparisons.
