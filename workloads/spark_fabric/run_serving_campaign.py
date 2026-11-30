@@ -13,7 +13,7 @@ import sys
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,required=True)
-    parser.add_argument('--placement',choices=('clean','isolated','stress'),required=True)
+    parser.add_argument('--placement',choices=('clean','isolated','partial','stress'),required=True)
     parser.add_argument('--server-evidence',type=Path,help='returned host configuration/placement evidence directory')
     parser.add_argument('--input-lengths',default='1000,8000,32000')
     parser.add_argument('--concurrency',default='1,4,16,32')

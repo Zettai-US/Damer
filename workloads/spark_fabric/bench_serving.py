@@ -106,7 +106,7 @@ def main():
     parser.add_argument('--warmup',type=int,default=1)
     parser.add_argument('--seed',type=int,default=0)
     parser.add_argument('--timeout',type=int,default=300)
-    parser.add_argument('--placement',choices=('clean','isolated','stress'),required=True)
+    parser.add_argument('--placement',choices=('clean','isolated','partial','stress'),required=True)
     parser.add_argument('--backend',required=True)
     parser.add_argument('--input-tokens',type=int,help='approximate target for this prompt; actual prompt usage stays in every response')
     parser.add_argument('--plan-only',action='store_true')

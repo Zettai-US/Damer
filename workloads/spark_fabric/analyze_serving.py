@@ -9,7 +9,7 @@ import statistics
 
 def analyze(root):
     points=[]
-    for placement in ('clean','stress','isolated'):
+    for placement in ('clean','partial','stress','isolated'):
         base=root/placement
         for manifest in sorted(base.glob('input-target-*/bench-manifest.json')):
             path=manifest.parent
@@ -64,7 +64,7 @@ def plot(root, points):
     for i,length in enumerate(lengths):
         for j,(metric,label) in enumerate(metrics):
             ax=axes[i,j]
-            for placement in ('clean','stress','isolated'):
+            for placement in ('clean','partial','stress','isolated'):
                 rows=sorted([p for p in points if p['input_target']==length and p['placement']==placement and p['complete'] and p[metric] is not None],key=lambda p:p['concurrency'])
                 if rows:ax.plot([p['concurrency'] for p in rows],[p[metric] for p in rows],marker='o',label=placement)
             ax.set_xscale('log',base=2);ax.set_xticks([1,4,16,32],[1,4,16,32]);ax.set_yscale('log')
