@@ -373,3 +373,22 @@ connections. Both cold image builds completed. The
 [failure evidence](results/e2-20261130T125800Z/README.md) preserves every
 available native log and inventory. The retry supplies explicit environment
 values to Docker. This startup failure supplies no PP=4 performance value.
+
+
+## E2 four-stage descriptor result and NCCL routing repair
+
+[Request 015 evidence](results/e2-20261130T131500Z/README.md) contains
+25 complete four-stage D observations at batches 1..16, five trials each,
+with zero reference error on all four stages. Its B1 cases failed because
+NCCL's merged network device connected GIDs on unrelated physical edges.
+No B1/D performance ratio follows from these observations.
+
+The four-stage NCCL retry uses the subnet-aware Mesh plugin specified in
+the experiment design. `build_mesh.py` downloads its exact dependency files
+at upstream revision `19924dcc7c571d6e260953724d394ae50bad82cf`, verifies
+SHA256 checksums and builds one shared library in the existing build tree.
+The upstream MIT license is retained with that source dependency. No
+additional checkout or host installation is required. The request records
+the dependency revision, source and library hashes and explicitly selects
+`NCCL_NET=Mesh`; native logs must establish the chosen RDMA connections.
+This dependency build has passed locally; native operation remains untested.

@@ -97,7 +97,8 @@ def main():
         p = subprocess.run(command, text=True, capture_output=True)
         (args.output / f'{label}.json').write_text(json.dumps(dict(command=command, returncode=p.returncode, stdout=p.stdout, stderr=p.stderr), indent=2) + '\n')
     os.environ.update(NCCL_DEBUG='INFO', NCCL_ALGO='Ring', NCCL_IB_GID_INDEX='3', NCCL_NET_GDR_LEVEL='0',
-                      NCCL_DMABUF_ENABLE='0', NCCL_NET='IB', NCCL_IB_HCA=','.join(sorted({in_device, out_device})))
+                      NCCL_DMABUF_ENABLE='0', NCCL_NET=os.environ.get('SPARK_NCCL_NET', 'IB'),
+                      NCCL_IB_HCA=','.join(sorted({in_device, out_device})))
     if args.stages == 2:
         os.environ['NCCL_SOCKET_IFNAME'] = '=' + out_interface
     else:
