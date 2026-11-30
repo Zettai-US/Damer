@@ -1,0 +1,3770 @@
+{
+  "source_directories": [
+    "workloads/spark_fabric/results/e1-20261130T115600Z"
+  ],
+  "observations": [
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 142393.28,
+      "tokens_per_second": 7.022803323302898,
+      "process_cpu_us_per_token": 193179.872,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2462.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 172.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 7.7727747892,
+      "cublas_host_calls_per_token": 1980.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 133193.888,
+      "tokens_per_second": 7.5078520119481755,
+      "process_cpu_us_per_token": 181018.24,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2462.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 172.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 8.19212105605,
+      "cublas_host_calls_per_token": 1980.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 143744.8,
+      "tokens_per_second": 6.956773392846212,
+      "process_cpu_us_per_token": 195963.75999999998,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2462.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 164.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 7.43724268753,
+      "cublas_host_calls_per_token": 1980.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 118627.68,
+      "tokens_per_second": 8.429735791848918,
+      "process_cpu_us_per_token": 166381.328,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2462.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 148.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 7.93302860396,
+      "cublas_host_calls_per_token": 1980.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-1",
+      "mode": "b1",
+      "batch": 1,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 115907.68,
+      "tokens_per_second": 8.627555999740483,
+      "process_cpu_us_per_token": 159305.23200000002,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2462.0,
+      "route_readbacks_per_token": 240.0,
+      "nccl_send_recv_calls_per_token": 168.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 9.21480958236,
+      "cublas_host_calls_per_token": 1980.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 738071.552,
+      "tokens_per_second": 21.678115023731465,
+      "process_cpu_us_per_token": 90331.244,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 906.125,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1203.25,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 25.4710124198,
+      "cublas_host_calls_per_token": 876.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 726054.688,
+      "tokens_per_second": 22.036907500830022,
+      "process_cpu_us_per_token": 90092.408,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 916.25,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1202.75,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 26.1690991519,
+      "cublas_host_calls_per_token": 886.125
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 739576.992,
+      "tokens_per_second": 21.633988310983046,
+      "process_cpu_us_per_token": 91430.48700000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 915.6875,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1201.5,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 23.7518297963,
+      "cublas_host_calls_per_token": 885.5625
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 717531.712,
+      "tokens_per_second": 22.29866601352387,
+      "process_cpu_us_per_token": 88541.19099999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 900.6875,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1196.75,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 26.0239946134,
+      "cublas_host_calls_per_token": 870.5625
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-16",
+      "mode": "b1",
+      "batch": 16,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 733566.304,
+      "tokens_per_second": 21.81125266080924,
+      "process_cpu_us_per_token": 90677.242,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 919.25,
+      "route_readbacks_per_token": 15.0,
+      "nccl_send_recv_calls_per_token": 1189.75,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 24.494579751,
+      "cublas_host_calls_per_token": 889.125
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 221180.8,
+      "tokens_per_second": 9.042376191785182,
+      "process_cpu_us_per_token": 189035.76,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1975.0,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1200.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 16.6117958883,
+      "cublas_host_calls_per_token": 1734.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 216326.656,
+      "tokens_per_second": 9.245277660095667,
+      "process_cpu_us_per_token": 191059.4,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1988.5,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1198.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 17.1008797362,
+      "cublas_host_calls_per_token": 1747.5
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 214292.672,
+      "tokens_per_second": 9.33303029606164,
+      "process_cpu_us_per_token": 186358.50400000002,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1963.0,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1200.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 16.676011245,
+      "cublas_host_calls_per_token": 1722.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 210060.256,
+      "tokens_per_second": 9.521077609274169,
+      "process_cpu_us_per_token": 183367.704,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1945.0,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1186.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 16.8922063201,
+      "cublas_host_calls_per_token": 1704.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-2",
+      "mode": "b1",
+      "batch": 2,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 213435.616,
+      "tokens_per_second": 9.37050731027009,
+      "process_cpu_us_per_token": 183999.824,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1969.0,
+      "route_readbacks_per_token": 120.0,
+      "nccl_send_recv_calls_per_token": 1196.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 17.2146072566,
+      "cublas_host_calls_per_token": 1728.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1157721.632,
+      "tokens_per_second": 27.640495880446675,
+      "process_cpu_us_per_token": 71858.0605,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 701.40625,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1201.125,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 31.0952383573,
+      "cublas_host_calls_per_token": 686.34375
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1154259.936,
+      "tokens_per_second": 27.72339141467005,
+      "process_cpu_us_per_token": 72201.61499999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 710.3125,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1199.25,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 31.5049425085,
+      "cublas_host_calls_per_token": 695.25
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1165406.56,
+      "tokens_per_second": 27.458228826170327,
+      "process_cpu_us_per_token": 73052.6985,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 705.15625,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1199.75,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 28.0635102344,
+      "cublas_host_calls_per_token": 690.09375
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1139359.072,
+      "tokens_per_second": 28.085965861339982,
+      "process_cpu_us_per_token": 71396.4675,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 695.3125,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1196.25,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 30.6577307983,
+      "cublas_host_calls_per_token": 680.25
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-32",
+      "mode": "b1",
+      "batch": 32,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1142832.288,
+      "tokens_per_second": 28.000608957243603,
+      "process_cpu_us_per_token": 72361.68549999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 697.84375,
+      "route_readbacks_per_token": 7.5,
+      "nccl_send_recv_calls_per_token": 1192.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 29.3974674961,
+      "cublas_host_calls_per_token": 682.78125
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 313081.312,
+      "tokens_per_second": 12.776233670567985,
+      "process_cpu_us_per_token": 145367.152,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1501.25,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1197.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 18.4072746444,
+      "cublas_host_calls_per_token": 1380.75
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 316467.424,
+      "tokens_per_second": 12.639531580981934,
+      "process_cpu_us_per_token": 146916.95599999998,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1518.5,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1196.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 17.8922377805,
+      "cublas_host_calls_per_token": 1398.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 316908.864,
+      "tokens_per_second": 12.621925273759462,
+      "process_cpu_us_per_token": 146193.11200000002,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1520.0,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1204.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 17.3908529614,
+      "cublas_host_calls_per_token": 1399.5
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 315377.696,
+      "tokens_per_second": 12.683205092601096,
+      "process_cpu_us_per_token": 144587.668,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1492.25,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1177.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 17.4752860646,
+      "cublas_host_calls_per_token": 1371.75
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-4",
+      "mode": "b1",
+      "batch": 4,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 317666.304,
+      "tokens_per_second": 12.591829695604101,
+      "process_cpu_us_per_token": 145324.10400000002,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1512.5,
+      "route_readbacks_per_token": 60.0,
+      "nccl_send_recv_calls_per_token": 1174.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 17.9077699675,
+      "cublas_host_calls_per_token": 1392.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1757622.752,
+      "tokens_per_second": 36.41281948994706,
+      "process_cpu_us_per_token": 56423.243749999994,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 528.921875,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1203.5,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 38.0014249142,
+      "cublas_host_calls_per_token": 521.390625
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1791478.72,
+      "tokens_per_second": 35.724677767872116,
+      "process_cpu_us_per_token": 56466.9245,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 532.625,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1198.75,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 36.1302083052,
+      "cublas_host_calls_per_token": 525.09375
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1778573.888,
+      "tokens_per_second": 35.98388598404971,
+      "process_cpu_us_per_token": 55944.7235,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 526.578125,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1202.6875,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 35.7697835897,
+      "cublas_host_calls_per_token": 519.046875
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1757606.4,
+      "tokens_per_second": 36.41315825886843,
+      "process_cpu_us_per_token": 55366.18175,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 519.6875,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1200.1875,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 36.7405946997,
+      "cublas_host_calls_per_token": 512.15625
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-64",
+      "mode": "b1",
+      "batch": 64,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1772434.944,
+      "tokens_per_second": 36.108518519481414,
+      "process_cpu_us_per_token": 55819.361249999994,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 522.546875,
+      "route_readbacks_per_token": 3.75,
+      "nccl_send_recv_calls_per_token": 1198.125,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 35.9078730147,
+      "cublas_host_calls_per_token": 515.015625
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 464224.288,
+      "tokens_per_second": 17.233049210902124,
+      "process_cpu_us_per_token": 113975.458,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1183.375,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1202.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 21.6904484685,
+      "cublas_host_calls_per_token": 1123.125
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 464363.008,
+      "tokens_per_second": 17.227901150989187,
+      "process_cpu_us_per_token": 113601.29800000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1168.75,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1203.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 21.741917652,
+      "cublas_host_calls_per_token": 1108.5
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 463414.624,
+      "tokens_per_second": 17.26315827270915,
+      "process_cpu_us_per_token": 113446.746,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1176.25,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1196.5,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 20.9078067625,
+      "cublas_host_calls_per_token": 1116.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 465529.056,
+      "tokens_per_second": 17.18474904389212,
+      "process_cpu_us_per_token": 111477.84,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1157.5,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1195.5,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 22.3844495232,
+      "cublas_host_calls_per_token": 1097.25
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-8",
+      "mode": "b1",
+      "batch": 8,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 484594.176,
+      "tokens_per_second": 16.508658989744028,
+      "process_cpu_us_per_token": 115767.502,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1183.0,
+      "route_readbacks_per_token": 30.0,
+      "nccl_send_recv_calls_per_token": 1186.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 19.6940187172,
+      "cublas_host_calls_per_token": 1122.75
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2770604.864,
+      "tokens_per_second": 0.3609320163237828,
+      "process_cpu_us_per_token": 5549634.352,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 140.062197653,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2763768.448,
+      "tokens_per_second": 0.36182481232233826,
+      "process_cpu_us_per_token": 5535578.208000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 140.408653395,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2767363.168,
+      "tokens_per_second": 0.36135481297263544,
+      "process_cpu_us_per_token": 5542742.1280000005,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 140.226266855,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2780450.048,
+      "tokens_per_second": 0.35965400663079994,
+      "process_cpu_us_per_token": 5568325.727999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 139.566257038,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-1",
+      "mode": "b2",
+      "batch": 1,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2776826.144,
+      "tokens_per_second": 0.36012337400407307,
+      "process_cpu_us_per_token": 5562063.216,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 139.748398335,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3137338.656,
+      "tokens_per_second": 5.0998638509747165,
+      "process_cpu_us_per_token": 392769.412,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 123.689868589,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3129388.416,
+      "tokens_per_second": 5.112820101907094,
+      "process_cpu_us_per_token": 391707.635,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 124.004103836,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3172366.016,
+      "tokens_per_second": 5.043554217673224,
+      "process_cpu_us_per_token": 397074.285,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 122.324159357,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3182213.568,
+      "tokens_per_second": 5.027946634661574,
+      "process_cpu_us_per_token": 398273.773,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 121.945619861,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-16",
+      "mode": "b2",
+      "batch": 16,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3149746.88,
+      "tokens_per_second": 5.0797732673680756,
+      "process_cpu_us_per_token": 394301.48,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 123.202600356,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3215794.688,
+      "tokens_per_second": 0.6219302517860245,
+      "process_cpu_us_per_token": 3220587.9599999995,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 120.672195749,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3193934.944,
+      "tokens_per_second": 0.6261868306858037,
+      "process_cpu_us_per_token": 3197824.28,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 121.498093381,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3257576.64,
+      "tokens_per_second": 0.6139533220621326,
+      "process_cpu_us_per_token": 3260994.432,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 119.124444016,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3228067.968,
+      "tokens_per_second": 0.6195656410664523,
+      "process_cpu_us_per_token": 3231578.9439999997,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 120.213393871,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-2",
+      "mode": "b2",
+      "batch": 2,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3138219.712,
+      "tokens_per_second": 0.6373040078590902,
+      "process_cpu_us_per_token": 3142455.248,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 123.655142626,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2822407.392,
+      "tokens_per_second": 11.337838786385944,
+      "process_cpu_us_per_token": 176744.1645,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 137.491492964,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2821388.32,
+      "tokens_per_second": 11.341933959661391,
+      "process_cpu_us_per_token": 176607.4925,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 137.541154236,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2833919.392,
+      "tokens_per_second": 11.29178200704447,
+      "process_cpu_us_per_token": 177473.2785,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 136.932972468,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2823059.52,
+      "tokens_per_second": 11.335219740602565,
+      "process_cpu_us_per_token": 176712.334,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 137.459732369,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-32",
+      "mode": "b2",
+      "batch": 32,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2810958.176,
+      "tokens_per_second": 11.384018543291196,
+      "process_cpu_us_per_token": 175949.9065,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 138.051504783,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3291093.12,
+      "tokens_per_second": 1.2154016474623484,
+      "process_cpu_us_per_token": 1647327.644,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 117.911281125,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3251676.8,
+      "tokens_per_second": 1.2301345570383873,
+      "process_cpu_us_per_token": 1627368.048,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 119.34058332,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3282085.408,
+      "tokens_per_second": 1.218737327873949,
+      "process_cpu_us_per_token": 1642914.5080000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 118.234889663,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3270333.664,
+      "tokens_per_second": 1.2231167859207164,
+      "process_cpu_us_per_token": 1636923.032,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 118.659759508,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-4",
+      "mode": "b2",
+      "batch": 4,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 3277960.288,
+      "tokens_per_second": 1.2202710370358214,
+      "process_cpu_us_per_token": 1640981.6639999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 118.38368131,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-64",
+      "mode": "b2",
+      "batch": 64,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 4148578.624,
+      "tokens_per_second": 15.426970488097469,
+      "process_cpu_us_per_token": 129837.77800000002,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 93.5397496952,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-64",
+      "mode": "b2",
+      "batch": 64,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 4151907.808,
+      "tokens_per_second": 15.41460045829611,
+      "process_cpu_us_per_token": 129934.74875,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 93.4647453713,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-64",
+      "mode": "b2",
+      "batch": 64,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 4159109.28,
+      "tokens_per_second": 15.387910172920487,
+      "process_cpu_us_per_token": 130172.03975,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 93.3029117427,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-64",
+      "mode": "b2",
+      "batch": 64,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 4170408.768,
+      "tokens_per_second": 15.346217495771388,
+      "process_cpu_us_per_token": 130531.84449999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 93.050112751,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-64",
+      "mode": "b2",
+      "batch": 64,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 4172116.672,
+      "tokens_per_second": 15.33993534493371,
+      "process_cpu_us_per_token": 130588.74500000001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 93.0120216159,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2817153.312,
+      "tokens_per_second": 2.839746053550954,
+      "process_cpu_us_per_token": 705169.1179999999,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 137.747918946,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2851183.2,
+      "tokens_per_second": 2.8058526719714116,
+      "process_cpu_us_per_token": 713809.056,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 136.103848423,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2853174.912,
+      "tokens_per_second": 2.803893994144303,
+      "process_cpu_us_per_token": 714211.48,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 136.008838592,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2845820.416,
+      "tokens_per_second": 2.8111401390691264,
+      "process_cpu_us_per_token": 712380.65,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 136.360328255,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-8",
+      "mode": "b2",
+      "batch": 8,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2816589.504,
+      "tokens_per_second": 2.8403144968902074,
+      "process_cpu_us_per_token": 705134.406,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 137.775492499,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 80848.032,
+      "tokens_per_second": 12.368884872794428,
+      "process_cpu_us_per_token": 162977.79200000002,
+      "proxy_cpu_us_per_token": 162531.824,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 13.3847467308,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 82294.88,
+      "tokens_per_second": 12.151424244132805,
+      "process_cpu_us_per_token": 165981.424,
+      "proxy_cpu_us_per_token": 165464.416,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 13.1597779033,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 81475.584,
+      "tokens_per_second": 12.2736156147098,
+      "process_cpu_us_per_token": 164436.736,
+      "proxy_cpu_us_per_token": 163880.06399999998,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 12.6765876542,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 81393.248,
+      "tokens_per_second": 12.286031391694799,
+      "process_cpu_us_per_token": 164101.37600000002,
+      "proxy_cpu_us_per_token": 163619.05599999998,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 11.4496064368,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-1",
+      "mode": "d",
+      "batch": 1,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 80878.496,
+      "tokens_per_second": 12.36422596186754,
+      "process_cpu_us_per_token": 163188.864,
+      "proxy_cpu_us_per_token": 162748.784,
+      "host_calls_per_token": 2.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 13.068549247,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 642011.776,
+      "tokens_per_second": 24.921661250026666,
+      "process_cpu_us_per_token": 80327.253,
+      "proxy_cpu_us_per_token": 80275.977,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 29.2811926989,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 645182.496,
+      "tokens_per_second": 24.799184880551998,
+      "process_cpu_us_per_token": 80736.379,
+      "proxy_cpu_us_per_token": 80681.014,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 29.4493375716,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 653223.296,
+      "tokens_per_second": 24.493921294564487,
+      "process_cpu_us_per_token": 81723.059,
+      "proxy_cpu_us_per_token": 81673.33299999998,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 26.8958238065,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 638287.104,
+      "tokens_per_second": 25.067089558494352,
+      "process_cpu_us_per_token": 79853.634,
+      "proxy_cpu_us_per_token": 79805.35699999999,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 29.2549250815,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-16",
+      "mode": "d",
+      "batch": 16,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 653090.912,
+      "tokens_per_second": 24.498886305127456,
+      "process_cpu_us_per_token": 81711.421,
+      "proxy_cpu_us_per_token": 81659.638,
+      "host_calls_per_token": 0.125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 27.5178992493,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 143087.68,
+      "tokens_per_second": 13.977443760357286,
+      "process_cpu_us_per_token": 143712.608,
+      "proxy_cpu_us_per_token": 143462.864,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 25.7003288782,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 145098.976,
+      "tokens_per_second": 13.783694793269941,
+      "process_cpu_us_per_token": 145690.056,
+      "proxy_cpu_us_per_token": 145494.344,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 25.5100113201,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 143120.768,
+      "tokens_per_second": 13.974212323958461,
+      "process_cpu_us_per_token": 143723.512,
+      "proxy_cpu_us_per_token": 143505.78399999999,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 24.9840862378,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 142066.784,
+      "tokens_per_second": 14.077886073637028,
+      "process_cpu_us_per_token": 142606.15999999997,
+      "proxy_cpu_us_per_token": 142386.968,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 24.9768530271,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-2",
+      "mode": "d",
+      "batch": 2,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 142891.904,
+      "tokens_per_second": 13.996594236717566,
+      "process_cpu_us_per_token": 143514.648,
+      "proxy_cpu_us_per_token": 143282.91999999998,
+      "host_calls_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 25.7304328807,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1059747.072,
+      "tokens_per_second": 30.195884325123195,
+      "process_cpu_us_per_token": 66299.25149999998,
+      "proxy_cpu_us_per_token": 66253.02999999998,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 33.9582238733,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1069687.712,
+      "tokens_per_second": 29.915273066163817,
+      "process_cpu_us_per_token": 66913.6685,
+      "proxy_cpu_us_per_token": 66862.321,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 33.9986196443,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1081610.976,
+      "tokens_per_second": 29.58549858502915,
+      "process_cpu_us_per_token": 67673.24650000001,
+      "proxy_cpu_us_per_token": 67619.16900000001,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 30.2238106874,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1057889.408,
+      "tokens_per_second": 30.248908589129194,
+      "process_cpu_us_per_token": 66190.2435,
+      "proxy_cpu_us_per_token": 66136.78300000001,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 33.0187290352,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-32",
+      "mode": "d",
+      "batch": 32,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1070019.808,
+      "tokens_per_second": 29.90598843194499,
+      "process_cpu_us_per_token": 66943.5885,
+      "proxy_cpu_us_per_token": 66893.457,
+      "host_calls_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 31.3979001032,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 239300.736,
+      "tokens_per_second": 16.71536856451624,
+      "process_cpu_us_per_token": 119967.70400000001,
+      "proxy_cpu_us_per_token": 119849.45199999999,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 24.0825573391,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 241737.568,
+      "tokens_per_second": 16.546869537464694,
+      "process_cpu_us_per_token": 121195.464,
+      "proxy_cpu_us_per_token": 121033.89600000001,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 23.4296708142,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 242639.84,
+      "tokens_per_second": 16.48533892867717,
+      "process_cpu_us_per_token": 121633.94399999999,
+      "proxy_cpu_us_per_token": 121505.20400000001,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 22.720798795,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 238067.424,
+      "tokens_per_second": 16.801962791851775,
+      "process_cpu_us_per_token": 119403.504,
+      "proxy_cpu_us_per_token": 119237.808,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 23.1579428029,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-4",
+      "mode": "d",
+      "batch": 4,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 241421.472,
+      "tokens_per_second": 16.56853455023255,
+      "process_cpu_us_per_token": 121043.652,
+      "proxy_cpu_us_per_token": 120907.416,
+      "host_calls_per_token": 0.5,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 23.5656426237,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1743837.504,
+      "tokens_per_second": 36.70066726584176,
+      "process_cpu_us_per_token": 54532.0565,
+      "proxy_cpu_us_per_token": 54504.183,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 38.3006425443,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1759891.392,
+      "tokens_per_second": 36.365880469060215,
+      "process_cpu_us_per_token": 55028.39825,
+      "proxy_cpu_us_per_token": 55000.64075,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 36.7786896522,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1753196.416,
+      "tokens_per_second": 36.50475178703537,
+      "process_cpu_us_per_token": 54818.72024999999,
+      "proxy_cpu_us_per_token": 54792.782750000006,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 36.2889193622,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1725207.488,
+      "tokens_per_second": 37.09698714222136,
+      "process_cpu_us_per_token": 53946.638249999996,
+      "proxy_cpu_us_per_token": 53919.74225,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 37.4305727474,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-64",
+      "mode": "d",
+      "batch": 64,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 1741663.392,
+      "tokens_per_second": 36.746480573669885,
+      "process_cpu_us_per_token": 54456.69725,
+      "proxy_cpu_us_per_token": 54431.4145,
+      "host_calls_per_token": 0.03125,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 36.5422900822,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 397870.144,
+      "tokens_per_second": 20.107062871246757,
+      "process_cpu_us_per_token": 99661.868,
+      "proxy_cpu_us_per_token": 99570.20599999999,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 25.3005402687,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 393288.0,
+      "tokens_per_second": 20.341327475031022,
+      "process_cpu_us_per_token": 98506.528,
+      "proxy_cpu_us_per_token": 98409.618,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 25.6593016415,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 2,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 397855.616,
+      "tokens_per_second": 20.10779709591934,
+      "process_cpu_us_per_token": 99602.28,
+      "proxy_cpu_us_per_token": 99514.394,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 24.3551568477,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 3,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 386823.808,
+      "tokens_per_second": 20.681250312286878,
+      "process_cpu_us_per_token": 96867.834,
+      "proxy_cpu_us_per_token": 96780.166,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 26.9338415075,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-8",
+      "mode": "d",
+      "batch": 8,
+      "trial": 4,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 398380.48,
+      "tokens_per_second": 20.081305188446986,
+      "process_cpu_us_per_token": 99781.57,
+      "proxy_cpu_us_per_token": 99696.81,
+      "host_calls_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": true,
+      "effective_weight_gbs_min_rank": 23.9462749665,
+      "cublas_host_calls_per_token": 0.0
+    }
+  ],
+  "partial_process_observations": [
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-128",
+      "mode": "b1",
+      "batch": 128,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2689527.968,
+      "tokens_per_second": 47.591994403086275,
+      "process_cpu_us_per_token": 44091.241375,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 379.0703125,
+      "route_readbacks_per_token": 1.875,
+      "nccl_send_recv_calls_per_token": 1200.8125,
+      "both_processes_completed": false,
+      "effective_weight_gbs_min_rank": 44.3418129102,
+      "cublas_host_calls_per_token": 375.3046875
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-128",
+      "mode": "b1",
+      "batch": 128,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2694788.096,
+      "tokens_per_second": 47.499096567183294,
+      "process_cpu_us_per_token": 43933.748875,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 379.3046875,
+      "route_readbacks_per_token": 1.875,
+      "nccl_send_recv_calls_per_token": 1200.65625,
+      "both_processes_completed": false,
+      "effective_weight_gbs_min_rank": 42.8459665097,
+      "cublas_host_calls_per_token": 375.5390625
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-128",
+      "mode": "b2",
+      "batch": 128,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 7010879.936,
+      "tokens_per_second": 18.25733733403932,
+      "process_cpu_us_per_token": 109581.34237500001,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": false,
+      "effective_weight_gbs_min_rank": 55.3506848816,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-128",
+      "mode": "b2",
+      "batch": 128,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 6944928.672,
+      "tokens_per_second": 18.43071484896022,
+      "process_cpu_us_per_token": 108632.980375,
+      "proxy_cpu_us_per_token": 0.0,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": false,
+      "effective_weight_gbs_min_rank": 55.8763126891,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-128",
+      "mode": "d",
+      "batch": 128,
+      "trial": 0,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2887938.176,
+      "tokens_per_second": 44.32227845586678,
+      "process_cpu_us_per_token": 44974.600249999996,
+      "proxy_cpu_us_per_token": 44946.013249999996,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": false,
+      "effective_weight_gbs_min_rank": 41.2897603486,
+      "cublas_host_calls_per_token": 0.0
+    },
+    {
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-128",
+      "mode": "d",
+      "batch": 128,
+      "trial": 1,
+      "interference": "clean",
+      "gemm_backend": "cublas-batched-bf16",
+      "latency_us": 2872771.36,
+      "tokens_per_second": 44.55627822744655,
+      "process_cpu_us_per_token": 44823.47425,
+      "proxy_cpu_us_per_token": 44797.054125,
+      "host_calls_per_token": 0.015625,
+      "route_readbacks_per_token": 0.0,
+      "nccl_send_recv_calls_per_token": 0.0,
+      "both_processes_completed": false,
+      "effective_weight_gbs_min_rank": 40.1914339998,
+      "cublas_host_calls_per_token": 0.0
+    }
+  ],
+  "summary": [
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 1,
+      "samples": 5,
+      "latency_us": {
+        "p50": 133193.888,
+        "p99": 143690.73919999998
+      },
+      "tokens_per_second": {
+        "p50": 7.5078520119481755,
+        "p99": 8.61964319142482
+      },
+      "process_cpu_us_per_token": {
+        "p50": 181018.24,
+        "p99": 195852.40447999997
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 2462.0,
+        "p99": 2462.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 240.0,
+        "p99": 240.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 168.0,
+        "p99": 172.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 7.93302860396,
+        "p99": 9.1739020413076
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 1980.0,
+        "p99": 1980.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 2,
+      "samples": 5,
+      "latency_us": {
+        "p50": 214292.672,
+        "p99": 220986.63423999998
+      },
+      "tokens_per_second": {
+        "p50": 9.33303029606164,
+        "p99": 9.515054797314006
+      },
+      "process_cpu_us_per_token": {
+        "p50": 186358.50400000002,
+        "p99": 190978.4544
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 1969.0,
+        "p99": 1987.96
+      },
+      "route_readbacks_per_token": {
+        "p50": 120.0,
+        "p99": 120.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1198.0,
+        "p99": 1200.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 16.8922063201,
+        "p99": 17.210058155784
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 1728.0,
+        "p99": 1746.96
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 4,
+      "samples": 5,
+      "latency_us": {
+        "p50": 316467.424,
+        "p99": 317636.0064
+      },
+      "tokens_per_second": {
+        "p50": 12.639531580981934,
+        "p99": 12.77251252744931
+      },
+      "process_cpu_us_per_token": {
+        "p50": 145367.152,
+        "p99": 146888.00223999997
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 1512.5,
+        "p99": 1519.94
+      },
+      "route_readbacks_per_token": {
+        "p50": 60.0,
+        "p99": 60.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1196.0,
+        "p99": 1203.72
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 17.8922377805,
+        "p99": 18.387294457324
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 1392.0,
+        "p99": 1399.44
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 8,
+      "samples": 5,
+      "latency_us": {
+        "p50": 464363.008,
+        "p99": 483831.5712
+      },
+      "tokens_per_second": {
+        "p50": 17.227901150989187,
+        "p99": 17.26195391023687
+      },
+      "process_cpu_us_per_token": {
+        "p50": 113601.29800000001,
+        "p99": 115695.82023999999
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 1176.25,
+        "p99": 1183.36
+      },
+      "route_readbacks_per_token": {
+        "p50": 30.0,
+        "p99": 30.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1196.5,
+        "p99": 1202.96
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 21.6904484685,
+        "p99": 22.358748248352
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 1116.0,
+        "p99": 1123.11
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 16,
+      "samples": 5,
+      "latency_us": {
+        "p50": 733566.304,
+        "p99": 739516.7744
+      },
+      "tokens_per_second": {
+        "p50": 21.81125266080924,
+        "p99": 22.288195673016116
+      },
+      "process_cpu_us_per_token": {
+        "p50": 90331.244,
+        "p99": 91400.35720000001
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 915.6875,
+        "p99": 919.13
+      },
+      "route_readbacks_per_token": {
+        "p50": 15.0,
+        "p99": 15.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1201.5,
+        "p99": 1203.23
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 25.4710124198,
+        "p99": 26.16329497036
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 885.5625,
+        "p99": 889.005
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 32,
+      "samples": 5,
+      "latency_us": {
+        "p50": 1154259.936,
+        "p99": 1165099.16288
+      },
+      "tokens_per_second": {
+        "p50": 27.72339141467005,
+        "p99": 28.082551585176127
+      },
+      "process_cpu_us_per_token": {
+        "p50": 72201.61499999999,
+        "p99": 73025.05798
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 701.40625,
+        "p99": 710.10625
+      },
+      "route_readbacks_per_token": {
+        "p50": 7.5,
+        "p99": 7.5
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1199.25,
+        "p99": 1201.07
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 30.6577307983,
+        "p99": 31.488554342452
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 686.34375,
+        "p99": 695.04375
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b1",
+      "batch": 64,
+      "samples": 5,
+      "latency_us": {
+        "p50": 1772434.944,
+        "p99": 1790962.52672
+      },
+      "tokens_per_second": {
+        "p50": 36.108518519481414,
+        "p99": 36.413144708111574
+      },
+      "process_cpu_us_per_token": {
+        "p50": 55944.7235,
+        "p99": 56465.17727
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 526.578125,
+        "p99": 532.476875
+      },
+      "route_readbacks_per_token": {
+        "p50": 3.75,
+        "p99": 3.75
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 1200.1875,
+        "p99": 1203.4675
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 36.1302083052,
+        "p99": 37.95099170562
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 519.046875,
+        "p99": 524.945625
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 1,
+      "samples": 5,
+      "latency_us": {
+        "p50": 2770604.864,
+        "p99": 2780305.09184
+      },
+      "tokens_per_second": {
+        "p50": 0.3609320163237828,
+        "p99": 0.36180601234835014
+      },
+      "process_cpu_us_per_token": {
+        "p50": 5549634.352,
+        "p99": 5568075.227519999
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 2.0,
+        "p99": 2.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 140.062197653,
+        "p99": 140.4013579334
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 2,
+      "samples": 5,
+      "latency_us": {
+        "p50": 3215794.688,
+        "p99": 3256396.29312
+      },
+      "tokens_per_second": {
+        "p50": 0.6219302517860245,
+        "p99": 0.6368593207721588
+      },
+      "process_cpu_us_per_token": {
+        "p50": 3220587.9599999995,
+        "p99": 3259817.81248
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 1.0,
+        "p99": 1.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 120.672195749,
+        "p99": 123.5688606562
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 4,
+      "samples": 5,
+      "latency_us": {
+        "p50": 3277960.288,
+        "p99": 3290732.81152
+      },
+      "tokens_per_second": {
+        "p50": 1.2202710370358214,
+        "p99": 1.2298538461936803
+      },
+      "process_cpu_us_per_token": {
+        "p50": 1640981.6639999999,
+        "p99": 1647151.11856
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 0.5,
+        "p99": 0.5
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 118.38368131,
+        "p99": 119.31335036751999
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 8,
+      "samples": 5,
+      "latency_us": {
+        "p50": 2845820.416,
+        "p99": 2853095.24352
+      },
+      "tokens_per_second": {
+        "p50": 2.8111401390691264,
+        "p99": 2.8402917591566372
+      },
+      "process_cpu_us_per_token": {
+        "p50": 712380.65,
+        "p99": 714195.38304
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 0.25,
+        "p99": 0.25
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 136.360328255,
+        "p99": 137.77438955687998
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 16,
+      "samples": 5,
+      "latency_us": {
+        "p50": 3149746.88,
+        "p99": 3181819.66592
+      },
+      "tokens_per_second": {
+        "p50": 5.0797732673680756,
+        "p99": 5.112301851869798
+      },
+      "process_cpu_us_per_token": {
+        "p50": 394301.48,
+        "p99": 398225.79348
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 0.125,
+        "p99": 0.125
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 123.202600356,
+        "p99": 123.99153442612
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 32,
+      "samples": 5,
+      "latency_us": {
+        "p50": 2822407.392,
+        "p99": 2833484.99712
+      },
+      "tokens_per_second": {
+        "p50": 11.337838786385944,
+        "p99": 11.382335159946004
+      },
+      "process_cpu_us_per_token": {
+        "p50": 176712.334,
+        "p99": 177444.11393999998
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 0.0625,
+        "p99": 0.0625
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 137.491492964,
+        "p99": 138.03109076112003
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "b2",
+      "batch": 64,
+      "samples": 5,
+      "latency_us": {
+        "p50": 4159109.28,
+        "p99": 4172048.35584
+      },
+      "tokens_per_second": {
+        "p50": 15.387910172920487,
+        "p99": 15.426475686905414
+      },
+      "process_cpu_us_per_token": {
+        "p50": 130172.03975,
+        "p99": 130586.46898
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "host_calls_per_token": {
+        "p50": 0.03125,
+        "p99": 0.03125
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 93.3029117427,
+        "p99": 93.536749522244
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "d",
+      "batch": 1,
+      "samples": 5,
+      "latency_us": {
+        "p50": 81393.248,
+        "p99": 82262.10816
+      },
+      "tokens_per_second": {
+        "p50": 12.286031391694799,
+        "p99": 12.368698516357354
+      },
+      "process_cpu_us_per_token": {
+        "p50": 164101.37600000002,
+        "p99": 165919.63648
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 163619.05599999998,
+        "p99": 165401.04192
+      },
+      "host_calls_per_token": {
+        "p50": 2.0,
+        "p99": 2.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 13.068549247,
+        "p99": 13.3757479777
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "d",
+      "batch": 2,
+      "samples": 5,
+      "latency_us": {
+        "p50": 143087.68,
+        "p99": 145019.84768
+      },
+      "tokens_per_second": {
+        "p50": 13.977443760357286,
+        "p99": 14.07463440016025
+      },
+      "process_cpu_us_per_token": {
+        "p50": 143712.608,
+        "p99": 145611.39424000002
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 143462.864,
+        "p99": 145414.8016
+      },
+      "host_calls_per_token": {
+        "p50": 1.0,
+        "p99": 1.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 25.5100113201,
+        "p99": 25.729228720600002
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "d",
+      "batch": 4,
+      "samples": 5,
+      "latency_us": {
+        "p50": 241421.472,
+        "p99": 242603.74912
+      },
+      "tokens_per_second": {
+        "p50": 16.56853455023255,
+        "p99": 16.798499022758353
+      },
+      "process_cpu_us_per_token": {
+        "p50": 121043.652,
+        "p99": 121616.40479999999
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 120907.416,
+        "p99": 121486.35168
+      },
+      "host_calls_per_token": {
+        "p50": 0.5,
+        "p99": 0.5
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 23.4296708142,
+        "p99": 24.061880750484
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "d",
+      "batch": 8,
+      "samples": 5,
+      "latency_us": {
+        "p50": 397855.616,
+        "p99": 398360.06656
+      },
+      "tokens_per_second": {
+        "p50": 20.10779709591934,
+        "p99": 20.667653398796645
+      },
+      "process_cpu_us_per_token": {
+        "p50": 99602.28,
+        "p99": 99776.78192000001
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 99514.394,
+        "p99": 99691.74584
+      },
+      "host_calls_per_token": {
+        "p50": 0.25,
+        "p99": 0.25
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 25.3005402687,
+        "p99": 26.88285991286
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "d",
+      "batch": 16,
+      "samples": 5,
+      "latency_us": {
+        "p50": 645182.496,
+        "p99": 653218.00064
+      },
+      "tokens_per_second": {
+        "p50": 24.799184880551998,
+        "p99": 25.061272426155647
+      },
+      "process_cpu_us_per_token": {
+        "p50": 80736.379,
+        "p99": 81722.59348
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 80681.014,
+        "p99": 81672.78519999998
+      },
+      "host_calls_per_token": {
+        "p50": 0.125,
+        "p99": 0.125
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 29.2549250815,
+        "p99": 29.442611776692
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "d",
+      "batch": 32,
+      "samples": 5,
+      "latency_us": {
+        "p50": 1069687.712,
+        "p99": 1081147.32928
+      },
+      "tokens_per_second": {
+        "p50": 29.915273066163817,
+        "p99": 30.246787618568952
+      },
+      "process_cpu_us_per_token": {
+        "p50": 66913.6685,
+        "p99": 67644.06018000001
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 66862.321,
+        "p99": 67590.14052000002
+      },
+      "host_calls_per_token": {
+        "p50": 0.0625,
+        "p99": 0.0625
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 33.0187290352,
+        "p99": 33.99700381346
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "gemm_backend": "cublas-batched-bf16",
+      "interference": "clean",
+      "mode": "d",
+      "batch": 64,
+      "samples": 5,
+      "latency_us": {
+        "p50": 1743837.504,
+        "p99": 1759623.59296
+      },
+      "tokens_per_second": {
+        "p50": 36.70066726584176,
+        "p99": 37.0829668794793
+      },
+      "process_cpu_us_per_token": {
+        "p50": 54532.0565,
+        "p99": 55020.01113
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 54504.183,
+        "p99": 54992.32643
+      },
+      "host_calls_per_token": {
+        "p50": 0.03125,
+        "p99": 0.03125
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "nccl_send_recv_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "effective_weight_gbs_min_rank": {
+        "p50": 36.7786896522,
+        "p99": 38.265839752424
+      },
+      "cublas_host_calls_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    }
+  ],
+  "failed_cases": [
+    {
+      "experiment": "e1",
+      "mode": "b1",
+      "rank": 0,
+      "batch": 128,
+      "layers": 60,
+      "trial": 2,
+      "gemm_backend": "cublas-batched-bf16",
+      "cublas_version": 130101,
+      "logical_weight_bytes": 284549971968,
+      "effective_weight_gbs": 106.012878792,
+      "gpu_ms": 2684.13134766,
+      "device_step_ns": 2684107584,
+      "wall_ms": 2684.540172,
+      "process_cpu_seconds": 2.948243984,
+      "proxy_cpu_seconds": 0,
+      "proxy_core": -1,
+      "proxy_descriptors": 0,
+      "rdma_payload_bytes": null,
+      "cublas_host_calls": 33921,
+      "host_submission_calls": 34162,
+      "host_route_readbacks": 120,
+      "nccl_send_recv_calls": 77010,
+      "wire_bytes": null,
+      "state_error": 0,
+      "max_abs_error": 4.24552708864e-05,
+      "valid": false,
+      "host": "spark-9773",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "b1",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "interference": "clean",
+      "process_returncode": 1,
+      "start_unix": 1796039646.4410043
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-9773",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "b1",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039646.4410043,
+      "measured_rows": 3
+    },
+    {
+      "experiment": "e1",
+      "mode": "b2",
+      "rank": 0,
+      "batch": 128,
+      "layers": 60,
+      "trial": 2,
+      "gemm_backend": "cublas-batched-bf16",
+      "cublas_version": 130101,
+      "logical_weight_bytes": 388057006080,
+      "effective_weight_gbs": 55.1276084166,
+      "gpu_ms": 7039.27246094,
+      "device_step_ns": 7039249792,
+      "wall_ms": 7039.821282,
+      "process_cpu_seconds": 7.045812512,
+      "proxy_cpu_seconds": 0,
+      "proxy_core": -1,
+      "proxy_descriptors": 0,
+      "rdma_payload_bytes": null,
+      "cublas_host_calls": 0,
+      "host_submission_calls": 1,
+      "host_route_readbacks": 0,
+      "nccl_send_recv_calls": 0,
+      "wire_bytes": null,
+      "state_error": 0,
+      "max_abs_error": 4.24552708864e-05,
+      "valid": false,
+      "host": "spark-9773",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "b2",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "interference": "clean",
+      "process_returncode": 1,
+      "start_unix": 1796039659.2801769
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-9773",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "b2",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039659.2801769,
+      "measured_rows": 3
+    },
+    {
+      "experiment": "e1",
+      "mode": "d",
+      "rank": 0,
+      "batch": 128,
+      "layers": 60,
+      "trial": 2,
+      "gemm_backend": "cublas-batched-bf16",
+      "cublas_version": 130101,
+      "logical_weight_bytes": 284549971968,
+      "effective_weight_gbs": 99.134213972,
+      "gpu_ms": 2870.3762207,
+      "device_step_ns": 2870350816,
+      "wall_ms": 2870.735406,
+      "process_cpu_seconds": 2.871245392,
+      "proxy_cpu_seconds": 2.86948696,
+      "proxy_core": 0,
+      "proxy_descriptors": 38625,
+      "rdma_payload_bytes": 607724000,
+      "cublas_host_calls": 0,
+      "host_submission_calls": 1,
+      "host_route_readbacks": 0,
+      "nccl_send_recv_calls": 0,
+      "wire_bytes": null,
+      "state_error": 0,
+      "max_abs_error": 4.24552708864e-05,
+      "valid": false,
+      "host": "spark-9773",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "d",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "interference": "clean",
+      "process_returncode": 1,
+      "start_unix": 1796039689.1376941
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-9773",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "d",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039689.1376941,
+      "measured_rows": 3
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-9773",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-256",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "b1",
+        "--batch",
+        "256",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039703.5107307,
+      "measured_rows": 1
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-9773",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-256",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "b2",
+        "--batch",
+        "256",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039713.8715894,
+      "measured_rows": 1
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-9773",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-256",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "0",
+        "--local",
+        "10.100.0.2",
+        "--peer",
+        "10.100.0.1",
+        "--device",
+        "rocep1s0f1",
+        "--mode",
+        "d",
+        "--batch",
+        "256",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039740.6242714,
+      "measured_rows": 1
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-d5fe",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "b1",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039646.4420476,
+      "measured_rows": 3
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-d5fe",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "b2",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039659.2812328,
+      "measured_rows": 3
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-d5fe",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-128",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "d",
+        "--batch",
+        "128",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039689.1384556,
+      "measured_rows": 3
+    },
+    {
+      "experiment": "e1",
+      "mode": "b1",
+      "rank": 1,
+      "batch": 256,
+      "layers": 60,
+      "trial": 0,
+      "gemm_backend": "cublas-batched-bf16",
+      "cublas_version": 130101,
+      "logical_weight_bytes": 196620582912,
+      "effective_weight_gbs": 47.2073555109,
+      "gpu_ms": 4165.06494141,
+      "device_step_ns": 4165041248,
+      "wall_ms": 4165.344407,
+      "process_cpu_seconds": 4.141532016,
+      "proxy_cpu_seconds": 0,
+      "proxy_core": -1,
+      "proxy_descriptors": 0,
+      "rdma_payload_bytes": null,
+      "cublas_host_calls": 23439,
+      "host_submission_calls": 23680,
+      "host_route_readbacks": 120,
+      "nccl_send_recv_calls": 153544,
+      "wire_bytes": null,
+      "state_error": 0,
+      "max_abs_error": 1.53891742229e-05,
+      "valid": false,
+      "host": "spark-d5fe",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-256",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "b1",
+        "--batch",
+        "256",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "interference": "clean",
+      "process_returncode": 1,
+      "start_unix": 1796039703.511
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-d5fe",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b1-256",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "b1",
+        "--batch",
+        "256",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039703.511,
+      "measured_rows": 1
+    },
+    {
+      "experiment": "e1",
+      "mode": "b2",
+      "rank": 1,
+      "batch": 256,
+      "layers": 60,
+      "trial": 0,
+      "gemm_backend": "cublas-batched-bf16",
+      "cublas_version": 130101,
+      "logical_weight_bytes": 388057006080,
+      "effective_weight_gbs": 31.479963539,
+      "gpu_ms": 12327.1269531,
+      "device_step_ns": 12327111040,
+      "wall_ms": 12327.498453,
+      "process_cpu_seconds": 12.333813664,
+      "proxy_cpu_seconds": 0,
+      "proxy_core": -1,
+      "proxy_descriptors": 0,
+      "rdma_payload_bytes": null,
+      "cublas_host_calls": 0,
+      "host_submission_calls": 1,
+      "host_route_readbacks": 0,
+      "nccl_send_recv_calls": 0,
+      "wire_bytes": null,
+      "state_error": 0,
+      "max_abs_error": 1.53891742229e-05,
+      "valid": false,
+      "host": "spark-d5fe",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-256",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "b2",
+        "--batch",
+        "256",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "interference": "clean",
+      "process_returncode": 1,
+      "start_unix": 1796039713.8725376
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-d5fe",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-b2-256",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "b2",
+        "--batch",
+        "256",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039713.8725376,
+      "measured_rows": 1
+    },
+    {
+      "experiment": "e1",
+      "mode": "d",
+      "rank": 1,
+      "batch": 256,
+      "layers": 60,
+      "trial": 0,
+      "gemm_backend": "cublas-batched-bf16",
+      "cublas_version": 130101,
+      "logical_weight_bytes": 196620582912,
+      "effective_weight_gbs": 42.0987069693,
+      "gpu_ms": 4670.49169922,
+      "device_step_ns": 4670466080,
+      "wall_ms": 4670.91578,
+      "process_cpu_seconds": 4.656402352,
+      "proxy_cpu_seconds": 4.654069264,
+      "proxy_core": 0,
+      "proxy_descriptors": 76892,
+      "rdma_payload_bytes": 673939936,
+      "cublas_host_calls": 0,
+      "host_submission_calls": 1,
+      "host_route_readbacks": 0,
+      "nccl_send_recv_calls": 0,
+      "wire_bytes": null,
+      "state_error": 0,
+      "max_abs_error": 1.53891742229e-05,
+      "valid": false,
+      "host": "spark-d5fe",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-256",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "d",
+        "--batch",
+        "256",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "interference": "clean",
+      "process_returncode": 1,
+      "start_unix": 1796039740.6249447
+    },
+    {
+      "experiment": "e1-case-status",
+      "status": "failed",
+      "returncode": 1,
+      "host": "spark-d5fe",
+      "request": "010-e1-cublas-clean",
+      "label": "clean-d-256",
+      "command": [
+        "build/spark-fabric/moe_decode",
+        "--rank",
+        "1",
+        "--local",
+        "10.100.0.1",
+        "--peer",
+        "10.100.0.2",
+        "--device",
+        "mlx5_1",
+        "--mode",
+        "d",
+        "--batch",
+        "256",
+        "--layers",
+        "60",
+        "--samples",
+        "5"
+      ],
+      "start_unix": 1796039740.6249447,
+      "measured_rows": 1
+    }
+  ],
+  "unpaired": [
+    {
+      "key": [
+        "010-e1-cublas-clean",
+        "clean-b1-128",
+        "b1",
+        128,
+        2
+      ],
+      "ranks": [
+        1
+      ]
+    },
+    {
+      "key": [
+        "010-e1-cublas-clean",
+        "clean-b1-256",
+        "b1",
+        256,
+        0
+      ],
+      "ranks": [
+        0
+      ]
+    },
+    {
+      "key": [
+        "010-e1-cublas-clean",
+        "clean-b2-128",
+        "b2",
+        128,
+        2
+      ],
+      "ranks": [
+        1
+      ]
+    },
+    {
+      "key": [
+        "010-e1-cublas-clean",
+        "clean-b2-256",
+        "b2",
+        256,
+        0
+      ],
+      "ranks": [
+        0
+      ]
+    },
+    {
+      "key": [
+        "010-e1-cublas-clean",
+        "clean-d-128",
+        "d",
+        128,
+        2
+      ],
+      "ranks": [
+        1
+      ]
+    },
+    {
+      "key": [
+        "010-e1-cublas-clean",
+        "clean-d-256",
+        "d",
+        256,
+        0
+      ],
+      "ranks": [
+        0
+      ]
+    }
+  ],
+  "duplicate_rank_records": [],
+  "host_calls_definition": "Kernel and graph submissions; route readbacks and timed NCCL send/recv API calls listed separately",
+  "latency_definition": "Maximum of the two observed per-rank GPU globaltimer durations; no cross-host timestamp subtraction",
+  "cpu_definition": "Sum of measured rank CPU time divided by global batch; proxy CPU also listed separately",
+  "wire_bytes": null
+}

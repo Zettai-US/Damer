@@ -1,0 +1,13 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   70ded1a..bddc2dc  main       -> origin/main
+Previous HEAD position was e6621ac Validate paired descriptor transport and decode paths on GB10
+HEAD is now at bddc2dc Use cuBLAS BF16 projections in host, captured and device-driven decode
+-- Found CUDAToolkit: /usr/local/cuda/targets/sbsa-linux/include (found version "13.0.88") 
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+[1/3] Building CUDA object CMakeFiles/moe_decode.dir/moe_decode.cu.o
+[2/3] Linking CUDA executable CMakeFiles/moe_decode.dir/cmake_device_link.o
+[3/3] Linking CUDA executable moe_decode
+Failed paired cases: ['clean-b1-128', 'clean-b2-128', 'clean-d-128', 'clean-b1-256', 'clean-b2-256', 'clean-d-256']; raw evidence retained

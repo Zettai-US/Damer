@@ -229,7 +229,7 @@ Case timeouts and selectable modes now allow the remaining larger cases
 to run in bounded requests. Failed process samples remain separate from
 completed-case comparisons.
 
-## cuBLAS revision (awaiting native checks)
+## cuBLAS revision
 
 Request 009's stress sweep was rejected before execution: the hand-written
 projection kernels dominate request 008 and hide launch/dispatch effects.
@@ -243,8 +243,8 @@ GPU-written matrix-pointer arrays, preserving device tail scheduling.
 User-provided cuBLAS workspace avoids captured allocation nodes, as
 required for device graph launch by the
 [cuBLAS graph support documentation](https://docs.nvidia.com/cuda/cublas/#cuda-graphs-support).
-This revision is locally compiled only; native correctness and timings
-are still pending.
+Request 010 validated native batches 1..64 in all three modes; larger
+batches exposed a reference accumulation problem, documented below.
 
 Raw `logical_weight_bytes` counts one full BF16 gate/up/down matrix set
 per executed expert per layer; `effective_weight_gbs` divides that count
@@ -263,3 +263,10 @@ separately and is already included in process CPU. A failed case makes the
 revised runner exit nonzero after preserving subsequent attempted cases.
 Use `plot_e1.py OUTPUT --include OTHER_DIRECTORY` to combine measured runs
 without copying raw evidence; duplicate input paths are read only once.
+
+Request `010-e1-cublas-clean` completed 105 valid paired full-layer samples
+(three modes, seven batches, five trials). Batches 128/256 failed the same
+reference rounding check in every mode. Raw failures, manifests, valid-only
+figures and a CPU reduction diagnostic are in
+[results/e1-20261130T115600Z](results/e1-20261130T115600Z/README.md).
+Failed cases are retained and excluded from the main comparison.
