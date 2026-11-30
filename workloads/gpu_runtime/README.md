@@ -172,3 +172,45 @@ was measured. Local evidence is under `build/gpu-runtime/evidence-5090/`.
    network transport. Match messages, bytes, completion semantics, and work.
 4. Port the remaining science-loop stages and dynamic fragment/lifetime
    operations before claiming a complete CPU-independent discovery loop.
+
+## E0: conditional nodes and device tail launch
+
+`damer_launch` isolates launch decisions with an integer payload and an exact
+CPU reference. It supports `host`, `graph`, `conditional`, `tail` and
+`persistent`, with `--dag static|dynamic`, `--n ELEMENTS`, `--steps TASKS` and
+`--repeats SUBMISSIONS`. Every path uses one 256-thread block for its payload;
+these are launch-path measurements, not a GPU throughput benchmark or the
+wave lifetime workload above. A task updates all elements using either an
+LCG or xorshift transform. On the dynamic DAG, the next transform depends on
+bit 5 of the preceding task's first output element. Submissions receive
+different initial data. The CPU reference checks every final element, the
+branch counts and the route trace across every submission.
+
+- Host: one kernel per task; dynamic execution reads the next route back to
+  the CPU before issuing the next task.
+- Graph: an unrolled fixed graph, with the branch chosen within each task
+  kernel. This is a useful strong baseline when a DAG can use predication.
+- Conditional: a WHILE node contains an IF/ELSE node with distinct branch
+  kernels. Device data updates both the branch and loop handles.
+- Tail: distinct executable graphs for each branch, uploaded before timing;
+  the preceding graph's scheduler invokes
+  `cudaGraphLaunch(next[route], cudaStreamGraphTailLaunch)`.
+- Persistent: one block executes the same tasks and route decisions in a loop.
+
+All paths perform the requested number of submissions. Events include host
+submission gaps; `device_task_ns` uses the GPU global timer from initialization
+through the last task, summed over submissions. Process CPU time covers the
+timed region only, including blocking waits and route readbacks. Graph creation,
+upload, warmup and CPU reference checking are excluded. No network operations
+are part of E0. `test_launch_paths.py` covers odd payload sizes, single-task
+submissions and both live branches. The Spark request runs memcheck and
+synccheck on both new paths and both DAGs before the five-trial sweep.
+
+The experiment build directory is `build/spark-fabric`; reconfigure this one
+directory when moving between experiments. Keep collected run data outside
+that directory. Build outputs are replaced; raw run evidence is retained.
+
+CUDA's [conditional-node example](https://developer.nvidia.com/blog/dynamic-control-flow-in-cuda-graphs-with-conditional-nodes/)
+and [device graph launch documentation](https://docs.nvidia.com/cuda/cuda-programming-guide/04-special-topics/cuda-graphs.html)
+describe the mechanisms used here. Actual support is established by the Spark
+contracts and sanitizer outputs, not by compilation alone.

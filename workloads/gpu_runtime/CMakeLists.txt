@@ -28,3 +28,8 @@ if(DAMER_NCCL)
   target_include_directories(damer_nccl PRIVATE ${NCCL_INCLUDE_DIR})
   target_link_libraries(damer_nccl PRIVATE MPI::MPI_CXX ${NCCL_LIBRARY})
 endif()
+
+# Launch-path controls use the same integer tasks and independent CPU reference.
+add_executable(damer_launch launch_paths.cu)
+set_target_properties(damer_launch PROPERTIES CUDA_SEPARABLE_COMPILATION ON)
+target_compile_options(damer_launch PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:-lineinfo>)
