@@ -20,6 +20,10 @@
     "sha256": "58d0734374a2dc9681584382a0ae6ec9b69dba0510ab80783f65f9d56fc822b3"
   },
   {
+    "path": "spark-9773/graph-runner-source.json",
+    "sha256": "eccb1ceae21ac299efdd543935eadae250b20bf883b763f29f282bdabe921b27"
+  },
+  {
     "path": "spark-9773/production.json",
     "sha256": "cf349d3054bc09832858aef6d7a5699e627f78cad5b945abb5be012096967ef8"
   },
@@ -124,12 +128,20 @@
     "sha256": "0153488b4061f944c91e092f790cf2bd454c9f4982bd9d8920f35430de12ae78"
   },
   {
+    "path": "spark-9773/sglang-source/srt/model_executor/forward_batch_info.py",
+    "sha256": "17a10bb797a036f3504305bf7272c2a22f3143a11d0e89e453ef7be95e3eba89"
+  },
+  {
     "path": "spark-9773/sglang-source/srt/model_executor/graph_memory_usage.py",
     "sha256": "e98c9a6d7c4af6eff1302e0a592cd1724098b043cbd47cdb0c25780d3058ae9b"
   },
   {
     "path": "spark-9773/sglang-source/srt/model_executor/model_runner.py",
     "sha256": "a6c91db3d13f55bf04a9ce691a34aad2af79456b0c3a40e70c86b959cec44c17"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/model_executor/runner/decode_cuda_graph_runner.py",
+    "sha256": "3ec4b099f4d8c9ec8daa0e6f969ce9307d0e119cb62d5d0c658d9a94e37fd407"
   },
   {
     "path": "spark-9773/sglang-source/srt/models/deepseek_v4.py",
