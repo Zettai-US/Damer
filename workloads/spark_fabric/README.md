@@ -466,8 +466,8 @@ transport. Both use the same forwarding core and GPU arrival polling.
 `up_tiles` and `down_tiles` record executed nonempty CTAs; they permit matched
 work checks. D's default cuBLAS path and all phase-1 measurements are retained.
 A comparison against default D also changes the arithmetic backend and must
-say so. E2 reports reject pooling unlike expert backends. This is compiled
-preparation; native validation and performance are pending.
+say so. E2 reports reject pooling unlike expert backends. Native validation and the matched WMMA comparison are recorded below; the
+same-run default-cuBLAS and interference comparison is queued as request 022.
 
 The paper's phase-1 tables and figure are exported by `export_paper.py`. The
 Overleaf update builds with 12 body pages, references starting on page 13.
@@ -507,7 +507,8 @@ interval deltas; two monotonic clock reads surround each interpreter call.
 The total loop cost also includes those clock reads and counter updates.
 The CPU-only probe reports raw totals for both costs. E1/E2 retain whole-step
 time and forwarding CPU. Local compilation and functional rule checks pass;
-Spark per-descriptor and whole-step measurements remain pending.
+[Native per-descriptor and EP=2 whole-step measurements](results/policy-20261130T194659Z/README.md)
+now pass; four-stage policy effects remain pending.
 
 ## NCCL EP preparation
 
@@ -535,3 +536,18 @@ and 12 two-stage pipeline checks. Static graphs are 2.530--4.023 times faster
 than WMMA D in this run. Default cuBLAS D is a separate, unmeasured comparison
 within that request. Background downloads were active; fixed-order five-step
 measurements establish neither significance nor stable tails.
+
+Request 021 records 80 descriptor probe blocks, 60 completed paired EP=2
+steps and 18 two-stage loops, with no invalid emitted samples. The direct
+and size-tiered policies return equal priorities on matched descriptors;
+the latter changes actual write counts while preserving payload lengths.
+Its [native report](results/policy-20261130T194659Z/README.md) retains the
+clock-bracketed and whole-loop costs separately, plus fixed-order caveats.
+
+Request 020 confirms that the existing aarch64 serving image contains Qwen3.5
+MoE and ModelOpt NVFP4 classes. [Readiness evidence](results/serving-preflight-20261130T194538Z/README.md)
+records package versions and source/image identities, with no inference
+claim. Downloads are incomplete. Request 023 starts the pinned NCCL EP
+source build in a detached CPU-only container, under the same checkout/build
+lock as request 022 so it cannot contaminate the timing run. A successful
+launch is not a successful build or an EP=2 result.
