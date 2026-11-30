@@ -1,0 +1,3 @@
+FROM ghcr.io/yunwei37/dgx-spark-4-ring-no-switch:sglang-cfe3cfb-production-20261030d@sha256:e3f8821c416ab965ea966109c5433a2279d3a2a2c15d5018e4c626327e16150c
+COPY workloads/spark_fabric/serving_finish_control.py workloads/spark_fabric/install_finish_control.py /opt/damer/
+RUN /opt/sglang/bin/python3 -B /opt/damer/install_finish_control.py
