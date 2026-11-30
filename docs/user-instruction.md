@@ -26,3 +26,30 @@ The coordinator relayed a new operator decision in lane/resume-msg.md:
 This ends the earlier phase-2 permission to edit or build the separate paper.
 The last paper commit before receipt is 96a9956. Further results and figures
 are delivered only through this repository. Code and experiment work continues.
+
+## 2026-11-30 20:25 UTC, production serving scope
+
+The coordinator relayed the operator's production-only serving decision and
+his words:
+
+> 必须确保跑起来
+
+Use the fleet's DeepSeek-V4.1-Flash SGLang TP4 deployment on the four Sparks
+for both real-serving tiers. The earlier Qwen tiers are cancelled. Do not
+submit further Qwen downloads, copies or serving jobs. Tier 1 uses the
+`damer-deepseek` gateway alias, unique prompt prefixes and fresh connections,
+with raw streaming evidence at concurrency 1/4/16/32, approximately
+1k/8k/32k input tokens and 256 output tokens, at least 20 requests per point.
+Measure clean, shared-host-core stress and stress excluding the production
+process CPU affinities. Read server configuration before and after. Tier 2
+starts with a design note derived from the installed SGLang source; any
+experimental implementation belongs to a replacement test image/container,
+never the production deployment. Request a four-host window only after a
+short clean alias test succeeds. The full coordinator instruction remains
+in the Workspace's lane/resume-msg.md.
+
+At 20:30 UTC the coordinator reports stopping request 023's CPU build
+containers before restoring DeepSeek, because they reduce available KV
+memory. NCCL build launch remains evidence of launch only. Resume its
+bounded effort in a freed GPU window, without competing with production
+serving memory. The released two-host window remains closed.

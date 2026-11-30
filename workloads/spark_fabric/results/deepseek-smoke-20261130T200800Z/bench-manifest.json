@@ -1,0 +1,33 @@
+{
+  "parameters": {
+    "url": "http://llm-gateway.llm-gateway.svc.cluster.local:4000/v1/chat/completions",
+    "api_key_env": "LITELLM_API_KEY",
+    "served_name": "damer-deepseek",
+    "prompt_file": "/workspaces/.agent-state/damer/lane/local-build/deepseek-smoke-prompt.txt",
+    "concurrency": "1",
+    "requests": 1,
+    "output_tokens": 16,
+    "output": "workloads/spark_fabric/results/deepseek-smoke-20261130T200800Z",
+    "warmup": 0,
+    "seed": 0,
+    "timeout": 180,
+    "placement": "clean",
+    "backend": "production-sglang-tp4",
+    "input_tokens": null,
+    "plan_only": false
+  },
+  "concurrency": [
+    1
+  ],
+  "prompt": "Count from one to ten, then continue with integers in order until the output limit.\n",
+  "prompt_sha256": "2ee24e9daf5f30b209891515a63c759fcf5093b153a88b8399fbf709e799fa7a",
+  "source_commit": null,
+  "request_id": null,
+  "host": null,
+  "load": "closed-loop clients; each worker starts another request after its previous request completes",
+  "ttft": "HTTP request start to first nonempty content or reasoning SSE delta at the client",
+  "tpot": "first-to-last generation-delta interval / (server-reported completion tokens - 1); unavailable without usage",
+  "scope": "Client and network timing; SSE chunk boundaries are not per-token device timestamps",
+  "connection": "Fresh HTTP connection per request; unique nonce at prompt start defeats shared prefix caching",
+  "authorization": "Bearer credential read from the named environment variable; value omitted"
+}

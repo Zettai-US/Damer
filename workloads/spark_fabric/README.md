@@ -571,3 +571,23 @@ at 1/4/16/64. Each uses five successive steps. Group budgets total 1500
 seconds, leaving setup/cleanup within a 30-minute request. Native failures
 and unstarted cases remain evidence; a failed group does not cancel later
 independent groups. Preparation is not a four-stage measurement result.
+
+## Production serving scope
+
+The coordinator's 2026-11-30 20:25 UTC instruction cancels the Qwen tiers.
+Real serving now uses the existing DeepSeek-V4.1-Flash SGLang TP4 deployment
+through `damer-deepseek`. Earlier Qwen inventory/download snapshots remain
+historical evidence; no further Qwen work is queued. The coordinator stopped
+request 023's build containers while restoring production, so NCCL EP build
+success remains unestablished and needs a later freed window.
+
+`bench_serving.py` accepts the gateway URL and bearer credential from the
+Workspace environment; the credential value never enters output. Each
+request uses a fresh connection and a unique prefix. Summaries retain TTFT,
+usage-based TPOT, end-to-end duration, per-request output tokens/s and whole
+point output throughput. Stream errors remain invalid even with HTTP 200.
+The [first short alias attempt](results/deepseek-smoke-20261130T200800Z/README.md)
+failed with a stream-start error during restoration and supplies no serving
+latency. A successful short clean point is required before the four-host
+serving window. Installed SGLang source and production affinities are being
+collected read-only before the interference and GPU-control work.

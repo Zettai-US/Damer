@@ -1,0 +1,21 @@
+{
+  "source": "Workspace client, changes committed with this result",
+  "files": [
+    {
+      "path": "bench-manifest.json",
+      "sha256": "9f1a6ad1671353f6a1e3f9b5d245948f676c8687dd0a629be9d12f5a0ff84cf3"
+    },
+    {
+      "path": "raw.jsonl",
+      "sha256": "336e9a3745ce0d071c8c8e48292471a2d3ae578e4545829eaaca7dd13a5986c2"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "9903dc014dfb77bfbc2c520395211d88ebd3522ca46152ec70f94606051e048a"
+    },
+    {
+      "path": "warmup.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

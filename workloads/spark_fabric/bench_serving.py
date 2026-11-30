@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import statistics
 import time
+import uuid
 from urllib.parse import urlsplit
 
 
@@ -16,14 +17,23 @@ def request(args, prompt, concurrency, index):
     endpoint=urlsplit(args.url)
     connection=(http.client.HTTPSConnection if endpoint.scheme=='https' else http.client.HTTPConnection)(
         endpoint.hostname,endpoint.port,timeout=args.timeout)
+    prefix=uuid.uuid4().hex
+    prompt=f'Request nonce {prefix}.\n{prompt}'
     body=dict(model=args.served_name,messages=[dict(role='user',content=prompt)],
               max_tokens=args.output_tokens,temperature=0,seed=args.seed,stream=True,
               stream_options=dict(include_usage=True))
-    row=dict(concurrency=concurrency,index=index,request=body,events=[],usage=None,valid=False)
+    row=dict(concurrency=concurrency,index=index,nonce=prefix,request=body,events=[],usage=None,valid=False,
+             started_unix_ns=time.time_ns())
     start=time.monotonic_ns();first=None;last=None;done=False;finished=False;failed=False
     try:
-        connection.request('POST',endpoint.path or '/v1/chat/completions',body=json.dumps(body),
-                           headers={'Content-Type':'application/json'})
+        headers={'Content-Type':'application/json','Connection':'close'}
+        key=os.environ.get(args.api_key_env)
+        if key:
+            headers['Authorization']='Bearer '+key
+        target=endpoint.path or '/v1/chat/completions'
+        if endpoint.query:
+            target+='?'+endpoint.query
+        connection.request('POST',target,body=json.dumps(body),headers=headers)
         response=connection.getresponse();row['http_status']=response.status
         if response.status!=200:
             row['error_body']=response.read().decode('utf-8',errors='replace')
@@ -68,13 +78,19 @@ def request(args, prompt, concurrency, index):
         row['error']=repr(error)
     finally:
         row['end_to_end_ns']=time.monotonic_ns()-start
+        row['finished_unix_ns']=time.time_ns()
+        tokens=(row.get('usage') or {}).get('completion_tokens')
+        row['output_tokens_per_second']=tokens*1e9/row['end_to_end_ns'] if type(tokens) is int and row.get('valid') else None
+        row['decode_tokens_per_second']=1e9/row['tpot_ns'] if row.get('tpot_ns',0) and row.get('valid') else None
         connection.close()
     return row
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--url',required=True)
+    base=os.environ.get('LITELLM_BASE_URL','').rstrip('/')
+    parser.add_argument('--url',default=base+'/chat/completions' if base else None)
+    parser.add_argument('--api-key-env',default='LITELLM_API_KEY',help='environment variable name; its value is never recorded')
     parser.add_argument('--served-name',required=True)
     parser.add_argument('--prompt-file',type=Path,required=True)
     parser.add_argument('--concurrency',required=True,help='comma-separated closed-loop client counts')
@@ -86,12 +102,13 @@ def main():
     parser.add_argument('--timeout',type=int,default=300)
     parser.add_argument('--placement',choices=('clean','isolated','stress'),required=True)
     parser.add_argument('--backend',required=True)
+    parser.add_argument('--input-tokens',type=int,help='approximate target for this prompt; actual prompt usage stays in every response')
     parser.add_argument('--plan-only',action='store_true')
     args=parser.parse_args()
     levels=list(map(int,args.concurrency.split(',')))
     if not levels or min(levels)<1 or args.requests<max(levels) or args.output_tokens<2 or args.warmup<0:
         parser.error('invalid request counts or output length')
-    if urlsplit(args.url).scheme not in ('http','https'):
+    if not args.url or urlsplit(args.url).scheme not in ('http','https'):
         parser.error('endpoint must use http or https')
     prompt=args.prompt_file.read_text()
     manifest=dict(parameters={k:str(v) if isinstance(v,Path) else v for k,v in vars(args).items()},
@@ -101,6 +118,8 @@ def main():
         ttft='HTTP request start to first nonempty content or reasoning SSE delta at the client',
         tpot='first-to-last generation-delta interval / (server-reported completion tokens - 1); unavailable without usage',
         scope='Client and network timing; SSE chunk boundaries are not per-token device timestamps')
+    manifest.update(connection='Fresh HTTP connection per request; unique nonce at prompt start defeats shared prefix caching',
+                    authorization='Bearer credential read from the named environment variable; value omitted')
     if args.plan_only:
         print(json.dumps(manifest,indent=2))
         return
@@ -113,19 +132,25 @@ def main():
             if not row['valid']:
                 raise RuntimeError('Warmup failed; evidence retained')
     observations=[]
+    point_intervals={}
     with (args.output/'raw.jsonl').open('x') as handle:
         for concurrency in levels:
+            begin=time.monotonic_ns()
             with ThreadPoolExecutor(max_workers=concurrency) as pool:
                 futures=[pool.submit(request,args,prompt,concurrency,i) for i in range(args.requests)]
                 for future in as_completed(futures):
                     row=future.result();observations.append(row)
                     handle.write(json.dumps(row)+'\n');handle.flush()
+            point_intervals[concurrency]=time.monotonic_ns()-begin
     summary=[]
     for concurrency in levels:
         rows=[r for r in observations if r['concurrency']==concurrency]
         valid=[r for r in rows if r['valid']]
         point=dict(concurrency=concurrency,completed=len(valid),failed=len(rows)-len(valid))
-        for metric in ('ttft_ns','tpot_ns','end_to_end_ns'):
+        known=[r['usage']['completion_tokens'] for r in valid if type((r.get('usage') or {}).get('completion_tokens')) is int]
+        point.update(wall_ns=point_intervals[concurrency],
+                     aggregate_output_tokens_per_second=sum(known)*1e9/point_intervals[concurrency] if len(known)==len(valid) and valid else None)
+        for metric in ('ttft_ns','tpot_ns','end_to_end_ns','output_tokens_per_second','decode_tokens_per_second'):
             values=[r[metric] for r in valid if r.get(metric) is not None]
             point[metric]=dict(samples=len(values),median=statistics.median(values) if values else None,
                                minimum=min(values) if values else None,maximum=max(values) if values else None)

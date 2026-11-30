@@ -1,0 +1,39 @@
+[
+  {
+    "concurrency": 1,
+    "completed": 0,
+    "failed": 1,
+    "wall_ns": 31820824156,
+    "aggregate_output_tokens_per_second": null,
+    "ttft_ns": {
+      "samples": 0,
+      "median": null,
+      "minimum": null,
+      "maximum": null
+    },
+    "tpot_ns": {
+      "samples": 0,
+      "median": null,
+      "minimum": null,
+      "maximum": null
+    },
+    "end_to_end_ns": {
+      "samples": 0,
+      "median": null,
+      "minimum": null,
+      "maximum": null
+    },
+    "output_tokens_per_second": {
+      "samples": 0,
+      "median": null,
+      "minimum": null,
+      "maximum": null
+    },
+    "decode_tokens_per_second": {
+      "samples": 0,
+      "median": null,
+      "minimum": null,
+      "maximum": null
+    }
+  }
+]
