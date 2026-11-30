@@ -220,6 +220,7 @@ int main(int argc,char** argv) try {
   auto totals=[&](){std::array<uint64_t,4> t{};for(auto& b:mb){t[0]+=b.submissions;t[1]+=b.readbacks;t[2]+=b.blas_calls;t[3]+=b.nccl_calls;}return t;};
   for(int trial=0;trial<samples;++trial) {
     barrier();auto before=totals();auto bytes=outgoing?outgoing->bytes():0,descriptors=outgoing?outgoing->descriptors():0;
+    auto policy_before=outgoing?outgoing->policy_stats():spark::PolicyStats{};auto writes_before=outgoing?outgoing->verbs_writes():0;
     double cpu=spark::seconds(CLOCK_PROCESS_CPUTIME_ID),proxy_cpu=outgoing?outgoing->cpu_seconds():0;auto wall=std::chrono::steady_clock::now();
     run_round();double wall_ms=std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-wall).count();
     cpu=spark::seconds(CLOCK_PROCESS_CPUTIME_ID)-cpu;proxy_cpu=outgoing?outgoing->cpu_seconds()-proxy_cpu:0;auto after=totals();uint64_t timer[2];CU(cudaMemcpy(timer,clock,sizeof(timer),cudaMemcpyDeviceToHost));
@@ -232,10 +233,11 @@ int main(int argc,char** argv) try {
       for(size_t j=0;j<actual.size();++j){double delta=std::abs(double(actual[j])-target[j]);error=std::max(error,delta);valid&=std::isfinite(actual[j])&&delta<1e-6+1e-3*std::abs(target[j]);}
       advance_reference(expected[m],batch,trial*M+m,stages*15,0,cdf);
     }
+    auto policy_after=outgoing?outgoing->policy_stats():spark::PolicyStats{};
     bool all_valid=agree(valid);
     std::cout<<std::setprecision(12)<<"{\"experiment\":\""<<(stages==4?"e2":"e2-smoke")<<"\",\"mode\":\""<<mode<<"\",\"stage\":"<<stage<<",\"stages\":"<<stages<<",\"batch_per_microbatch\":"<<batch<<",\"microbatches\":4,\"layers_per_stage\":15,\"trial\":"<<trial
       <<",\"gemm_backend\":\""<<(live?"wmma-bf16-live-count":"cublas-batched-bf16")<<"\",\"stage0_loop_ns\":"<<(stage==0?std::to_string(timer[1]):"null")<<",\"local_wall_ms\":"<<wall_ms<<",\"process_cpu_seconds\":"<<cpu<<",\"proxy_cpu_seconds\":"<<proxy_cpu<<",\"proxy_core\":"<<(outgoing?outgoing->cpu():-1)
-      <<",\"up_tiles\":"<<up_tiles<<",\"down_tiles\":"<<down_tiles<<",\"logical_weight_bytes\":"<<weight_bytes<<",\"local_weight_gbs\":"<<double(weight_bytes)/timer[1]<<",\"host_submission_calls\":"<<after[0]-before[0]<<",\"host_route_readbacks\":"<<after[1]-before[1]<<",\"cublas_host_calls\":"<<after[2]-before[2]<<",\"nccl_send_recv_calls\":"<<after[3]-before[3]
+      <<",\"policy_calls\":"<<policy_after.calls-policy_before.calls<<",\"policy_ns\":"<<policy_after.ns-policy_before.ns<<",\"policy_direct\":"<<policy_after.direct-policy_before.direct<<",\"policy_chunked\":"<<policy_after.chunked-policy_before.chunked<<",\"policy_priority_sum\":"<<policy_after.priority_sum-policy_before.priority_sum<<",\"verbs_writes\":"<<(outgoing?outgoing->verbs_writes()-writes_before:0)<<",\"up_tiles\":"<<up_tiles<<",\"down_tiles\":"<<down_tiles<<",\"logical_weight_bytes\":"<<weight_bytes<<",\"local_weight_gbs\":"<<double(weight_bytes)/timer[1]<<",\"host_submission_calls\":"<<after[0]-before[0]<<",\"host_route_readbacks\":"<<after[1]-before[1]<<",\"cublas_host_calls\":"<<after[2]-before[2]<<",\"nccl_send_recv_calls\":"<<after[3]-before[3]
       <<",\"transport\":\""<<(use_rc?"rc":"nccl")<<"\",\"host_driven_transport\":"<<(host_rc?"true":"false")<<",\"rdma_payload_bytes\":"<<(outgoing?std::to_string(outgoing->bytes()-bytes):"null")<<",\"proxy_descriptors\":"<<(outgoing&&!host_rc?outgoing->descriptors()-descriptors:0)<<",\"host_rdma_writes\":"<<(host_rc?outgoing->descriptors()-descriptors:0)<<",\"wire_bytes\":null,\"state_error\":"<<state_error<<",\"max_abs_error\":"<<error<<",\"valid\":"<<(valid&&all_valid?"true":"false")<<"}"<<std::endl;
     if(!all_valid)throw std::runtime_error("pipeline reference validation failed");
   }

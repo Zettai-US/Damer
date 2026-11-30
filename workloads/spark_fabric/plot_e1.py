@@ -41,6 +41,9 @@ def main():
                 duplicates.append(dict(key=key, rank=row['rank'], source=str(path)))
                 ambiguous.add(key)
             pairs[key][row['rank']] = row
+    policy_labels = {r.get('policy_label', 'disabled') for ranks in pairs.values() for r in ranks.values()}
+    if len(policy_labels) > 1:
+        raise ValueError('Use separate E1 reports for distinct descriptor policies')
     observations, partial, unpaired = [], [], []
     for key, ranks in sorted(pairs.items()):
         if key in ambiguous:

@@ -13,6 +13,8 @@
 #include <string>
 #include <thread>
 #include <mutex>
+#include <algorithm>
+#include "descriptor_policy_loader.h"
 
 #ifndef CU
 #define CU(x) do { auto cuda_status_=(x); if(cuda_status_!=cudaSuccess) throw std::runtime_error(std::string(#x)+": "+cudaGetErrorString(cuda_status_)); } while(0)
@@ -82,6 +84,7 @@ class Proxy {
   Descriptor* q_=nullptr;std::thread thread_;clockid_t thread_clock_{};
   char* base_;size_t size_;uint64_t remote_;uint32_t rkey_;
   std::atomic<uint64_t> descriptors_{0},bytes_{0};std::atomic<int> pinned_cpu_{-1};
+  std::atomic<uint64_t> verbs_writes_{0};DescriptorPolicy policy_;
   void run() {
     cpu_set_t allowed;CPU_ZERO(&allowed);
     if(sched_getaffinity(0,sizeof(allowed),&allowed)!=0) {__atomic_store_n(&q_->error,3,__ATOMIC_RELEASE);return;}
@@ -121,6 +124,16 @@ class Proxy {
   void post(uint64_t src,uint64_t dst,uint32_t n) {
     std::lock_guard<std::mutex> guard(post_mutex_);
     require(src<=size_&&dst<=size_&&n<=size_-src&&n<=size_-dst,"RDMA bounds");
+    auto decision=policy_.choose(uint64_t(base_)+src,remote_+dst,n);
+    uint32_t chunk=decision.path?decision.chunk_bytes:n;
+    for(uint64_t offset=0;offset<n;offset+=chunk) {
+      auto length=uint32_t(std::min(uint64_t(chunk),uint64_t(n)-offset));
+      post_one(src+offset,dst+offset,length);
+    }
+    ++descriptors_;bytes_+=n;
+  }
+ private:
+  void post_one(uint64_t src,uint64_t dst,uint32_t n) {
     ibv_sge sge{uint64_t(base_+src),n,mr_->lkey};ibv_send_wr wr{},*bad=nullptr;
     wr.sg_list=&sge;wr.num_sge=1;wr.opcode=IBV_WR_RDMA_WRITE;wr.send_flags=IBV_SEND_SIGNALED;
     wr.wr.rdma.remote_addr=remote_+dst;wr.wr.rdma.rkey=rkey_;
@@ -132,8 +145,11 @@ class Proxy {
       if(k)break;
       require(std::chrono::steady_clock::now()-begin<std::chrono::seconds(8),"RDMA completion timeout");
     }
-    ++descriptors_;bytes_+=n;
+    ++verbs_writes_;
   }
+ public:
+  PolicyStats policy_stats() const {return policy_.stats();}
+  uint64_t verbs_writes() const {return verbs_writes_.load();}
   Descriptor* queue() const {return q_;}
   double cpu_seconds() const {return thread_.joinable()?seconds(thread_clock_):0;}
   uint64_t descriptors() const {return descriptors_.load();}uint64_t bytes() const {return bytes_.load();}

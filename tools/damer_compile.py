@@ -705,6 +705,8 @@ def edge_to_plan(edge: Edge) -> Dict[str, object]:
 
 
 def compile_bpf_c(plan: Dict[str, object]) -> str:
+    if "descriptor_policy" in plan:
+        return compile_descriptor_bpf_c(plan)
     function_name = sanitize_c_identifier(str(plan["switchlet"]))
     edges = plan["edges"]
     if len(edges) != 1:
@@ -755,6 +757,47 @@ def compile_bpf_c(plan: Dict[str, object]) -> str:
         "",
     ]
     return "\n".join(lines)
+
+
+def compile_descriptor_bpf_c(plan: Dict[str, object]) -> str:
+    """Bind checked single-edge movement to current registered descriptors."""
+    if len(plan["edges"]) != 1 or plan["edges"][0]["actions"] != ["move"]:
+        raise CompileError("descriptor execution currently supports one plain-move edge")
+    rules = plan["descriptor_policy"]
+    required = ("hot_max_bytes", "hot_priority", "cold_priority", "hot_path", "cold_path", "chunk_bytes")
+    if set(rules) != set(required) or any(type(rules[k]) is not int or not 0 <= rules[k] <= 0xffffffff for k in required):
+        raise CompileError("descriptor policy requires six unsigned integer fields")
+    if rules["hot_path"] not in (0, 1) or rules["cold_path"] not in (0, 1) or not rules["chunk_bytes"]:
+        raise CompileError("paths are direct RC (0) or chunked RC (1), with positive chunk_bytes")
+    edge = plan["edges"][0]
+    name = sanitize_c_identifier(str(plan["switchlet"]))
+    return f'''#include "damer/bpftime_frontend.h"
+SEC("damer/switchlet/{name}")
+int {name}(struct damer_descriptor_ctx *ctx) {{
+  struct damer_edge_event edge = {{
+    .source_node = {NODE_ENUMS[edge['source']['node']]},
+    .destination_node = {NODE_ENUMS[edge['destination']['node']]},
+    .ordering = DAMER_ORDER_PROGRAM,
+    .ownership = DAMER_OWNERSHIP_BORROWED,
+    .bytes = ctx->bytes,
+    .stride = 1,
+    .source_addr = ctx->source_addr,
+    .destination_addr = ctx->destination_addr,
+  }};
+  long ret = damer_emit_edge(&ctx->header, &edge);
+  if (ret < 0) return ret;
+  int hot = ctx->bytes <= {rules['hot_max_bytes']}u;
+  struct damer_decision decision = {{
+    .placement_node = DAMER_NODE_HOST_MEMORY,
+    .priority = hot ? {rules['hot_priority']}u : {rules['cold_priority']}u,
+    .ttl = 1,
+    .path = hot ? {rules['hot_path']}u : {rules['cold_path']}u,
+    .chunk_bytes = {rules['chunk_bytes']}u,
+  }};
+  return damer_submit_decision(&ctx->header, &decision);
+}}
+char LICENSE[] SEC("license") = "Dual BSD/GPL";
+'''
 
 
 def compile_multi_edge_bpf_c(plan: Dict[str, object]) -> str:
@@ -1176,6 +1219,7 @@ def parse_args_cli(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     parser.add_argument("--max-transforms", type=int, default=8)
     parser.add_argument("--max-rdma-ops", type=int, default=16)
     parser.add_argument("--default-ttl", type=int, default=4)
+    parser.add_argument("--descriptor-policy", help="JSON rules for live descriptor priority and RC path")
     return parser.parse_args(argv)
 
 
@@ -1191,6 +1235,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     try:
         switchlet = load_switchlet(args.input)
         plan = compile_plan(switchlet, options)
+        if args.descriptor_policy:
+            with open(args.descriptor_policy, encoding="utf-8") as policy:
+                plan["descriptor_policy"] = json.load(policy)
+            compile_descriptor_bpf_c(plan)
         if args.emit == "all":
             if not args.output_dir:
                 raise CompileError("--emit all requires --output-dir")

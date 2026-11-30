@@ -61,6 +61,13 @@ struct damer_bpf_ctx {
   damer_u64 stream_id;
 };
 
+struct damer_descriptor_ctx {
+  struct damer_bpf_ctx header;
+  damer_u64 source_addr;
+  damer_u64 destination_addr;
+  damer_u32 bytes;
+};
+
 struct damer_edge_event {
   damer_u32 source_node;
   damer_u32 destination_node;
@@ -82,6 +89,8 @@ struct damer_decision {
   damer_u32 action_mask;
   damer_u32 priority;
   damer_u32 ttl;
+  damer_u32 path;
+  damer_u32 chunk_bytes;
 };
 
 #ifndef DAMER_HELPER_ID_EMIT_EDGE

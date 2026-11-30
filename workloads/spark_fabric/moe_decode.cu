@@ -142,9 +142,11 @@ int main(int argc,char** argv) try {
     bootstrap.barrier();uint64_t calls_before=submissions,read_before=route_reads,nccl_before=nccl_calls,blas_before=blas_calls;
     double cpu=spark::seconds(CLOCK_PROCESS_CPUTIME_ID),proxy_cpu=proxy?proxy->cpu_seconds():0;
     uint64_t bytes=proxy?proxy->bytes():0,desc=proxy?proxy->descriptors():0;
+    auto policy_before=proxy?proxy->policy_stats():spark::PolicyStats{};auto writes_before=proxy?proxy->verbs_writes():0;
     auto wall=std::chrono::steady_clock::now();CU(cudaEventRecord(start,stream));submit();CU(cudaGetLastError());CU(cudaEventRecord(stop,stream));CU(cudaEventSynchronize(stop));
     double cpu_seconds=spark::seconds(CLOCK_PROCESS_CPUTIME_ID)-cpu,proxy_seconds=proxy?proxy->cpu_seconds()-proxy_cpu:0;
     double wall_ms=std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-wall).count();float gpu_ms;CU(cudaEventElapsedTime(&gpu_ms,start,stop));
+    auto policy_after=proxy?proxy->policy_stats():spark::PolicyStats{};
     State state{};CU(cudaMemcpy(&state,v.state,sizeof(state),cudaMemcpyDeviceToHost));
     std::vector<float> actual(size_t(batch)*H);CU(cudaMemcpy(actual.data(),v.base+v.layout.x,actual.size()*sizeof(float),cudaMemcpyDeviceToHost));
     auto expected=reference(batch,trial,layers,cdf);double error=0;bool valid=!state.error&&state.layer==layers&&state.step==trial;
@@ -152,7 +154,7 @@ int main(int argc,char** argv) try {
     std::cout<<std::setprecision(12)<<"{\"experiment\":\""<<(layers==60?"e1":"e1-smoke")<<"\",\"mode\":\""<<mode<<"\",\"rank\":"<<rank<<",\"batch\":"<<batch<<",\"layers\":"<<layers<<",\"trial\":"<<trial
       <<",\"gemm_backend\":\""<<(live?"wmma-bf16-live-count":"cublas-batched-bf16")<<"\",\"reference_reduction\":\"fp64-sum-fp32-activation\",\"cublas_version\":"<<blas_version<<",\"logical_weight_bytes\":"<<state.weight_bytes<<",\"effective_weight_gbs\":"<<double(state.weight_bytes)/double(state.elapsed_ns)<<",\"weight_gbps\":"<<double(state.weight_bytes)/double(state.elapsed_ns)<<",\"gpu_ms\":"<<gpu_ms<<",\"device_step_ns\":"<<state.elapsed_ns<<",\"wall_ms\":"<<wall_ms<<",\"process_cpu_seconds\":"<<cpu_seconds<<",\"proxy_cpu_seconds\":"<<proxy_seconds
       <<",\"proxy_core\":"<<(proxy?proxy->cpu():-1)<<",\"proxy_descriptors\":"<<(proxy?proxy->descriptors()-desc:0)<<",\"rdma_payload_bytes\":"<<(proxy?std::to_string(proxy->bytes()-bytes):"null")
-      <<",\"up_tiles\":"<<state.up_tiles<<",\"down_tiles\":"<<state.down_tiles<<",\"cublas_host_calls\":"<<blas_calls-blas_before<<",\"host_submission_calls\":"<<submissions-calls_before<<",\"host_route_readbacks\":"<<route_reads-read_before<<",\"nccl_send_recv_calls\":"<<nccl_calls-nccl_before
+      <<",\"policy_calls\":"<<policy_after.calls-policy_before.calls<<",\"policy_ns\":"<<policy_after.ns-policy_before.ns<<",\"policy_direct\":"<<policy_after.direct-policy_before.direct<<",\"policy_chunked\":"<<policy_after.chunked-policy_before.chunked<<",\"policy_priority_sum\":"<<policy_after.priority_sum-policy_before.priority_sum<<",\"verbs_writes\":"<<(proxy?proxy->verbs_writes()-writes_before:0)<<",\"up_tiles\":"<<state.up_tiles<<",\"down_tiles\":"<<state.down_tiles<<",\"cublas_host_calls\":"<<blas_calls-blas_before<<",\"host_submission_calls\":"<<submissions-calls_before<<",\"host_route_readbacks\":"<<route_reads-read_before<<",\"nccl_send_recv_calls\":"<<nccl_calls-nccl_before
       <<",\"wire_bytes\":null,\"state_error\":"<<state.error<<",\"max_abs_error\":"<<error<<",\"valid\":"<<(valid?"true":"false")<<"}"<<std::endl;
     if(!bootstrap.exchange(int(valid))||!valid)throw std::runtime_error("reference validation failed");
   }

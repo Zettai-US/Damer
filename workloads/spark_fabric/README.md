@@ -478,3 +478,42 @@ the four Sparks by `download_weights.py`, without a duplicate cache. The
 is `2508b2437e382c605eb0fc52b83f5545960f6b4a`. Request 018 launches detached
 CPU-only downloads and records per-file sizes and SHA256 hashes. Launching
 those containers supplies no serving or completed-download result.
+
+## Compiled descriptor policies
+
+`prepare_bpftime.py` fetches bpftime v0.9.0 at
+`6bde654abce3649fe8e6943b16419dfdf71ebf38`, with exact submodule revisions
+and archive hashes, into the existing build tree. No clone is made. Configure
+with `-DDAMER_ENABLE_BPFTIME=ON` and build `damer_policy policy_probe`.
+`build_policy.sh size-tiered` and `build_policy.sh direct` invoke
+`tools/damer_compile.py --emit bpf-c`, then `clang -target bpf`, retaining
+C, BPF object, raw section, plan and hashes in one build directory. Helper
+IDs 1/2 are explicit compile-time bindings of the existing helper ABI.
+
+`DAMER_DESCRIPTOR_POLICY=build/spark-fabric/policies/size-tiered.bin` enables
+the pinned bpftime interpreter in the forwarding thread. Every descriptor
+binds its current addresses and length before execution. The byte-size rule
+returns priority 10 through 8192 bytes and 2 above that, selecting direct RC
+or 8192-byte chunked RC. The direct variant keeps those priorities and
+selects direct RC for both classes. Both paths retain RC ordering, payload
+bytes, completion-before-reuse, and the final arrival flag. Splitting changes
+the number of actual verbs writes; `verbs_writes` records that difference.
+
+This is a byte-size policy demonstration, not a measured hot-fetch/cold-evict
+workload. One descriptor is outstanding at a time, so returned priority is
+recorded but does not establish reordering between queued requests.
+`policy_calls`, `policy_ns`, direct/chunked counts and priority sums are timed
+interval deltas; two monotonic clock reads surround each interpreter call.
+The total loop cost also includes those clock reads and counter updates.
+The CPU-only probe reports raw totals for both costs. E1/E2 retain whole-step
+time and forwarding CPU. Local compilation and functional rule checks pass;
+Spark per-descriptor and whole-step measurements remain pending.
+
+## NCCL EP preparation
+
+`prepare_nccl.py` pins NCCL v2.30.3-1 at
+`6da422082f910a8dd230f7e42e26ece4dc37bccc`, including `contrib/nccl_ep`.
+`build_nccl_ep.sh` builds sm_121 NCCL and the EP library/test inside the
+container, without a source clone or host installation. Build logs and
+library hashes must establish readiness before an EP=2 run. No NCCL EP
+execution or performance result is claimed by this preparation.

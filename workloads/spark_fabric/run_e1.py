@@ -89,7 +89,7 @@ def run(command, output, label, timeout, experiment="e1"):
             row = json.loads(line)
         except ValueError:
             continue
-        row.update(host=os.environ['HOST'], request=os.environ.get('REQ_ID'), label=label, command=command,
+        row.update(policy_label=os.environ.get('DAMER_POLICY_LABEL','disabled'), host=os.environ['HOST'], request=os.environ.get('REQ_ID'), label=label, command=command,
                    interference=label.split('-')[0] if label.startswith(('clean-', 'stress-', 'isolated-')) else 'smoke',
                    process_returncode=code, start_unix=start)
         rows.append(row)

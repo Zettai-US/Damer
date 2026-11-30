@@ -1,0 +1,7 @@
+{
+  "switchlet": "descriptor_route",
+  "source": {"name": "src", "type": "memref<?xi8, \"gpu\">", "node": "gpu_memory"},
+  "destination": {"name": "dst", "type": "memref<?xi8, \"gpu\">", "node": "gpu_memory"},
+  "actions": ["move"],
+  "edge": {"ordering_requirement": "program_order", "ownership": "borrowed", "ttl": 1}
+}

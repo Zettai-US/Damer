@@ -34,6 +34,9 @@ def main():
                 duplicate.append(dict(key=key, stage=row['stage'], source=str(path)))
                 ambiguous.add(key)
             grouped[key][row['stage']] = row
+    policy_labels = {r.get('policy_label', 'disabled') for ranks in grouped.values() for r in ranks.values()}
+    if len(policy_labels) > 1:
+        raise ValueError('Use separate E2 reports for distinct descriptor policies')
     backends = {r.get('gemm_backend', 'cublas-batched-bf16') for ranks in grouped.values() for r in ranks.values()}
     if len(backends) > 1:
         raise ValueError('Use separate E2 reports for distinct expert backends')
