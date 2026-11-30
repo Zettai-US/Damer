@@ -449,3 +449,32 @@ The four-Spark window was released at 13:41 UTC, within 60 minutes of
 12:47 readiness. No more Spark execution follows. Four-stage B2, E2
 interference, count-skipping graph and compiled descriptor-policy results
 remain unavailable; their absence is not replaced by estimates.
+
+## Phase 2: live-count static graphs
+
+`--mode b2s` captures a fixed graph with fixed WMMA kernel grids. Each CTA
+reads the current expert count before any matrix tile load; empty row tiles
+return immediately. The last active 16-row tensor-core tile masks rows beyond
+the actual count. Only active tiles compute. Buffers reserve capacity, while
+expert arithmetic and transport use actual counts; there is no worst-case
+expert-capacity execution or dense transport. Both projections are BF16
+tensor-core products with FP32 accumulation and BF16 activation rounding.
+
+`--expert-backend wmma --modes b2s,d` runs static and device-selected count
+graphs using the same arithmetic implementation and registered-memory RC
+transport. Both use the same forwarding core and GPU arrival polling.
+`up_tiles` and `down_tiles` record executed nonempty CTAs; they permit matched
+work checks. D's default cuBLAS path and all phase-1 measurements are retained.
+A comparison against default D also changes the arithmetic backend and must
+say so. E2 reports reject pooling unlike expert backends. This is compiled
+preparation; native validation and performance are pending.
+
+The paper's phase-1 tables and figure are exported by `export_paper.py`. The
+Overleaf update builds with 12 body pages, references starting on page 13.
+
+Pinned serving weights are downloaded directly to `~/damer-exp/models` on
+the four Sparks by `download_weights.py`, without a duplicate cache. The
+397B revision is `12b28061efd8145b11226e4fab2528ee4f39ef09`; the 35B revision
+is `2508b2437e382c605eb0fc52b83f5545960f6b4a`. Request 018 launches detached
+CPU-only downloads and records per-file sizes and SHA256 hashes. Launching
+those containers supplies no serving or completed-download result.

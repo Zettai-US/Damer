@@ -23,13 +23,14 @@ struct Layout {
     flags=reserve(16);bytes=cursor;
   }
 };
-struct State {int step,layer,current,error;uint64_t start,elapsed_ns,weight_bytes;};
+struct State {int step,layer,current,error;uint64_t start,elapsed_ns,weight_bytes,up_tiles,down_tiles;};
 struct View {
   char* base;Layout layout;int rank,layers;
   int* routes;int* counts;int* tokens;float* cdf;
   __nv_bfloat16* weights;State* state;spark::Descriptor* queue;
   cudaGraphExec_t* experts;cudaGraphExec_t* phases;
   __nv_bfloat16 *compact,*activated;float *gates,*ups,*projected;void** pointers;bool padded=false;bool pipeline=false;int layer_base=0;
+  bool count_skipping=false;
 };
 __host__ __device__ inline float gate_weight(int e) {return float(e%4+1)/256.f;}
 __host__ __device__ inline float up_weight(int e) {return float(e%7+1)/256.f;}
@@ -64,7 +65,7 @@ __global__ void fill_weights(View v) {
   }
 }
 __global__ void begin_step(View v) {
-  if(threadIdx.x==0&&blockIdx.x==0){++v.state->step;v.state->layer=0;v.state->error=0;v.state->weight_bytes=0;v.state->start=spark::global_ns();}
+  if(threadIdx.x==0&&blockIdx.x==0){++v.state->step;v.state->layer=0;v.state->error=0;v.state->weight_bytes=0;v.state->up_tiles=0;v.state->down_tiles=0;v.state->start=spark::global_ns();}
   __syncthreads();
   for(int j=blockIdx.x*blockDim.x+threadIdx.x;j<v.layout.batch*H;j+=gridDim.x*blockDim.x)
     x(v)[j]=float(j%H%31+1)/4096.f+float(v.state->step+1)*0.000001f;

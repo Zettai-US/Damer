@@ -34,6 +34,9 @@ def main():
                 duplicate.append(dict(key=key, stage=row['stage'], source=str(path)))
                 ambiguous.add(key)
             grouped[key][row['stage']] = row
+    backends = {r.get('gemm_backend', 'cublas-batched-bf16') for ranks in grouped.values() for r in ranks.values()}
+    if len(backends) > 1:
+        raise ValueError('Use separate E2 reports for distinct expert backends')
     for key, ranks in sorted(grouped.items()):
         if key in ambiguous:
             continue
@@ -146,7 +149,7 @@ def main():
                           ('host_submissions_per_token', 'Host submissions/token'),
                           ('aggregate_logical_weight_gbs', 'Aggregate logical weight GB/s')]:
         for interference in sorted({r['interference'] for r in summary}):
-            for comparison, modes in [('primary', ('b1', 'd')), ('all', ('b1', 'b2', 'd'))]:
+            for comparison, modes in [('primary', ('b1', 'd')), ('all', ('b1', 'b2', 'b2s', 'd'))]:
                 fig, ax = plt.subplots(figsize=(5.2, 3.5))
                 for mode in modes:
                     for transport in sorted({r['transport'] for r in summary if r['mode'] == mode}):
@@ -154,6 +157,7 @@ def main():
                                        and r['interference'] == interference), key=lambda r: r['batch_per_microbatch'])
                         if rows:
                             label = ('Static graph, capacity-padded' if mode == 'b2' else
+                                     'Static graph, live count' if mode == 'b2s' else
                                      'Host-driven, same transport' if mode == 'b1' and transport == 'rc' else mode)
                             ax.plot([r['batch_per_microbatch'] for r in rows], [r[metric]['p50'] for r in rows],
                                     marker='o', label=f'{label} ({transport})')

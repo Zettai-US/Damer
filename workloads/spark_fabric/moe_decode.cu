@@ -1,4 +1,5 @@
 #include "cublas_moe.cuh"
+#include "wmma_moe.cuh"
 #include <nccl.h>
 #include <algorithm>
 #include <iomanip>
@@ -15,18 +16,22 @@ __global__ void start_phases(View v) {
   if(threadIdx.x==0){auto e=cudaGraphLaunch(v.phases[0],cudaStreamGraphTailLaunch);if(e!=cudaSuccess)v.state->error=int(e);}
 }
 int main(int argc,char** argv) try {
-  std::string mode="b1",local,peer,device;int rank=-1,batch=1,layers=60,samples=5;
+  std::string mode="b1",backend="auto",local,peer,device;int rank=-1,batch=1,layers=60,samples=5;
   for(int i=1;i<argc;++i) {
     std::string key=argv[i];if(++i==argc)throw std::runtime_error("missing option value");std::string val=argv[i];
-    if(key=="--mode")mode=val;else if(key=="--local")local=val;else if(key=="--peer")peer=val;else if(key=="--device")device=val;
+    if(key=="--expert-backend")backend=val;else if(key=="--mode")mode=val;else if(key=="--local")local=val;else if(key=="--peer")peer=val;else if(key=="--device")device=val;
     else if(key=="--rank")rank=std::stoi(val);else if(key=="--batch")batch=std::stoi(val);else if(key=="--layers")layers=std::stoi(val);else if(key=="--samples")samples=std::stoi(val);else throw std::runtime_error("unknown option");
   }
-  if((mode!="b1"&&mode!="b2"&&mode!="d")||rank<0||rank>1||batch<1||batch>256||layers<1||layers>60||samples<1||samples>100)throw std::runtime_error("invalid configuration");
+  if(backend=="auto")backend=mode=="b2s"?"wmma":"cublas";
+  bool live=backend=="wmma",use_rc=mode=="d"||mode=="b2s";
+  if((backend!="wmma"&&backend!="cublas")||(mode=="b2s"&&!live))throw std::runtime_error("invalid expert backend");
+  if((mode!="b1"&&mode!="b2"&&mode!="b2s"&&mode!="d")||rank<0||rank>1||batch<1||batch>256||layers<1||layers>60||samples<1||samples>100)throw std::runtime_error("invalid configuration");
   CU(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync|cudaDeviceMapHost));
   spark::Bootstrap bootstrap(rank,local,peer);
-  View v{nullptr,Layout(batch),rank,layers};v.padded=mode=="b2";
+  View v{nullptr,Layout(batch),rank,layers};v.padded=mode=="b2";v.count_skipping=live;
+  if(live&&v.padded)throw std::runtime_error("B2 capacity baseline requires cuBLAS");
   allocate_gemm(v);
-  if(mode=="d") {CU(cudaHostAlloc(&v.base,v.layout.bytes,cudaHostAllocMapped));std::memset(v.base,0,v.layout.bytes);}
+  if(use_rc) {CU(cudaHostAlloc(&v.base,v.layout.bytes,cudaHostAllocMapped));std::memset(v.base,0,v.layout.bytes);}
   else {CU(cudaMalloc(&v.base,v.layout.bytes));CU(cudaMemset(v.base,0,v.layout.bytes));}
   CU(cudaMalloc(&v.routes,size_t(batch)*K*sizeof(int)));CU(cudaMalloc(&v.counts,(LOCAL+1)*sizeof(int)));
   CU(cudaMalloc(&v.tokens,size_t(LOCAL+1)*batch*sizeof(int)));CU(cudaMalloc(&v.cdf,E*sizeof(float)));CU(cudaMalloc(&v.state,sizeof(State)));
@@ -36,7 +41,7 @@ int main(int argc,char** argv) try {
   cudaStream_t stream;CU(cudaStreamCreateWithFlags(&stream,cudaStreamNonBlocking));
   fill_weights<<<4096,256,0,stream>>>(v);CU(cudaGetLastError());CU(cudaStreamSynchronize(stream));
   std::unique_ptr<spark::Proxy> proxy;ncclComm_t comm=nullptr;
-  if(mode=="d") {proxy=std::make_unique<spark::Proxy>(bootstrap,device,v.base,v.layout.bytes);v.queue=proxy->queue();}
+  if(use_rc) {proxy=std::make_unique<spark::Proxy>(bootstrap,device,v.base,v.layout.bytes);v.queue=proxy->queue();}
   else {
     ncclUniqueId id{};if(rank==0)NC(ncclGetUniqueId(&id));bootstrap.broadcast(&id,sizeof(id),rank);NC(ncclCommInitRank(&comm,2,id,rank));
     NC(ncclGroupStart());NC(ncclSend(v.base,1,ncclFloat,1-rank,comm,stream));NC(ncclRecv(v.base+4,1,ncclFloat,1-rank,comm,stream));NC(ncclGroupEnd());CU(cudaStreamSynchronize(stream));
@@ -62,7 +67,17 @@ int main(int argc,char** argv) try {
     }
     NC(ncclGroupEnd());
   };
-  if(mode=="b2") {
+  if(mode=="b2s") {
+    CU(cudaStreamBeginCapture(stream,cudaStreamCaptureModeThreadLocal));begin_step<<<1,256,0,stream>>>(v);
+    for(int layer=0;layer<layers;++layer) {
+      routing<<<1,1,0,stream>>>(v);pack<<<128,256,0,stream>>>(v);
+      exchange_descriptors<<<1,1,0,stream>>>(v,false);
+      live_experts(v,stream,true,-1,batch);
+      exchange_descriptors<<<1,1,0,stream>>>(v,true);
+      combine<<<128,256,0,stream>>>(v);end_layer<<<1,1,0,stream>>>(v);
+    }
+    cudaGraph_t g;CU(cudaStreamEndCapture(stream,&g));graphs.push_back(g);executable=instantiate(g,false);
+  } else if(mode=="b2") {
     CU(cudaStreamBeginCapture(stream,cudaStreamCaptureModeThreadLocal));begin_step<<<1,256,0,stream>>>(v);
     for(int layer=0;layer<layers;++layer) {
       routing<<<1,1,0,stream>>>(v);pack<<<128,256,0,stream>>>(v);dense_exchange(false);grouped_experts();dense_exchange(true);
@@ -74,7 +89,7 @@ int main(int argc,char** argv) try {
     std::vector<cudaGraphExec_t> expert_handles(batch+1);
     for(int count=1;count<=batch;++count) {
       CU(cudaStreamBeginCapture(stream,cudaStreamCaptureModeThreadLocal));
-      gemm_expert(blas,v,stream,false,-1,count);
+      if(live)live_experts(v,stream,false,-1,count);else gemm_expert(blas,v,stream,false,-1,count);
       schedule_expert<<<1,1,0,stream>>>(v,true);
       cudaGraph_t g;CU(cudaStreamEndCapture(stream,&g));graphs.push_back(g);
       expert_handles[count]=instantiate(g,true);
@@ -114,7 +129,8 @@ int main(int argc,char** argv) try {
       CU(cudaMemcpyAsync(host_counts.data(),v.counts,host_counts.size()*sizeof(int),cudaMemcpyDeviceToHost,stream));CU(cudaStreamSynchronize(stream));route_reads+=2;
       pack<<<128,256,0,stream>>>(v);++submissions;sparse_exchange(false);
       for(int e=0;e<=LOCAL;++e)if(host_counts[e]) {
-        gemm_expert(blas,v,stream,false,e,host_counts[e]);submissions+=3;blas_calls+=3;
+        if(live){live_experts(v,stream,false,e,host_counts[e]);submissions+=2;}
+        else {gemm_expert(blas,v,stream,false,e,host_counts[e]);submissions+=3;blas_calls+=3;}
       }
       sparse_exchange(true);combine<<<128,256,0,stream>>>(v);end_layer<<<1,1,0,stream>>>(v);submissions+=2;
     }
@@ -134,14 +150,14 @@ int main(int argc,char** argv) try {
     auto expected=reference(batch,trial,layers,cdf);double error=0;bool valid=!state.error&&state.layer==layers&&state.step==trial;
     for(int t=0;t<batch;++t)if(t%2==rank)for(int h=0;h<H;++h){size_t j=size_t(t)*H+h;double delta=std::abs(double(actual[j])-expected[j]);error=std::max(error,delta);valid&=std::isfinite(actual[j])&&delta<1e-6+1e-3*std::abs(expected[j]);}
     std::cout<<std::setprecision(12)<<"{\"experiment\":\""<<(layers==60?"e1":"e1-smoke")<<"\",\"mode\":\""<<mode<<"\",\"rank\":"<<rank<<",\"batch\":"<<batch<<",\"layers\":"<<layers<<",\"trial\":"<<trial
-      <<",\"gemm_backend\":\"cublas-batched-bf16\",\"reference_reduction\":\"fp64-sum-fp32-activation\",\"cublas_version\":"<<blas_version<<",\"logical_weight_bytes\":"<<state.weight_bytes<<",\"effective_weight_gbs\":"<<double(state.weight_bytes)/double(state.elapsed_ns)<<",\"weight_gbps\":"<<double(state.weight_bytes)/double(state.elapsed_ns)<<",\"gpu_ms\":"<<gpu_ms<<",\"device_step_ns\":"<<state.elapsed_ns<<",\"wall_ms\":"<<wall_ms<<",\"process_cpu_seconds\":"<<cpu_seconds<<",\"proxy_cpu_seconds\":"<<proxy_seconds
+      <<",\"gemm_backend\":\""<<(live?"wmma-bf16-live-count":"cublas-batched-bf16")<<"\",\"reference_reduction\":\"fp64-sum-fp32-activation\",\"cublas_version\":"<<blas_version<<",\"logical_weight_bytes\":"<<state.weight_bytes<<",\"effective_weight_gbs\":"<<double(state.weight_bytes)/double(state.elapsed_ns)<<",\"weight_gbps\":"<<double(state.weight_bytes)/double(state.elapsed_ns)<<",\"gpu_ms\":"<<gpu_ms<<",\"device_step_ns\":"<<state.elapsed_ns<<",\"wall_ms\":"<<wall_ms<<",\"process_cpu_seconds\":"<<cpu_seconds<<",\"proxy_cpu_seconds\":"<<proxy_seconds
       <<",\"proxy_core\":"<<(proxy?proxy->cpu():-1)<<",\"proxy_descriptors\":"<<(proxy?proxy->descriptors()-desc:0)<<",\"rdma_payload_bytes\":"<<(proxy?std::to_string(proxy->bytes()-bytes):"null")
-      <<",\"cublas_host_calls\":"<<blas_calls-blas_before<<",\"host_submission_calls\":"<<submissions-calls_before<<",\"host_route_readbacks\":"<<route_reads-read_before<<",\"nccl_send_recv_calls\":"<<nccl_calls-nccl_before
+      <<",\"up_tiles\":"<<state.up_tiles<<",\"down_tiles\":"<<state.down_tiles<<",\"cublas_host_calls\":"<<blas_calls-blas_before<<",\"host_submission_calls\":"<<submissions-calls_before<<",\"host_route_readbacks\":"<<route_reads-read_before<<",\"nccl_send_recv_calls\":"<<nccl_calls-nccl_before
       <<",\"wire_bytes\":null,\"state_error\":"<<state.error<<",\"max_abs_error\":"<<error<<",\"valid\":"<<(valid?"true":"false")<<"}"<<std::endl;
     if(!bootstrap.exchange(int(valid))||!valid)throw std::runtime_error("reference validation failed");
   }
   for(auto e:execs)CU(cudaGraphExecDestroy(e));for(auto g:graphs)CU(cudaGraphDestroy(g));
   free_gemm(v);BL(cublasDestroy(blas));CU(cudaFree(blas_workspace));
   proxy.reset();if(comm)NC(ncclCommDestroy(comm));
-  CU(cudaFree(v.routes));CU(cudaFree(v.counts));CU(cudaFree(v.tokens));CU(cudaFree(v.cdf));CU(cudaFree(v.state));CU(cudaFree(v.weights));CU(cudaFree(v.experts));CU(cudaFree(v.phases));if(mode=="d")CU(cudaFreeHost(v.base));else CU(cudaFree(v.base));CU(cudaEventDestroy(start));CU(cudaEventDestroy(stop));CU(cudaStreamDestroy(stream));return 0;
+  CU(cudaFree(v.routes));CU(cudaFree(v.counts));CU(cudaFree(v.tokens));CU(cudaFree(v.cdf));CU(cudaFree(v.state));CU(cudaFree(v.weights));CU(cudaFree(v.experts));CU(cudaFree(v.phases));if(use_rc)CU(cudaFreeHost(v.base));else CU(cudaFree(v.base));CU(cudaEventDestroy(start));CU(cudaEventDestroy(stop));CU(cudaStreamDestroy(stream));return 0;
 } catch(const std::exception& e){std::cerr<<"moe_decode: "<<e.what()<<"\n";return 1;}

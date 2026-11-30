@@ -36,6 +36,11 @@ __global__ void scatter_gemm(View v,bool grouped,int forced,int count) {
   }
 }
 inline void allocate_gemm(View& v) {
+  if(v.count_skipping) {
+    CU(cudaMalloc(&v.activated,size_t(LOCAL+1)*v.layout.batch*I*2));
+    v.compact=nullptr;v.gates=nullptr;v.ups=nullptr;v.projected=nullptr;v.pointers=nullptr;
+    return;
+  }
   size_t slots=v.padded?LOCAL+1:1,b=v.layout.batch;
   CU(cudaMalloc(&v.compact,slots*b*H*2));CU(cudaMalloc(&v.activated,slots*b*I*2));
   CU(cudaMalloc(&v.gates,slots*b*I*4));CU(cudaMalloc(&v.ups,slots*b*I*4));

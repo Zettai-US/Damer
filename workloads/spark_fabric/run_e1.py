@@ -112,17 +112,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--output', type=Path, required=True)
     ap.add_argument('--smoke-only', action='store_true')
+    ap.add_argument('--smoke-batches', default='1,4')
     ap.add_argument('--plan-only', action='store_true')
     ap.add_argument('--batches', default='1,2,4,8,16,32,64,128,256')
     ap.add_argument('--modes', default='b1,b2,d')
+    ap.add_argument('--expert-backend', choices=('auto', 'wmma', 'cublas'), default='auto')
     ap.add_argument('--case-timeout', type=int, default=150)
     ap.add_argument('--budget-seconds', type=int, default=1000)
     ap.add_argument('--interference', choices=('clean', 'stress', 'isolated'), default='clean')
     args = ap.parse_args()
-    if not set(args.modes.split(',')) <= {'b1', 'b2', 'd'} or args.case_timeout < 1:
+    if not set(args.modes.split(',')) <= {'b1', 'b2', 'b2s', 'd'} or args.case_timeout < 1:
         ap.error('invalid modes or case timeout')
     if args.plan_only:
-        print(json.dumps(dict(interference=args.interference, layers=60, samples=5,
+        print(json.dumps(dict(expert_backend=args.expert_backend, smoke_batches=args.smoke_batches, interference=args.interference, layers=60, samples=5,
                               cases=[dict(batch=b, mode=m) for b in map(int, args.batches.split(','))
                                      for m in args.modes.split(',')],
                               case_timeout=args.case_timeout, budget_seconds=args.budget_seconds)))
@@ -132,12 +134,12 @@ def main():
     local, peer, device = (('10.100.0.2', '10.100.0.1', 'rocep1s0f1') if rank == 0
                            else ('10.100.0.1', '10.100.0.2', 'mlx5_1'))
     control = PairControl(rank, local, peer)
-    common = ['--rank', str(rank), '--local', local, '--peer', peer, '--device', device]
+    common = ['--expert-backend', args.expert_backend, '--rank', str(rank), '--local', local, '--peer', peer, '--device', device]
     if not control.both(run(['build/spark-fabric/transport_probe', str(rank), local, peer, device],
                args.output, 'transport-contract', 150)):
         raise SystemExit('Transport contract failed; raw evidence retained')
-    for batch in (1, 4):
-        for mode in ('b1', 'b2', 'd'):
+    for batch in map(int, args.smoke_batches.split(',')):
+        for mode in args.modes.split(','):
             if not control.both(run(['build/spark-fabric/moe_decode', *common, '--mode', mode, '--batch', str(batch),
                         '--layers', '2', '--samples', '2'], args.output, f'smoke-{mode}-{batch}', 150)):
                 raise SystemExit(f'Smoke failed: {mode} batch={batch}; evidence retained')
