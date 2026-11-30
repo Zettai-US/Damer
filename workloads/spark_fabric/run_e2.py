@@ -40,7 +40,7 @@ class RingControl:
             sender = hosts[stage] == source
             outgoing, incoming = link(source, destination)
             control = PairControl(0 if sender else 1, outgoing if sender else incoming,
-                                  incoming if sender else outgoing, 19500 + edge)
+                                  incoming if sender else outgoing, 19500 + edge, startup_timeout=600)
             control.sock.settimeout(timeout + 60)
             self.links.append((sender, control))
 
@@ -102,9 +102,9 @@ def main():
     else:
         routes = json.loads(subprocess.check_output(['ip', '-j', 'route', 'show', 'default'], text=True))
         os.environ['NCCL_SOCKET_IFNAME'] = '=' + routes[0]['dev']
+    begin = time.monotonic()
     control = RingControl(hosts, stage, args.case_timeout)
     control.all(True)
-    begin = time.monotonic()
     failed = []
     for batch in batches:
         for mode in modes:

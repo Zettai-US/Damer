@@ -10,23 +10,24 @@ import time
 
 
 class PairControl:
-    def __init__(self, rank, local, peer, port=19475):
+    def __init__(self, rank, local, peer, port=19475, startup_timeout=120):
         self.rank = rank
         if rank == 0:
             listener = socket.socket()
             listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
             listener.bind((local, port))
             listener.listen(1)
-            listener.settimeout(120)
+            listener.settimeout(startup_timeout)
             self.sock, _ = listener.accept()
             listener.close()
         else:
-            for attempt in range(240):
+            deadline = time.monotonic() + startup_timeout
+            while True:
                 try:
                     self.sock = socket.create_connection((peer, port), timeout=2)
                     break
                 except OSError:
-                    if attempt == 239:
+                    if time.monotonic() >= deadline:
                         raise
                     time.sleep(.25)
         self.sock.settimeout(200)
