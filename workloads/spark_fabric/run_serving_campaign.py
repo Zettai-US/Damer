@@ -13,6 +13,7 @@ import sys
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,required=True)
+    parser.add_argument('--backend',default='production-sglang-tp4')
     parser.add_argument('--placement',choices=('clean','isolated','partial','stress'),required=True)
     parser.add_argument('--server-evidence',type=Path,help='returned host configuration/placement evidence directory')
     parser.add_argument('--input-lengths',default='1000,8000,32000')
@@ -31,7 +32,7 @@ def main():
                  'write a numbered list of the integers from 1 through 500, one integer '
                  'per line. Continue until all 500 entries are written.\nBEGIN\n')
     plan=dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),placement=args.placement,
-              served_name='damer-deepseek',backend='production-sglang-tp4',requests=args.requests,
+              served_name='damer-deepseek',backend=args.backend,requests=args.requests,
               concurrency=levels,output_tokens=args.output_tokens,input_targets=lengths,
               prompt_definition='Inert repeated alpha padding plus instruction and a unique per-request nonce; targets are approximate, actual prompt_tokens come only from server usage',
               points=[],server_evidence=[])
@@ -48,7 +49,7 @@ def main():
                  '--concurrency',args.concurrency,'--requests',str(args.requests),
                  '--output-tokens',str(args.output_tokens),'--warmup',str(args.warmup),
                  '--timeout',str(args.timeout),'--output',str(args.output/f'input-target-{length}'),
-                 '--placement',args.placement,'--backend','production-sglang-tp4']
+                 '--placement',args.placement,'--backend',args.backend]
         plan['points'].append(dict(input_target=length,prompt_sha256=hashlib.sha256(prompt.encode()).hexdigest(),command=command))
         if not args.plan_only:
             args.output.mkdir(parents=True,exist_ok=True)
