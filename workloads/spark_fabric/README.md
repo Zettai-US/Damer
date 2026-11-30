@@ -551,3 +551,12 @@ claim. Downloads are incomplete. Request 023 starts the pinned NCCL EP
 source build in a detached CPU-only container, under the same checkout/build
 lock as request 022 so it cannot contaminate the timing run. A successful
 launch is not a successful build or an EP=2 result.
+
+Request 022 completes the static-live-count WMMA versus default cuBLAS D
+comparison, with 210 paired EP observations and 105 equal-logical-work,
+equal-payload matched steps. [Native results](results/b2s-default-20261130T200100Z/README.md)
+cover clean/isolated batches 1..256 and shared-core batches 1/4/16. Default
+cuBLAS D is 1.095--1.409 times faster in the clean run; shared-core batch 1
+instead favors static WMMA. Arithmetic backends differ, so these ratios do
+not isolate scheduling. All 122 statuses pass. Downloads were paused during
+timing, and the two-Spark window was released before result analysis.
