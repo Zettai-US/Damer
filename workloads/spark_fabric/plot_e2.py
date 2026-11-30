@@ -43,7 +43,10 @@ def main():
             raise ValueError('Invalid pipeline dimensions or missing stage-zero timer')
         latency = stage0['stage0_loop_ns'] / 1000
         tokens = 4 * batch
-        observation = dict(request=request, label=label, mode=mode, stages=stages,
+        interference = stage0.get('interference', label.split('-')[0])
+        if any(r.get('interference', r['label'].split('-')[0]) != interference for r in ranks.values()):
+            raise ValueError('Mismatched stage interference placement')
+        observation = dict(request=request, label=label, mode=mode, stages=stages, interference=interference,
                            batch_per_microbatch=batch, microbatches=4, trial=trial,
                            latency_us=latency, tokens_per_second=tokens * 1e6 / latency,
                            process_cpu_us_per_token=sum(r['process_cpu_seconds'] for r in ranks.values()) * 1e6 / tokens,
@@ -61,15 +64,20 @@ def main():
             observations.append(observation)
     groups = defaultdict(list)
     for row in observations:
-        groups[row['mode'], row['batch_per_microbatch']].append(row)
+        groups[row['interference'], row['mode'], row['batch_per_microbatch']].append(row)
     summary = []
-    for (mode, batch), rows in sorted(groups.items()):
-        record = dict(mode=mode, batch_per_microbatch=batch, microbatches=4, samples=len(rows))
+    for (interference, mode, batch), rows in sorted(groups.items()):
+        record = dict(interference=interference, mode=mode, batch_per_microbatch=batch, microbatches=4, samples=len(rows))
         for metric in ('latency_us', 'tokens_per_second', 'process_cpu_us_per_token', 'proxy_cpu_us_per_token',
                        'host_submissions_per_token', 'route_readbacks_per_token', 'aggregate_logical_weight_gbs'):
             values = [r[metric] for r in rows]
             record[metric] = dict(p50=statistics.median(values), p99=percentile(values, .99))
         summary.append(record)
+    clean = {(r['mode'], r['batch_per_microbatch']): r for r in summary if r['interference'] == 'clean'}
+    for row in summary:
+        baseline = clean.get((row['mode'], row['batch_per_microbatch']))
+        if baseline and row['interference'] != 'clean':
+            row['latency_degradation_p50'] = row['latency_us']['p50'] / baseline['latency_us']['p50']
     report = dict(source_directories=[str(p) for p in sources], observations=observations, summary=summary,
                   two_stage_checks=smoke, failed=failed, partial=partial, unpaired=unpaired, duplicate=duplicate,
                   latency_definition='Stage-zero GPU globaltimer from before four submissions until every returned microbatch completes; no cross-host clock subtraction',
@@ -84,21 +92,24 @@ def main():
     import matplotlib.pyplot as plt
     for metric, title in [('latency_us', 'Pipeline loop duration (us)'), ('tokens_per_second', 'Tokens/s'),
                           ('process_cpu_us_per_token', 'Process CPU (us/token)'), ('proxy_cpu_us_per_token', 'Proxy CPU (us/token)')]:
-        for comparison, modes in [('primary', ('b1', 'd')), ('all', ('b1', 'b2', 'd'))]:
-            fig, ax = plt.subplots(figsize=(5.2, 3.5))
-            for mode in modes:
-                rows = sorted((r for r in summary if r['mode'] == mode), key=lambda r: r['batch_per_microbatch'])
-                if rows:
-                    ax.plot([r['batch_per_microbatch'] for r in rows], [r[metric]['p50'] for r in rows], marker='o',
-                            label='Static graph, capacity-padded' if mode == 'b2' else mode)
-            ax.set(xscale='log', xlabel='Tokens per microbatch (four in flight)', ylabel=title)
-            ax.grid(alpha=.2)
-            if ax.lines:
-                ax.legend()
-            fig.tight_layout()
-            fig.savefig(args.directory / f'e2-{comparison}-{metric}.svg')
-            fig.savefig(args.directory / f'e2-{comparison}-{metric}.png', dpi=180)
-            plt.close(fig)
+        for interference in sorted({r['interference'] for r in summary}):
+            for comparison, modes in [('primary', ('b1', 'd')), ('all', ('b1', 'b2', 'd'))]:
+                fig, ax = plt.subplots(figsize=(5.2, 3.5))
+                for mode in modes:
+                    rows = sorted((r for r in summary if r['mode'] == mode and r['interference'] == interference),
+                                  key=lambda r: r['batch_per_microbatch'])
+                    if rows:
+                        ax.plot([r['batch_per_microbatch'] for r in rows], [r[metric]['p50'] for r in rows], marker='o',
+                                label='Static graph, capacity-padded' if mode == 'b2' else mode)
+                ax.set(xscale='log', xlabel='Tokens per microbatch (four in flight)', ylabel=title, title=interference)
+                ax.grid(alpha=.2)
+                if ax.lines:
+                    ax.legend()
+                fig.tight_layout()
+                suffix = '' if interference == 'clean' else f'-{interference}'
+                fig.savefig(args.directory / f'e2-{comparison}-{metric}{suffix}.svg')
+                fig.savefig(args.directory / f'e2-{comparison}-{metric}{suffix}.png', dpi=180)
+                plt.close(fig)
 
 
 if __name__ == '__main__':
