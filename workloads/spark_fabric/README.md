@@ -591,3 +591,14 @@ failed with a stream-start error during restoration and supplies no serving
 latency. A successful short clean point is required before the four-host
 serving window. Installed SGLang source and production affinities are being
 collected read-only before the interference and GPU-control work.
+
+`run_serving_campaign.py` prepares the prescribed input targets and runs one
+placement at a time: 1k/8k/32k approximate inputs, concurrency 1/4/16/32,
+32 requests per point and an output limit of 256. Actual input/output token
+counts come only from response usage; padding length is not a tokenizer
+measurement. `--plan-only` writes no campaign output and makes no request.
+`--server-evidence` hashes returned host configuration/placement evidence.
+This client does not start or stop host stress or reserve the serving
+window; those remain explicit Spark requests. Tests cover unique prefixes,
+fresh connections, usage accounting, missing usage, stream errors and
+missing stream termination. These functional tests supply no benchmark data.

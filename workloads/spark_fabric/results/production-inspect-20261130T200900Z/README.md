@@ -1,7 +1,8 @@
 # Production readiness snapshot, request 024
 
-All four read-only request processes exited zero. Their container inventories
-were empty at the snapshot, and each recorded `not-ready.txt`. No production
+All four read-only request processes exited zero. No production serving
+container appears in their inventories, and each recorded `not-ready.txt`.
+The d5fe inventory includes the other project's existing VM container. No production
 process affinity, SGLang source inspection or `/get_server_info` response
 was available. Request exit success means the inventory completed; it is not
 successful serving. The coordinator reports restoration in progress.
