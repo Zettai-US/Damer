@@ -21,7 +21,7 @@ def main():
                     host=os.environ['HOST'], request=os.environ['REQ_ID'], machine=platform.machine(),
                     driver=capture(['nvidia-smi', '--query-gpu=name,driver_version', '--format=csv,noheader']),
                     cuda=capture(['/usr/local/cuda/bin/nvcc', '--version']),
-                    packages=capture(['dpkg-query', '-W', 'libnccl2', 'libibverbs1', 'libmlx5-1']))
+                    packages=capture(['dpkg-query', '-W', 'libnccl2', 'libibverbs1', 'libmlx5-1', 'libcublas-13-0']))
     (out / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
 
 

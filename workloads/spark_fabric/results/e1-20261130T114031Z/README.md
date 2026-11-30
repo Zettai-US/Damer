@@ -1,4 +1,4 @@
-# E1 clean sweep: request 008-e1-clean
+# E1 clean sweep, hand-written kernels: request 008-e1-clean
 
 Both hosts exited zero, but the case-level results are incomplete. Source:
 `e6621ac4863fce23df80d76131bfd9d665383b5d`. Native manifests record the
@@ -29,3 +29,7 @@ trained weight residency, learned router GEMM and generation. B2 computes
 all experts at worst-case capacity; B1/D compute actual counts. This is not
 an optimized grouped-GEMM comparison. B3 and compiled descriptor policy
 execution are unimplemented/unmeasured. Interference has not yet run.
+
+The coordinator reviewed these timings and required cuBLAS projections
+before further E1 comparisons: scalar kernel cost hides launch/dispatch
+effects. These figures remain evidence of the hand-written implementation.

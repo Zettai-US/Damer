@@ -228,3 +228,38 @@ the request budget. Evidence and regenerated figures are in
 Case timeouts and selectable modes now allow the remaining larger cases
 to run in bounded requests. Failed process samples remain separate from
 completed-case comparisons.
+
+## cuBLAS revision (awaiting native checks)
+
+Request 009's stress sweep was rejected before execution: the hand-written
+projection kernels dominate request 008 and hide launch/dispatch effects.
+Those raw timings remain labelled `hand-written`. The revised paths use
+cuBLAS BF16 batched GEMMs for gate, up and down projections, including the
+shared expert. Activation is rounded to BF16 before down projection; the
+CPU reference applies the same rounding. B1 selects actual-count GEMMs
+from the host. B2 captures capacity-padded strided-batched GEMMs for all
+local experts. D selects count-specific captured cuBLAS graphs with
+GPU-written matrix-pointer arrays, preserving device tail scheduling.
+User-provided cuBLAS workspace avoids captured allocation nodes, as
+required for device graph launch by the
+[cuBLAS graph support documentation](https://docs.nvidia.com/cuda/cublas/#cuda-graphs-support).
+This revision is locally compiled only; native correctness and timings
+are still pending.
+
+Raw `logical_weight_bytes` counts one full BF16 gate/up/down matrix set
+per executed expert per layer; `effective_weight_gbs` divides that count
+by the measured GPU step nanoseconds. It is logical weight throughput,
+not a hardware measurement of DRAM traffic: cache reuse, repeated reads
+and non-GEMM time affect it. The raw backend and cuBLAS version distinguish
+this revision from the hand-written results. Analysis groups by backend
+and never mixes the two when computing interference ratios.
+
+`run_e1.py --plan-only --output /out ...` prints cases without execution.
+`--interference isolated` loads CPUs except the proxy's first allowed CPU;
+`--interference stress` also loads that CPU. Both keep the proxy pinned.
+Placement and stress process status are recorded. Process CPU time includes
+host threads spinning while waiting, as measured; proxy time is listed
+separately and is already included in process CPU. A failed case makes the
+revised runner exit nonzero after preserving subsequent attempted cases.
+Use `plot_e1.py OUTPUT --include OTHER_DIRECTORY` to combine measured runs
+without copying raw evidence; duplicate input paths are read only once.

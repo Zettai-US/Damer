@@ -89,7 +89,7 @@ def run(command, output, label, timeout):
         except ValueError:
             continue
         row.update(host=os.environ['HOST'], request=os.environ.get('REQ_ID'), label=label, command=command,
-                   interference=label.split('-')[0] if label.startswith(('clean-', 'stress-')) else 'smoke',
+                   interference=label.split('-')[0] if label.startswith(('clean-', 'stress-', 'isolated-')) else 'smoke',
                    process_returncode=code, start_unix=start)
         rows.append(row)
     valid_rows = bool(rows) and all(r.get('valid') is True for r in rows)
@@ -111,14 +111,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--output', type=Path, required=True)
     ap.add_argument('--smoke-only', action='store_true')
+    ap.add_argument('--plan-only', action='store_true')
     ap.add_argument('--batches', default='1,2,4,8,16,32,64,128,256')
     ap.add_argument('--modes', default='b1,b2,d')
     ap.add_argument('--case-timeout', type=int, default=150)
     ap.add_argument('--budget-seconds', type=int, default=1000)
-    ap.add_argument('--interference', choices=('clean', 'stress'), default='clean')
+    ap.add_argument('--interference', choices=('clean', 'stress', 'isolated'), default='clean')
     args = ap.parse_args()
     if not set(args.modes.split(',')) <= {'b1', 'b2', 'd'} or args.case_timeout < 1:
         ap.error('invalid modes or case timeout')
+    if args.plan_only:
+        print(json.dumps(dict(interference=args.interference, layers=60, samples=5,
+                              cases=[dict(batch=b, mode=m) for b in map(int, args.batches.split(','))
+                                     for m in args.modes.split(',')],
+                              case_timeout=args.case_timeout, budget_seconds=args.budget_seconds)))
+        return
     args.output.mkdir(parents=True, exist_ok=True)
     rank = int(os.environ['RANK'])
     local, peer, device = (('10.100.0.2', '10.100.0.1', 'rocep1s0f1') if rank == 0
@@ -137,12 +144,20 @@ def main():
         return
     stress = None
     stress_log = None
+    failed = []
     try:
-        if args.interference == 'stress':
+        if args.interference in ('stress', 'isolated'):
             stress_log = (args.output / 'stress-ng.log').open('w')
-            stress = subprocess.Popen(['stress-ng', '--cpu', '20', '--cpu-method', 'matrixprod',
-                                       '--timeout', f'{args.budget_seconds + 30}s', '--metrics-brief'],
-                                      stdout=stress_log, stderr=subprocess.STDOUT)
+            affinity = sorted(os.sched_getaffinity(0))
+            stress_cpus = affinity[1:] if args.interference == 'isolated' else affinity
+            if not stress_cpus:
+                raise RuntimeError('No CPUs available for the requested interference placement')
+            stress_command = ['taskset', '-c', ','.join(map(str, stress_cpus)), 'stress-ng', '--cpu', '20', '--cpu-method', 'matrixprod',
+                                       '--timeout', f'{args.budget_seconds + 30}s', '--metrics-brief']
+            (args.output / 'stress-placement.json').write_text(json.dumps(dict(
+                command=stress_command, allowed_cpus=affinity, proxy_core=affinity[0],
+                stress_cpus=stress_cpus, placement=args.interference), indent=2) + '\n')
+            stress = subprocess.Popen(stress_command, stdout=stress_log, stderr=subprocess.STDOUT)
             time.sleep(2)
         control.exchange('ready')
         begin = time.monotonic()
@@ -160,12 +175,18 @@ def main():
                 label = f'{args.interference}-{mode}-{batch}'
                 success = run(['build/spark-fabric/moe_decode', *common, '--mode', mode, '--batch', str(batch),
                      '--layers', '60', '--samples', '5'], args.output, label, args.case_timeout)
-                control.both(success)
+                if not control.both(success):
+                    failed.append(label)
     finally:
         if stress is not None:
             stress.terminate()
             stress.wait(timeout=20)
             stress_log.close()
+            (args.output / 'stress-status.json').write_text(json.dumps(dict(
+                returncode=stress.returncode, workers=20, method='matrixprod',
+                log='stress-ng.log', scope='Full cases only; paired smoke checks run before stress')) + '\n')
+    if failed:
+        raise SystemExit(f'Failed paired cases: {failed}; raw evidence retained')
 
 
 if __name__ == '__main__':

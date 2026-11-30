@@ -1,4 +1,4 @@
-#include "moe.cuh"
+#include "cublas_moe.cuh"
 #include <nccl.h>
 #include <algorithm>
 #include <iomanip>
@@ -24,7 +24,8 @@ int main(int argc,char** argv) try {
   if((mode!="b1"&&mode!="b2"&&mode!="d")||rank<0||rank>1||batch<1||batch>256||layers<1||layers>60||samples<1||samples>100)throw std::runtime_error("invalid configuration");
   CU(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync|cudaDeviceMapHost));
   spark::Bootstrap bootstrap(rank,local,peer);
-  View v{nullptr,Layout(batch),rank,layers};
+  View v{nullptr,Layout(batch),rank,layers};v.padded=mode=="b2";
+  allocate_gemm(v);
   if(mode=="d") {CU(cudaHostAlloc(&v.base,v.layout.bytes,cudaHostAllocMapped));std::memset(v.base,0,v.layout.bytes);}
   else {CU(cudaMalloc(&v.base,v.layout.bytes));CU(cudaMemset(v.base,0,v.layout.bytes));}
   CU(cudaMalloc(&v.routes,size_t(batch)*K*sizeof(int)));CU(cudaMalloc(&v.counts,(LOCAL+1)*sizeof(int)));
@@ -40,10 +41,14 @@ int main(int argc,char** argv) try {
     ncclUniqueId id{};if(rank==0)NC(ncclGetUniqueId(&id));bootstrap.broadcast(&id,sizeof(id),rank);NC(ncclCommInitRank(&comm,2,id,rank));
     NC(ncclGroupStart());NC(ncclSend(v.base,1,ncclFloat,1-rank,comm,stream));NC(ncclRecv(v.base+4,1,ncclFloat,1-rank,comm,stream));NC(ncclGroupEnd());CU(cudaStreamSynchronize(stream));
   }
+  cublasHandle_t blas;BL(cublasCreate(&blas));BL(cublasSetStream(blas,stream));
+  void* blas_workspace;CU(cudaMalloc(&blas_workspace,32*1024*1024));
+  BL(cublasSetWorkspace(blas,blas_workspace,32*1024*1024));
+  int blas_version;BL(cublasGetVersion(blas,&blas_version));
   std::vector<cudaGraph_t> graphs;std::vector<cudaGraphExec_t> execs;cudaGraphExec_t executable=nullptr;
   auto create=[&](){cudaGraph_t g;CU(cudaGraphCreate(&g,0));graphs.push_back(g);return g;};
   auto instantiate=[&](cudaGraph_t g,bool device_launch){cudaGraphExec_t e;CU(cudaGraphInstantiate(&e,g,device_launch?cudaGraphInstantiateFlagDeviceLaunch:0));execs.push_back(e);CU(cudaGraphUpload(e,stream));return e;};
-  auto grouped_experts=[&](){expert_up<<<dim3(I/64,batch,LOCAL+1),64,0,stream>>>(v,true,true,-1);expert_down<<<dim3(H/64,batch,LOCAL+1),64,0,stream>>>(v,true,true,-1);};
+  auto grouped_experts=[&](){gemm_expert(blas,v,stream,true,-1,batch);};
   auto dense_exchange=[&](bool combining) {
     NC(ncclGroupStart());
     if(!combining) {
@@ -65,11 +70,13 @@ int main(int argc,char** argv) try {
     }
     cudaGraph_t g;CU(cudaStreamEndCapture(stream,&g));graphs.push_back(g);executable=instantiate(g,false);
   } else if(mode=="d") {
-    bool no=false,yes=true;int current=-1;void* va[]={&v};void* ua[]={&v,&no,&no,&current};void* advance[]={&v,&yes};
+    bool no=false,yes=true;void* va[]={&v};
     std::vector<cudaGraphExec_t> expert_handles(batch+1);
     for(int count=1;count<=batch;++count) {
-      auto g=create();auto n=kernel(g,nullptr,(void*)expert_up,ua,dim3(I/64,count),dim3(64));
-      n=kernel(g,n,(void*)expert_down,ua,dim3(H/64,count),dim3(64));kernel(g,n,(void*)schedule_expert,advance,dim3(1),dim3(1));
+      CU(cudaStreamBeginCapture(stream,cudaStreamCaptureModeThreadLocal));
+      gemm_expert(blas,v,stream,false,-1,count);
+      schedule_expert<<<1,1,0,stream>>>(v,true);
+      cudaGraph_t g;CU(cudaStreamEndCapture(stream,&g));graphs.push_back(g);
       expert_handles[count]=instantiate(g,true);
     }
     CU(cudaMemcpy(v.experts,expert_handles.data(),expert_handles.size()*sizeof(cudaGraphExec_t),cudaMemcpyHostToDevice));
@@ -84,7 +91,7 @@ int main(int argc,char** argv) try {
   }
   CU(cudaStreamSynchronize(stream));
   std::vector<int> host_routes(batch*K),host_counts(LOCAL+1);
-  uint64_t submissions=0,route_reads=0,nccl_calls=0;
+  uint64_t submissions=0,route_reads=0,nccl_calls=0,blas_calls=0;
   auto sparse_exchange=[&](bool combining) {
     NC(ncclGroupStart());
     for(int e=0;e<E;++e)for(int t=0;t<batch;++t) {
@@ -107,8 +114,7 @@ int main(int argc,char** argv) try {
       CU(cudaMemcpyAsync(host_counts.data(),v.counts,host_counts.size()*sizeof(int),cudaMemcpyDeviceToHost,stream));CU(cudaStreamSynchronize(stream));route_reads+=2;
       pack<<<128,256,0,stream>>>(v);++submissions;sparse_exchange(false);
       for(int e=0;e<=LOCAL;++e)if(host_counts[e]) {
-        expert_up<<<dim3(I/64,host_counts[e]),64,0,stream>>>(v,false,false,e);
-        expert_down<<<dim3(H/64,host_counts[e]),64,0,stream>>>(v,false,false,e);submissions+=2;
+        gemm_expert(blas,v,stream,false,e,host_counts[e]);submissions+=3;blas_calls+=3;
       }
       sparse_exchange(true);combine<<<128,256,0,stream>>>(v);end_layer<<<1,1,0,stream>>>(v);submissions+=2;
     }
@@ -117,7 +123,7 @@ int main(int argc,char** argv) try {
   reset();submit();CU(cudaStreamSynchronize(stream));reset();
   cudaEvent_t start,stop;CU(cudaEventCreate(&start));CU(cudaEventCreateWithFlags(&stop,cudaEventBlockingSync));
   for(int trial=0;trial<samples;++trial) {
-    bootstrap.barrier();uint64_t calls_before=submissions,read_before=route_reads,nccl_before=nccl_calls;
+    bootstrap.barrier();uint64_t calls_before=submissions,read_before=route_reads,nccl_before=nccl_calls,blas_before=blas_calls;
     double cpu=spark::seconds(CLOCK_PROCESS_CPUTIME_ID),proxy_cpu=proxy?proxy->cpu_seconds():0;
     uint64_t bytes=proxy?proxy->bytes():0,desc=proxy?proxy->descriptors():0;
     auto wall=std::chrono::steady_clock::now();CU(cudaEventRecord(start,stream));submit();CU(cudaGetLastError());CU(cudaEventRecord(stop,stream));CU(cudaEventSynchronize(stop));
@@ -128,13 +134,14 @@ int main(int argc,char** argv) try {
     auto expected=reference(batch,trial,layers,cdf);double error=0;bool valid=!state.error&&state.layer==layers&&state.step==trial;
     for(int t=0;t<batch;++t)if(t%2==rank)for(int h=0;h<H;++h){size_t j=size_t(t)*H+h;double delta=std::abs(double(actual[j])-expected[j]);error=std::max(error,delta);valid&=std::isfinite(actual[j])&&delta<1e-6+1e-3*std::abs(expected[j]);}
     std::cout<<std::setprecision(12)<<"{\"experiment\":\""<<(layers==60?"e1":"e1-smoke")<<"\",\"mode\":\""<<mode<<"\",\"rank\":"<<rank<<",\"batch\":"<<batch<<",\"layers\":"<<layers<<",\"trial\":"<<trial
-      <<",\"gpu_ms\":"<<gpu_ms<<",\"device_step_ns\":"<<state.elapsed_ns<<",\"wall_ms\":"<<wall_ms<<",\"process_cpu_seconds\":"<<cpu_seconds<<",\"proxy_cpu_seconds\":"<<proxy_seconds
+      <<",\"gemm_backend\":\"cublas-batched-bf16\",\"cublas_version\":"<<blas_version<<",\"logical_weight_bytes\":"<<state.weight_bytes<<",\"effective_weight_gbs\":"<<double(state.weight_bytes)/double(state.elapsed_ns)<<",\"gpu_ms\":"<<gpu_ms<<",\"device_step_ns\":"<<state.elapsed_ns<<",\"wall_ms\":"<<wall_ms<<",\"process_cpu_seconds\":"<<cpu_seconds<<",\"proxy_cpu_seconds\":"<<proxy_seconds
       <<",\"proxy_core\":"<<(proxy?proxy->cpu():-1)<<",\"proxy_descriptors\":"<<(proxy?proxy->descriptors()-desc:0)<<",\"rdma_payload_bytes\":"<<(proxy?std::to_string(proxy->bytes()-bytes):"null")
-      <<",\"host_submission_calls\":"<<submissions-calls_before<<",\"host_route_readbacks\":"<<route_reads-read_before<<",\"nccl_send_recv_calls\":"<<nccl_calls-nccl_before
+      <<",\"cublas_host_calls\":"<<blas_calls-blas_before<<",\"host_submission_calls\":"<<submissions-calls_before<<",\"host_route_readbacks\":"<<route_reads-read_before<<",\"nccl_send_recv_calls\":"<<nccl_calls-nccl_before
       <<",\"wire_bytes\":null,\"state_error\":"<<state.error<<",\"max_abs_error\":"<<error<<",\"valid\":"<<(valid?"true":"false")<<"}"<<std::endl;
     if(!bootstrap.exchange(int(valid))||!valid)throw std::runtime_error("reference validation failed");
   }
   for(auto e:execs)CU(cudaGraphExecDestroy(e));for(auto g:graphs)CU(cudaGraphDestroy(g));
+  free_gemm(v);BL(cublasDestroy(blas));CU(cudaFree(blas_workspace));
   proxy.reset();if(comm)NC(ncclCommDestroy(comm));
   CU(cudaFree(v.routes));CU(cudaFree(v.counts));CU(cudaFree(v.tokens));CU(cudaFree(v.cdf));CU(cudaFree(v.state));CU(cudaFree(v.weights));CU(cudaFree(v.experts));CU(cudaFree(v.phases));if(mode=="d")CU(cudaFreeHost(v.base));else CU(cudaFree(v.base));CU(cudaEventDestroy(start));CU(cudaEventDestroy(stop));CU(cudaStreamDestroy(stream));return 0;
 } catch(const std::exception& e){std::cerr<<"moe_decode: "<<e.what()<<"\n";return 1;}
