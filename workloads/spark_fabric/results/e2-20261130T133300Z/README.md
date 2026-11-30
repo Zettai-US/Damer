@@ -1,0 +1,3 @@
+# E2 large-batch continuation and Mesh failures, request 016
+
+All D batches 32,64,128 completed five trials on all four stages: 15 additional complete loops, every reference valid. Combined with request 015, D covers batches 1..128 with five trials each. The Mesh NCCL attempts did not complete a four-stage validated baseline; partial stage records and every failure remain retained and excluded. No B1/D ratio is supported. Dependency hashes, manifests and native connection logs are preserved. These are synthetic MoE-only loops, not full attention decode or full trained-weight residency. CPU includes the proxy, also listed separately; logical weight bytes are not hardware traffic.

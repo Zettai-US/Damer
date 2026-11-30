@@ -1,0 +1,14 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   bdb71f0..426962a  main       -> origin/main
+Previous HEAD position was 951fa93 Record four-stage startup failure before pipeline measurements
+HEAD is now at 426962a Build pinned subnet-aware NCCL transport for adjacent pipeline hops
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+ninja: no work to do.
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+ninja: no work to do.
+Failed pipeline cases: ['clean-b1-1', 'clean-b2-1', 'clean-b1-2', 'clean-b2-2', 'clean-b1-4', 'clean-b2-4', 'clean-b1-8', 'clean-b2-8', 'clean-b1-16', 'clean-b2-16', 'clean-b1-32', 'clean-b2-32', 'clean-b1-64', 'clean-b2-64', 'clean-b1-128']; evidence retained

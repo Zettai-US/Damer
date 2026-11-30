@@ -1,0 +1,125 @@
+spark-d5fe:321:321 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+spark-d5fe:321:321 [0] NCCL INFO cudaDriverVersion 13000
+spark-d5fe:321:321 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to =enP7s7
+spark-d5fe:321:321 [0] NCCL INFO Bootstrap: Using enP7s7:128.114.59.225<0>
+spark-d5fe:321:321 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+spark-d5fe:321:321 [0] NCCL INFO NCCL_NET_PLUGIN set by environment to mesh
+spark-d5fe:321:321 [0] NCCL INFO NET/Plugin: Loaded net plugin Mesh (v9)
+spark-d5fe:321:321 [0] NCCL INFO Successfully loaded external network plugin /repo/build/spark-fabric/libnccl-net-mesh.so
+spark-d5fe:321:321 [0] NCCL INFO Initialized NET plugin Mesh
+spark-d5fe:321:321 [0] NCCL INFO Assigned NET plugin Mesh to comm
+spark-d5fe:321:321 [0] NCCL INFO Using network Mesh
+spark-d5fe:321:321 [0] NCCL INFO NCCL_DMABUF_ENABLE set by environment to 0.
+spark-d5fe:321:321 [0] NCCL INFO ncclCommInitRank comm 0xb8770f16a840 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0x2d1b80a2210d4da2 - Init START
+spark-d5fe:321:321 [0] NCCL INFO RAS client listening socket at 127.0.0.1<28028>
+spark-d5fe:321:321 [0] NCCL INFO Bootstrap timings total 0.015905 (create 0.000036, send 0.000558, recv 0.013029, ring 0.001696, delay 0.000000)
+spark-d5fe:321:321 [0] NCCL INFO TOPO/NET : Tried merging multiple devices together and failed. vProps={ndevs=2, devs=[0 1 0 0]}. Set NCCL_NET_MERGE_LEVEL=LOC to disable NIC fusion.
+spark-d5fe:321:321 [0] NCCL INFO Marking physical devices as unplaced, increasing distance and restarting search.
+spark-d5fe:321:321 [0] NCCL INFO TOPO/NET : Tried merging multiple devices together and failed. vProps={ndevs=2, devs=[2 3 0 0]}. Set NCCL_NET_MERGE_LEVEL=LOC to disable NIC fusion.
+spark-d5fe:321:321 [0] NCCL INFO Marking physical devices as unplaced, increasing distance and restarting search.
+spark-d5fe:321:321 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-d5fe:321:321 [0] NCCL INFO comm 0xb8770f16a840 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+spark-d5fe:321:321 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2 [2] -1/-1/-1->3->2 [3] -1/-1/-1->3->2 [4] -1/-1/-1->3->2 [5] -1/-1/-1->3->2 [6] -1/-1/-1->3->2 [7] -1/-1/-1->3->2 [8] 1/-1/-1->3->-1 [9] 1/-1/-1->3->-1 [10] 1/-1/-1->3->-1 [11] 1/-1/-1->3->-1 [12] 1/-1/-1->3->-1 [13] 1/-1/-1->3->-1 [14] 1/-1/-1->3->-1 [15] 1/-1/-1->3->-1
+spark-d5fe:321:321 [0] NCCL INFO P2P Chunksize set to 131072
+spark-d5fe:321:321 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+spark-d5fe:321:321 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-d5fe:321:329 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 15
+spark-d5fe:321:328 [0] NCCL INFO [Proxy Service] Device 0 CPU core 6
+spark-d5fe:321:321 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+spark-d5fe:321:321 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-d5fe:321:321 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+spark-d5fe:321:321 [0] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 4 p2p channels per peer
+spark-d5fe:321:321 [0] NCCL INFO ncclCommInitRank comm 0xb8770f16a840 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0x2d1b80a2210d4da2 - Init COMPLETE
+spark-d5fe:321:321 [0] NCCL INFO Init timings - ncclCommInitRank: rank 3 nranks 4 total 0.24 (kernels 0.15, alloc 0.04, bootstrap 0.02, allgathers 0.02, topo 0.00, graphs 0.00, connections 0.01, rest 0.00)
+spark-d5fe:321:330 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 13
+spark-d5fe:321:321 [0] NCCL INFO Channel 08/1 : 2[0] -> 3[0] [receive] via NET/Mesh/0/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 09/1 : 2[0] -> 3[0] [receive] via NET/Mesh/1/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 10/1 : 2[0] -> 3[0] [receive] via NET/Mesh/2/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 11/1 : 2[0] -> 3[0] [receive] via NET/Mesh/3/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 08/1 : 3[0] -> 0[0] [send] via NET/Mesh/0/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 09/1 : 3[0] -> 0[0] [send] via NET/Mesh/1/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 10/1 : 3[0] -> 0[0] [send] via NET/Mesh/2/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 11/1 : 3[0] -> 0[0] [send] via NET/Mesh/3/Shared
+spark-d5fe:321:321 [0] NCCL INFO Initialized NET plugin Mesh
+spark-d5fe:321:321 [0] NCCL INFO Assigned NET plugin Mesh to comm
+spark-d5fe:321:321 [0] NCCL INFO Using network Mesh
+spark-d5fe:321:321 [0] NCCL INFO ncclCommInitRank comm 0xb87710aade70 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0xd822f5d542f93715 - Init START
+spark-d5fe:321:321 [0] NCCL INFO Bootstrap timings total 0.006275 (create 0.000036, send 0.000445, recv 0.000736, ring 0.001959, delay 0.000000)
+spark-d5fe:321:321 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-d5fe:321:321 [0] NCCL INFO comm 0xb87710aade70 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+spark-d5fe:321:321 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2 [2] -1/-1/-1->3->2 [3] -1/-1/-1->3->2 [4] -1/-1/-1->3->2 [5] -1/-1/-1->3->2 [6] -1/-1/-1->3->2 [7] -1/-1/-1->3->2 [8] 1/-1/-1->3->-1 [9] 1/-1/-1->3->-1 [10] 1/-1/-1->3->-1 [11] 1/-1/-1->3->-1 [12] 1/-1/-1->3->-1 [13] 1/-1/-1->3->-1 [14] 1/-1/-1->3->-1 [15] 1/-1/-1->3->-1
+spark-d5fe:321:321 [0] NCCL INFO P2P Chunksize set to 131072
+spark-d5fe:321:321 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-d5fe:321:335 [0] NCCL INFO [Proxy Service] Device 0 CPU core 6
+spark-d5fe:321:336 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 17
+spark-d5fe:321:321 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-d5fe:321:321 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+spark-d5fe:321:321 [0] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 4 p2p channels per peer
+spark-d5fe:321:321 [0] NCCL INFO ncclCommInitRank comm 0xb87710aade70 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0xd822f5d542f93715 - Init COMPLETE
+spark-d5fe:321:321 [0] NCCL INFO Init timings - ncclCommInitRank: rank 3 nranks 4 total 0.02 (kernels 0.00, alloc 0.00, bootstrap 0.01, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.01, rest 0.00)
+spark-d5fe:321:337 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 14
+spark-d5fe:321:321 [0] NCCL INFO Channel 08/1 : 2[0] -> 3[0] [receive] via NET/Mesh/0/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 09/1 : 2[0] -> 3[0] [receive] via NET/Mesh/1/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 10/1 : 2[0] -> 3[0] [receive] via NET/Mesh/2/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 11/1 : 2[0] -> 3[0] [receive] via NET/Mesh/3/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 08/1 : 3[0] -> 0[0] [send] via NET/Mesh/0/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 09/1 : 3[0] -> 0[0] [send] via NET/Mesh/1/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 10/1 : 3[0] -> 0[0] [send] via NET/Mesh/2/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 11/1 : 3[0] -> 0[0] [send] via NET/Mesh/3/Shared
+spark-d5fe:321:321 [0] NCCL INFO Initialized NET plugin Mesh
+spark-d5fe:321:321 [0] NCCL INFO Assigned NET plugin Mesh to comm
+spark-d5fe:321:321 [0] NCCL INFO Using network Mesh
+spark-d5fe:321:321 [0] NCCL INFO ncclCommInitRank comm 0xb87710e792c0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0xabacd40c5cd2371f - Init START
+spark-d5fe:321:321 [0] NCCL INFO Bootstrap timings total 0.003997 (create 0.000036, send 0.000535, recv 0.002209, ring 0.000907, delay 0.000000)
+spark-d5fe:321:321 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-d5fe:321:321 [0] NCCL INFO comm 0xb87710e792c0 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+spark-d5fe:321:321 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2 [2] -1/-1/-1->3->2 [3] -1/-1/-1->3->2 [4] -1/-1/-1->3->2 [5] -1/-1/-1->3->2 [6] -1/-1/-1->3->2 [7] -1/-1/-1->3->2 [8] 1/-1/-1->3->-1 [9] 1/-1/-1->3->-1 [10] 1/-1/-1->3->-1 [11] 1/-1/-1->3->-1 [12] 1/-1/-1->3->-1 [13] 1/-1/-1->3->-1 [14] 1/-1/-1->3->-1 [15] 1/-1/-1->3->-1
+spark-d5fe:321:321 [0] NCCL INFO P2P Chunksize set to 131072
+spark-d5fe:321:321 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-d5fe:321:342 [0] NCCL INFO [Proxy Service] Device 0 CPU core 0
+spark-d5fe:321:343 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 3
+spark-d5fe:321:321 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-d5fe:321:321 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+spark-d5fe:321:321 [0] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 4 p2p channels per peer
+spark-d5fe:321:321 [0] NCCL INFO ncclCommInitRank comm 0xb87710e792c0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0xabacd40c5cd2371f - Init COMPLETE
+spark-d5fe:321:321 [0] NCCL INFO Init timings - ncclCommInitRank: rank 3 nranks 4 total 0.02 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.01, rest 0.00)
+spark-d5fe:321:344 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 17
+spark-d5fe:321:321 [0] NCCL INFO Channel 08/1 : 2[0] -> 3[0] [receive] via NET/Mesh/0/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 09/1 : 2[0] -> 3[0] [receive] via NET/Mesh/1/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 10/1 : 2[0] -> 3[0] [receive] via NET/Mesh/2/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 11/1 : 2[0] -> 3[0] [receive] via NET/Mesh/3/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 08/1 : 3[0] -> 0[0] [send] via NET/Mesh/0/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 09/1 : 3[0] -> 0[0] [send] via NET/Mesh/1/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 10/1 : 3[0] -> 0[0] [send] via NET/Mesh/2/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 11/1 : 3[0] -> 0[0] [send] via NET/Mesh/3/Shared
+spark-d5fe:321:321 [0] NCCL INFO Initialized NET plugin Mesh
+spark-d5fe:321:321 [0] NCCL INFO Assigned NET plugin Mesh to comm
+spark-d5fe:321:321 [0] NCCL INFO Using network Mesh
+spark-d5fe:321:321 [0] NCCL INFO ncclCommInitRank comm 0xb877111bc1a0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0x77770462d6e654b2 - Init START
+spark-d5fe:321:321 [0] NCCL INFO Bootstrap timings total 0.004284 (create 0.000030, send 0.000414, recv 0.002444, ring 0.001060, delay 0.000000)
+spark-d5fe:321:321 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-d5fe:321:321 [0] NCCL INFO comm 0xb877111bc1a0 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+spark-d5fe:321:321 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2 [2] -1/-1/-1->3->2 [3] -1/-1/-1->3->2 [4] -1/-1/-1->3->2 [5] -1/-1/-1->3->2 [6] -1/-1/-1->3->2 [7] -1/-1/-1->3->2 [8] 1/-1/-1->3->-1 [9] 1/-1/-1->3->-1 [10] 1/-1/-1->3->-1 [11] 1/-1/-1->3->-1 [12] 1/-1/-1->3->-1 [13] 1/-1/-1->3->-1 [14] 1/-1/-1->3->-1 [15] 1/-1/-1->3->-1
+spark-d5fe:321:321 [0] NCCL INFO P2P Chunksize set to 131072
+spark-d5fe:321:321 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-d5fe:321:349 [0] NCCL INFO [Proxy Service] Device 0 CPU core 5
+spark-d5fe:321:350 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 13
+spark-d5fe:321:321 [0] NCCL INFO NCCL_ALGO set by environment to Ring
+spark-d5fe:321:321 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+spark-d5fe:321:321 [0] NCCL INFO 16 coll channels, 16 collnet channels, 0 nvls channels, 16 p2p channels, 4 p2p channels per peer
+spark-d5fe:321:321 [0] NCCL INFO ncclCommInitRank comm 0xb877111bc1a0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId f01000 commId 0x77770462d6e654b2 - Init COMPLETE
+spark-d5fe:321:321 [0] NCCL INFO Init timings - ncclCommInitRank: rank 3 nranks 4 total 0.02 (kernels 0.00, alloc 0.00, bootstrap 0.00, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.01, rest 0.00)
+spark-d5fe:321:351 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 7
+spark-d5fe:321:321 [0] NCCL INFO Channel 08/1 : 2[0] -> 3[0] [receive] via NET/Mesh/0/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 09/1 : 2[0] -> 3[0] [receive] via NET/Mesh/1/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 10/1 : 2[0] -> 3[0] [receive] via NET/Mesh/2/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 11/1 : 2[0] -> 3[0] [receive] via NET/Mesh/3/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 08/1 : 3[0] -> 0[0] [send] via NET/Mesh/0/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 09/1 : 3[0] -> 0[0] [send] via NET/Mesh/1/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 10/1 : 3[0] -> 0[0] [send] via NET/Mesh/2/Shared
+spark-d5fe:321:321 [0] NCCL INFO Channel 11/1 : 3[0] -> 0[0] [send] via NET/Mesh/3/Shared
+{"experiment":"e2","mode":"b1","stage":3,"stages":4,"batch_per_microbatch":4,"microbatches":4,"layers_per_stage":15,"trial":0,"stage0_loop_ns":null,"local_wall_ms":755.013389,"process_cpu_seconds":2.39040528,"proxy_cpu_seconds":0,"proxy_core":-1,"logical_weight_bytes":45675970560,"local_weight_gbs":60.5190845909,"host_submission_calls":5689,"host_route_readbacks":60,"cublas_host_calls":5445,"nccl_send_recv_calls":8,"rdma_payload_bytes":null,"proxy_descriptors":0,"wire_bytes":null,"state_error":0,"max_abs_error":0,"valid":true}
+{"experiment":"e2","mode":"b1","stage":3,"stages":4,"batch_per_microbatch":4,"microbatches":4,"layers_per_stage":15,"trial":1,"stage0_loop_ns":null,"local_wall_ms":755.171293,"process_cpu_seconds":2.387321568,"proxy_cpu_seconds":0,"proxy_core":-1,"logical_weight_bytes":45323649024,"local_weight_gbs":60.0415049774,"host_submission_calls":5647,"host_route_readbacks":60,"cublas_host_calls":5403,"nccl_send_recv_calls":8,"rdma_payload_bytes":null,"proxy_descriptors":0,"wire_bytes":null,"state_error":0,"max_abs_error":0,"valid":true}
+{"experiment":"e2","mode":"b1","stage":3,"stages":4,"batch_per_microbatch":4,"microbatches":4,"layers_per_stage":15,"trial":2,"stage0_loop_ns":null,"local_wall_ms":743.0008,"process_cpu_seconds":2.33441352,"proxy_cpu_seconds":0,"proxy_core":-1,"logical_weight_bytes":44669337600,"local_weight_gbs":60.1360612091,"host_submission_calls":5569,"host_route_readbacks":60,"cublas_host_calls":5325,"nccl_send_recv_calls":8,"rdma_payload_bytes":null,"proxy_descriptors":0,"wire_bytes":null,"state_error":0,"max_abs_error":0,"valid":true}
+{"experiment":"e2","mode":"b1","stage":3,"stages":4,"batch_per_microbatch":4,"microbatches":4,"layers_per_stage":15,"trial":3,"stage0_loop_ns":null,"local_wall_ms":731.147381,"process_cpu_seconds":2.304789024,"proxy_cpu_seconds":0,"proxy_core":-1,"logical_weight_bytes":44946161664,"local_weight_gbs":61.4908801743,"host_submission_calls":5602,"host_route_readbacks":60,"cublas_host_calls":5358,"nccl_send_recv_calls":8,"rdma_payload_bytes":null,"proxy_descriptors":0,"wire_bytes":null,"state_error":0,"max_abs_error":0,"valid":true}
+{"experiment":"e2","mode":"b1","stage":3,"stages":4,"batch_per_microbatch":4,"microbatches":4,"layers_per_stage":15,"trial":4,"stage0_loop_ns":null,"local_wall_ms":738.790495,"process_cpu_seconds":2.359778016,"proxy_cpu_seconds":0,"proxy_core":-1,"logical_weight_bytes":44241518592,"local_weight_gbs":59.9106080343,"host_submission_calls":5518,"host_route_readbacks":60,"cublas_host_calls":5274,"nccl_send_recv_calls":8,"rdma_payload_bytes":null,"proxy_descriptors":0,"wire_bytes":null,"state_error":0,"max_abs_error":0,"valid":true}
