@@ -1,0 +1,12 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   ffb064b..9e481d6  main       -> origin/main
+Previous HEAD position was ffb064b Add pinned-queue GPU RDMA submission probe for Spark
+HEAD is now at 9e481d6 Use GPU global timer and retain initial Spark build failures
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+[1/2] Building CUDA object CMakeFiles/p0_probe.dir/p0_probe.cu.o
+[2/2] Linking CUDA executable p0_probe
+workloads/spark_fabric/run_p0.sh: line 7: rdma: command not found

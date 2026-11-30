@@ -2,7 +2,7 @@ FROM ubuntu:24.04
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential cmake ninja-build git python3 python3-numpy python3-matplotlib \
-    rdma-core libibverbs-dev ibverbs-utils librdmacm-dev perftest stress-ng \
+    iproute2 rdma-core libibverbs-dev ibverbs-utils librdmacm-dev perftest stress-ng \
     ca-certificates curl gpg && \
     curl -fsSL https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/sbsa/3bf863cc.pub \
       | gpg --dearmor -o /usr/share/keyrings/nvidia-cuda.gpg && \

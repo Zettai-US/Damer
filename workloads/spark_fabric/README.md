@@ -47,3 +47,8 @@ hosts because CUDA 13 removed `cudaDeviceProp::clockRate`. Its build logs
 are retained in `results/p0-20261130T105600Z`. This request never launched
 the probe and supplies no evidence about doorbell mapping. The timeout now
 uses `%globaltimer` directly, with no clock-frequency conversion.
+
+Request `002-p0-globaltimer` compiled P0 on both GB10 hosts, but the inventory
+step exited 127 because `iproute2` was missing. No probe ran. Both manifests
+and the failure logs are retained in `results/p0-20261130T110200Z`; the image
+now explicitly includes `iproute2`.

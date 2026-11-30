@@ -1,0 +1,27 @@
+{
+  "rows": 2,
+  "parse_errors": [],
+  "p0_observations": [
+    {
+      "experiment": "p0",
+      "request": "002-p0-globaltimer",
+      "host": "spark-9773",
+      "status": "inventory_failed",
+      "returncode": 127,
+      "reason": "iproute2 missing: rdma command not found",
+      "gpu_post_tested": false,
+      "source": "raw.jsonl"
+    },
+    {
+      "experiment": "p0",
+      "request": "002-p0-globaltimer",
+      "host": "spark-d5fe",
+      "status": "inventory_failed",
+      "returncode": 127,
+      "reason": "iproute2 missing: rdma command not found",
+      "gpu_post_tested": false,
+      "source": "raw.jsonl"
+    }
+  ],
+  "p0_both_hosts_succeeded": false
+}
