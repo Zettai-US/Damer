@@ -1,0 +1,2 @@
+{"experiment": "p0", "request": "003-p0-inventory", "host": "spark-9773", "status": "connection_lost", "returncode": 255, "reason": "Execution connection reset after native compilation; result files not recovered yet", "gpu_post_tested": null}
+{"experiment": "p0", "request": "003-p0-inventory", "host": "spark-d5fe", "status": "connection_lost", "returncode": 255, "reason": "Execution connection reset after native compilation; result files not recovered yet", "gpu_post_tested": null}

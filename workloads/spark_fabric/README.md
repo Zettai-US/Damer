@@ -98,3 +98,8 @@ descriptors carry dispatch and combine writes, and GPU-polled flags detect
 arrival. The descriptor proxy is used only if P0 fails to establish a working
 direct path. Expert and layer control remains on the GPU. This header has
 not yet been exercised on the Sparks and supplies no E1 result.
+
+Request `003-p0-inventory` lost both execution connections after native
+compilation (rc=255). Its available logs are retained in `results/p0-20261130T110643Z`.
+Probe status is unknown until remote files are recovered; this is not a
+direct-submission capability result.
