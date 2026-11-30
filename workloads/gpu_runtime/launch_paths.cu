@@ -8,7 +8,7 @@
 #include <stdexcept>
 #include <string>
 #include <vector>
-#define CU(x) do { auto e=(x); if(e!=cudaSuccess) throw std::runtime_error(std::string(#x)+": "+cudaGetErrorString(e)); } while(0)
+#define CU(x) do { auto cuda_status_=(x); if(cuda_status_!=cudaSuccess) throw std::runtime_error(std::string(#x)+": "+cudaGetErrorString(cuda_status_)); } while(0)
 struct Control {
   int step, route, submission, error;
   unsigned long long begin, total_ns, branches[2], trace;

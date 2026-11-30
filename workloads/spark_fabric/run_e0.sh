@@ -3,6 +3,10 @@ set -euo pipefail
 python3 workloads/spark_fabric/manifest.py /out
 cmake -S workloads/spark_fabric -B build/spark-fabric -G Ninja -DCMAKE_CUDA_COMPILER=/usr/local/cuda/bin/nvcc -DCMAKE_BUILD_TYPE=Release
 cmake --build build/spark-fabric --target damer_launch --parallel 8
+set +e
+cmake --build build/spark-fabric --target transport_probe moe_decode --parallel 8 > /out/future-build.log 2>&1
+printf '%s\n' "$?" > /out/future-build-exit-code
+set -e
 python3 workloads/gpu_runtime/test_launch_paths.py build/spark-fabric/gpu_runtime/damer_launch > /out/contracts.log 2>&1
 for mode in conditional tail; do
   for dag in static dynamic; do

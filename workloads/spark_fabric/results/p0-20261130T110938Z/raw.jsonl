@@ -1,0 +1,2 @@
+{"experiment": "p0", "request": "003-p0-inventory", "host": "spark-9773", "status": "host_reset", "gpu_post_success": false, "evidence": "Coordinator observed both hosts reboot, uptime 0 min at 11:06 UTC; execution connections reset around 11:04 UTC."}
+{"experiment": "p0", "request": "003-p0-inventory", "host": "spark-d5fe", "status": "host_reset", "gpu_post_success": false, "evidence": "Coordinator observed both hosts reboot, uptime 0 min at 11:06 UTC; execution connections reset around 11:04 UTC."}

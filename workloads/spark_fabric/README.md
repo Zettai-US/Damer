@@ -3,7 +3,7 @@
 The sequence is P0, E0, EP=2 decode (E1/E1b), then the four-stage physical
 ring (E2). Runs use the Sparks only. Each request records its source commit,
 container image digest, host, driver, raw JSONL, logs and exit codes. Failed
-runs remain evidence. No performance results have been collected yet.
+runs remain evidence. P0 has a negative hardware outcome; no timing results have been collected yet.
 
 ## P0: direct GPU submission
 
@@ -103,3 +103,18 @@ Request `003-p0-inventory` lost both execution connections after native
 compilation (rc=255). Its available logs are retained in `results/p0-20261130T110643Z`.
 Probe status is unknown until remote files are recovered; this is not a
 direct-submission capability result.
+
+## P0 result: no — host reset
+
+Request `003-p0-inventory` rebooted both spark-9773 and spark-d5fe while
+`p0_probe` ran. Both execution connections reset around 11:04 UTC; the
+coordinator observed uptime of zero minutes at 11:06 UTC and closed P0.
+The tested GPU-visible mlx5 doorbell path is unusable on this configuration.
+The exact instruction causing the reset was not isolated; no successful CQ
+or payload-validation result was recovered. This outcome does not identify
+a driver defect or prove every other hardware configuration behaves the same.
+
+The coordinator observation and rejected recovery request are retained in
+`results/p0-20261130T110938Z`. Original execution logs remain in
+`results/p0-20261130T110643Z`. E1 and E2 use the one-core descriptor proxy.
+No further GPU mapping or access to NIC UAR, doorbell or device MMIO is run.

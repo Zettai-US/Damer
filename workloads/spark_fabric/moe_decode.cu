@@ -5,7 +5,7 @@
 #include <iostream>
 #include <memory>
 #include <string>
-#define NC(x) do {auto e=(x);if(e!=ncclSuccess)throw std::runtime_error(std::string(#x)+": "+ncclGetErrorString(e));}while(0)
+#define NC(x) do {auto nccl_status_=(x);if(nccl_status_!=ncclSuccess)throw std::runtime_error(std::string(#x)+": "+ncclGetErrorString(nccl_status_));}while(0)
 using namespace moe;
 static cudaGraphNode_t kernel(cudaGraph_t g,cudaGraphNode_t dep,void* f,void** args,dim3 grid,dim3 block) {
   cudaKernelNodeParams p{};p.func=f;p.gridDim=grid;p.blockDim=block;p.kernelParams=args;cudaGraphNode_t n;

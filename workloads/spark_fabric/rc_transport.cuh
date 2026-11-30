@@ -14,7 +14,7 @@
 #include <thread>
 
 #ifndef CU
-#define CU(x) do { auto e=(x); if(e!=cudaSuccess) throw std::runtime_error(std::string(#x)+": "+cudaGetErrorString(e)); } while(0)
+#define CU(x) do { auto cuda_status_=(x); if(cuda_status_!=cudaSuccess) throw std::runtime_error(std::string(#x)+": "+cudaGetErrorString(cuda_status_)); } while(0)
 #endif
 namespace spark {
 inline void require(bool b,const char* message) { if(!b)throw std::runtime_error(std::string(message)+": "+std::strerror(errno)); }
