@@ -1,0 +1,18 @@
+{
+  "source_directories": [
+    "workloads/spark_fabric/results/e2-20261130T125800Z"
+  ],
+  "observations": [],
+  "summary": [],
+  "primary_comparisons": [],
+  "two_stage_checks": [],
+  "failed": [],
+  "partial": [],
+  "unpaired": [],
+  "duplicate": [],
+  "latency_definition": "Stage-zero GPU globaltimer from before four submissions until every returned microbatch completes; no cross-host clock subtraction",
+  "tokens_definition": "Four times batch_per_microbatch per completed loop",
+  "cpu_definition": "Sum of measured process clocks across stages, proxy included and also reported separately",
+  "weight_definition": "Sum of logical BF16 matrix bytes across stages divided by stage-zero loop duration; not hardware DRAM traffic",
+  "wire_bytes": null
+}

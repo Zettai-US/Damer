@@ -1,0 +1,25 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   e77e646..71aa8b4  main       -> origin/main
+Previous HEAD position was e77e646 Record shared-core decode interference and bounded case failures
+HEAD is now at 8e038f8 Reconcile experiment scope with completed native evidence
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+ninja: no work to do.
+Traceback (most recent call last):
+  File "/repo/workloads/spark_fabric/run_e2.py", line 158, in <module>
+    main()
+  File "/repo/workloads/spark_fabric/run_e2.py", line 107, in main
+    control = RingControl(hosts, stage, args.case_timeout)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/repo/workloads/spark_fabric/run_e2.py", line 42, in __init__
+    control = PairControl(0 if sender else 1, outgoing if sender else incoming,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/repo/workloads/spark_fabric/run_e1.py", line 21, in __init__
+    self.sock, _ = listener.accept()
+                   ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 295, in accept
+    fd, addr = self._accept()
+               ^^^^^^^^^^^^^^
+TimeoutError: timed out

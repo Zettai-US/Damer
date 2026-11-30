@@ -1,0 +1,12 @@
+Cloning into '/home/yunwei37/damer-exp'...
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+HEAD is now at 8e038f8 Reconcile experiment scope with completed native evidence
+Traceback (most recent call last):
+  File "/repo/workloads/spark_fabric/manifest.py", line 29, in <module>
+    main()
+  File "/repo/workloads/spark_fabric/manifest.py", line 21, in main
+    host=os.environ['HOST'], request=os.environ['REQ_ID'], machine=platform.machine(),
+         ~~~~~~~~~~^^^^^^^^
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'HOST'
