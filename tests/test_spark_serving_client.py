@@ -58,6 +58,7 @@ class ServingClientTest(unittest.TestCase):
             self.assertTrue(row['valid'])
             self.assertEqual(row['usage']['completion_tokens'],17)
             self.assertEqual(row['tpot_ns'],(row['last_generation_ns']-row['ttft_ns'])/16)
+            self.assertEqual(row['standard_tpot_ns'],(row['end_to_end_ns']-row['ttft_ns'])/16)
             self.assertTrue(row['request']['messages'][0]['content'].startswith('Request nonce '))
 
     def test_stream_error_is_invalid_despite_successful_http_and_done(self):
@@ -71,6 +72,17 @@ class ServingClientTest(unittest.TestCase):
         self.assertTrue(rows[0]['valid'])
         self.assertIsNone(rows[0]['tpot_ns'])
         self.assertIsNone(rows[0]['output_tokens_per_second'])
+
+    def test_inconsistent_reasoning_usage_preserves_latency_only(self):
+        rows,_=self.run_request([
+            {'choices':[{'delta':{'reasoning_content':'Response'},'finish_reason':'length'}]},
+            {'choices':[],'usage':{'completion_tokens':32,'completion_tokens_details':{'reasoning_tokens':37}}},'[DONE]'])
+        row=rows[0]
+        self.assertTrue(row['valid'])
+        self.assertFalse(row['token_usage_consistent'])
+        self.assertIsNotNone(row['ttft_ns'])
+        for metric in ('tpot_ns','standard_tpot_ns','output_tokens_per_second','decode_tokens_per_second'):
+            self.assertIsNone(row[metric])
 
     def test_missing_done_is_invalid(self):
         rows,_=self.run_request([{'choices':[{'delta':{'content':'Response'},'finish_reason':'stop'}]}])

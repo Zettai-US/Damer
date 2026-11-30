@@ -81,8 +81,13 @@ def request(args, prompt, concurrency, index):
         row['end_to_end_ns']=time.monotonic_ns()-start
         row['finished_unix_ns']=time.time_ns()
         tokens=(row.get('usage') or {}).get('completion_tokens')
-        row['output_tokens_per_second']=tokens*1e9/row['end_to_end_ns'] if type(tokens) is int and row.get('valid') else None
-        row['decode_tokens_per_second']=1e9/row['tpot_ns'] if row.get('tpot_ns',0) and row.get('valid') else None
+        reasoning=((row.get('usage') or {}).get('completion_tokens_details') or {}).get('reasoning_tokens')
+        row['token_usage_consistent']=type(tokens) is int and tokens>0 and (reasoning is None or type(reasoning) is int and 0<=reasoning<=tokens)
+        row['standard_tpot_ns']=(row['end_to_end_ns']-first)/(tokens-1) if row['token_usage_consistent'] and tokens>1 and first is not None and row.get('valid') else None
+        row['output_tokens_per_second']=tokens*1e9/row['end_to_end_ns'] if row['token_usage_consistent'] and row.get('valid') else None
+        row['decode_tokens_per_second']=1e9/row['tpot_ns'] if row['token_usage_consistent'] and row.get('tpot_ns',0) and row.get('valid') else None
+        if not row['token_usage_consistent']:
+            row['tpot_ns']=None
         connection.close()
     return row
 
@@ -117,7 +122,8 @@ def main():
         source_commit=os.environ.get('SOURCE_COMMIT'),request_id=os.environ.get('REQ_ID'),host=os.environ.get('HOST'),
         load='closed-loop clients; each worker starts another request after its previous request completes',
         ttft='HTTP request start to first nonempty content or reasoning SSE delta at the client',
-        tpot='first-to-last generation-delta interval / (server-reported completion tokens - 1); unavailable without usage',
+        tpot='first-to-last generation-delta interval / (server-reported completion tokens - 1)',
+        standard_tpot='(end-to-end latency - TTFT) / (server-reported completion tokens - 1); token-normalized metrics require internally consistent usage',
         scope='Client and network timing; SSE chunk boundaries are not per-token device timestamps')
     manifest['client_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     if manifest['source_commit'] is None:
@@ -147,15 +153,17 @@ def main():
                     row=future.result();observations.append(row)
                     handle.write(json.dumps(row)+'\n');handle.flush()
             point_intervals[concurrency]=time.monotonic_ns()-begin
+            with (args.output/f'point-{concurrency}.json').open('x') as checkpoint:
+                json.dump(dict(concurrency=concurrency,wall_ns=point_intervals[concurrency],completed=len([r for r in observations if r['concurrency']==concurrency and r['valid']])),checkpoint);checkpoint.write('\n')
     summary=[]
     for concurrency in levels:
         rows=[r for r in observations if r['concurrency']==concurrency]
         valid=[r for r in rows if r['valid']]
-        point=dict(concurrency=concurrency,completed=len(valid),failed=len(rows)-len(valid))
-        known=[r['usage']['completion_tokens'] for r in valid if type((r.get('usage') or {}).get('completion_tokens')) is int]
+        point=dict(concurrency=concurrency,completed=len(valid),failed=len(rows)-len(valid),token_usage_consistent=sum(r['token_usage_consistent'] for r in valid))
+        known=[r['usage']['completion_tokens'] for r in valid if r['token_usage_consistent']]
         point.update(wall_ns=point_intervals[concurrency],
                      aggregate_output_tokens_per_second=sum(known)*1e9/point_intervals[concurrency] if len(known)==len(valid) and valid else None)
-        for metric in ('ttft_ns','tpot_ns','end_to_end_ns','output_tokens_per_second','decode_tokens_per_second'):
+        for metric in ('ttft_ns','tpot_ns','standard_tpot_ns','end_to_end_ns','output_tokens_per_second','decode_tokens_per_second'):
             values=[r[metric] for r in valid if r.get(metric) is not None]
             point[metric]=dict(samples=len(values),median=statistics.median(values) if values else None,
                                minimum=min(values) if values else None,maximum=max(values) if values else None)

@@ -1,0 +1,3 @@
+# Production gateway short request
+
+A clean request through damer-deepseek completed with a length finish, usage and stream termination. The raw response reports 75 input tokens, 32 completion tokens and 37 reasoning tokens. This is a successful client-path preflight; it is not a formal workload point. The response's token accounting is internally inconsistent, so its token-normalized summaries are retained as historical client output and excluded from performance claims. Client-observed first generation and full-stream timestamps remain raw evidence. The updated client records consistency explicitly and withholds token-normalized metrics for this condition.
