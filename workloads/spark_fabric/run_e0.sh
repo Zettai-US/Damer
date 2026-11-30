@@ -14,3 +14,5 @@ for mode in conditional tail; do
   done
 done
 python3 workloads/spark_fabric/run_e0.py --binary build/spark-fabric/gpu_runtime/damer_launch --output /out
+
+python3 workloads/spark_fabric/plot_e0.py /out

@@ -1,0 +1,12 @@
+{
+  "commit": "ffb064be4c814696f3994f929797d9c4d972e733",
+  "request": "001-p0",
+  "hosts": [
+    "spark-9773",
+    "spark-d5fe"
+  ],
+  "status": "build_failed",
+  "image_digest": null,
+  "driver": null,
+  "missing_provenance_reason": "Initial runner generated manifests after compilation; compilation failed. Per-host image build logs retained."
+}
