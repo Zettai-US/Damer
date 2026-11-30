@@ -20,7 +20,7 @@ def request(args, prompt, concurrency, index):
               max_tokens=args.output_tokens,temperature=0,seed=args.seed,stream=True,
               stream_options=dict(include_usage=True))
     row=dict(concurrency=concurrency,index=index,request=body,events=[],usage=None,valid=False)
-    start=time.monotonic_ns();first=None;last=None;done=False;finished=False
+    start=time.monotonic_ns();first=None;last=None;done=False;finished=False;failed=False
     try:
         connection.request('POST',endpoint.path or '/v1/chat/completions',body=json.dumps(body),
                            headers={'Content-Type':'application/json'})
@@ -41,7 +41,11 @@ def request(args, prompt, concurrency, index):
             if payload==b'[DONE]':
                 done=True
                 break
+            row['unparsed_event']=payload.decode('utf-8',errors='replace')
             event=json.loads(payload)
+            row.pop('unparsed_event',None)
+            if event.get('error'):
+                failed=True
             row['events'].append(dict(elapsed_ns=elapsed,data=event))
             if event.get('usage'):
                 row['usage']=event['usage']
@@ -53,8 +57,10 @@ def request(args, prompt, concurrency, index):
                     last=elapsed
                 if choice.get('finish_reason') is not None:
                     finished=True
+                    if choice.get('finish_reason')=='error':
+                        failed=True
         row.update(stream_done=done,finish_received=finished,ttft_ns=first,last_generation_ns=last,
-                   tpot_ns=None,valid=done and finished and first is not None)
+                   tpot_ns=None,valid=done and finished and first is not None and not failed)
         tokens=(row.get('usage') or {}).get('completion_tokens')
         if type(tokens) is int and tokens>1 and first is not None:
             row['tpot_ns']=(last-first)/(tokens-1)
