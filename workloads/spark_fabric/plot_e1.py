@@ -2,9 +2,11 @@
 """Pair both EP ranks and plot only validated, observed full-layer runs."""
 import argparse
 from collections import defaultdict
+import csv
 import json
 from pathlib import Path
 import statistics
+from analysis_common import measured_transport, paired_provenance, provenance, source_sets
 
 
 def percentile(values, q):
@@ -32,6 +34,7 @@ def main():
                 failed.append(row)
             if row.get('experiment') != 'e1' or row.get('valid') is not True:
                 continue
+            row.update(provenance(path, row))
             request = row.get('request') or path.parent.parent.name
             key = (request, row.get('label'), row['mode'], row['batch'], row['trial'])
             if row['rank'] in pairs[key]:
@@ -46,6 +49,11 @@ def main():
             unpaired.append(dict(key=key, ranks=list(ranks)))
             continue
         request, label, mode, batch, trial = key
+        if any(r['layers'] != 60 for r in ranks.values()):
+            raise ValueError('Full E1 observations require 60 layers')
+        for field in ('gemm_backend', 'interference'):
+            if len({r.get(field) for r in ranks.values()}) != 1:
+                raise ValueError(f'Paired ranks disagree on {field}')
         latency_us = max(r['device_step_ns'] for r in ranks.values()) / 1000
         record = dict(request=request, label=label, mode=mode, batch=batch, trial=trial,
                                  interference=ranks[0].get('interference', label.split('-')[0]),
@@ -57,6 +65,9 @@ def main():
                                  route_readbacks_per_token=sum(r['host_route_readbacks'] for r in ranks.values()) / batch,
                                  nccl_send_recv_calls_per_token=sum(r['nccl_send_recv_calls'] for r in ranks.values()) / batch,
                                  both_processes_completed=all(r.get('process_returncode') == 0 for r in ranks.values()))
+        record.update(paired_provenance(list(ranks.values())))
+        record.update(measured_transport(list(ranks.values()), batch))
+        record['maximum_absolute_error'] = max(r['max_abs_error'] for r in ranks.values())
         if all('effective_weight_gbs' in r for r in ranks.values()):
             record['effective_weight_gbs_min_rank'] = min(r['effective_weight_gbs'] for r in ranks.values())
         if all('cublas_host_calls' in r for r in ranks.values()):
@@ -68,10 +79,12 @@ def main():
     summary = []
     for (backend, interference, mode, batch), rows in sorted(groups.items()):
         result = dict(gemm_backend=backend, interference=interference, mode=mode, batch=batch, samples=len(rows))
+        result.update(source_sets(rows))
         for metric in ('latency_us', 'tokens_per_second', 'process_cpu_us_per_token',
                        'proxy_cpu_us_per_token', 'host_calls_per_token',
                        'route_readbacks_per_token', 'nccl_send_recv_calls_per_token',
-                       'effective_weight_gbs_min_rank', 'cublas_host_calls_per_token'):
+                       'effective_weight_gbs_min_rank', 'cublas_host_calls_per_token',
+                       'rdma_payload_bytes_per_token', 'proxy_descriptors_per_token'):
             if not all(metric in r for r in rows):
                 continue
             values = [r[metric] for r in rows]
@@ -86,13 +99,27 @@ def main():
                   host_calls_definition='Kernel and graph submissions; route readbacks and timed NCCL send/recv API calls listed separately',
                   latency_definition='Maximum of the two observed per-rank GPU globaltimer durations; no cross-host timestamp subtraction',
                   cpu_definition='Sum of measured rank CPU time divided by global batch; proxy CPU also listed separately',
+                  payload_definition='Recorded RDMA write lengths including arrival flags; no Ethernet/IP/RDMA overhead, unavailable for NCCL paths',
                   wire_bytes=None)
     (args.directory / 'e1-summary.json').write_text(json.dumps(report, indent=2) + '\n')
+    dimensions = ['gemm_backend', 'interference', 'mode', 'batch', 'samples']
+    metrics = sorted({key for r in summary for key, value in r.items() if isinstance(value, dict)})
+    columns = dimensions + [f'{metric}_{quantile}' for metric in metrics for quantile in ('p50', 'p99')]
+    columns += ['source_requests', 'source_commits']
+    with (args.directory / 'e1-summary.csv').open('w', newline='') as output:
+        writer = csv.DictWriter(output, fieldnames=columns)
+        writer.writeheader()
+        for r in summary:
+            flat = {key: r[key] for key in dimensions}
+            flat.update({f'{metric}_{q}': r[metric][q] for metric in metrics if metric in r for q in ('p50', 'p99')})
+            flat.update({key: ';'.join(r[key]) for key in ('source_requests', 'source_commits')})
+            writer.writerow(flat)
     if not summary:
         return
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
+    plt.rcParams['svg.hashsalt'] = 'damer-spark-20261130'
     for metric, label in (('latency_us', 'Decode duration (us)'),
                           ('process_cpu_us_per_token', 'Process CPU (us/token)'),
                           ('proxy_cpu_us_per_token', 'Proxy CPU (us/token)'),
@@ -114,7 +141,7 @@ def main():
             if ax.lines:
                 ax.legend()
         fig.tight_layout()
-        fig.savefig(args.directory / f'e1-{metric}.svg')
+        fig.savefig(args.directory / f'e1-{metric}.svg', metadata={'Date': None})
         fig.savefig(args.directory / f'e1-{metric}.png', dpi=180)
         plt.close(fig)
         if metric in ('latency_us', 'process_cpu_us_per_token', 'tokens_per_second'):
@@ -131,7 +158,7 @@ def main():
                 if ax.lines:
                     ax.legend()
             fig.tight_layout()
-            fig.savefig(args.directory / f'e1-primary-{metric}.svg')
+            fig.savefig(args.directory / f'e1-primary-{metric}.svg', metadata={'Date': None})
             fig.savefig(args.directory / f'e1-primary-{metric}.png', dpi=180)
             plt.close(fig)
 

@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import statistics
 from plot_e1 import percentile
+from analysis_common import measured_transport, paired_provenance, provenance, same_sources, source_sets
 
 
 def main():
@@ -27,6 +28,7 @@ def main():
                 failed.append(row)
             if experiment not in ('e2', 'e2-smoke') or row.get('valid') is not True:
                 continue
+            row.update(provenance(path, row))
             key = (row['request'], row['label'], row['mode'], row['batch_per_microbatch'], row['trial'], row['stages'])
             if row['stage'] in grouped[key]:
                 duplicate.append(dict(key=key, stage=row['stage'], source=str(path)))
@@ -60,6 +62,8 @@ def main():
                            aggregate_logical_weight_gbs=sum(r['logical_weight_bytes'] for r in ranks.values()) / stage0['stage0_loop_ns'],
                            maximum_absolute_error=max(r['max_abs_error'] for r in ranks.values()),
                            completed=all(r.get('process_returncode') == 0 for r in ranks.values()))
+        observation.update(paired_provenance(list(ranks.values())))
+        observation.update(measured_transport(list(ranks.values()), tokens))
         if not observation['completed']:
             partial.append(observation)
         elif stages == 2:
@@ -72,10 +76,15 @@ def main():
     summary = []
     for (interference, mode, transport, batch), rows in sorted(groups.items()):
         record = dict(interference=interference, mode=mode, transport=transport, batch_per_microbatch=batch, microbatches=4, samples=len(rows))
+        record.update(source_sets(rows))
         for metric in ('latency_us', 'tokens_per_second', 'process_cpu_us_per_token', 'proxy_cpu_us_per_token',
                        'host_submissions_per_token', 'route_readbacks_per_token', 'aggregate_logical_weight_gbs'):
             values = [r[metric] for r in rows]
             record[metric] = dict(p50=statistics.median(values), p99=percentile(values, .99))
+        for metric in ('rdma_payload_bytes_per_token', 'proxy_descriptors_per_token', 'host_rdma_writes_per_token'):
+            if all(metric in r for r in rows):
+                values = [r[metric] for r in rows]
+                record[metric] = dict(p50=statistics.median(values), p99=percentile(values, .99))
         summary.append(record)
     clean = {(r['mode'], r['transport'], r['batch_per_microbatch']): r for r in summary if r['interference'] == 'clean'}
     for row in summary:
@@ -84,18 +93,25 @@ def main():
             row['latency_degradation_p50'] = row['latency_us']['p50'] / baseline['latency_us']['p50']
     index = {(r['interference'], r['mode'], r['transport'], r['batch_per_microbatch']): r for r in summary}
     comparisons = []
+    comparison_exclusions = []
     for row in summary:
         if row['mode'] != 'd':
             continue
         baseline = index.get((row['interference'], 'b1', row['transport'], row['batch_per_microbatch']))
         if baseline:
+            if not same_sources(baseline, row):
+                comparison_exclusions.append(dict(interference=row['interference'], transport=row['transport'],
+                    batch_per_microbatch=row['batch_per_microbatch'], reason='B1/D source requests or commits differ'))
+                continue
             comparisons.append(dict(
                 interference=row['interference'], transport=row['transport'], batch_per_microbatch=row['batch_per_microbatch'],
+                source_requests=row['source_requests'], source_commits=row['source_commits'],
                 b1_samples=baseline['samples'], d_samples=row['samples'],
                 b1_latency_us_p50=baseline['latency_us']['p50'], d_latency_us_p50=row['latency_us']['p50'],
                 b1_over_d_latency_p50=baseline['latency_us']['p50'] / row['latency_us']['p50']))
     report = dict(source_directories=[str(p) for p in sources], observations=observations, summary=summary,
                   primary_comparisons=comparisons,
+                  comparison_exclusions=comparison_exclusions,
                   two_stage_checks=smoke, failed=failed, partial=partial, unpaired=unpaired, duplicate=duplicate,
                   latency_definition='Stage-zero GPU globaltimer from before four submissions until every returned microbatch completes; no cross-host clock subtraction',
                   tokens_definition='Four times batch_per_microbatch per completed loop',
@@ -104,21 +120,25 @@ def main():
     (args.directory / 'e2-summary.json').write_text(json.dumps(report, indent=2) + '\n')
     columns = ['interference', 'mode', 'transport', 'batch_per_microbatch', 'microbatches', 'samples']
     metrics = ('latency_us', 'tokens_per_second', 'process_cpu_us_per_token', 'proxy_cpu_us_per_token',
-               'host_submissions_per_token', 'route_readbacks_per_token', 'aggregate_logical_weight_gbs')
+               'host_submissions_per_token', 'route_readbacks_per_token', 'aggregate_logical_weight_gbs',
+               'rdma_payload_bytes_per_token', 'proxy_descriptors_per_token', 'host_rdma_writes_per_token')
     columns += [f'{metric}_{quantile}' for metric in metrics for quantile in ('p50', 'p99')]
+    columns += ['source_requests', 'source_commits']
     with (args.directory / 'e2-summary.csv').open('w', newline='') as output:
         writer = csv.DictWriter(output, fieldnames=columns)
         writer.writeheader()
         for row in summary:
             flat = {column: row[column] for column in columns[:6]}
             flat.update({f'{metric}_{quantile}': row[metric][quantile]
-                         for metric in metrics for quantile in ('p50', 'p99')})
+                         for metric in metrics if metric in row for quantile in ('p50', 'p99')})
+            flat.update({key: ';'.join(row[key]) for key in ('source_requests', 'source_commits')})
             writer.writerow(flat)
     if not summary:
         return
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
+    plt.rcParams['svg.hashsalt'] = 'damer-spark-20261130'
     for metric, title in [('latency_us', 'Pipeline loop duration (us)'), ('tokens_per_second', 'Tokens/s'),
                           ('process_cpu_us_per_token', 'Process CPU (us/token)'), ('proxy_cpu_us_per_token', 'Proxy CPU (us/token)'),
                           ('host_submissions_per_token', 'Host submissions/token'),
@@ -141,7 +161,7 @@ def main():
                     ax.legend()
                 fig.tight_layout()
                 suffix = '' if interference == 'clean' else f'-{interference}'
-                fig.savefig(args.directory / f'e2-{comparison}-{metric}{suffix}.svg')
+                fig.savefig(args.directory / f'e2-{comparison}-{metric}{suffix}.svg', metadata={'Date': None})
                 fig.savefig(args.directory / f'e2-{comparison}-{metric}{suffix}.png', dpi=180)
                 plt.close(fig)
 

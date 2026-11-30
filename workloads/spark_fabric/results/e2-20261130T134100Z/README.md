@@ -1,6 +1,6 @@
 # E2 same-transport four-stage result, request 017
 
-All four request processes and all 64 case processes exited zero. All 320 stage records passed the state and numerical reference with zero maximum absolute error. There are 80 complete four-stage observations: B1 and D, eight batches 1..128, five trials each. No failed, partial, duplicate, unpaired or budget-pending case is present.
+All four request processes and all 64 case processes exited zero. All 320 stage records passed the numerical reference tolerance. State errors were zero; the maximum absolute numerical error was `1.05053186417e-6`. There are 80 complete four-stage observations: B1 and D, eight batches 1..128, five trials each. No failed, partial, duplicate, unpaired or budget-pending case is present.
 
 B1 is **host-driven, same transport**: four host workers poll arrivals, submit actual-count cuBLAS stage work, synchronize their streams and post RC writes directly. D uses GPU control, GPU-written descriptors, GPU arrival polling and one pinned descriptor proxy per host. Both use the same registered pinned-memory payload, adjacent physical links and RC write implementation. B1 has no proxy; D proxy CPU is included in process CPU and also reported separately. The expert submission organization also differs, as documented in the main README.
 

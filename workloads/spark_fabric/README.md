@@ -5,6 +5,12 @@ ring (E2). Runs use the Sparks only. Each request records its source commit,
 container image digest, host, driver, raw JSONL, logs and exit codes. Failed
 runs remain evidence. P0 has a negative hardware outcome. E0 has validated native timing results.
 
+The [combined measured report](results/summary-20261130T134100Z/README.md)
+collects P0's outcome, E0 launch costs, clean and interference E1 results,
+and E2's same-RC baseline. It includes latency and CPU tables, ratio figures,
+and an evidence inventory with SHA256 hashes. E1's large-batch regressions,
+E1b timeouts and the failed E2 NCCL/Mesh baselines remain explicit.
+
 ## P0: direct GPU submission
 
 `p0_probe` creates one RC queue pair per host on the adjacent 10.100.0.0/30
@@ -381,7 +387,8 @@ values to Docker. This startup failure supplies no PP=4 performance value.
 
 [Request 015 evidence](results/e2-20261130T131500Z/README.md) contains
 25 complete four-stage D observations at batches 1..16, five trials each,
-with zero reference error on all four stages. Its B1 cases failed because
+with zero state errors and maximum absolute numerical error
+`1.05053186417e-6`, within the reference tolerance. Its B1 cases failed because
 NCCL's merged network device connected GIDs on unrelated physical edges.
 No B1/D performance ratio follows from these observations.
 
@@ -425,8 +432,9 @@ execution differences are part of the comparison. Request 017 validated this pat
 
 [Request 017 evidence](results/e2-20261130T134100Z/README.md) contains
 80 complete four-stage observations for B1 and D across all eight batches
-1..128, five trials each. All 320 stage references passed exactly and all
-64 case processes exited zero. There are no failed, partial or pending
+1..128, five trials each. All 320 stage references passed the tolerance and all
+64 case processes exited zero. Maximum absolute numerical error was
+`1.05053186417e-6`; state errors were zero. There are no failed, partial or pending
 cases. These same-revision comparisons use only request 017: B1/D median
 loop ratios are 1.086 at batch 1, 1.040 at 2, and 1.008–1.024 at 4..128.
 B1 is labelled **host-driven, same transport**. Its four host workers and

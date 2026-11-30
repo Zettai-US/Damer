@@ -1,0 +1,8 @@
+All 80 E2 loops: same source, four hosts, reference passed tolerance, exact payload/descriptor accounting, bounded proxy/process CPU. Maximum numerical error 1.05053186417e-6.
+All 345 E1 pairs: two hosts, manifest commit, proxy CPU included, clean/isolated/shared coverage intact.
+workloads/spark_fabric/results/e1b-20261130T123600Z/e1-summary.json: all original summary measurements unchanged (69 points).
+workloads/spark_fabric/results/e2-20261130T134100Z/e2-summary.json: all original summary measurements unchanged (16 points).
+Report JSON, README, PNG and SVG are byte-identical on repeat generation.
+Pooling earlier D-only request 015 data excludes all five mismatched-source B1/D ratios; same-source request 017 ratios at 32/64/128 remain.
+All 622 evidence SHA256 hashes match their retained files.
+Python analysis modules compile successfully. No local GPU execution; no Spark execution after release.
