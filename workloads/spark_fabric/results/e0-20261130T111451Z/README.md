@@ -12,8 +12,9 @@ Figures and analysis come from `../../plot_e0.py`. Raw JSONL retains original
 units: `gpu_ms` and `process_cpu_ms` are milliseconds for ten submissions;
 `device_task_ns` is the accumulated device interval in nanoseconds. Every
 figure divides by tasks times repeats and displays microseconds per task.
-The original summary preserves raw-field names although its values have
-already been converted to microseconds per task; see its explicit units map.
+Both summaries preserve raw-field names although their values have already
+been converted to microseconds per task. The top-level summary includes an
+explicit units map; the native Spark summary is retained unchanged.
 CUDA event intervals include submission gaps; globaltimer spans initialization
 through the final task of each submission. Setup, graph construction and
 warmup are outside the measured region. CPU values use the process CPU clock,
