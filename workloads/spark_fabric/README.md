@@ -356,3 +356,10 @@ The pipeline runner also accepts `--interference isolated` and
 stress placement and shutdown status per host. Analysis keeps placements
 separate and computes degradation only against measured clean cases.
 This option is prepared; it has not yet produced a four-stage result.
+
+`plot_e2.py` also exports `e2-summary.csv` with observed p50/p99 and sample
+counts, and JSON primary B1/D latency ratios only where both modes have
+completed full-ring observations at the same batch and placement. Host
+submission and aggregate logical weight-throughput figures use those same
+validated stage-zero-timed loops. Missing or two-stage cases supply no
+full-ring values.

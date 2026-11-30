@@ -2,6 +2,7 @@
 """Summarize validated pipeline rounds using only stage zero's loop timer."""
 import argparse
 from collections import defaultdict
+import csv
 import json
 from pathlib import Path
 import statistics
@@ -78,20 +79,47 @@ def main():
         baseline = clean.get((row['mode'], row['batch_per_microbatch']))
         if baseline and row['interference'] != 'clean':
             row['latency_degradation_p50'] = row['latency_us']['p50'] / baseline['latency_us']['p50']
+    index = {(r['interference'], r['mode'], r['batch_per_microbatch']): r for r in summary}
+    comparisons = []
+    for row in summary:
+        if row['mode'] != 'd':
+            continue
+        baseline = index.get((row['interference'], 'b1', row['batch_per_microbatch']))
+        if baseline:
+            comparisons.append(dict(
+                interference=row['interference'], batch_per_microbatch=row['batch_per_microbatch'],
+                b1_samples=baseline['samples'], d_samples=row['samples'],
+                b1_latency_us_p50=baseline['latency_us']['p50'], d_latency_us_p50=row['latency_us']['p50'],
+                b1_over_d_latency_p50=baseline['latency_us']['p50'] / row['latency_us']['p50']))
     report = dict(source_directories=[str(p) for p in sources], observations=observations, summary=summary,
+                  primary_comparisons=comparisons,
                   two_stage_checks=smoke, failed=failed, partial=partial, unpaired=unpaired, duplicate=duplicate,
                   latency_definition='Stage-zero GPU globaltimer from before four submissions until every returned microbatch completes; no cross-host clock subtraction',
                   tokens_definition='Four times batch_per_microbatch per completed loop',
                   cpu_definition='Sum of measured process clocks across stages, proxy included and also reported separately',
                   weight_definition='Sum of logical BF16 matrix bytes across stages divided by stage-zero loop duration; not hardware DRAM traffic', wire_bytes=None)
     (args.directory / 'e2-summary.json').write_text(json.dumps(report, indent=2) + '\n')
+    columns = ['interference', 'mode', 'batch_per_microbatch', 'microbatches', 'samples']
+    metrics = ('latency_us', 'tokens_per_second', 'process_cpu_us_per_token', 'proxy_cpu_us_per_token',
+               'host_submissions_per_token', 'route_readbacks_per_token', 'aggregate_logical_weight_gbs')
+    columns += [f'{metric}_{quantile}' for metric in metrics for quantile in ('p50', 'p99')]
+    with (args.directory / 'e2-summary.csv').open('w', newline='') as output:
+        writer = csv.DictWriter(output, fieldnames=columns)
+        writer.writeheader()
+        for row in summary:
+            flat = {column: row[column] for column in columns[:5]}
+            flat.update({f'{metric}_{quantile}': row[metric][quantile]
+                         for metric in metrics for quantile in ('p50', 'p99')})
+            writer.writerow(flat)
     if not summary:
         return
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
     for metric, title in [('latency_us', 'Pipeline loop duration (us)'), ('tokens_per_second', 'Tokens/s'),
-                          ('process_cpu_us_per_token', 'Process CPU (us/token)'), ('proxy_cpu_us_per_token', 'Proxy CPU (us/token)')]:
+                          ('process_cpu_us_per_token', 'Process CPU (us/token)'), ('proxy_cpu_us_per_token', 'Proxy CPU (us/token)'),
+                          ('host_submissions_per_token', 'Host submissions/token'),
+                          ('aggregate_logical_weight_gbs', 'Aggregate logical weight GB/s')]:
         for interference in sorted({r['interference'] for r in summary}):
             for comparison, modes in [('primary', ('b1', 'd')), ('all', ('b1', 'b2', 'd'))]:
                 fig, ax = plt.subplots(figsize=(5.2, 3.5))
