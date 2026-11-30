@@ -64,6 +64,7 @@ def main():
     ap.add_argument('--stages', choices=(2, 4), type=int, default=2)
     ap.add_argument('--batches', default='1,4')
     ap.add_argument('--modes', default='b1,b2,d')
+    ap.add_argument('--transport', choices=('nccl', 'rc'), default='nccl')
     ap.add_argument('--samples', type=int, default=2)
     ap.add_argument('--case-timeout', type=int, default=180)
     ap.add_argument('--budget-seconds', type=int, default=900)
@@ -75,7 +76,7 @@ def main():
     if not batches or any(b < 1 or b > 128 for b in batches) or not set(modes) <= {'b1', 'b2', 'd'} or not 1 <= args.samples <= 5:
         ap.error('invalid pipeline configuration')
     hosts = RING if args.stages == 4 else PAIR
-    plan = dict(hosts=hosts, layers_per_stage=15, microbatches=4, samples=args.samples, interference=args.interference,
+    plan = dict(hosts=hosts, layers_per_stage=15, microbatches=4, samples=args.samples, interference=args.interference, transport=args.transport,
                 links=[link(h, hosts[(i + 1) % len(hosts)]) for i, h in enumerate(hosts)],
                 cases=[dict(batch_per_microbatch=b, mode=m) for b in batches for m in modes])
     if args.plan_only:
@@ -135,7 +136,7 @@ def main():
                     continue
                 label = f'{args.interference}-{mode}-{batch}'
                 command = ['build/spark-fabric/pipeline_decode', '--mode', mode, '--stage', str(stage), '--stages', str(args.stages),
-                           '--batch', str(batch), '--samples', str(args.samples), '--in-local', incoming, '--in-peer', incoming_peer,
+                           '--transport', args.transport, '--batch', str(batch), '--samples', str(args.samples), '--in-local', incoming, '--in-peer', incoming_peer,
                            '--in-device', in_device, '--out-local', outgoing, '--out-peer', outgoing_peer, '--out-device', out_device]
                 success = run(command, args.output, label, args.case_timeout, experiment='e2')
                 if not control.all(success):

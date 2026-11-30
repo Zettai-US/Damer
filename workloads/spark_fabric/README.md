@@ -392,3 +392,27 @@ additional checkout or host installation is required. The request records
 the dependency revision, source and library hashes and explicitly selects
 `NCCL_NET=Mesh`; native logs must establish the chosen RDMA connections.
 This dependency build has passed locally; native operation remains untested.
+
+
+## E2 same-transport host baseline
+
+Request 016 completed all remaining D batches 32/64/128 with five trials and
+valid references on all stages. Together with request 015, D has 40 complete
+four-stage loops across all eight batches. Mesh NCCL did not provide a
+completed four-stage baseline; its failed and partial records are preserved
+in [request 016 evidence](results/e2-20261130T133300Z/README.md).
+
+`run_e2.py --transport rc --modes b1,d` selects B1 **host-driven, same
+transport**: four host workers poll incoming flags, launch actual-count
+cuBLAS stage work, synchronize their streams, then directly post the payload
+and flag through the same RC endpoint used by D. Both paths allocate payload
+in verbs-registered `cudaHostAlloc` memory and use identical adjacent-link
+QP setup and synchronous write completion. B1 has no descriptor proxy
+thread; its direct posts are `host_rdma_writes`, while D retains one pinned
+proxy thread and reports `proxy_descriptors` and proxy CPU separately.
+Host worker arrival spinning is included in process CPU. D makes decisions
+through device tail graphs, GPU-written descriptors and GPU flag polling.
+The baseline still reads expert counts to the host and submits expert GEMMs
+individually; D groups actual counts through device graph selection. These
+execution differences are part of the comparison. This path compiles locally;
+its native correctness and timing require the final bounded request.

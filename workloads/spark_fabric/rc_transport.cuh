@@ -12,6 +12,7 @@
 #include <stdexcept>
 #include <string>
 #include <thread>
+#include <mutex>
 
 #ifndef CU
 #define CU(x) do { auto cuda_status_=(x); if(cuda_status_!=cudaSuccess) throw std::runtime_error(std::string(#x)+": "+cudaGetErrorString(cuda_status_)); } while(0)
@@ -77,6 +78,7 @@ __device__ inline bool arrival(uint32_t* flag,uint32_t expected,Descriptor* q) {
 }
 class Proxy {
   ibv_context* ctx_=nullptr;ibv_pd* pd_=nullptr;ibv_cq* cq_=nullptr;ibv_qp* qp_=nullptr;ibv_mr* mr_=nullptr;
+  std::mutex post_mutex_;
   Descriptor* q_=nullptr;std::thread thread_;clockid_t thread_clock_{};
   char* base_;size_t size_;uint64_t remote_;uint32_t rkey_;
   std::atomic<uint64_t> descriptors_{0},bytes_{0};std::atomic<int> pinned_cpu_{-1};
@@ -92,19 +94,7 @@ class Proxy {
       if(produced==__atomic_load_n(&q_->consumed,__ATOMIC_RELAXED)) {std::this_thread::yield();continue;}
       uint64_t src=q_->source_offset,dst=q_->destination_offset;uint32_t n=q_->bytes;
       if(src>size_||dst>size_||n>size_-src||n>size_-dst) {__atomic_store_n(&q_->error,5,__ATOMIC_RELEASE);break;}
-      ibv_sge sge{uint64_t(base_+src),n,mr_->lkey};ibv_send_wr wr{},*bad=nullptr;
-      wr.wr_id=produced;wr.sg_list=&sge;wr.num_sge=1;wr.opcode=IBV_WR_RDMA_WRITE;wr.send_flags=IBV_SEND_SIGNALED;
-      wr.wr.rdma.remote_addr=remote_+dst;wr.wr.rdma.rkey=rkey_;
-      if(ibv_post_send(qp_,&wr,&bad)) {__atomic_store_n(&q_->error,6,__ATOMIC_RELEASE);break;}
-      ibv_wc wc{};auto begin=std::chrono::steady_clock::now();bool complete=false;
-      while(!__atomic_load_n(&q_->stop,__ATOMIC_ACQUIRE)) {
-        int k=ibv_poll_cq(cq_,1,&wc);
-        if(k<0||(k>0&&wc.status!=IBV_WC_SUCCESS))break;
-        if(k>0){complete=true;break;}
-        if(std::chrono::steady_clock::now()-begin>std::chrono::seconds(8))break;
-      }
-      if(!complete) {__atomic_store_n(&q_->error,7,__ATOMIC_RELEASE);break;}
-      ++descriptors_;bytes_+=n;
+      try {post(src,dst,n);}catch(...) {__atomic_store_n(&q_->error,7,__ATOMIC_RELEASE);break;}
       __atomic_store_n(&q_->consumed,produced,__ATOMIC_RELEASE);
     }
   }
@@ -128,8 +118,24 @@ class Proxy {
     bootstrap.barrier();if(active) {thread_=std::thread([this]{run();});
       require(pthread_getcpuclockid(thread_.native_handle(),&thread_clock_)==0,"proxy clock");}
   }
+  void post(uint64_t src,uint64_t dst,uint32_t n) {
+    std::lock_guard<std::mutex> guard(post_mutex_);
+    require(src<=size_&&dst<=size_&&n<=size_-src&&n<=size_-dst,"RDMA bounds");
+    ibv_sge sge{uint64_t(base_+src),n,mr_->lkey};ibv_send_wr wr{},*bad=nullptr;
+    wr.sg_list=&sge;wr.num_sge=1;wr.opcode=IBV_WR_RDMA_WRITE;wr.send_flags=IBV_SEND_SIGNALED;
+    wr.wr.rdma.remote_addr=remote_+dst;wr.wr.rdma.rkey=rkey_;
+    require(ibv_post_send(qp_,&wr,&bad)==0,"RDMA post");
+    auto begin=std::chrono::steady_clock::now();
+    for(;;) {
+      ibv_wc wc{};int k=ibv_poll_cq(cq_,1,&wc);
+      require(k>=0&&(k==0||wc.status==IBV_WC_SUCCESS),"RDMA completion");
+      if(k)break;
+      require(std::chrono::steady_clock::now()-begin<std::chrono::seconds(8),"RDMA completion timeout");
+    }
+    ++descriptors_;bytes_+=n;
+  }
   Descriptor* queue() const {return q_;}
-  double cpu_seconds() const {return seconds(thread_clock_);}
+  double cpu_seconds() const {return thread_.joinable()?seconds(thread_clock_):0;}
   uint64_t descriptors() const {return descriptors_.load();}uint64_t bytes() const {return bytes_.load();}
   int cpu() const {return pinned_cpu_.load();}
   ~Proxy() {
