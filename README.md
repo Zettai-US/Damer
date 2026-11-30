@@ -33,7 +33,7 @@ MoE/control measurements, not complete application decode.
 [Phase-2 preparation](workloads/spark_fabric/README.md) adds live-count static
 graphs with matched WMMA device graphs, compiled bpftime descriptor policies,
 pinned NCCL EP source builds, and revision-pinned real serving weights.
-CUDA 13 local compilation passes; native phase-2 measurements are pending.
+CUDA 13 local compilation passes. The [first native phase-2 result](workloads/spark_fabric/results/b2s-20261130T194302Z/README.md) favors static live-count graphs over matched WMMA device-selected graphs; descriptor-policy measurements remain pending.
 The separate manuscript now includes phase-1 evidence and verified citations,
 compiles with latexmk, and fits 12 body pages.
 

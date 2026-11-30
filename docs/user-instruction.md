@@ -16,3 +16,13 @@ Use the one existing checkout and build output. Do not create a branch, stash,
 worktree, clone or source copy. Preserve raw evidence. E3 is removed. GPU-visible
 NIC MMIO is closed after the P0 host resets. Only the four Sparks execute work.
 No host installation or networking, driver, service or kernel changes.
+
+## 2026-11-30, paper handoff
+
+The coordinator relayed a new operator decision in lane/resume-msg.md:
+
+> the paper is written by the coordinator from now on. Do not edit, commit to or push /workspaces/paper any more, and do not build it. Stop PAPER work now; continue only with the CODE and experiment items
+
+This ends the earlier phase-2 permission to edit or build the separate paper.
+The last paper commit before receipt is 96a9956. Further results and figures
+are delivered only through this repository. Code and experiment work continues.

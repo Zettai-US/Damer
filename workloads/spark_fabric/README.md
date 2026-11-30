@@ -527,3 +527,11 @@ unavailable; chunks are never counted as tokens. Warmup is separate. The
 client does not export router traces; those require a separate engine
 instrumentation pass outside the timed serving campaign. No serving
 measurement has been produced by this client yet.
+
+Request 019 natively validates live-count static graphs and the matched WMMA
+D variant. [Measured comparison](results/b2s-20261130T194302Z/README.md):
+90 complete paired EP observations, 45 equal-tile/weight/payload matched steps,
+and 12 two-stage pipeline checks. Static graphs are 2.530--4.023 times faster
+than WMMA D in this run. Default cuBLAS D is a separate, unmeasured comparison
+within that request. Background downloads were active; fixed-order five-step
+measurements establish neither significance nor stable tails.

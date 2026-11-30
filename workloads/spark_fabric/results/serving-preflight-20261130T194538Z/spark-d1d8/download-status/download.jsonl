@@ -1,0 +1,45 @@
+{"time": 1796066480.4059005, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "README.md", "status": "start", "offset": 0}
+{"time": 1796066480.4061368, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "README.md", "status": "verified", "bytes": 7375, "sha256": "e5b94945fe8c6df3de7d0c589ea8bb86a745e039a6e56cf399366d5f1ccba208"}
+{"time": 1796066480.5091898, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "chat_template.jinja", "status": "start", "offset": 0}
+{"time": 1796066480.5095615, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "chat_template.jinja", "status": "verified", "bytes": 7756, "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"}
+{"time": 1796066480.6131976, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "config.json", "status": "start", "offset": 0}
+{"time": 1796066480.6139042, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "config.json", "status": "verified", "bytes": 16964, "sha256": "8058591f5ffb5bdacf6cdd87a0d1db126a12cf19259257aec25a91ec22918779"}
+{"time": 1796066480.7189472, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "generation_config.json", "status": "start", "offset": 0}
+{"time": 1796066480.7191694, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "generation_config.json", "status": "verified", "bytes": 244, "sha256": "303aba891d66ab63908a7b3cc9163bcb835fdf8b9f6301c73216f3f1eb3992dd"}
+{"time": 1796066480.8282871, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "hf_quant_config.json", "status": "start", "offset": 0}
+{"time": 1796066480.8287857, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "hf_quant_config.json", "status": "verified", "bytes": 11901, "sha256": "f5f3730bc4233c54c7e632884d6d29a6e82bc3e66ae6da8e46e14ce441a1da1b"}
+{"time": 1796066481.02621, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "start", "offset": 0}
+{"time": 1796066511.0367665, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 838860800}
+{"time": 1796066541.249106, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 1715470336}
+{"time": 1796066571.279073, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 2654994432}
+{"time": 1796066601.3524463, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 3615490048}
+{"time": 1796066631.4484754, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 4466933760}
+{"time": 1796066661.5153394, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 5343543296}
+{"time": 1796066691.5720007, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 6178209792}
+{"time": 1796066721.6586404, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 7054819328}
+{"time": 1796066751.6604292, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 7830765568}
+{"time": 1796066781.7570841, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 8715763712}
+{"time": 1796066811.8287718, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 9634316288}
+{"time": 1796066842.0176153, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 10427039744}
+{"time": 1796066872.042484, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 11249123328}
+{"time": 1796066902.0871356, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 12117344256}
+{"time": 1796066932.3233294, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 12964593664}
+{"time": 1796066962.3742251, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 13816037376}
+{"time": 1796066992.5245914, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 14659092480}
+{"time": 1796067022.6044924, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 15531507712}
+{"time": 1796067052.6709301, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 16307453952}
+{"time": 1796067082.8669147, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 17137926144}
+{"time": 1796067112.9349453, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 17955815424}
+{"time": 1796067143.062857, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 18815647744}
+{"time": 1796067173.2167141, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 19616759808}
+{"time": 1796067203.2670116, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 20476592128}
+{"time": 1796067233.3285284, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 21395144704}
+{"time": 1796067263.4497807, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 22183673856}
+{"time": 1796067293.459116, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 23043506176}
+{"time": 1796067323.4652462, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "progress", "bytes": 23991418880}
+{"time": 1796067381.7211056, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00001-of-00011.safetensors", "status": "verified", "bytes": 25006915537, "sha256": "187392086d5ec023baec0629dea0a87dc8410a458bf05df29852993acd278383"}
+{"time": 1796067382.1638122, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00002-of-00011.safetensors", "status": "start", "offset": 0}
+{"time": 1796067412.2185547, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00002-of-00011.safetensors", "status": "progress", "bytes": 817889280}
+{"time": 1796067442.243832, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00002-of-00011.safetensors", "status": "progress", "bytes": 1619001344}
+{"time": 1796067472.4878972, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00002-of-00011.safetensors", "status": "progress", "bytes": 2571108352}
+{"time": 1796067502.6318038, "repository": "nvidia/Qwen3.5-397B-A17B-NVFP4", "file": "model-00002-of-00011.safetensors", "status": "progress", "bytes": 3225419776}

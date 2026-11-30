@@ -1,0 +1,166 @@
+{
+  "request": "020-serving-preflight",
+  "source_commit": "a5063be",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "947fc89057754a473bd08597f85370fc992e772e36c230298c120a93450f741b"
+    },
+    {
+      "path": "analyze.py",
+      "sha256": "2ac2d617c148fdc087fd42191bb9a022e371991db2cd70fc0b173a1b23540e6d"
+    },
+    {
+      "path": "done",
+      "sha256": "689669886b3303fb34fe7504daa1c917fd29e27a8bf343be4b174f870c7ebc03"
+    },
+    {
+      "path": "request.sh",
+      "sha256": "41299ef95229cdd63ef859d28583926b819cc753d8be158db087ab73a03db206"
+    },
+    {
+      "path": "run-spark-44d7.log",
+      "sha256": "a03da3a06423ac402a4fc7c4be7d47bdf186754d0daebdf1571ddae00bd24452"
+    },
+    {
+      "path": "run-spark-9773.log",
+      "sha256": "853497634c856fbee6e99908dfb8207e848a6a231b2f2a78e72f4477671774c9"
+    },
+    {
+      "path": "run-spark-d1d8.log",
+      "sha256": "a03da3a06423ac402a4fc7c4be7d47bdf186754d0daebdf1571ddae00bd24452"
+    },
+    {
+      "path": "run-spark-d5fe.log",
+      "sha256": "853497634c856fbee6e99908dfb8207e848a6a231b2f2a78e72f4477671774c9"
+    },
+    {
+      "path": "spark-44d7/disk.txt",
+      "sha256": "2048e122e41b6ced74025fad91c6827bda2dfb8f5839f2e40bff9c2441ec5d20"
+    },
+    {
+      "path": "spark-44d7/download-container.txt",
+      "sha256": "a4ecc5c87d811bbff7a118c17ef8cf83318cb623a103c15b8549089aa2a7f0ac"
+    },
+    {
+      "path": "spark-44d7/download-status/Qwen3.5-397B-A17B-NVFP4-manifest.json",
+      "sha256": "f52181a8d642e0d6e21c7bf5f3908ad38eef440ce6453429c83d65aee4aecc8e"
+    },
+    {
+      "path": "spark-44d7/download-status/download.jsonl",
+      "sha256": "3b932a370890198f0b4904bc9fa60bd7b1c33e3f3097f4f6290fdc5c3a8f725c"
+    },
+    {
+      "path": "spark-44d7/download-status/worker.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-44d7/memory.txt",
+      "sha256": "4b624576293093d1a5adf50ffa9d8f53a1d3d11401bef76276ac135ceb860e61"
+    },
+    {
+      "path": "spark-44d7/serving-image.txt",
+      "sha256": "ce085dd42396d8c9314c1088bbf78d5c99f6b9d9dbe50445f22fa76f61d56fd2"
+    },
+    {
+      "path": "spark-44d7/serving-support.json",
+      "sha256": "30fe6b92d3458ccc5b0c3b7ba6faee5615dae6b89c167cc80a9dc9b3c52d5a2b"
+    },
+    {
+      "path": "spark-9773/disk.txt",
+      "sha256": "c246312332b2b0988988649e8a9fc65db1394e99db551114b9cfad942f928383"
+    },
+    {
+      "path": "spark-9773/download-container.txt",
+      "sha256": "a4ecc5c87d811bbff7a118c17ef8cf83318cb623a103c15b8549089aa2a7f0ac"
+    },
+    {
+      "path": "spark-9773/download-status/Qwen3.5-397B-A17B-NVFP4-manifest.json",
+      "sha256": "f52181a8d642e0d6e21c7bf5f3908ad38eef440ce6453429c83d65aee4aecc8e"
+    },
+    {
+      "path": "spark-9773/download-status/download.jsonl",
+      "sha256": "b507647ae5bdfb10948cfc52bfece440a916f8adf8f060ad7a6c17376d8ee5af"
+    },
+    {
+      "path": "spark-9773/download-status/worker.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-9773/memory.txt",
+      "sha256": "2c048f9666a4c1df3ae8d4b75883bb984a435cc4c71e6e1d2a88ec4b2d0cfd68"
+    },
+    {
+      "path": "spark-9773/serving-image.txt",
+      "sha256": "c7093ede18594d6328058f97cbda5b0abbb1e107a9b696665f0bf6da506f6eb9"
+    },
+    {
+      "path": "spark-9773/serving-support.json",
+      "sha256": "f1d6dd6b2c67e80ea796230f331c192c044a3c5f3d4b9565f1c3627878d3a953"
+    },
+    {
+      "path": "spark-d1d8/disk.txt",
+      "sha256": "37db5edae89b6b28606858f7b33424b9857f775751f1a47e4c0cf98ed11ee743"
+    },
+    {
+      "path": "spark-d1d8/download-container.txt",
+      "sha256": "a4ecc5c87d811bbff7a118c17ef8cf83318cb623a103c15b8549089aa2a7f0ac"
+    },
+    {
+      "path": "spark-d1d8/download-status/Qwen3.5-397B-A17B-NVFP4-manifest.json",
+      "sha256": "f52181a8d642e0d6e21c7bf5f3908ad38eef440ce6453429c83d65aee4aecc8e"
+    },
+    {
+      "path": "spark-d1d8/download-status/download.jsonl",
+      "sha256": "e04b6665db5cdbd2f41295f0862f8e5c7236c6c2822a776c1017dca1740c52fc"
+    },
+    {
+      "path": "spark-d1d8/download-status/worker.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-d1d8/memory.txt",
+      "sha256": "59bdbe27e5c6e624a1dc15a702975bc47cdb65c8e86db6a437854cffca86dc55"
+    },
+    {
+      "path": "spark-d1d8/serving-image.txt",
+      "sha256": "643edfe4675793663815f4fbc2e2e384280090c8de319d646fd8dbe957524ca0"
+    },
+    {
+      "path": "spark-d1d8/serving-support.json",
+      "sha256": "00de1668d92b94957ba01174dac1212ff5d0ac372843d9702fb52e290f25f767"
+    },
+    {
+      "path": "spark-d5fe/disk.txt",
+      "sha256": "5752315405d3184be6452bdbce1e358204ecfad16404fb1913f487a89887bff1"
+    },
+    {
+      "path": "spark-d5fe/download-container.txt",
+      "sha256": "a4ecc5c87d811bbff7a118c17ef8cf83318cb623a103c15b8549089aa2a7f0ac"
+    },
+    {
+      "path": "spark-d5fe/download-status/Qwen3.5-397B-A17B-NVFP4-manifest.json",
+      "sha256": "f52181a8d642e0d6e21c7bf5f3908ad38eef440ce6453429c83d65aee4aecc8e"
+    },
+    {
+      "path": "spark-d5fe/download-status/download.jsonl",
+      "sha256": "7499ca69c5c0ae51877cc3b0767d56c2aec7d25ba670cf26b1838ba056e1d9f2"
+    },
+    {
+      "path": "spark-d5fe/download-status/worker.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-d5fe/memory.txt",
+      "sha256": "dd1b312ede355e1477b270e54dd7594db8144c03615391034bb4d1577d7bbb51"
+    },
+    {
+      "path": "spark-d5fe/serving-image.txt",
+      "sha256": "ffae86a6715193d377b02d80c949a8bba3d6580177c7318d70cacfe23177c093"
+    },
+    {
+      "path": "spark-d5fe/serving-support.json",
+      "sha256": "bcdb4005b4485678bc0ce54c89125d4d3f5557e4938d21073d425a6effaceaa1"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "platform": "aarch64",
+  "packages": {
+    "vllm": "0.1.dev20904+g179dd0fa9",
+    "torch": "2.13.0+cu130",
+    "transformers": "5.17.0",
+    "flashinfer-python": "0.7.0rc1",
+    "ray": null,
+    "triton": "3.7.1"
+  },
+  "sources": [
+    {
+      "path": "model_executor/models/qwen3_5.py",
+      "sha256": "3abeac36180df7bd1bd96b1a7c698a8f212d92c063026420cbdd16d1980e90e6",
+      "classes": [
+        "Qwen3_5ProcessingInfo",
+        "Qwen3_5MoeProcessingInfo",
+        "Qwen3_5DecoderLayer",
+        "Qwen3_5Model",
+        "Qwen3_5ForCausalLMBase",
+        "Qwen3_5ForCausalLM",
+        "Qwen3_5MoeForCausalLM",
+        "Qwen3_5ForConditionalGeneration",
+        "Qwen3_5_MoeMixtureOfExperts",
+        "Qwen3_5MoeForConditionalGeneration"
+      ],
+      "nvfp4": false,
+      "sm121": false
+    },
+    {
+      "path": "model_executor/models/qwen3_5_mtp.py",
+      "sha256": "89b0bde1d11fe5768a634e4365c78274e20694b26f4c6bb68e934328d8d0b190",
+      "classes": [
+        "Qwen3_5MultiTokenPredictor",
+        "Qwen3_5MTP",
+        "Qwen3_5MoeMTP"
+      ],
+      "nvfp4": true,
+      "sm121": false
+    },
+    {
+      "path": "model_executor/layers/quantization/modelopt.py",
+      "sha256": "7db5da5c5319750d799b17caf748943a0e8ac500dde5127c8bfc6f07c84e0d79",
+      "classes": [
+        "ModelOptKVCacheMethod",
+        "ModelOptQuantConfigBase",
+        "ModelOptFp8Config",
+        "ModelOptFp8MoEMethod",
+        "ModelOptNvFp4Config",
+        "ModelOptNvFp4FusedMoE",
+        "ModelOptMxFp8Config",
+        "ModelOptMxFp8FusedMoE",
+        "ModelOptMixedPrecisionConfig",
+        "Role",
+        "CkptCtx",
+        "RuntimeDtypes",
+        "Shapes",
+        "QuantKeyScheme",
+        "KNvfp4Static",
+        "KNvfp4Dynamic",
+        "KFp8StaticTensor",
+        "KFp8StaticChannel",
+        "KFp8Block128",
+        "KMxfp8Static",
+        "KDynamicNoParam",
+        "FormatScheme",
+        "_Fp8PbWoPartialBlock",
+        "_DropInputScale",
+        "ModelOptLinearMethod"
+      ],
+      "nvfp4": true,
+      "sm121": false
+    }
+  ],
+  "weights": [
+    {
+      "directory": "Qwen3.5-397B-A17B-NVFP4",
+      "files": 7,
+      "bytes": 31990475937,
+      "index_present": false
+    }
+  ]
+}
