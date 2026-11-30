@@ -53,6 +53,28 @@ def analyze(root):
     return points
 
 
+def plot(root, points):
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    lengths=sorted({p['input_target'] for p in points})
+    metrics=[('ttft_ms_median','TTFT (ms)'),('tpot_ms_median','TPOT (ms/token)'),
+             ('e2e_ms_median','End-to-end (ms)'),('output_tokens_per_second','Output tokens/s')]
+    fig,axes=plt.subplots(len(lengths),4,figsize=(12,2.6*len(lengths)),squeeze=False)
+    for i,length in enumerate(lengths):
+        for j,(metric,label) in enumerate(metrics):
+            ax=axes[i,j]
+            for placement in ('clean','stress','isolated'):
+                rows=sorted([p for p in points if p['input_target']==length and p['placement']==placement and p['complete'] and p[metric] is not None],key=lambda p:p['concurrency'])
+                if rows:ax.plot([p['concurrency'] for p in rows],[p[metric] for p in rows],marker='o',label=placement)
+            ax.set_xscale('log',base=2);ax.set_xticks([1,4,16,32],[1,4,16,32]);ax.set_yscale('log')
+            ax.set_xlabel('Offered concurrency');ax.set_ylabel(label);ax.set_title(f'Input target {length:,}')
+            ax.grid(alpha=.2);ax.legend(fontsize=8)
+    fig.tight_layout()
+    fig.savefig(root/'serving-metrics.pdf');fig.savefig(root/'serving-metrics.png',dpi=160)
+    plt.close(fig)
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('root',type=Path)
@@ -68,6 +90,8 @@ def main():
     if points:
         with (args.root/'serving-summary.csv').open('w',newline='') as handle:
             writer=csv.DictWriter(handle,fieldnames=list(points[0]));writer.writeheader();writer.writerows(points)
+    if points:
+        plot(args.root,points)
     print(json.dumps(dict(points=len(points),complete=sum(p['complete'] for p in points),successful=sum(p['successful'] for p in points),failed=sum(p['failed'] for p in points),reasoning_detail_inconsistent=sum(p['reasoning_detail_inconsistent'] for p in points)),indent=2))
 
 
