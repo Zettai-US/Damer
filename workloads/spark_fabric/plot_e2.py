@@ -60,6 +60,7 @@ def main():
                            host_submissions_per_token=sum(r['host_submission_calls'] for r in ranks.values()) / tokens,
                            route_readbacks_per_token=sum(r['host_route_readbacks'] for r in ranks.values()) / tokens,
                            aggregate_logical_weight_gbs=sum(r['logical_weight_bytes'] for r in ranks.values()) / stage0['stage0_loop_ns'],
+                           aggregate_logical_weight_bytes=sum(r['logical_weight_bytes'] for r in ranks.values()),
                            maximum_absolute_error=max(r['max_abs_error'] for r in ranks.values()),
                            completed=all(r.get('process_returncode') == 0 for r in ranks.values()))
         observation.update(paired_provenance(list(ranks.values())))
@@ -116,6 +117,7 @@ def main():
                   latency_definition='Stage-zero GPU globaltimer from before four submissions until every returned microbatch completes; no cross-host clock subtraction',
                   tokens_definition='Four times batch_per_microbatch per completed loop',
                   cpu_definition='Sum of measured process clocks across stages, proxy included and also reported separately',
+                  host_calls_definition='Explicit stage-work kernel/graph submissions; route readbacks, cuBLAS, NCCL and direct/proxy RC posts are separate counters. Timing kernels, events, synchronization and other runtime calls are not counted; no complete API trace was collected',
                   weight_definition='Sum of logical BF16 matrix bytes across stages divided by stage-zero loop duration; not hardware DRAM traffic', wire_bytes=None)
     (args.directory / 'e2-summary.json').write_text(json.dumps(report, indent=2) + '\n')
     columns = ['interference', 'mode', 'transport', 'batch_per_microbatch', 'microbatches', 'samples']

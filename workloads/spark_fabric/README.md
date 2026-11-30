@@ -10,6 +10,9 @@ collects P0's outcome, E0 launch costs, clean and interference E1 results,
 and E2's same-RC baseline. It includes latency and CPU tables, ratio figures,
 and an evidence inventory with SHA256 hashes. E1's large-batch regressions,
 E1b timeouts and the failed E2 NCCL/Mesh baselines remain explicit.
+The report also includes all five completed steps, observed ranges and
+matched-route comparisons; small median differences are not treated as
+evidence of statistical significance.
 
 ## P0: direct GPU submission
 

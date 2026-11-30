@@ -6,3 +6,4 @@ Report JSON, README, PNG and SVG are byte-identical on repeat generation.
 Pooling earlier D-only request 015 data excludes all five mismatched-source B1/D ratios; same-source request 017 ratios at 32/64/128 remain.
 All 622 evidence SHA256 hashes match their retained files.
 Python analysis modules compile successfully. No local GPU execution; no Spark execution after release.
+Matched-step extension: 110 E1 and 40 E2 same-source pairs have equal logical expert weight bytes. All original summary values remain unchanged; all evidence and analysis source hashes match. Report CSV/JSON/README and both PNG/SVG figures regenerate byte-identically.

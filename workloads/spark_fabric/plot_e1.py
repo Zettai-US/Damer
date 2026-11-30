@@ -68,6 +68,8 @@ def main():
         record.update(paired_provenance(list(ranks.values())))
         record.update(measured_transport(list(ranks.values()), batch))
         record['maximum_absolute_error'] = max(r['max_abs_error'] for r in ranks.values())
+        if all('logical_weight_bytes' in r for r in ranks.values()):
+            record['aggregate_logical_weight_bytes'] = sum(r['logical_weight_bytes'] for r in ranks.values())
         if all('effective_weight_gbs' in r for r in ranks.values()):
             record['effective_weight_gbs_min_rank'] = min(r['effective_weight_gbs'] for r in ranks.values())
         if all('cublas_host_calls' in r for r in ranks.values()):
@@ -96,7 +98,7 @@ def main():
         if row['interference'] != 'clean' and clean:
             row['interference_latency_ratio'] = row['latency_us']['p50'] / clean['latency_us']['p50']
     report = dict(source_directories=[str(p) for p in sources], observations=observations, partial_process_observations=partial, summary=summary, failed_cases=failed, unpaired=unpaired, duplicate_rank_records=duplicates,
-                  host_calls_definition='Kernel and graph submissions; route readbacks and timed NCCL send/recv API calls listed separately',
+                  host_calls_definition='Explicit work kernel/graph submissions only; cuBLAS calls, route readback operations, NCCL send/recv and proxy posts listed separately. Not a full runtime API trace; synchronization, event, allocation and library-internal calls are excluded',
                   latency_definition='Maximum of the two observed per-rank GPU globaltimer durations; no cross-host timestamp subtraction',
                   cpu_definition='Sum of measured rank CPU time divided by global batch; proxy CPU also listed separately',
                   payload_definition='Recorded RDMA write lengths including arrival flags; no Ethernet/IP/RDMA overhead, unavailable for NCCL paths',

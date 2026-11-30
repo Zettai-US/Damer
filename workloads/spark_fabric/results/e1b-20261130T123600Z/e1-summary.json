@@ -32,6 +32,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 7.7727747892,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -62,6 +63,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 8.19212105605,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -92,6 +94,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 7.43724268753,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -122,6 +125,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 7.93302860396,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -152,6 +156,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 9.21480958236,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -182,6 +187,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 117574729728,
       "effective_weight_gbs_min_rank": 25.4710124198,
       "cublas_host_calls_per_token": 876.0
     },
@@ -212,6 +218,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118933684224,
       "effective_weight_gbs_min_rank": 26.1690991519,
       "cublas_host_calls_per_token": 886.125
     },
@@ -242,6 +249,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118858186752,
       "effective_weight_gbs_min_rank": 23.7518297963,
       "cublas_host_calls_per_token": 885.5625
     },
@@ -272,6 +280,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 116844920832,
       "effective_weight_gbs_min_rank": 26.0239946134,
       "cublas_host_calls_per_token": 870.5625
     },
@@ -302,6 +311,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 3.72529029846e-08,
+      "aggregate_logical_weight_bytes": 119336337408,
       "effective_weight_gbs_min_rank": 24.494579751,
       "cublas_host_calls_per_token": 889.125
     },
@@ -332,6 +342,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29091692544,
       "effective_weight_gbs_min_rank": 16.6117958883,
       "cublas_host_calls_per_token": 1734.0
     },
@@ -362,6 +373,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29318184960,
       "effective_weight_gbs_min_rank": 17.1008797362,
       "cublas_host_calls_per_token": 1747.5
     },
@@ -392,6 +404,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28890365952,
       "effective_weight_gbs_min_rank": 16.676011245,
       "cublas_host_calls_per_token": 1722.0
     },
@@ -422,6 +435,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28588376064,
       "effective_weight_gbs_min_rank": 16.8922063201,
       "cublas_host_calls_per_token": 1704.0
     },
@@ -452,6 +466,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28991029248,
       "effective_weight_gbs_min_rank": 17.2146072566,
       "cublas_host_calls_per_token": 1728.0
     },
@@ -482,6 +497,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 184238997504,
       "effective_weight_gbs_min_rank": 31.0952383573,
       "cublas_host_calls_per_token": 686.34375
     },
@@ -512,6 +528,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 186629750784,
       "effective_weight_gbs_min_rank": 31.5049425085,
       "cublas_host_calls_per_token": 695.25
     },
@@ -542,6 +559,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 185245630464,
       "effective_weight_gbs_min_rank": 28.0635102344,
       "cublas_host_calls_per_token": 690.09375
     },
@@ -572,6 +590,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 182603218944,
       "effective_weight_gbs_min_rank": 30.6577307983,
       "cublas_host_calls_per_token": 680.25
     },
@@ -602,6 +621,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 183282696192,
       "effective_weight_gbs_min_rank": 29.3974674961,
       "cublas_host_calls_per_token": 682.78125
     },
@@ -632,6 +652,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46330281984,
       "effective_weight_gbs_min_rank": 18.4072746444,
       "cublas_host_calls_per_token": 1380.75
     },
@@ -662,6 +683,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46909095936,
       "effective_weight_gbs_min_rank": 17.8922377805,
       "cublas_host_calls_per_token": 1398.0
     },
@@ -692,6 +714,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46959427584,
       "effective_weight_gbs_min_rank": 17.3908529614,
       "cublas_host_calls_per_token": 1399.5
     },
@@ -722,6 +745,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46028292096,
       "effective_weight_gbs_min_rank": 17.4752860646,
       "cublas_host_calls_per_token": 1371.75
     },
@@ -752,6 +776,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46707769344,
       "effective_weight_gbs_min_rank": 17.9077699675,
       "cublas_host_calls_per_token": 1392.0
     },
@@ -782,6 +807,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 279919460352,
       "effective_weight_gbs_min_rank": 38.0014249142,
       "cublas_host_calls_per_token": 521.390625
     },
@@ -812,6 +838,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 281907560448,
       "effective_weight_gbs_min_rank": 36.1302083052,
       "cublas_host_calls_per_token": 525.09375
     },
@@ -842,6 +869,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 278661169152,
       "effective_weight_gbs_min_rank": 35.7697835897,
       "cublas_host_calls_per_token": 519.046875
     },
@@ -872,6 +900,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 274961793024,
       "effective_weight_gbs_min_rank": 36.7405946997,
       "cublas_host_calls_per_token": 512.15625
     },
@@ -902,6 +931,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.04308128357e-07,
+      "aggregate_logical_weight_bytes": 276496908288,
       "effective_weight_gbs_min_rank": 35.9078730147,
       "cublas_host_calls_per_token": 515.015625
     },
@@ -932,6 +962,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 75371642880,
       "effective_weight_gbs_min_rank": 21.6904484685,
       "cublas_host_calls_per_token": 1123.125
     },
@@ -962,6 +993,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74390175744,
       "effective_weight_gbs_min_rank": 21.741917652,
       "cublas_host_calls_per_token": 1108.5
     },
@@ -992,6 +1024,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74893492224,
       "effective_weight_gbs_min_rank": 20.9078067625,
       "cublas_host_calls_per_token": 1116.0
     },
@@ -1022,6 +1055,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 73635201024,
       "effective_weight_gbs_min_rank": 22.3844495232,
       "cublas_host_calls_per_token": 1097.25
     },
@@ -1052,6 +1086,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 75346477056,
       "effective_weight_gbs_min_rank": 19.6940187172,
       "cublas_host_calls_per_token": 1122.75
     },
@@ -1082,6 +1117,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 140.062197653,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1112,6 +1148,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 140.408653395,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1142,6 +1179,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 140.226266855,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1172,6 +1210,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 139.566257038,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1202,6 +1241,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 139.748398335,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1232,6 +1272,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 123.689868589,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1262,6 +1303,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 124.004103836,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1292,6 +1334,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 122.324159357,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1322,6 +1365,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 121.945619861,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1352,6 +1396,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 3.72529029846e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 123.202600356,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1382,6 +1427,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 120.672195749,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1412,6 +1458,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 121.498093381,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1442,6 +1489,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 119.124444016,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1472,6 +1520,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 120.213393871,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1502,6 +1551,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 123.655142626,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1532,6 +1582,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 137.491492964,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1562,6 +1613,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 137.541154236,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1592,6 +1644,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 136.932972468,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1622,6 +1675,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 137.459732369,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1652,6 +1706,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 138.051504783,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1682,6 +1737,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 117.911281125,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1712,6 +1768,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 119.34058332,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1742,6 +1799,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 118.234889663,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1772,6 +1830,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 118.659759508,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1802,6 +1861,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 118.38368131,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1832,6 +1892,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 93.5397496952,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1862,6 +1923,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 93.4647453713,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1892,6 +1954,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 93.3029117427,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1922,6 +1985,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 93.050112751,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1952,6 +2016,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.04308128357e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 93.0120216159,
       "cublas_host_calls_per_token": 0.0
     },
@@ -1982,6 +2047,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 137.747918946,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2012,6 +2078,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 136.103848423,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2042,6 +2109,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 136.008838592,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2072,6 +2140,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 136.360328255,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2102,6 +2171,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 137.775492499,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2133,6 +2203,7 @@
       "rdma_payload_bytes_per_token": 1057728.0,
       "proxy_descriptors_per_token": 326.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 13.3847467308,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2164,6 +2235,7 @@
       "rdma_payload_bytes_per_token": 1057728.0,
       "proxy_descriptors_per_token": 326.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 13.1597779033,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2195,6 +2267,7 @@
       "rdma_payload_bytes_per_token": 1008576.0,
       "proxy_descriptors_per_token": 322.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 12.6765876542,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2226,6 +2299,7 @@
       "rdma_payload_bytes_per_token": 910272.0,
       "proxy_descriptors_per_token": 314.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 11.4496064368,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2257,6 +2331,7 @@
       "rdma_payload_bytes_per_token": 1033152.0,
       "proxy_descriptors_per_token": 324.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 13.068549247,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2288,6 +2363,7 @@
       "rdma_payload_bytes_per_token": 7392828.0,
       "proxy_descriptors_per_token": 616.625,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 117574729728,
       "effective_weight_gbs_min_rank": 29.2811926989,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2319,6 +2395,7 @@
       "rdma_payload_bytes_per_token": 7389756.0,
       "proxy_descriptors_per_token": 616.375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118933684224,
       "effective_weight_gbs_min_rank": 29.4493375716,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2350,6 +2427,7 @@
       "rdma_payload_bytes_per_token": 7382076.0,
       "proxy_descriptors_per_token": 615.75,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118858186752,
       "effective_weight_gbs_min_rank": 26.8958238065,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2381,6 +2459,7 @@
       "rdma_payload_bytes_per_token": 7352892.0,
       "proxy_descriptors_per_token": 613.375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 116844920832,
       "effective_weight_gbs_min_rank": 29.2549250815,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2412,6 +2491,7 @@
       "rdma_payload_bytes_per_token": 7309884.0,
       "proxy_descriptors_per_token": 609.875,
       "maximum_absolute_error": 3.72529029846e-08,
+      "aggregate_logical_weight_bytes": 119336337408,
       "effective_weight_gbs_min_rank": 27.5178992493,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2443,6 +2523,7 @@
       "rdma_payload_bytes_per_token": 7373280.0,
       "proxy_descriptors_per_token": 720.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29091692544,
       "effective_weight_gbs_min_rank": 25.7003288782,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2474,6 +2555,7 @@
       "rdma_payload_bytes_per_token": 7360992.0,
       "proxy_descriptors_per_token": 719.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29318184960,
       "effective_weight_gbs_min_rank": 25.5100113201,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2505,6 +2587,7 @@
       "rdma_payload_bytes_per_token": 7373280.0,
       "proxy_descriptors_per_token": 720.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28890365952,
       "effective_weight_gbs_min_rank": 24.9840862378,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2536,6 +2619,7 @@
       "rdma_payload_bytes_per_token": 7287264.0,
       "proxy_descriptors_per_token": 713.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28588376064,
       "effective_weight_gbs_min_rank": 24.9768530271,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2567,6 +2651,7 @@
       "rdma_payload_bytes_per_token": 7348704.0,
       "proxy_descriptors_per_token": 718.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28991029248,
       "effective_weight_gbs_min_rank": 25.7304328807,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2598,6 +2683,7 @@
       "rdma_payload_bytes_per_token": 7379742.0,
       "proxy_descriptors_per_token": 608.0625,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 184238997504,
       "effective_weight_gbs_min_rank": 33.9582238733,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2629,6 +2715,7 @@
       "rdma_payload_bytes_per_token": 7368222.0,
       "proxy_descriptors_per_token": 607.125,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 186629750784,
       "effective_weight_gbs_min_rank": 33.9986196443,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2660,6 +2747,7 @@
       "rdma_payload_bytes_per_token": 7371294.0,
       "proxy_descriptors_per_token": 607.375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 185245630464,
       "effective_weight_gbs_min_rank": 30.2238106874,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2691,6 +2779,7 @@
       "rdma_payload_bytes_per_token": 7349790.0,
       "proxy_descriptors_per_token": 605.625,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 182603218944,
       "effective_weight_gbs_min_rank": 33.0187290352,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2722,6 +2811,7 @@
       "rdma_payload_bytes_per_token": 7323678.0,
       "proxy_descriptors_per_token": 603.5,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 183282696192,
       "effective_weight_gbs_min_rank": 31.3979001032,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2753,6 +2843,7 @@
       "rdma_payload_bytes_per_token": 7354608.0,
       "proxy_descriptors_per_token": 658.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46330281984,
       "effective_weight_gbs_min_rank": 24.0825573391,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2784,6 +2875,7 @@
       "rdma_payload_bytes_per_token": 7348464.0,
       "proxy_descriptors_per_token": 658.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46909095936,
       "effective_weight_gbs_min_rank": 23.4296708142,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2815,6 +2907,7 @@
       "rdma_payload_bytes_per_token": 7397616.0,
       "proxy_descriptors_per_token": 662.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46959427584,
       "effective_weight_gbs_min_rank": 22.720798795,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2846,6 +2939,7 @@
       "rdma_payload_bytes_per_token": 7231728.0,
       "proxy_descriptors_per_token": 648.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46028292096,
       "effective_weight_gbs_min_rank": 23.1579428029,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2877,6 +2971,7 @@
       "rdma_payload_bytes_per_token": 7213296.0,
       "proxy_descriptors_per_token": 647.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46707769344,
       "effective_weight_gbs_min_rank": 23.5656426237,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2908,6 +3003,7 @@
       "rdma_payload_bytes_per_token": 7394319.0,
       "proxy_descriptors_per_token": 605.5,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 279919460352,
       "effective_weight_gbs_min_rank": 38.3006425443,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2939,6 +3035,7 @@
       "rdma_payload_bytes_per_token": 7365135.0,
       "proxy_descriptors_per_token": 603.125,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 281907560448,
       "effective_weight_gbs_min_rank": 36.7786896522,
       "cublas_host_calls_per_token": 0.0
     },
@@ -2970,6 +3067,7 @@
       "rdma_payload_bytes_per_token": 7389327.0,
       "proxy_descriptors_per_token": 605.09375,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 278661169152,
       "effective_weight_gbs_min_rank": 36.2889193622,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3001,6 +3099,7 @@
       "rdma_payload_bytes_per_token": 7373967.0,
       "proxy_descriptors_per_token": 603.84375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 274961793024,
       "effective_weight_gbs_min_rank": 37.4305727474,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3032,6 +3131,7 @@
       "rdma_payload_bytes_per_token": 7361295.0,
       "proxy_descriptors_per_token": 602.8125,
       "maximum_absolute_error": 1.04308128357e-07,
+      "aggregate_logical_weight_bytes": 276496908288,
       "effective_weight_gbs_min_rank": 36.5422900822,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3063,6 +3163,7 @@
       "rdma_payload_bytes_per_token": 7385208.0,
       "proxy_descriptors_per_token": 631.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 75371642880,
       "effective_weight_gbs_min_rank": 25.3005402687,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3094,6 +3195,7 @@
       "rdma_payload_bytes_per_token": 7391352.0,
       "proxy_descriptors_per_token": 631.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74390175744,
       "effective_weight_gbs_min_rank": 25.6593016415,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3125,6 +3227,7 @@
       "rdma_payload_bytes_per_token": 7351416.0,
       "proxy_descriptors_per_token": 628.25,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74893492224,
       "effective_weight_gbs_min_rank": 24.3551568477,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3156,6 +3259,7 @@
       "rdma_payload_bytes_per_token": 7345272.0,
       "proxy_descriptors_per_token": 627.75,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 73635201024,
       "effective_weight_gbs_min_rank": 26.9338415075,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3187,6 +3291,7 @@
       "rdma_payload_bytes_per_token": 7286904.0,
       "proxy_descriptors_per_token": 623.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 75346477056,
       "effective_weight_gbs_min_rank": 23.9462749665,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3217,6 +3322,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 402980339712,
       "effective_weight_gbs_min_rank": 44.4608071507,
       "cublas_host_calls_per_token": 375.3046875
     },
@@ -3247,6 +3353,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 403231997952,
       "effective_weight_gbs_min_rank": 42.4332257631,
       "cublas_host_calls_per_token": 375.5390625
     },
@@ -3277,6 +3384,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 402829344768,
       "effective_weight_gbs_min_rank": 43.6037051071,
       "cublas_host_calls_per_token": 375.1640625
     },
@@ -3307,6 +3415,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 396613386240,
       "effective_weight_gbs_min_rank": 41.9565410607,
       "cublas_host_calls_per_token": 369.375
     },
@@ -3337,6 +3446,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 398324662272,
       "effective_weight_gbs_min_rank": 42.9479459294,
       "cublas_host_calls_per_token": 370.96875
     },
@@ -3367,6 +3477,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 540889055232,
       "effective_weight_gbs_min_rank": 47.0694426188,
       "cublas_host_calls_per_token": 251.87109375
     },
@@ -3397,6 +3508,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 540612231168,
       "effective_weight_gbs_min_rank": 47.3651439197,
       "cublas_host_calls_per_token": 251.7421875
     },
@@ -3427,6 +3539,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 543481135104,
       "effective_weight_gbs_min_rank": 47.4403095414,
       "cublas_host_calls_per_token": 253.078125
     },
@@ -3457,6 +3570,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 537038684160,
       "effective_weight_gbs_min_rank": 46.5795761656,
       "cublas_host_calls_per_token": 250.078125
     },
@@ -3487,6 +3601,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.30385160446e-08,
+      "aggregate_logical_weight_bytes": 540259909632,
       "effective_weight_gbs_min_rank": 46.0828896975,
       "cublas_host_calls_per_token": 251.578125
     },
@@ -3517,6 +3632,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 55.0974258357,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3547,6 +3663,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 56.355027476,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3577,6 +3694,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 55.4341052533,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3607,6 +3725,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 55.7259382509,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3637,6 +3756,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 55.9299714804,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3667,6 +3787,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 31.2416309751,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3697,6 +3818,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 31.450444199,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3727,6 +3849,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 31.1746801096,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3757,6 +3880,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 30.9225095687,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3787,6 +3911,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.30385160446e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 31.2702913637,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3818,6 +3943,7 @@
       "rdma_payload_bytes_per_token": 7377799.5,
       "proxy_descriptors_per_token": 602.28125,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 402980339712,
       "effective_weight_gbs_min_rank": 42.191188541,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3849,6 +3975,7 @@
       "rdma_payload_bytes_per_token": 7376839.5,
       "proxy_descriptors_per_token": 602.203125,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 403231997952,
       "effective_weight_gbs_min_rank": 40.1314920848,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3880,6 +4007,7 @@
       "rdma_payload_bytes_per_token": 7392967.5,
       "proxy_descriptors_per_token": 603.515625,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 402829344768,
       "effective_weight_gbs_min_rank": 41.2606623866,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3911,6 +4039,7 @@
       "rdma_payload_bytes_per_token": 7372039.5,
       "proxy_descriptors_per_token": 601.8125,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 396613386240,
       "effective_weight_gbs_min_rank": 38.9243553764,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3942,6 +4071,7 @@
       "rdma_payload_bytes_per_token": 7376647.5,
       "proxy_descriptors_per_token": 602.1875,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 398324662272,
       "effective_weight_gbs_min_rank": 40.7734005639,
       "cublas_host_calls_per_token": 0.0
     },
@@ -3973,6 +4103,7 @@
       "rdma_payload_bytes_per_token": 7370115.75,
       "proxy_descriptors_per_token": 600.71875,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 540889055232,
       "effective_weight_gbs_min_rank": 41.0352639793,
       "cublas_host_calls_per_token": 0.0
     },
@@ -4004,6 +4135,7 @@
       "rdma_payload_bytes_per_token": 7375011.75,
       "proxy_descriptors_per_token": 601.1171875,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 540612231168,
       "effective_weight_gbs_min_rank": 41.5865485192,
       "cublas_host_calls_per_token": 0.0
     },
@@ -4035,6 +4167,7 @@
       "rdma_payload_bytes_per_token": 7376643.75,
       "proxy_descriptors_per_token": 601.25,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 543481135104,
       "effective_weight_gbs_min_rank": 41.844798695,
       "cublas_host_calls_per_token": 0.0
     },
@@ -4066,6 +4199,7 @@
       "rdma_payload_bytes_per_token": 7375683.75,
       "proxy_descriptors_per_token": 601.171875,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 537038684160,
       "effective_weight_gbs_min_rank": 40.7888503691,
       "cublas_host_calls_per_token": 0.0
     },
@@ -4097,6 +4231,7 @@
       "rdma_payload_bytes_per_token": 7375203.75,
       "proxy_descriptors_per_token": 601.1328125,
       "maximum_absolute_error": 1.30385160446e-08,
+      "aggregate_logical_weight_bytes": 540259909632,
       "effective_weight_gbs_min_rank": 40.8780641035,
       "cublas_host_calls_per_token": 0.0
     },
@@ -4127,6 +4262,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 8.69253235353,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -4157,6 +4293,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 3.58652454446,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -4187,6 +4324,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 2.83756036272,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -4217,6 +4355,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 2.89751323364,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -4247,6 +4386,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 6.94417250233,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -4277,6 +4417,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 402980339712,
       "effective_weight_gbs_min_rank": 20.3717328446,
       "cublas_host_calls_per_token": 375.3046875
     },
@@ -4307,6 +4448,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 403231997952,
       "effective_weight_gbs_min_rank": 18.4200331136,
       "cublas_host_calls_per_token": 375.5390625
     },
@@ -4337,6 +4479,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 402829344768,
       "effective_weight_gbs_min_rank": 11.5556361648,
       "cublas_host_calls_per_token": 375.1640625
     },
@@ -4367,6 +4510,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 396613386240,
       "effective_weight_gbs_min_rank": 10.5198512121,
       "cublas_host_calls_per_token": 369.375
     },
@@ -4397,6 +4541,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 398324662272,
       "effective_weight_gbs_min_rank": 27.862021377,
       "cublas_host_calls_per_token": 370.96875
     },
@@ -4427,6 +4572,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 117574729728,
       "effective_weight_gbs_min_rank": 9.63347064573,
       "cublas_host_calls_per_token": 876.0
     },
@@ -4457,6 +4603,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118933684224,
       "effective_weight_gbs_min_rank": 4.7714913314,
       "cublas_host_calls_per_token": 886.125
     },
@@ -4487,6 +4634,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118858186752,
       "effective_weight_gbs_min_rank": 18.7218623912,
       "cublas_host_calls_per_token": 885.5625
     },
@@ -4517,6 +4665,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 116844920832,
       "effective_weight_gbs_min_rank": 22.6570022889,
       "cublas_host_calls_per_token": 870.5625
     },
@@ -4547,6 +4696,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 119336337408,
       "effective_weight_gbs_min_rank": 6.94942851469,
       "cublas_host_calls_per_token": 889.125
     },
@@ -4577,6 +4727,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29091692544,
       "effective_weight_gbs_min_rank": 12.4510536364,
       "cublas_host_calls_per_token": 1734.0
     },
@@ -4607,6 +4758,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29318184960,
       "effective_weight_gbs_min_rank": 3.76053971195,
       "cublas_host_calls_per_token": 1747.5
     },
@@ -4637,6 +4789,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28890365952,
       "effective_weight_gbs_min_rank": 7.38300866676,
       "cublas_host_calls_per_token": 1722.0
     },
@@ -4667,6 +4820,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28588376064,
       "effective_weight_gbs_min_rank": 14.8509369851,
       "cublas_host_calls_per_token": 1704.0
     },
@@ -4697,6 +4851,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28991029248,
       "effective_weight_gbs_min_rank": 11.3956342716,
       "cublas_host_calls_per_token": 1728.0
     },
@@ -4727,6 +4882,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 540889055232,
       "effective_weight_gbs_min_rank": 38.5059630727,
       "cublas_host_calls_per_token": 251.87109375
     },
@@ -4757,6 +4913,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 540612231168,
       "effective_weight_gbs_min_rank": 27.4143077444,
       "cublas_host_calls_per_token": 251.7421875
     },
@@ -4787,6 +4944,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 543481135104,
       "effective_weight_gbs_min_rank": 35.5226301784,
       "cublas_host_calls_per_token": 253.078125
     },
@@ -4817,6 +4975,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 537038684160,
       "effective_weight_gbs_min_rank": 41.0635590933,
       "cublas_host_calls_per_token": 250.078125
     },
@@ -4847,6 +5006,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.30385160446e-08,
+      "aggregate_logical_weight_bytes": 540259909632,
       "effective_weight_gbs_min_rank": 35.9237586368,
       "cublas_host_calls_per_token": 251.578125
     },
@@ -4877,6 +5037,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 184238997504,
       "effective_weight_gbs_min_rank": 13.7410375474,
       "cublas_host_calls_per_token": 686.34375
     },
@@ -4907,6 +5068,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 186629750784,
       "effective_weight_gbs_min_rank": 9.03797066849,
       "cublas_host_calls_per_token": 695.25
     },
@@ -4937,6 +5099,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 185245630464,
       "effective_weight_gbs_min_rank": 10.9598817274,
       "cublas_host_calls_per_token": 690.09375
     },
@@ -4967,6 +5130,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 182603218944,
       "effective_weight_gbs_min_rank": 25.331123671,
       "cublas_host_calls_per_token": 680.25
     },
@@ -4997,6 +5161,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 183282696192,
       "effective_weight_gbs_min_rank": 15.0167209921,
       "cublas_host_calls_per_token": 682.78125
     },
@@ -5027,6 +5192,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46330281984,
       "effective_weight_gbs_min_rank": 13.5785751979,
       "cublas_host_calls_per_token": 1380.75
     },
@@ -5057,6 +5223,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46909095936,
       "effective_weight_gbs_min_rank": 16.978081952,
       "cublas_host_calls_per_token": 1398.0
     },
@@ -5087,6 +5254,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46959427584,
       "effective_weight_gbs_min_rank": 17.9282197122,
       "cublas_host_calls_per_token": 1399.5
     },
@@ -5117,6 +5285,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46028292096,
       "effective_weight_gbs_min_rank": 17.4397908707,
       "cublas_host_calls_per_token": 1371.75
     },
@@ -5147,6 +5316,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46707769344,
       "effective_weight_gbs_min_rank": 17.4033267062,
       "cublas_host_calls_per_token": 1392.0
     },
@@ -5177,6 +5347,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 279919460352,
       "effective_weight_gbs_min_rank": 17.0574191194,
       "cublas_host_calls_per_token": 521.390625
     },
@@ -5207,6 +5378,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 281907560448,
       "effective_weight_gbs_min_rank": 29.3697443455,
       "cublas_host_calls_per_token": 525.09375
     },
@@ -5237,6 +5409,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 278661169152,
       "effective_weight_gbs_min_rank": 25.3903323897,
       "cublas_host_calls_per_token": 519.046875
     },
@@ -5267,6 +5440,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 274961793024,
       "effective_weight_gbs_min_rank": 19.0453255518,
       "cublas_host_calls_per_token": 512.15625
     },
@@ -5297,6 +5471,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 276496908288,
       "effective_weight_gbs_min_rank": 23.8108618683,
       "cublas_host_calls_per_token": 515.015625
     },
@@ -5327,6 +5502,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 75371642880,
       "effective_weight_gbs_min_rank": 6.07182767103,
       "cublas_host_calls_per_token": 1123.125
     },
@@ -5357,6 +5533,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74390175744,
       "effective_weight_gbs_min_rank": 18.8007444722,
       "cublas_host_calls_per_token": 1108.5
     },
@@ -5387,6 +5564,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74893492224,
       "effective_weight_gbs_min_rank": 18.5331413848,
       "cublas_host_calls_per_token": 1116.0
     },
@@ -5417,6 +5595,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 73635201024,
       "effective_weight_gbs_min_rank": 8.61097720989,
       "cublas_host_calls_per_token": 1097.25
     },
@@ -5447,6 +5626,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 75346477056,
       "effective_weight_gbs_min_rank": 13.3134091342,
       "cublas_host_calls_per_token": 1122.75
     },
@@ -5477,6 +5657,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 134.063010684,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5507,6 +5688,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 132.285878787,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5537,6 +5719,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 112.90981653,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5567,6 +5750,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 134.791394581,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5597,6 +5781,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 132.000185872,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5627,6 +5812,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 54.4007236885,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5657,6 +5843,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 54.4831142051,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5687,6 +5874,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 54.1581512526,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5717,6 +5905,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 54.2286932331,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5747,6 +5936,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 54.5609116317,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5777,6 +5967,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 112.09428698,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5807,6 +5998,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 116.883018106,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5837,6 +6029,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 64.9889767823,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5867,6 +6060,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 115.227884423,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5897,6 +6091,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 102.552974403,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5927,6 +6122,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 82.4739109922,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5957,6 +6153,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 114.786447027,
       "cublas_host_calls_per_token": 0.0
     },
@@ -5987,6 +6184,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 113.029510461,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6017,6 +6215,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 114.085373485,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6047,6 +6246,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 114.051429196,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6077,6 +6277,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 31.01353298,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6107,6 +6308,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 31.6420569723,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6137,6 +6339,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 31.5648910594,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6167,6 +6370,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 31.304971609,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6197,6 +6401,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.30385160446e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 31.3576440348,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6227,6 +6432,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 94.1776756817,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6257,6 +6463,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 127.100795273,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6287,6 +6494,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 122.456008726,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6317,6 +6525,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 124.993663005,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6347,6 +6556,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 131.288418713,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6377,6 +6587,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 112.415398542,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6407,6 +6618,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 110.562776957,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6437,6 +6649,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 111.818394139,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6467,6 +6680,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 104.232631417,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6497,6 +6711,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 112.783068586,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6527,6 +6742,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 83.5488135593,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6557,6 +6773,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 82.853554349,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6587,6 +6804,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 72.2780408911,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6617,6 +6835,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 77.2304207086,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6647,6 +6866,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 80.4094354889,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6677,6 +6897,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 131.364319688,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6707,6 +6928,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 128.19535417,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6737,6 +6959,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 89.3263360979,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6767,6 +6990,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 129.44700496,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6797,6 +7021,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 131.349130765,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6828,6 +7053,7 @@
       "rdma_payload_bytes_per_token": 1057728.0,
       "proxy_descriptors_per_token": 326.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 12.2633618722,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6859,6 +7085,7 @@
       "rdma_payload_bytes_per_token": 1057728.0,
       "proxy_descriptors_per_token": 326.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 12.584602434,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6890,6 +7117,7 @@
       "rdma_payload_bytes_per_token": 1008576.0,
       "proxy_descriptors_per_token": 322.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 9.20099841027,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6921,6 +7149,7 @@
       "rdma_payload_bytes_per_token": 910272.0,
       "proxy_descriptors_per_token": 314.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 9.14977713561,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6952,6 +7181,7 @@
       "rdma_payload_bytes_per_token": 1033152.0,
       "proxy_descriptors_per_token": 324.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 10.6013143262,
       "cublas_host_calls_per_token": 0.0
     },
@@ -6983,6 +7213,7 @@
       "rdma_payload_bytes_per_token": 7377799.5,
       "proxy_descriptors_per_token": 602.28125,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 402980339712,
       "effective_weight_gbs_min_rank": 42.1182885866,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7014,6 +7245,7 @@
       "rdma_payload_bytes_per_token": 7376839.5,
       "proxy_descriptors_per_token": 602.203125,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 403231997952,
       "effective_weight_gbs_min_rank": 40.4388827901,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7045,6 +7277,7 @@
       "rdma_payload_bytes_per_token": 7392967.5,
       "proxy_descriptors_per_token": 603.515625,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 402829344768,
       "effective_weight_gbs_min_rank": 41.4495358295,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7076,6 +7309,7 @@
       "rdma_payload_bytes_per_token": 7372039.5,
       "proxy_descriptors_per_token": 601.8125,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 396613386240,
       "effective_weight_gbs_min_rank": 40.2855996821,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7107,6 +7341,7 @@
       "rdma_payload_bytes_per_token": 7376647.5,
       "proxy_descriptors_per_token": 602.1875,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 398324662272,
       "effective_weight_gbs_min_rank": 41.3002104088,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7138,6 +7373,7 @@
       "rdma_payload_bytes_per_token": 7392828.0,
       "proxy_descriptors_per_token": 616.625,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 117574729728,
       "effective_weight_gbs_min_rank": 28.8580568406,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7169,6 +7405,7 @@
       "rdma_payload_bytes_per_token": 7389756.0,
       "proxy_descriptors_per_token": 616.375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118933684224,
       "effective_weight_gbs_min_rank": 26.0830072827,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7200,6 +7437,7 @@
       "rdma_payload_bytes_per_token": 7382076.0,
       "proxy_descriptors_per_token": 615.75,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118858186752,
       "effective_weight_gbs_min_rank": 25.7739582557,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7231,6 +7469,7 @@
       "rdma_payload_bytes_per_token": 7352892.0,
       "proxy_descriptors_per_token": 613.375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 116844920832,
       "effective_weight_gbs_min_rank": 27.1604967371,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7262,6 +7501,7 @@
       "rdma_payload_bytes_per_token": 7309884.0,
       "proxy_descriptors_per_token": 609.875,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 119336337408,
       "effective_weight_gbs_min_rank": 24.9060244452,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7293,6 +7533,7 @@
       "rdma_payload_bytes_per_token": 7373280.0,
       "proxy_descriptors_per_token": 720.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29091692544,
       "effective_weight_gbs_min_rank": 24.1518639071,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7324,6 +7565,7 @@
       "rdma_payload_bytes_per_token": 7360992.0,
       "proxy_descriptors_per_token": 719.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29318184960,
       "effective_weight_gbs_min_rank": 25.1740057231,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7355,6 +7597,7 @@
       "rdma_payload_bytes_per_token": 7373280.0,
       "proxy_descriptors_per_token": 720.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28890365952,
       "effective_weight_gbs_min_rank": 21.6807050221,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7386,6 +7629,7 @@
       "rdma_payload_bytes_per_token": 7287264.0,
       "proxy_descriptors_per_token": 713.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28588376064,
       "effective_weight_gbs_min_rank": 24.1792449559,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7417,6 +7661,7 @@
       "rdma_payload_bytes_per_token": 7348704.0,
       "proxy_descriptors_per_token": 718.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28991029248,
       "effective_weight_gbs_min_rank": 24.7459909748,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7448,6 +7693,7 @@
       "rdma_payload_bytes_per_token": 7370115.75,
       "proxy_descriptors_per_token": 600.71875,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 540889055232,
       "effective_weight_gbs_min_rank": 41.6142005006,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7479,6 +7725,7 @@
       "rdma_payload_bytes_per_token": 7375011.75,
       "proxy_descriptors_per_token": 601.1171875,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 540612231168,
       "effective_weight_gbs_min_rank": 41.8052177158,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7510,6 +7757,7 @@
       "rdma_payload_bytes_per_token": 7376643.75,
       "proxy_descriptors_per_token": 601.25,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 543481135104,
       "effective_weight_gbs_min_rank": 42.3026379632,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7541,6 +7789,7 @@
       "rdma_payload_bytes_per_token": 7375683.75,
       "proxy_descriptors_per_token": 601.171875,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 537038684160,
       "effective_weight_gbs_min_rank": 41.5572763911,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7572,6 +7821,7 @@
       "rdma_payload_bytes_per_token": 7375203.75,
       "proxy_descriptors_per_token": 601.1328125,
       "maximum_absolute_error": 1.30385160446e-08,
+      "aggregate_logical_weight_bytes": 540259909632,
       "effective_weight_gbs_min_rank": 41.7661800522,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7603,6 +7853,7 @@
       "rdma_payload_bytes_per_token": 7379742.0,
       "proxy_descriptors_per_token": 608.0625,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 184238997504,
       "effective_weight_gbs_min_rank": 32.0538144885,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7634,6 +7885,7 @@
       "rdma_payload_bytes_per_token": 7368222.0,
       "proxy_descriptors_per_token": 607.125,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 186629750784,
       "effective_weight_gbs_min_rank": 32.5162419652,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7665,6 +7917,7 @@
       "rdma_payload_bytes_per_token": 7371294.0,
       "proxy_descriptors_per_token": 607.375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 185245630464,
       "effective_weight_gbs_min_rank": 28.8364925764,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7696,6 +7949,7 @@
       "rdma_payload_bytes_per_token": 7349790.0,
       "proxy_descriptors_per_token": 605.625,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 182603218944,
       "effective_weight_gbs_min_rank": 31.7193651394,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7727,6 +7981,7 @@
       "rdma_payload_bytes_per_token": 7323678.0,
       "proxy_descriptors_per_token": 603.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 183282696192,
       "effective_weight_gbs_min_rank": 29.6713635191,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7758,6 +8013,7 @@
       "rdma_payload_bytes_per_token": 7354608.0,
       "proxy_descriptors_per_token": 658.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46330281984,
       "effective_weight_gbs_min_rank": 21.7406937183,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7789,6 +8045,7 @@
       "rdma_payload_bytes_per_token": 7348464.0,
       "proxy_descriptors_per_token": 658.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46909095936,
       "effective_weight_gbs_min_rank": 22.0075835639,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7820,6 +8077,7 @@
       "rdma_payload_bytes_per_token": 7397616.0,
       "proxy_descriptors_per_token": 662.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46959427584,
       "effective_weight_gbs_min_rank": 21.477518569,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7851,6 +8109,7 @@
       "rdma_payload_bytes_per_token": 7231728.0,
       "proxy_descriptors_per_token": 648.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46028292096,
       "effective_weight_gbs_min_rank": 22.1466901213,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7882,6 +8141,7 @@
       "rdma_payload_bytes_per_token": 7213296.0,
       "proxy_descriptors_per_token": 647.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46707769344,
       "effective_weight_gbs_min_rank": 20.773108018,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7913,6 +8173,7 @@
       "rdma_payload_bytes_per_token": 7394319.0,
       "proxy_descriptors_per_token": 605.5,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 279919460352,
       "effective_weight_gbs_min_rank": 37.1427607315,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7944,6 +8205,7 @@
       "rdma_payload_bytes_per_token": 7365135.0,
       "proxy_descriptors_per_token": 603.125,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 281907560448,
       "effective_weight_gbs_min_rank": 34.9849259773,
       "cublas_host_calls_per_token": 0.0
     },
@@ -7975,6 +8237,7 @@
       "rdma_payload_bytes_per_token": 7389327.0,
       "proxy_descriptors_per_token": 605.09375,
       "maximum_absolute_error": 7.45058059692e-08,
+      "aggregate_logical_weight_bytes": 278661169152,
       "effective_weight_gbs_min_rank": 34.6652064306,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8006,6 +8269,7 @@
       "rdma_payload_bytes_per_token": 7373967.0,
       "proxy_descriptors_per_token": 603.84375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 274961793024,
       "effective_weight_gbs_min_rank": 35.8087389822,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8037,6 +8301,7 @@
       "rdma_payload_bytes_per_token": 7361295.0,
       "proxy_descriptors_per_token": 602.8125,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 276496908288,
       "effective_weight_gbs_min_rank": 35.1171911636,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8068,6 +8333,7 @@
       "rdma_payload_bytes_per_token": 7385208.0,
       "proxy_descriptors_per_token": 631.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 75371642880,
       "effective_weight_gbs_min_rank": 24.9819488622,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8099,6 +8365,7 @@
       "rdma_payload_bytes_per_token": 7391352.0,
       "proxy_descriptors_per_token": 631.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74390175744,
       "effective_weight_gbs_min_rank": 25.2732619601,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8130,6 +8397,7 @@
       "rdma_payload_bytes_per_token": 7351416.0,
       "proxy_descriptors_per_token": 628.25,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74893492224,
       "effective_weight_gbs_min_rank": 23.9631331445,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8161,6 +8429,7 @@
       "rdma_payload_bytes_per_token": 7345272.0,
       "proxy_descriptors_per_token": 627.75,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 73635201024,
       "effective_weight_gbs_min_rank": 25.6406663491,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8192,6 +8461,7 @@
       "rdma_payload_bytes_per_token": 7286904.0,
       "proxy_descriptors_per_token": 623.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 75346477056,
       "effective_weight_gbs_min_rank": 22.873600942,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8222,6 +8492,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 1.80542171463,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -8252,6 +8523,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 2.08484411469,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -8282,6 +8554,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 2.1072302484,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -8312,6 +8585,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 2.06294034598,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -8342,6 +8616,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 2.06137477933,
       "cublas_host_calls_per_token": 1980.0
     },
@@ -8372,6 +8647,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29091692544,
       "effective_weight_gbs_min_rank": 0.551287501747,
       "cublas_host_calls_per_token": 1734.0
     },
@@ -8402,6 +8678,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29318184960,
       "effective_weight_gbs_min_rank": 0.55933955749,
       "cublas_host_calls_per_token": 1747.5
     },
@@ -8432,6 +8709,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28890365952,
       "effective_weight_gbs_min_rank": 0.54574112727,
       "cublas_host_calls_per_token": 1722.0
     },
@@ -8462,6 +8740,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28588376064,
       "effective_weight_gbs_min_rank": 0.699487879113,
       "cublas_host_calls_per_token": 1704.0
     },
@@ -8492,6 +8771,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28991029248,
       "effective_weight_gbs_min_rank": 0.579902412878,
       "cublas_host_calls_per_token": 1728.0
     },
@@ -8522,6 +8802,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46330281984,
       "effective_weight_gbs_min_rank": 0.502681840357,
       "cublas_host_calls_per_token": 1380.75
     },
@@ -8552,6 +8833,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46909095936,
       "effective_weight_gbs_min_rank": 0.42052445836,
       "cublas_host_calls_per_token": 1398.0
     },
@@ -8582,6 +8864,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46959427584,
       "effective_weight_gbs_min_rank": 0.41111217869,
       "cublas_host_calls_per_token": 1399.5
     },
@@ -8612,6 +8895,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46028292096,
       "effective_weight_gbs_min_rank": 0.424441414516,
       "cublas_host_calls_per_token": 1371.75
     },
@@ -8642,6 +8926,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46707769344,
       "effective_weight_gbs_min_rank": 0.538597044311,
       "cublas_host_calls_per_token": 1392.0
     },
@@ -8672,6 +8957,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 75371642880,
       "effective_weight_gbs_min_rank": 0.430943456659,
       "cublas_host_calls_per_token": 1123.125
     },
@@ -8702,6 +8988,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74390175744,
       "effective_weight_gbs_min_rank": 0.515166653649,
       "cublas_host_calls_per_token": 1108.5
     },
@@ -8732,6 +9019,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74893492224,
       "effective_weight_gbs_min_rank": 0.574597125432,
       "cublas_host_calls_per_token": 1116.0
     },
@@ -8762,6 +9050,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 73635201024,
       "effective_weight_gbs_min_rank": 0.604968143423,
       "cublas_host_calls_per_token": 1097.25
     },
@@ -8792,6 +9081,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 75346477056,
       "effective_weight_gbs_min_rank": 0.427611878132,
       "cublas_host_calls_per_token": 1122.75
     },
@@ -8822,6 +9112,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 85.6221407553,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8852,6 +9143,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 85.3824061886,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8882,6 +9174,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 90.3534252042,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8912,6 +9205,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 90.4271218308,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8942,6 +9236,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 87.7807623678,
       "cublas_host_calls_per_token": 0.0
     },
@@ -8972,6 +9267,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 28.3070858248,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9002,6 +9298,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 35.8652461131,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9032,6 +9329,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 27.8099845157,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9062,6 +9360,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 78.1827925875,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9092,6 +9391,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 77.9204889807,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9122,6 +9422,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 57.2894196293,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9152,6 +9453,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 59.3615708791,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9182,6 +9484,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 59.210909472,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9212,6 +9515,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 58.0978687088,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9242,6 +9546,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 60.5207871915,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9272,6 +9577,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 93.0232276136,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9302,6 +9608,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 14.4982074121,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9332,6 +9639,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 29.4312497181,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9362,6 +9670,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 55.3128167206,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9392,6 +9701,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 17.1245918143,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9422,6 +9732,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 73.9787081207,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9452,6 +9763,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 112.58399159,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9482,6 +9794,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 106.493294648,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9512,6 +9825,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 90.6819220233,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9542,6 +9856,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 74.7261764364,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9572,6 +9887,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 78.8662636626,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9602,6 +9918,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 44.2538579143,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9632,6 +9949,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 62.8091793942,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9662,6 +9980,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 43.8614063088,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9692,6 +10011,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 43.9727669538,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9723,6 +10043,7 @@
       "rdma_payload_bytes_per_token": 1057728.0,
       "proxy_descriptors_per_token": 326.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 2.68630041106,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9754,6 +10075,7 @@
       "rdma_payload_bytes_per_token": 1057728.0,
       "proxy_descriptors_per_token": 326.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 12.9666326555,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9785,6 +10107,7 @@
       "rdma_payload_bytes_per_token": 1008576.0,
       "proxy_descriptors_per_token": 322.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 12.3800768214,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9816,6 +10139,7 @@
       "rdma_payload_bytes_per_token": 910272.0,
       "proxy_descriptors_per_token": 314.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 11.2219957099,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9847,6 +10171,7 @@
       "rdma_payload_bytes_per_token": 1033152.0,
       "proxy_descriptors_per_token": 324.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 16609443840,
       "effective_weight_gbs_min_rank": 12.8715836188,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9878,6 +10203,7 @@
       "rdma_payload_bytes_per_token": 7392828.0,
       "proxy_descriptors_per_token": 616.625,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 117574729728,
       "effective_weight_gbs_min_rank": 9.95789437428,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9909,6 +10235,7 @@
       "rdma_payload_bytes_per_token": 7389756.0,
       "proxy_descriptors_per_token": 616.375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118933684224,
       "effective_weight_gbs_min_rank": 9.76333285401,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9940,6 +10267,7 @@
       "rdma_payload_bytes_per_token": 7382076.0,
       "proxy_descriptors_per_token": 615.75,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118858186752,
       "effective_weight_gbs_min_rank": 6.6958778922,
       "cublas_host_calls_per_token": 0.0
     },
@@ -9971,6 +10299,7 @@
       "rdma_payload_bytes_per_token": 7352892.0,
       "proxy_descriptors_per_token": 613.375,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 116844920832,
       "effective_weight_gbs_min_rank": 13.4591817892,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10002,6 +10331,7 @@
       "rdma_payload_bytes_per_token": 7309884.0,
       "proxy_descriptors_per_token": 609.875,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 119336337408,
       "effective_weight_gbs_min_rank": 15.7806884235,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10033,6 +10363,7 @@
       "rdma_payload_bytes_per_token": 7373280.0,
       "proxy_descriptors_per_token": 720.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29091692544,
       "effective_weight_gbs_min_rank": 13.9354763539,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10064,6 +10395,7 @@
       "rdma_payload_bytes_per_token": 7360992.0,
       "proxy_descriptors_per_token": 719.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 29318184960,
       "effective_weight_gbs_min_rank": 23.4728413273,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10095,6 +10427,7 @@
       "rdma_payload_bytes_per_token": 7373280.0,
       "proxy_descriptors_per_token": 720.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28890365952,
       "effective_weight_gbs_min_rank": 24.2061792296,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10126,6 +10459,7 @@
       "rdma_payload_bytes_per_token": 7287264.0,
       "proxy_descriptors_per_token": 713.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28588376064,
       "effective_weight_gbs_min_rank": 24.3643241343,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10157,6 +10491,7 @@
       "rdma_payload_bytes_per_token": 7348704.0,
       "proxy_descriptors_per_token": 718.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 28991029248,
       "effective_weight_gbs_min_rank": 24.8816415688,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10188,6 +10523,7 @@
       "rdma_payload_bytes_per_token": 7354608.0,
       "proxy_descriptors_per_token": 658.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46330281984,
       "effective_weight_gbs_min_rank": 7.22197600862,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10219,6 +10555,7 @@
       "rdma_payload_bytes_per_token": 7348464.0,
       "proxy_descriptors_per_token": 658.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46909095936,
       "effective_weight_gbs_min_rank": 8.5746301681,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10250,6 +10587,7 @@
       "rdma_payload_bytes_per_token": 7397616.0,
       "proxy_descriptors_per_token": 662.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46959427584,
       "effective_weight_gbs_min_rank": 7.27033281322,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10281,6 +10619,7 @@
       "rdma_payload_bytes_per_token": 7231728.0,
       "proxy_descriptors_per_token": 648.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46028292096,
       "effective_weight_gbs_min_rank": 22.8903850967,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10312,6 +10651,7 @@
       "rdma_payload_bytes_per_token": 7213296.0,
       "proxy_descriptors_per_token": 647.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 46707769344,
       "effective_weight_gbs_min_rank": 23.2787748225,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10343,6 +10683,7 @@
       "rdma_payload_bytes_per_token": 7385208.0,
       "proxy_descriptors_per_token": 631.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 75371642880,
       "effective_weight_gbs_min_rank": 5.64481997048,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10374,6 +10715,7 @@
       "rdma_payload_bytes_per_token": 7391352.0,
       "proxy_descriptors_per_token": 631.5,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74390175744,
       "effective_weight_gbs_min_rank": 12.9308836925,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10405,6 +10747,7 @@
       "rdma_payload_bytes_per_token": 7351416.0,
       "proxy_descriptors_per_token": 628.25,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 74893492224,
       "effective_weight_gbs_min_rank": 24.3569280165,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10436,6 +10779,7 @@
       "rdma_payload_bytes_per_token": 7345272.0,
       "proxy_descriptors_per_token": 627.75,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 73635201024,
       "effective_weight_gbs_min_rank": 11.7945514199,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10467,6 +10811,7 @@
       "rdma_payload_bytes_per_token": 7286904.0,
       "proxy_descriptors_per_token": 623.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 75346477056,
       "effective_weight_gbs_min_rank": 19.9283312747,
       "cublas_host_calls_per_token": 0.0
     }
@@ -10499,6 +10844,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 402980339712,
       "effective_weight_gbs_min_rank": 44.3418129102,
       "cublas_host_calls_per_token": 375.3046875
     },
@@ -10529,6 +10875,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 403231997952,
       "effective_weight_gbs_min_rank": 42.8459665097,
       "cublas_host_calls_per_token": 375.5390625
     },
@@ -10559,6 +10906,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.53319740295e-07,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 55.3506848816,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10589,6 +10937,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 776114012160,
       "effective_weight_gbs_min_rank": 55.8763126891,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10620,6 +10969,7 @@
       "rdma_payload_bytes_per_token": 7377799.5,
       "proxy_descriptors_per_token": 602.28125,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 402980339712,
       "effective_weight_gbs_min_rank": 41.2897603486,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10651,6 +11001,7 @@
       "rdma_payload_bytes_per_token": 7376839.5,
       "proxy_descriptors_per_token": 602.203125,
       "maximum_absolute_error": 1.86264514923e-08,
+      "aggregate_logical_weight_bytes": 403231997952,
       "effective_weight_gbs_min_rank": 40.1914339998,
       "cublas_host_calls_per_token": 0.0
     },
@@ -10681,6 +11032,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 117574729728,
       "effective_weight_gbs_min_rank": 0.430205158134,
       "cublas_host_calls_per_token": 876.0
     },
@@ -10711,6 +11063,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 0,
+      "aggregate_logical_weight_bytes": 118933684224,
       "effective_weight_gbs_min_rank": 0.436519421262,
       "cublas_host_calls_per_token": 886.125
     },
@@ -10741,6 +11094,7 @@
       ],
       "proxy_descriptors_per_token": 0.0,
       "maximum_absolute_error": 2.45869159698e-07,
+      "aggregate_logical_weight_bytes": 184238997504,
       "effective_weight_gbs_min_rank": 0.518010662748,
       "cublas_host_calls_per_token": 686.34375
     }
@@ -15397,7 +15751,7 @@
     }
   ],
   "duplicate_rank_records": [],
-  "host_calls_definition": "Kernel and graph submissions; route readbacks and timed NCCL send/recv API calls listed separately",
+  "host_calls_definition": "Explicit work kernel/graph submissions only; cuBLAS calls, route readback operations, NCCL send/recv and proxy posts listed separately. Not a full runtime API trace; synchronization, event, allocation and library-internal calls are excluded",
   "latency_definition": "Maximum of the two observed per-rank GPU globaltimer durations; no cross-host timestamp subtraction",
   "cpu_definition": "Sum of measured rank CPU time divided by global batch; proxy CPU also listed separately",
   "payload_definition": "Recorded RDMA write lengths including arrival flags; no Ethernet/IP/RDMA overhead, unavailable for NCCL paths",

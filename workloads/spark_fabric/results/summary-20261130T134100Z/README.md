@@ -51,7 +51,7 @@ Batch is global tokens per EP=2 step. B1 uses host-controlled NCCL; D uses GPU c
 | 128 | 2712.599 | 2866.638 | 0.946 | 44.221 | 44.464 | 44.440 |
 | 256 | 4177.245 | 4758.134 | 0.878 | 34.932 | 36.499 | 36.476 |
 
-D is faster at the smaller clean batches and slower at 128/256. Its descriptor proxy consumes substantial CPU throughout the timed interval; this is not CPU-free execution. Logical weight GB/s is executed BF16 matrix bytes divided by full-step time, not measured DRAM traffic.
+D is faster at the smaller clean batches and slower at 128/256. Its descriptor proxy consumes substantial CPU throughout the timed interval; this is not CPU-free execution. Logical weight GB/s is executed BF16 matrix bytes divided by full-step time, not measured DRAM traffic. Submission counters cover selected explicit work kernel/graph calls; cuBLAS, route readbacks and communication counters are separate. No complete host API trace was collected. Timing, event, synchronization and library-internal calls are excluded from those submission counters.
 
 ## E1b: interference
 
@@ -95,6 +95,27 @@ B1 is **host-driven, same transport**: four workers poll arrivals, launch actual
 All 320 stage records passed the unchanged numerical reference tolerance; maximum absolute error was `1.05053186417e-06` and state errors were zero. Passing tolerance does not imply bitwise identity. The same-transport result shows modest latency gains and a larger reduction in measured process CPU. Both modes record the same RDMA payload lengths. Payload lengths include arrival flags and exclude protocol overhead. NIC snapshots include initialization and warmup; timed physical wire bytes remain unmeasured.
 
 Original host-driven NCCL B1 attempts failed before any complete four-stage comparison. The Mesh retry also supplied no complete validated baseline. Those failures remain separate evidence and cannot be treated as slow timings. Only request 017 supplies the B1/D ratios above; older D-only requests are not pooled into them.
+
+## Observed steps and variation
+
+Each full case records five successive steps with newly drawn routes, rather than five repetitions of an identical route. In E2 the first measured round uses the original input; later rounds use normalized feedback. Matching the trial index compares the same synthetic route/input sequence across modes. E1 and E2 run the modes in fixed B1, B2 when requested, D order within each batch; they do not randomize treatment order. No inference about statistical significance or thermal-order effects follows from these five steps.
+
+![Observed step ranges](observed-ranges.png)
+
+Dots show every completed step; lines show medians; bars show the observed minimum and maximum. Missing and timed-out cases contribute no points. The CSV retains the individual matched-step durations and request/commit provenance.
+
+| E2 batch/microbatch | Minimum matched B1/D latency | Maximum matched B1/D latency | Steps with lower D latency |
+|---:|---:|---:|---:|
+| 1 | 1.072 | 1.098 | 5/5 |
+| 2 | 0.980 | 1.078 | 3/5 |
+| 4 | 1.001 | 1.030 | 5/5 |
+| 8 | 1.004 | 1.044 | 5/5 |
+| 16 | 0.995 | 1.019 | 4/5 |
+| 32 | 1.009 | 1.029 | 5/5 |
+| 64 | 0.990 | 1.047 | 4/5 |
+| 128 | 1.006 | 1.017 | 5/5 |
+
+Some E2 matched-step ratios cross one despite the lower D median. The small median gaps should be read together with this variation. Every matched step has equal logical expert weight bytes between B1 and D; this count measures executed work, not physical memory traffic.
 
 ## Provenance and reproduction
 
