@@ -5,7 +5,48 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import socket
 import time
+
+
+class PairControl:
+    def __init__(self, rank, local, peer):
+        self.rank = rank
+        if rank == 0:
+            listener = socket.socket()
+            listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+            listener.bind((local, 19475))
+            listener.listen(1)
+            listener.settimeout(120)
+            self.sock, _ = listener.accept()
+            listener.close()
+        else:
+            for attempt in range(240):
+                try:
+                    self.sock = socket.create_connection((peer, 19475), timeout=2)
+                    break
+                except OSError:
+                    if attempt == 239:
+                        raise
+                    time.sleep(.25)
+        self.sock.settimeout(200)
+
+    def exchange(self, value):
+        data = json.dumps(value).encode()
+        self.sock.sendall(len(data).to_bytes(4, 'big') + data)
+        def receive(n):
+            result = b''
+            while len(result) < n:
+                chunk = self.sock.recv(n - len(result))
+                if not chunk:
+                    raise RuntimeError('Peer control connection closed')
+                result += chunk
+            return result
+        return json.loads(receive(int.from_bytes(receive(4), 'big')))
+
+    def both(self, value):
+        peer = self.exchange(bool(value))
+        return value and peer
 
 
 def run(command, output, label, timeout):
@@ -30,6 +71,7 @@ def run(command, output, label, timeout):
         except ValueError:
             continue
         row.update(host=os.environ['HOST'], label=label, command=command,
+                   interference=label.split('-')[0] if label.startswith(('clean-', 'stress-')) else 'smoke',
                    process_returncode=code, start_unix=start)
         rows.append(row)
     if code or not rows:
@@ -54,14 +96,15 @@ def main():
     rank = int(os.environ['RANK'])
     local, peer, device = (('10.100.0.2', '10.100.0.1', 'rocep1s0f1') if rank == 0
                            else ('10.100.0.1', '10.100.0.2', 'mlx5_1'))
+    control = PairControl(rank, local, peer)
     common = ['--rank', str(rank), '--local', local, '--peer', peer, '--device', device]
-    if not run(['build/spark-fabric/transport_probe', str(rank), local, peer, device],
-               args.output, 'transport-contract', 150):
+    if not control.both(run(['build/spark-fabric/transport_probe', str(rank), local, peer, device],
+               args.output, 'transport-contract', 150)):
         raise SystemExit('Transport contract failed; raw evidence retained')
     for batch in (1, 4):
         for mode in ('b1', 'b2', 'd'):
-            if not run(['build/spark-fabric/moe_decode', *common, '--mode', mode, '--batch', str(batch),
-                        '--layers', '2', '--samples', '2'], args.output, f'smoke-{mode}-{batch}', 150):
+            if not control.both(run(['build/spark-fabric/moe_decode', *common, '--mode', mode, '--batch', str(batch),
+                        '--layers', '2', '--samples', '2'], args.output, f'smoke-{mode}-{batch}', 150)):
                 raise SystemExit(f'Smoke failed: {mode} batch={batch}; evidence retained')
     if args.smoke_only:
         return
@@ -74,17 +117,23 @@ def main():
                                        '--timeout', f'{args.budget_seconds + 30}s', '--metrics-brief'],
                                       stdout=stress_log, stderr=subprocess.STDOUT)
             time.sleep(2)
+        control.exchange('ready')
         begin = time.monotonic()
         for batch in map(int, args.batches.split(',')):
             for mode in ('b1', 'b2', 'd'):
-                if time.monotonic() - begin > args.budget_seconds - 150:
+                should_run = time.monotonic() - begin <= args.budget_seconds - 150
+                peer_decision = control.exchange(should_run if rank == 0 else None)
+                if rank != 0:
+                    should_run = peer_decision
+                if not should_run:
                     with (args.output / 'pending.jsonl').open('a') as out:
                         out.write(json.dumps(dict(mode=mode, batch=batch, interference=args.interference,
                                                  reason='request time budget reached; no measurement attempted')) + '\n')
                     continue
                 label = f'{args.interference}-{mode}-{batch}'
-                run(['build/spark-fabric/moe_decode', *common, '--mode', mode, '--batch', str(batch),
+                success = run(['build/spark-fabric/moe_decode', *common, '--mode', mode, '--batch', str(batch),
                      '--layers', '60', '--samples', '5'], args.output, label, 150)
+                control.both(success)
     finally:
         if stress is not None:
             stress.terminate()
