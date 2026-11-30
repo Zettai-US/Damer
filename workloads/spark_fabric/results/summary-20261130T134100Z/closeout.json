@@ -1,0 +1,50 @@
+{
+  "closed_at_utc": "2026-11-30T15:30:22.780434+00:00",
+  "analysis_commit": "f436050a462549698d8e101129187833941a4ce7",
+  "final_request": "017-e2-same-rc",
+  "final_request_source_commits": [
+    "bdc0242b27e9b99c479e951146865e47ac538965"
+  ],
+  "report_sha256": "f28812045dda7b3700362d443a9068630ef58321f882dbda5b6c16fe2a5615dc",
+  "counts": {
+    "e0_configurations": 120,
+    "e0_trials": 600,
+    "e1_completed_pairs": 345,
+    "e1_partial_pairs": 9,
+    "e1_unpaired_records": 6,
+    "e2_complete_loops": 80
+  },
+  "maximum_absolute_error": {
+    "e1_maximum_absolute_error": 2.53319740295e-07,
+    "e2_maximum_absolute_error": 1.05053186417e-06
+  },
+  "result_directories": {
+    "e0_directory": "workloads/spark_fabric/results/e0-20261130T111451Z",
+    "e1_directory": "workloads/spark_fabric/results/e1b-20261130T123600Z",
+    "e2_directory": "workloads/spark_fabric/results/e2-20261130T134100Z"
+  },
+  "release_acknowledged_at_utc": "2026-11-30T13:42:43+00:00",
+  "pending_requests": [],
+  "p0_outcome": "no, host reset; request 003-p0-inventory",
+  "missing_coverage": [
+    "B3",
+    "count-skipping static graph",
+    "compiled descriptor-policy execution timing",
+    "complete E2 NCCL/Mesh/B2 baseline",
+    "E2 interference",
+    "shared-core E1 B1 batches 16/32 timed out; D32 not started",
+    "physical wire-byte measurement",
+    "full application evaluation"
+  ],
+  "interpretation_limits": [
+    "D slower at E1 clean batches 128/256",
+    "Descriptor proxy CPU included in process CPU and reported separately",
+    "Five observations per configuration; matched-step ratios can cross one; fixed case order",
+    "Same-RC E2 expert launch organization also differs; scheduling cost is not isolated",
+    "PP=4 passes unchanged tolerance; numerical results are not bit-exact"
+  ],
+  "e3_excluded": true,
+  "paper_unchanged": true,
+  "raw_evidence_unchanged": true,
+  "further_spark_runs": false
+}
