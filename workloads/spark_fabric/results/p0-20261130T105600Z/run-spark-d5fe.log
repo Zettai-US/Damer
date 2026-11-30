@@ -1,0 +1,28 @@
+Cloning into '/home/yunwei37/damer-exp'...
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+HEAD is now at ffb064b Add pinned-queue GPU RDMA submission probe for Spark
+-- The CXX compiler identification is GNU 13.3.0
+-- The CUDA compiler identification is NVIDIA 13.0.88
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Configuring done (1.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+[1/2] Building CUDA object CMakeFiles/p0_probe.dir/p0_probe.cu.o
+FAILED: CMakeFiles/p0_probe.dir/p0_probe.cu.o 
+/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler   -O3 -DNDEBUG "--generate-code=arch=compute_121,code=[compute_121,sm_121]" -lineinfo -MD -MT CMakeFiles/p0_probe.dir/p0_probe.cu.o -MF CMakeFiles/p0_probe.dir/p0_probe.cu.o.d -x cu -c /repo/workloads/spark_fabric/p0_probe.cu -o CMakeFiles/p0_probe.dir/p0_probe.cu.o
+/repo/workloads/spark_fabric/p0_probe.cu(150): error: class "cudaDeviceProp" has no member "clockRate"
+        (uint64_t*)datadev+1,0x123456789abc0000ULL+(1-rank),uint64_t(prop.clockRate)*5000,rd);
+                                                                          ^
+
+1 error detected in the compilation of "/repo/workloads/spark_fabric/p0_probe.cu".
+ninja: build stopped: subcommand failed.

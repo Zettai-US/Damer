@@ -41,3 +41,9 @@ and [CUDA 13.0 pinned memory guidance](https://docs.nvidia.com/cuda/archive/13.0
 an explicit capability report; for timing runs it will group measured trials
 and draw per-task GPU and process CPU times. Missing or failed measurements
 are never replaced by estimates.
+
+P0 request `001-p0` (source `ffb064b`) failed native compilation on both
+hosts because CUDA 13 removed `cudaDeviceProp::clockRate`. Its build logs
+are retained in `results/p0-20261130T105600Z`. This request never launched
+the probe and supplies no evidence about doorbell mapping. The timeout now
+uses `%globaltimer` directly, with no clock-frequency conversion.

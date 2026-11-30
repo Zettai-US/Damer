@@ -1,0 +1,2 @@
+{"experiment": "p0", "request": "001-p0", "host": "spark-9773", "status": "build_failed", "reason": "cudaDeviceProp::clockRate removed in CUDA 13", "gpu_post_tested": false}
+{"experiment": "p0", "request": "001-p0", "host": "spark-d5fe", "status": "build_failed", "reason": "cudaDeviceProp::clockRate removed in CUDA 13", "gpu_post_tested": false}

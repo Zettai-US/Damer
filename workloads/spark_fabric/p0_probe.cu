@@ -39,6 +39,7 @@ struct Endpoint { uint32_t qpn,rkey; uint64_t address; ibv_gid gid; };
 struct Result { int cq_seen,cq_opcode,received; };
 __device__ uint32_t be32(uint32_t x) { return __byte_perm(x,0,0x0123); }
 __device__ uint64_t be64(uint64_t x) { return (uint64_t(be32(uint32_t(x)))<<32)|be32(uint32_t(x>>32)); }
+__device__ unsigned long long nanos() { unsigned long long t; asm volatile("mov.u64 %0, %%globaltimer;" : "=l"(t)); return t; }
 __global__ void post_write(volatile uint32_t* sq,volatile uint32_t* db,volatile uint64_t* uar,
                            volatile unsigned char* cq,int cqe_size,uint32_t qpn,uint32_t lkey,
                            uint64_t src,uint64_t remote,uint32_t rkey,volatile uint64_t* incoming,
@@ -57,9 +58,9 @@ __global__ void post_write(volatile uint32_t* sq,volatile uint32_t* db,volatile 
   __threadfence_system();
   uint64_t bell=*reinterpret_cast<volatile uint64_t*>(sq);
   asm volatile("st.relaxed.mmio.sys.global.u64 [%0], %1;" :: "l"(uar),"l"(bell) : "memory");
-  auto start=clock64();
+  auto start=nanos();
   volatile unsigned char* cqe=cq+cqe_size-64;
-  while(clock64()-start<ticks) {
+  while(nanos()-start<ticks) {
     auto own=cqe[63];
     if((own&1)==0 && (own>>4)!=15) { out->cq_seen=1;out->cq_opcode=own>>4; }
     if(*incoming==expected) out->received=1;
@@ -142,12 +143,12 @@ int main(int argc,char** argv) try {
     CU(cudaHostGetDevicePointer(&cqdev,dvc.buf,0));
     CU(cudaHostGetDevicePointer(&datadev,data,0));
     Result* rd;CU(cudaMalloc(&rd,sizeof(Result)));CU(cudaMemset(rd,0,sizeof(Result)));
-    cudaDeviceProp prop{};CU(cudaGetDeviceProperties(&prop,0));
+    
     exchange(fd,1);
     post_write<<<1,1>>>((uint32_t*)sqdev,(uint32_t*)dbdev,
       (uint64_t*)((char*)uar+(uintptr_t(dvq.bf.reg)-uintptr_t(base))),
       (unsigned char*)cqdev,dvc.cqe_size,qp->qp_num,mr->lkey,uint64_t(data),other.address,other.rkey,
-      (uint64_t*)datadev+1,0x123456789abc0000ULL+(1-rank),uint64_t(prop.clockRate)*5000,rd);
+      (uint64_t*)datadev+1,0x123456789abc0000ULL+(1-rank),5000000000ULL,rd);
     CU(cudaGetLastError());CU(cudaDeviceSynchronize());CU(cudaMemcpy(&result,rd,sizeof(result),cudaMemcpyDeviceToHost));
     CU(cudaFree(rd));
     if(!db_pinned) CU(cudaHostUnregister(dbbase));

@@ -1,0 +1,25 @@
+{
+  "rows": 2,
+  "parse_errors": [],
+  "p0_observations": [
+    {
+      "experiment": "p0",
+      "request": "001-p0",
+      "host": "spark-9773",
+      "status": "build_failed",
+      "reason": "cudaDeviceProp::clockRate removed in CUDA 13",
+      "gpu_post_tested": false,
+      "source": "raw.jsonl"
+    },
+    {
+      "experiment": "p0",
+      "request": "001-p0",
+      "host": "spark-d5fe",
+      "status": "build_failed",
+      "reason": "cudaDeviceProp::clockRate removed in CUDA 13",
+      "gpu_post_tested": false,
+      "source": "raw.jsonl"
+    }
+  ],
+  "p0_both_hosts_succeeded": false
+}
