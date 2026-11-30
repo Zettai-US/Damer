@@ -109,7 +109,7 @@ class Proxy {
     }
   }
  public:
-  Proxy(Bootstrap& bootstrap,const std::string& device,void* buffer,size_t size):base_((char*)buffer),size_(size) {
+  Proxy(Bootstrap& bootstrap,const std::string& device,void* buffer,size_t size,bool active=true):base_((char*)buffer),size_(size) {
     int count;auto list=ibv_get_device_list(&count);require(list,"verbs list");
     for(int i=0;i<count;++i)if(device==ibv_get_device_name(list[i]))ctx_=ibv_open_device(list[i]);ibv_free_device_list(list);require(ctx_,"verbs device");
     pd_=ibv_alloc_pd(ctx_);require(pd_,"pd");cq_=ibv_create_cq(ctx_,32,nullptr,nullptr,0);require(cq_,"cq");
@@ -125,8 +125,8 @@ class Proxy {
     a={};a.qp_state=IBV_QPS_RTS;a.timeout=14;a.retry_cnt=3;a.rnr_retry=3;a.sq_psn=0;a.max_rd_atomic=1;
     require(ibv_modify_qp(qp_,&a,IBV_QP_STATE|IBV_QP_TIMEOUT|IBV_QP_RETRY_CNT|IBV_QP_RNR_RETRY|IBV_QP_SQ_PSN|IBV_QP_MAX_QP_RD_ATOMIC)==0,"qp rts");
     CU(cudaHostAlloc(&q_,sizeof(Descriptor),cudaHostAllocMapped));std::memset(q_,0,sizeof(Descriptor));
-    bootstrap.barrier();thread_=std::thread([this]{run();});
-    require(pthread_getcpuclockid(thread_.native_handle(),&thread_clock_)==0,"proxy clock");
+    bootstrap.barrier();if(active) {thread_=std::thread([this]{run();});
+      require(pthread_getcpuclockid(thread_.native_handle(),&thread_clock_)==0,"proxy clock");}
   }
   Descriptor* queue() const {return q_;}
   double cpu_seconds() const {return seconds(thread_clock_);}

@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""Summarize validated pipeline rounds using only stage zero's loop timer."""
+import argparse
+from collections import defaultdict
+import json
+from pathlib import Path
+import statistics
+from plot_e1 import percentile
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('directory', type=Path)
+    ap.add_argument('--include', type=Path, action='append', default=[])
+    args = ap.parse_args()
+    grouped = defaultdict(dict)
+    failed, duplicate, unpaired, partial, observations, smoke = [], [], [], [], [], []
+    ambiguous = set()
+    sources = list(dict.fromkeys([args.directory, *args.include]))
+    paths = sorted({p.resolve() for source in sources for p in source.rglob('raw.jsonl')})
+    for path in paths:
+        for line in path.read_text().splitlines():
+            row = json.loads(line)
+            experiment = row.get('experiment')
+            if experiment == 'e2-case-status' or (experiment in ('e2', 'e2-smoke') and row.get('valid') is not True):
+                failed.append(row)
+            if experiment not in ('e2', 'e2-smoke') or row.get('valid') is not True:
+                continue
+            key = (row['request'], row['label'], row['mode'], row['batch_per_microbatch'], row['trial'], row['stages'])
+            if row['stage'] in grouped[key]:
+                duplicate.append(dict(key=key, stage=row['stage'], source=str(path)))
+                ambiguous.add(key)
+            grouped[key][row['stage']] = row
+    for key, ranks in sorted(grouped.items()):
+        if key in ambiguous:
+            continue
+        request, label, mode, batch, trial, stages = key
+        if set(ranks) != set(range(stages)):
+            unpaired.append(dict(key=key, stages=list(ranks)))
+            continue
+        stage0 = ranks[0]
+        if not stage0.get('stage0_loop_ns') or any(r['microbatches'] != 4 or r['layers_per_stage'] != 15 for r in ranks.values()):
+            raise ValueError('Invalid pipeline dimensions or missing stage-zero timer')
+        latency = stage0['stage0_loop_ns'] / 1000
+        tokens = 4 * batch
+        observation = dict(request=request, label=label, mode=mode, stages=stages,
+                           batch_per_microbatch=batch, microbatches=4, trial=trial,
+                           latency_us=latency, tokens_per_second=tokens * 1e6 / latency,
+                           process_cpu_us_per_token=sum(r['process_cpu_seconds'] for r in ranks.values()) * 1e6 / tokens,
+                           proxy_cpu_us_per_token=sum(r['proxy_cpu_seconds'] for r in ranks.values()) * 1e6 / tokens,
+                           host_submissions_per_token=sum(r['host_submission_calls'] for r in ranks.values()) / tokens,
+                           route_readbacks_per_token=sum(r['host_route_readbacks'] for r in ranks.values()) / tokens,
+                           aggregate_logical_weight_gbs=sum(r['logical_weight_bytes'] for r in ranks.values()) / stage0['stage0_loop_ns'],
+                           maximum_absolute_error=max(r['max_abs_error'] for r in ranks.values()),
+                           completed=all(r.get('process_returncode') == 0 for r in ranks.values()))
+        if not observation['completed']:
+            partial.append(observation)
+        elif stages == 2:
+            smoke.append(observation)
+        else:
+            observations.append(observation)
+    groups = defaultdict(list)
+    for row in observations:
+        groups[row['mode'], row['batch_per_microbatch']].append(row)
+    summary = []
+    for (mode, batch), rows in sorted(groups.items()):
+        record = dict(mode=mode, batch_per_microbatch=batch, microbatches=4, samples=len(rows))
+        for metric in ('latency_us', 'tokens_per_second', 'process_cpu_us_per_token', 'proxy_cpu_us_per_token',
+                       'host_submissions_per_token', 'route_readbacks_per_token', 'aggregate_logical_weight_gbs'):
+            values = [r[metric] for r in rows]
+            record[metric] = dict(p50=statistics.median(values), p99=percentile(values, .99))
+        summary.append(record)
+    report = dict(source_directories=[str(p) for p in sources], observations=observations, summary=summary,
+                  two_stage_checks=smoke, failed=failed, partial=partial, unpaired=unpaired, duplicate=duplicate,
+                  latency_definition='Stage-zero GPU globaltimer from before four submissions until every returned microbatch completes; no cross-host clock subtraction',
+                  tokens_definition='Four times batch_per_microbatch per completed loop',
+                  cpu_definition='Sum of measured process clocks across stages, proxy included and also reported separately',
+                  weight_definition='Sum of logical BF16 matrix bytes across stages divided by stage-zero loop duration; not hardware DRAM traffic', wire_bytes=None)
+    (args.directory / 'e2-summary.json').write_text(json.dumps(report, indent=2) + '\n')
+    if not summary:
+        return
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    for metric, title in [('latency_us', 'Pipeline loop duration (us)'), ('tokens_per_second', 'Tokens/s'),
+                          ('process_cpu_us_per_token', 'Process CPU (us/token)'), ('proxy_cpu_us_per_token', 'Proxy CPU (us/token)')]:
+        for comparison, modes in [('primary', ('b1', 'd')), ('all', ('b1', 'b2', 'd'))]:
+            fig, ax = plt.subplots(figsize=(5.2, 3.5))
+            for mode in modes:
+                rows = sorted((r for r in summary if r['mode'] == mode), key=lambda r: r['batch_per_microbatch'])
+                if rows:
+                    ax.plot([r['batch_per_microbatch'] for r in rows], [r[metric]['p50'] for r in rows], marker='o',
+                            label='Static graph, capacity-padded' if mode == 'b2' else mode)
+            ax.set(xscale='log', xlabel='Tokens per microbatch (four in flight)', ylabel=title)
+            ax.grid(alpha=.2)
+            if ax.lines:
+                ax.legend()
+            fig.tight_layout()
+            fig.savefig(args.directory / f'e2-{comparison}-{metric}.svg')
+            fig.savefig(args.directory / f'e2-{comparison}-{metric}.png', dpi=180)
+            plt.close(fig)
+
+
+if __name__ == '__main__':
+    main()

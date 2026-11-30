@@ -278,3 +278,47 @@ activation rounding boundary. The output tolerance remains unchanged
 batches. `reference_reduction` records the revision in each new sample.
 `OUTPUT_DIR` selects a separate artifact directory for multiple sweep
 placements within one bounded request.
+
+## E2 pipeline preparation
+
+`pipeline_decode` implements a two-stage correctness configuration and the
+four-stage ring `9773 -> d1d8 -> 44d7 -> d5fe -> 9773`. Every stage executes
+15 synthetic MoE layers, including all 512 routed experts and a shared
+expert at the same 4096/1024 dimensions. Routes are redrawn from step,
+global layer and token data. Weights are BF16 and reused across layers;
+this measures MoE stage work, transport and feedback, with the attention
+and full-parameter-residency exclusions already stated for E1.
+
+Four microbatches have independent buffers, CUDA streams and library
+handles. Batch means tokens per microbatch; one loop completes four times
+that many tokens. Feedback is retained for the next decode round. All
+stage outputs are checked against a CPU reference, including the complete
+returned loop at stage zero. Two-stage checks execute 30 layers in total;
+they are excluded from PP=4 figures.
+
+B1 uses four host submission threads, actual expert counts and NCCL hops.
+B2 is a **static graph, capacity-padded** baseline: it executes the full
+expert capacity and captures NCCL receive/send with stage work. It is not
+the primary performance comparison. D uses device tail scheduling,
+actual-count cuBLAS expert graphs, GPU-written descriptors and GPU-polled
+arrival flags. One outgoing descriptor proxy thread per host services all
+four streams; a system-scope lock serializes descriptor publication.
+The incoming RDMA endpoint has no CPU receive progress thread. Transfers
+use only the configured adjacent edge. NCCL data requires its IB backend;
+its bootstrap uses the host management interface for the four-stage run.
+
+Only stage zero supplies loop latency: one GPU globaltimer spans submission
+of all four microbatches through completion of every returned buffer. No
+cross-host clock subtraction is used. Process CPU is measured across all
+stages and proxy CPU is listed separately. Setup, reference validation and
+cross-stage agreement are outside timing. Five trials provide observed
+percentiles, not a stable tail characterization. `run_e2.py` archives each
+case and inventories exact HCA/IP choices; `plot_e2.py` pairs all stages
+within a request, excludes failed or incomplete processes and plots only
+measured full-ring observations. This implementation has compiled locally;
+no native pipeline validation is claimed yet.
+
+E1 primary figures compare B1 with D; separate all-path figures explicitly
+label B2's capacity padding. Raw `weight_gbps` is an alias of measured
+`effective_weight_gbs` (decimal GB/s), retained for consumers using that
+field name. Neither field measures hardware DRAM traffic.

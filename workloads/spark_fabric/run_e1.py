@@ -10,12 +10,12 @@ import time
 
 
 class PairControl:
-    def __init__(self, rank, local, peer):
+    def __init__(self, rank, local, peer, port=19475):
         self.rank = rank
         if rank == 0:
             listener = socket.socket()
             listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-            listener.bind((local, 19475))
+            listener.bind((local, port))
             listener.listen(1)
             listener.settimeout(120)
             self.sock, _ = listener.accept()
@@ -23,7 +23,7 @@ class PairControl:
         else:
             for attempt in range(240):
                 try:
-                    self.sock = socket.create_connection((peer, 19475), timeout=2)
+                    self.sock = socket.create_connection((peer, port), timeout=2)
                     break
                 except OSError:
                     if attempt == 239:
@@ -65,7 +65,7 @@ def counters():
     return result
 
 
-def run(command, output, label, timeout):
+def run(command, output, label, timeout, experiment="e1"):
     start = time.time()
     before = counters()
     try:
@@ -98,7 +98,7 @@ def run(command, output, label, timeout):
         request=os.environ.get('REQ_ID'), label=label, returncode=code,
         elapsed_seconds=elapsed, measured_rows=len(rows), valid=code == 0 and valid_rows), indent=2) + '\n')
     if code or not valid_rows:
-        rows.append(dict(experiment='e1-case-status', status='failed', returncode=code,
+        rows.append(dict(experiment=f'{experiment}-case-status', status='failed', returncode=code,
                          host=os.environ['HOST'], request=os.environ.get('REQ_ID'), label=label, command=command,
                          start_unix=start, measured_rows=len(rows)))
     with (output / 'raw.jsonl').open('a') as out:

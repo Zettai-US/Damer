@@ -5,7 +5,12 @@
 #include <cstdint>
 #include <vector>
 namespace moe {
-constexpr int H=4096,I=1024,E=512,K=10,LOCAL=256;
+constexpr int H=4096,I=1024,E=512,K=10;
+#ifdef SPARK_PIPELINE
+constexpr int LOCAL=E;
+#else
+constexpr int LOCAL=256;
+#endif
 struct Layout {
   size_t x,dispatch,send,temp,output,flags,bytes;int batch;
   explicit Layout(int b):batch(b) {
@@ -24,7 +29,7 @@ struct View {
   int* routes;int* counts;int* tokens;float* cdf;
   __nv_bfloat16* weights;State* state;spark::Descriptor* queue;
   cudaGraphExec_t* experts;cudaGraphExec_t* phases;
-  __nv_bfloat16 *compact,*activated;float *gates,*ups,*projected;void** pointers;bool padded=false;
+  __nv_bfloat16 *compact,*activated;float *gates,*ups,*projected;void** pointers;bool padded=false;bool pipeline=false;int layer_base=0;
 };
 __host__ __device__ inline float gate_weight(int e) {return float(e%4+1)/256.f;}
 __host__ __device__ inline float up_weight(int e) {return float(e%7+1)/256.f;}
@@ -68,19 +73,19 @@ __global__ void routing(View v) {
   if(threadIdx.x||blockIdx.x)return;
   int b=v.layout.batch;for(int e=0;e<=LOCAL;++e)v.counts[e]=0;
   for(int t=0;t<b;++t) {
-    int* r=v.routes+t*K;route(v.state->step,v.state->layer,t,v.cdf,r);
+    int* r=v.routes+t*K;route(v.state->step,v.state->layer+v.layer_base,t,v.cdf,r);
     for(int k=0;k<K;++k)if(r[k]/LOCAL==v.rank){int e=r[k]%LOCAL;v.tokens[e*b+v.counts[e]++]=t;}
-    if(t%2==v.rank)v.tokens[LOCAL*b+v.counts[LOCAL]++]=t;
+    if(v.pipeline||t%2==v.rank)v.tokens[LOCAL*b+v.counts[LOCAL]++]=t;
   }
   for(int e=0;e<=LOCAL;++e)if(v.padded||v.counts[e])v.state->weight_bytes+=uint64_t(3)*H*I*2;
 }
 __global__ void pack(View v) {
   int b=v.layout.batch;auto send=(__nv_bfloat16*)(v.base+v.layout.send);
   for(int j=blockIdx.x*blockDim.x+threadIdx.x;j<b*H;j+=gridDim.x*blockDim.x) {
-    int t=j/H,h=j%H;if(t%2!=v.rank)continue;auto value=__float2bfloat16(x(v)[j]);
+    int t=j/H,h=j%H;if(!v.pipeline&&t%2!=v.rank)continue;auto value=__float2bfloat16(x(v)[j]);
     for(int k=0;k<K;++k) {
       int e=v.routes[t*K+k],local=e%LOCAL;
-      if(e/LOCAL==v.rank)dispatch(v)[((size_t(v.rank)*LOCAL+local)*b+t)*H+h]=value;
+      if(e/LOCAL==v.rank)dispatch(v)[((size_t(v.pipeline?0:v.rank)*LOCAL+local)*b+t)*H+h]=value;
       else send[(size_t(local)*b+t)*H+h]=value;
     }
   }
@@ -111,7 +116,7 @@ __global__ void expert_down(View v,bool grouped,bool padded,int forced) {
 __global__ void combine(View v) {
   int b=v.layout.batch;
   for(int j=blockIdx.x*blockDim.x+threadIdx.x;j<b*H;j+=gridDim.x*blockDim.x) {
-    int t=j/H,h=j%H;if(t%2!=v.rank)continue;float sum=0;
+    int t=j/H,h=j%H;if(!v.pipeline&&t%2!=v.rank)continue;float sum=0;
     for(int k=0;k<K;++k)sum+=output(v)[(size_t(v.routes[t*K+k])*b+t)*H+h];
     float shared=output(v)[(size_t(E)*b+t)*H+h];x(v)[j]+=.001f*(sum/float(K)+shared);
   }
@@ -154,11 +159,9 @@ __global__ void schedule_layer(View v) {
 inline float bf16(float value) {
   uint32_t bits;std::memcpy(&bits,&value,4);bits+=0x7fffu+((bits>>16)&1u);bits&=0xffff0000u;std::memcpy(&value,&bits,4);return value;
 }
-inline std::vector<float> reference(int batch,int step,int layers,const std::vector<float>& cdf) {
-  std::vector<float> values(size_t(batch)*H);
-  for(int t=0;t<batch;++t)for(int h=0;h<H;++h)values[size_t(t)*H+h]=float(h%31+1)/4096.f+float(step+1)*.000001f;
+inline void advance_reference(std::vector<float>& values,int batch,int step,int layers,int layer_base,const std::vector<float>& cdf) {
   for(int layer=0;layer<layers;++layer)for(int t=0;t<batch;++t) {
-    int routes[K];route(step,layer,t,cdf.data(),routes);
+    int routes[K];route(step,layer+layer_base,t,cdf.data(),routes);
     double gs[4]={},us[7]={};
     for(int h=0;h<H;++h){double value=bf16(values[size_t(t)*H+h]);for(int j=0;j<4;++j)gs[j]+=value*double(j+1)/256.0;for(int j=0;j<7;++j)us[j]+=value*double(j+1)/256.0;}
     auto evaluate=[&](int e){float gate=gs[e%4],activation=(gate/(1.f+std::exp(-gate)))*us[e%7],out=0;
@@ -166,6 +169,10 @@ inline std::vector<float> reference(int batch,int step,int layers,const std::vec
     float sum=0;for(int k=0;k<K;++k)sum+=evaluate(routes[k]);float shared=evaluate(E);
     for(int h=0;h<H;++h)values[size_t(t)*H+h]+=.001f*(sum/float(K)+shared);
   }
-  return values;
+}
+inline std::vector<float> reference(int batch,int step,int layers,const std::vector<float>& cdf) {
+  std::vector<float> values(size_t(batch)*H);
+  for(int t=0;t<batch;++t)for(int h=0;h<H;++h)values[size_t(t)*H+h]=float(h%31+1)/4096.f+float(step+1)*.000001f;
+  advance_reference(values,batch,step,layers,0,cdf);return values;
 }
 } // namespace moe

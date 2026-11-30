@@ -17,7 +17,7 @@ __global__ void gather_gemm(View v,bool grouped,int forced,int count) {
   for(int j=blockIdx.x*blockDim.x+threadIdx.x;j<count*H;j+=gridDim.x*blockDim.x) {
     int row=j/H,h=j%H,t=grouped?row:v.tokens[e*b+row];
     v.compact[size_t(slot)*b*H+j]=e==LOCAL?__float2bfloat16(x(v)[size_t(t)*H+h]):
-      dispatch(v)[((size_t(t%2)*LOCAL+e)*b+t)*H+h];
+      dispatch(v)[((size_t(v.pipeline?0:t%2)*LOCAL+e)*b+t)*H+h];
   }
 }
 __global__ void activate_gemm(View v,bool grouped,int count) {

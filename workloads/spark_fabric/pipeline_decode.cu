@@ -1,0 +1,197 @@
+#define SPARK_PIPELINE
+#include "cublas_moe.cuh"
+#include <nccl.h>
+#include <array>
+#include <iomanip>
+#include <iostream>
+#include <memory>
+#include <map>
+#define NC(x) do {auto n_=(x);if(n_!=ncclSuccess)throw std::runtime_error(std::string(#x)+": "+ncclGetErrorString(n_));}while(0)
+using namespace moe;
+constexpr int M=4;
+struct Hop {spark::Descriptor* queue;uint32_t* lock;uint64_t offset;int stage;};
+__device__ bool pp_arrival(uint32_t* flag,uint32_t expected,spark::Descriptor* q) {
+  auto start=spark::global_ns();
+  while(*reinterpret_cast<volatile uint32_t*>(flag)!=expected) {
+    if(spark::system_load(&q->error)||spark::global_ns()-start>180000000000ULL)return false;
+    __nanosleep(128);
+  }
+  __threadfence_system();return true;
+}
+__device__ bool pp_descriptor(Hop hop,uint64_t source,uint64_t destination,uint32_t bytes) {
+  auto start=spark::global_ns();
+  cuda::atomic_ref<uint32_t,cuda::thread_scope_system> lock(*hop.lock);
+  while(lock.exchange(1,cuda::memory_order_acquire)) {
+    if(spark::system_load(&hop.queue->error)||spark::global_ns()-start>180000000000ULL)return false;
+    __nanosleep(128);
+  }
+  bool ok=spark::descriptor(hop.queue,hop.offset+source,hop.offset+destination,bytes);
+  lock.store(0,cuda::memory_order_release);return ok;
+}
+__global__ void pp_begin(View v,Hop hop,bool wait) {
+  if(threadIdx.x||blockIdx.x)return;
+  v.state->step+=M;v.state->layer=0;v.state->error=0;v.state->weight_bytes=0;
+  uint32_t ticket=unsigned(v.state->step/M)+1;
+  if(wait&&!pp_arrival((uint32_t*)(v.base+v.layout.flags),ticket,hop.queue))v.state->error=11;
+  v.state->start=spark::global_ns();
+}
+__global__ void pp_hop(View v,Hop hop) {
+  if(threadIdx.x||blockIdx.x||v.state->error)return;
+  auto flag=(uint32_t*)(v.base+v.layout.flags);flag[2]=unsigned(v.state->step/M)+1;
+  if(!pp_descriptor(hop,v.layout.x,v.layout.x,v.layout.batch*H*4)||
+     !pp_descriptor(hop,v.layout.flags+8,v.layout.flags,4)) {v.state->error=12;return;}
+  if(hop.stage==0&&!pp_arrival(flag,flag[2],hop.queue))v.state->error=13;
+}
+__global__ void pp_schedule(View v) {
+  if(threadIdx.x||blockIdx.x||v.state->error)return;
+  auto e=cudaGraphLaunch(v.phases[v.state->layer<v.layers?0:2],cudaStreamGraphTailLaunch);
+  if(e!=cudaSuccess)v.state->error=int(e);
+}
+__global__ void pp_launch(View v) {
+  if(threadIdx.x||blockIdx.x||v.state->error)return;
+  auto e=cudaGraphLaunch(v.phases[0],cudaStreamGraphTailLaunch);if(e!=cudaSuccess)v.state->error=int(e);
+}
+__global__ void clock_start(uint64_t* clock) {if(!threadIdx.x)*clock=spark::global_ns();}
+__global__ void clock_stop(uint64_t* clock) {if(!threadIdx.x)clock[1]=spark::global_ns()-clock[0];}
+static cudaGraphNode_t node(cudaGraph_t graph,cudaGraphNode_t dependency,void* func,void** args,int blocks=1,int threads=1) {
+  cudaKernelNodeParams p{};p.func=func;p.gridDim=dim3(blocks);p.blockDim=dim3(threads);p.kernelParams=args;cudaGraphNode_t n;
+  CU(cudaGraphAddKernelNode(&n,graph,dependency?&dependency:nullptr,dependency?1:0,&p));return n;
+}
+struct Microbatch {
+  View view{nullptr,Layout(1),0,15};Hop hop{};cudaStream_t stream{};cudaEvent_t done{};cublasHandle_t blas{};
+  void* workspace{};ncclComm_t comm{};cudaGraphExec_t root{};
+  std::vector<cudaGraph_t> graphs;std::vector<cudaGraphExec_t> execs;std::vector<int> counts;
+  uint64_t submissions=0,readbacks=0,blas_calls=0,nccl_calls=0;
+};
+int main(int argc,char** argv) try {
+  std::map<std::string,std::string> a;
+  for(int i=1;i<argc;i+=2){if(i+1==argc)throw std::runtime_error("missing argument");a[argv[i]]=argv[i+1];}
+  auto str=[&](const char* k){if(!a.count(k))throw std::runtime_error(std::string("missing ")+k);return a[k];};
+  int stage=std::stoi(str("--stage")),stages=std::stoi(str("--stages")),batch=std::stoi(str("--batch")),samples=std::stoi(str("--samples"));
+  std::string mode=str("--mode");
+  if((stages!=2&&stages!=4)||stage<0||stage>=stages||batch<1||batch>128||samples<1||samples>5||(mode!="b1"&&mode!="b2"&&mode!="d"))throw std::runtime_error("invalid configuration");
+  CU(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync|cudaDeviceMapHost));
+  Layout layout(batch);size_t arena_bytes=M*layout.bytes;char* arena;
+  if(mode=="d"){CU(cudaHostAlloc(&arena,arena_bytes,cudaHostAllocMapped));std::memset(arena,0,arena_bytes);}
+  else {CU(cudaMalloc(&arena,arena_bytes));CU(cudaMemset(arena,0,arena_bytes));}
+  std::vector<std::unique_ptr<spark::Bootstrap>> links(stages);
+  std::vector<std::unique_ptr<spark::Proxy>> endpoints(stages);
+  std::array<ncclUniqueId,M> ids{};if(stage==0&&mode!="d")for(auto& id:ids)NC(ncclGetUniqueId(&id));
+  spark::Proxy* outgoing=nullptr;
+  for(int edge=0;edge<stages;++edge) {
+    int dst=(edge+1)%stages;if(stage!=edge&&stage!=dst)continue;
+    bool sender=stage==edge;
+    links[edge]=std::make_unique<spark::Bootstrap>(sender?0:1,
+      str(sender?"--out-local":"--in-local"),str(sender?"--out-peer":"--in-peer"),19480+edge);
+    if(mode=="d") {
+      endpoints[edge]=std::make_unique<spark::Proxy>(*links[edge],str(sender?"--out-device":"--in-device"),arena,arena_bytes,sender);
+      if(sender)outgoing=endpoints[edge].get();
+    } else links[edge]->broadcast(ids.data(),sizeof(ids),sender?0:1);
+  }
+  auto barrier=[&](){for(auto& link:links)if(link)link->barrier();};
+  auto agree=[&](bool value){for(int wave=0;wave<2;++wave)for(auto& link:links)if(link)value=link->exchange(int(value))&&value;return value;};
+  uint32_t* lock=nullptr;if(mode=="d"){CU(cudaHostAlloc(&lock,sizeof(uint32_t),cudaHostAllocMapped));*lock=0;}
+  auto cdf=zipf_cdf();__nv_bfloat16* weights;CU(cudaMalloc(&weights,uint64_t(LOCAL+1)*3*H*I*2));
+  std::array<Microbatch,M> mb;
+  for(int m=0;m<M;++m) {
+    auto& b=mb[m];b.view=View{arena+m*layout.bytes,layout,0,15};auto& v=b.view;
+    v.pipeline=true;v.layer_base=stage*15;v.padded=mode=="b2";v.weights=weights;
+    b.hop={outgoing?outgoing->queue():nullptr,lock,uint64_t(m*layout.bytes),stage};
+    CU(cudaStreamCreateWithFlags(&b.stream,cudaStreamNonBlocking));CU(cudaEventCreate(&b.done));
+    CU(cudaMalloc(&v.routes,size_t(batch)*K*sizeof(int)));CU(cudaMalloc(&v.counts,(LOCAL+1)*sizeof(int)));
+    CU(cudaMalloc(&v.tokens,size_t(LOCAL+1)*batch*sizeof(int)));CU(cudaMalloc(&v.cdf,E*sizeof(float)));CU(cudaMalloc(&v.state,sizeof(State)));
+    CU(cudaMemcpy(v.cdf,cdf.data(),E*sizeof(float),cudaMemcpyHostToDevice));allocate_gemm(v);
+    CU(cudaMalloc(&v.experts,(batch+1)*sizeof(cudaGraphExec_t)));CU(cudaMalloc(&v.phases,3*sizeof(cudaGraphExec_t)));
+    if(m==0){fill_weights<<<4096,256,0,b.stream>>>(v);CU(cudaGetLastError());CU(cudaStreamSynchronize(b.stream));}
+    BL(cublasCreate(&b.blas));BL(cublasSetStream(b.blas,b.stream));CU(cudaMalloc(&b.workspace,32*1024*1024));BL(cublasSetWorkspace(b.blas,b.workspace,32*1024*1024));
+    if(mode!="d") {
+      NC(ncclCommInitRank(&b.comm,stages,ids[m],stage));
+      NC(ncclGroupStart());NC(ncclSend(v.base,1,ncclFloat,(stage+1)%stages,b.comm,b.stream));
+      NC(ncclRecv(v.base+4,1,ncclFloat,(stage+stages-1)%stages,b.comm,b.stream));NC(ncclGroupEnd());CU(cudaStreamSynchronize(b.stream));
+    }
+    b.counts.resize(LOCAL+1);
+    auto instantiate=[&](cudaGraph_t g,bool device){cudaGraphExec_t e;b.graphs.push_back(g);CU(cudaGraphInstantiate(&e,g,device?cudaGraphInstantiateFlagDeviceLaunch:0));b.execs.push_back(e);CU(cudaGraphUpload(e,b.stream));return e;};
+    auto nccl_recv=[&](){NC(ncclRecv(v.base+layout.x,size_t(batch)*H,ncclFloat,(stage+stages-1)%stages,b.comm,b.stream));};
+    auto nccl_send=[&](){NC(ncclSend(v.base+layout.x,size_t(batch)*H,ncclFloat,(stage+1)%stages,b.comm,b.stream));};
+    if(mode=="b2") {
+      CU(cudaStreamBeginCapture(b.stream,cudaStreamCaptureModeThreadLocal));
+      if(stage)nccl_recv();pp_begin<<<1,1,0,b.stream>>>(v,b.hop,false);
+      for(int layer=0;layer<15;++layer) {
+        routing<<<1,1,0,b.stream>>>(v);pack<<<128,256,0,b.stream>>>(v);gemm_expert(b.blas,v,b.stream,true,-1,batch);
+        combine<<<128,256,0,b.stream>>>(v);end_layer<<<1,1,0,b.stream>>>(v);
+      }
+      nccl_send();if(stage==0)nccl_recv();cudaGraph_t graph;CU(cudaStreamEndCapture(b.stream,&graph));b.root=instantiate(graph,false);
+    } else if(mode=="d") {
+      std::vector<cudaGraphExec_t> expert_handles(batch+1);
+      for(int count=1;count<=batch;++count) {
+        CU(cudaStreamBeginCapture(b.stream,cudaStreamCaptureModeThreadLocal));gemm_expert(b.blas,v,b.stream,false,-1,count);
+        schedule_expert<<<1,1,0,b.stream>>>(v,true);cudaGraph_t graph;CU(cudaStreamEndCapture(b.stream,&graph));expert_handles[count]=instantiate(graph,true);
+      }
+      CU(cudaMemcpy(v.experts,expert_handles.data(),expert_handles.size()*sizeof(cudaGraphExec_t),cudaMemcpyHostToDevice));
+      cudaGraphExec_t phases[3];void* va[]={&v};bool no=false;void* schedule_args[]={&v,&no};
+      cudaGraph_t first;CU(cudaGraphCreate(&first,0));auto n=node(first,nullptr,(void*)routing,va);n=node(first,n,(void*)pack,va,128,256);node(first,n,(void*)schedule_expert,schedule_args);phases[0]=instantiate(first,true);
+      cudaGraph_t last;CU(cudaGraphCreate(&last,0));n=node(last,nullptr,(void*)combine,va,128,256);n=node(last,n,(void*)end_layer,va);node(last,n,(void*)pp_schedule,va);phases[1]=instantiate(last,true);
+      cudaGraph_t hop;CU(cudaGraphCreate(&hop,0));void* hop_args[]={&v,&b.hop};node(hop,nullptr,(void*)pp_hop,hop_args);phases[2]=instantiate(hop,true);
+      CU(cudaMemcpy(v.phases,phases,sizeof(phases),cudaMemcpyHostToDevice));
+      cudaGraph_t root;CU(cudaGraphCreate(&root,0));bool wait=stage!=0;void* begin_args[]={&v,&b.hop,&wait};n=node(root,nullptr,(void*)pp_begin,begin_args);node(root,n,(void*)pp_launch,va);b.root=instantiate(root,true);
+    }
+    CU(cudaStreamSynchronize(b.stream));
+  }
+  auto reset=[&](){barrier();for(int m=0;m<M;++m){auto& v=mb[m].view;State s{};s.step=m-M;CU(cudaMemcpy(v.state,&s,sizeof(s),cudaMemcpyHostToDevice));CU(cudaMemset(v.base+layout.flags,0,16));
+    if(stage==0){std::vector<float> x(size_t(batch)*H);for(size_t j=0;j<x.size();++j)x[j]=float(j%H%31+1)/4096.f+float(m+1)*.000001f;CU(cudaMemcpy(v.base+layout.x,x.data(),x.size()*4,cudaMemcpyHostToDevice));}}
+    barrier();};
+  uint64_t* clock;CU(cudaMalloc(&clock,2*sizeof(uint64_t)));cudaEvent_t started;CU(cudaEventCreate(&started));
+  auto run_round=[&](){
+    clock_start<<<1,1,0,mb[0].stream>>>(clock);CU(cudaEventRecord(started,mb[0].stream));for(int m=1;m<M;++m)CU(cudaStreamWaitEvent(mb[m].stream,started));
+    std::array<std::exception_ptr,M> errors{};
+    auto submit=[&](int m){try {auto& b=mb[m];auto v=b.view;
+      if(b.root){CU(cudaGraphLaunch(b.root,b.stream));++b.submissions;}
+      else {
+        if(stage){NC(ncclRecv(v.base+layout.x,size_t(batch)*H,ncclFloat,(stage+stages-1)%stages,b.comm,b.stream));++b.nccl_calls;}
+        pp_begin<<<1,1,0,b.stream>>>(v,b.hop,false);++b.submissions;
+        for(int layer=0;layer<15;++layer) {
+          routing<<<1,1,0,b.stream>>>(v);++b.submissions;
+          CU(cudaMemcpyAsync(b.counts.data(),v.counts,(LOCAL+1)*sizeof(int),cudaMemcpyDeviceToHost,b.stream));CU(cudaStreamSynchronize(b.stream));++b.readbacks;
+          pack<<<128,256,0,b.stream>>>(v);++b.submissions;
+          for(int e=0;e<=LOCAL;++e)if(b.counts[e]){gemm_expert(b.blas,v,b.stream,false,e,b.counts[e]);b.submissions+=3;b.blas_calls+=3;}
+          combine<<<128,256,0,b.stream>>>(v);end_layer<<<1,1,0,b.stream>>>(v);b.submissions+=2;
+        }
+        NC(ncclSend(v.base+layout.x,size_t(batch)*H,ncclFloat,(stage+1)%stages,b.comm,b.stream));++b.nccl_calls;
+        if(stage==0){NC(ncclRecv(v.base+layout.x,size_t(batch)*H,ncclFloat,stages-1,b.comm,b.stream));++b.nccl_calls;}
+      }
+      CU(cudaGetLastError());CU(cudaEventRecord(b.done,b.stream));
+    }catch(...){errors[m]=std::current_exception();}};
+    if(mode=="b1"){std::array<std::thread,M> workers;for(int m=0;m<M;++m)workers[m]=std::thread(submit,m);for(auto& worker:workers)worker.join();}
+    else for(int m=0;m<M;++m)submit(m);
+    for(auto error:errors)if(error)std::rethrow_exception(error);
+    for(int m=1;m<M;++m)CU(cudaStreamWaitEvent(mb[0].stream,mb[m].done));clock_stop<<<1,1,0,mb[0].stream>>>(clock);CU(cudaStreamSynchronize(mb[0].stream));
+  };
+  reset();run_round();barrier();reset();
+  std::array<std::vector<float>,M> expected;
+  for(int m=0;m<M;++m){expected[m].resize(size_t(batch)*H);for(size_t j=0;j<expected[m].size();++j)expected[m][j]=float(j%H%31+1)/4096.f+float(m+1)*.000001f;}
+  auto totals=[&](){std::array<uint64_t,4> t{};for(auto& b:mb){t[0]+=b.submissions;t[1]+=b.readbacks;t[2]+=b.blas_calls;t[3]+=b.nccl_calls;}return t;};
+  for(int trial=0;trial<samples;++trial) {
+    barrier();auto before=totals();auto bytes=outgoing?outgoing->bytes():0,descriptors=outgoing?outgoing->descriptors():0;
+    double cpu=spark::seconds(CLOCK_PROCESS_CPUTIME_ID),proxy_cpu=outgoing?outgoing->cpu_seconds():0;auto wall=std::chrono::steady_clock::now();
+    run_round();double wall_ms=std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-wall).count();
+    cpu=spark::seconds(CLOCK_PROCESS_CPUTIME_ID)-cpu;proxy_cpu=outgoing?outgoing->cpu_seconds()-proxy_cpu:0;auto after=totals();uint64_t timer[2];CU(cudaMemcpy(timer,clock,sizeof(timer),cudaMemcpyDeviceToHost));
+    bool valid=true;double error=0;uint64_t weight_bytes=0;int state_error=0;
+    for(int m=0;m<M;++m) {
+      auto& v=mb[m].view;State state;CU(cudaMemcpy(&state,v.state,sizeof(state),cudaMemcpyDeviceToHost));valid&=state.layer==15&&state.step==trial*M+m&&state.error==0;state_error|=state.error;weight_bytes+=state.weight_bytes;
+      std::vector<float> actual(size_t(batch)*H);CU(cudaMemcpy(actual.data(),v.base+layout.x,actual.size()*4,cudaMemcpyDeviceToHost));
+      auto target=expected[m];advance_reference(target,batch,trial*M+m,(stage==0?stages:stage+1)*15,0,cdf);
+      for(size_t j=0;j<actual.size();++j){double delta=std::abs(double(actual[j])-target[j]);error=std::max(error,delta);valid&=std::isfinite(actual[j])&&delta<1e-6+1e-3*std::abs(target[j]);}
+      advance_reference(expected[m],batch,trial*M+m,stages*15,0,cdf);
+    }
+    bool all_valid=agree(valid);
+    std::cout<<std::setprecision(12)<<"{\"experiment\":\""<<(stages==4?"e2":"e2-smoke")<<"\",\"mode\":\""<<mode<<"\",\"stage\":"<<stage<<",\"stages\":"<<stages<<",\"batch_per_microbatch\":"<<batch<<",\"microbatches\":4,\"layers_per_stage\":15,\"trial\":"<<trial
+      <<",\"stage0_loop_ns\":"<<(stage==0?std::to_string(timer[1]):"null")<<",\"local_wall_ms\":"<<wall_ms<<",\"process_cpu_seconds\":"<<cpu<<",\"proxy_cpu_seconds\":"<<proxy_cpu<<",\"proxy_core\":"<<(outgoing?outgoing->cpu():-1)
+      <<",\"logical_weight_bytes\":"<<weight_bytes<<",\"local_weight_gbs\":"<<double(weight_bytes)/timer[1]<<",\"host_submission_calls\":"<<after[0]-before[0]<<",\"host_route_readbacks\":"<<after[1]-before[1]<<",\"cublas_host_calls\":"<<after[2]-before[2]<<",\"nccl_send_recv_calls\":"<<after[3]-before[3]
+      <<",\"rdma_payload_bytes\":"<<(outgoing?std::to_string(outgoing->bytes()-bytes):"null")<<",\"proxy_descriptors\":"<<(outgoing?outgoing->descriptors()-descriptors:0)<<",\"wire_bytes\":null,\"state_error\":"<<state_error<<",\"max_abs_error\":"<<error<<",\"valid\":"<<(valid&&all_valid?"true":"false")<<"}"<<std::endl;
+    if(!all_valid)throw std::runtime_error("pipeline reference validation failed");
+  }
+  barrier();
+  for(auto& b:mb){for(auto e:b.execs)CU(cudaGraphExecDestroy(e));for(auto g:b.graphs)CU(cudaGraphDestroy(g));if(b.comm)NC(ncclCommDestroy(b.comm));free_gemm(b.view);BL(cublasDestroy(b.blas));CU(cudaFree(b.workspace));
+    CU(cudaFree(b.view.routes));CU(cudaFree(b.view.counts));CU(cudaFree(b.view.tokens));CU(cudaFree(b.view.cdf));CU(cudaFree(b.view.state));CU(cudaFree(b.view.experts));CU(cudaFree(b.view.phases));CU(cudaEventDestroy(b.done));CU(cudaStreamDestroy(b.stream));}
+  endpoints.clear();links.clear();if(lock)CU(cudaFreeHost(lock));CU(cudaFree(weights));CU(cudaFree(clock));CU(cudaEventDestroy(started));if(mode=="d")CU(cudaFreeHost(arena));else CU(cudaFree(arena));return 0;
+}catch(const std::exception& error){std::cerr<<"pipeline_decode: "<<error.what()<<"\n";return 1;}

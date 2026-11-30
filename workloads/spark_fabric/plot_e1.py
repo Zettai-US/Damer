@@ -108,7 +108,7 @@ def main():
                     rows = sorted((r for r in summary if r['gemm_backend'] == backend and r['mode'] == mode
                                    and r['interference'] == interference and metric in r), key=lambda r: r['batch'])
                     if rows:
-                        ax.plot([r['batch'] for r in rows], [r[metric]['p50'] for r in rows], marker='o', label=f'{mode} ({backend})')
+                        ax.plot([r['batch'] for r in rows], [r[metric]['p50'] for r in rows], marker='o', label=f'{"static graph, capacity-padded" if mode == "b2" else mode} ({backend})')
             ax.set(xscale='log', xlabel='Global batch (tokens)', ylabel=label, title=interference)
             ax.grid(alpha=.2)
             if ax.lines:
@@ -117,6 +117,23 @@ def main():
         fig.savefig(args.directory / f'e1-{metric}.svg')
         fig.savefig(args.directory / f'e1-{metric}.png', dpi=180)
         plt.close(fig)
+        if metric in ('latency_us', 'process_cpu_us_per_token', 'tokens_per_second'):
+            fig, axes = plt.subplots(1, len(interferences), figsize=(4.5*len(interferences), 3.5), squeeze=False)
+            for ax, interference in zip(axes[0], interferences):
+                for backend in sorted({r['gemm_backend'] for r in summary}):
+                    for mode in ('b1', 'd'):
+                        rows = sorted((r for r in summary if r['gemm_backend'] == backend and r['mode'] == mode
+                                       and r['interference'] == interference), key=lambda r: r['batch'])
+                        if rows:
+                            ax.plot([r['batch'] for r in rows], [r[metric]['p50'] for r in rows], marker='o', label=f'{mode} ({backend})')
+                ax.set(xscale='log', xlabel='Global batch (tokens)', ylabel=label, title=interference)
+                ax.grid(alpha=.2)
+                if ax.lines:
+                    ax.legend()
+            fig.tight_layout()
+            fig.savefig(args.directory / f'e1-primary-{metric}.svg')
+            fig.savefig(args.directory / f'e1-primary-{metric}.png', dpi=180)
+            plt.close(fig)
 
 
 if __name__ == '__main__':
