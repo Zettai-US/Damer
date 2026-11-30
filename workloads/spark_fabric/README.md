@@ -329,3 +329,12 @@ label B2's capacity padding. Raw `weight_gbps` is an alias of measured
 field name. Neither field measures hardware DRAM traffic.
 
 Request `011-e1-reference-isolated` passed every corrected large-batch clean case and the full isolated-core sweep: 30 clean and 135 isolated paired observations. Combined with request 010, clean and isolated each cover all nine batches 1..256 in B1/B2/D, five trials. Proxy CPU 0 is excluded from the 20 stress workers' CPU 1..19 affinity. Shared-core stress remains pending. Raw evidence, valid-only figures and limitations are in [results/e1-20261130T122100Z](results/e1-20261130T122100Z/README.md).
+
+## E1b shared-core result
+
+Request 012 preserves 75 completed shared-core paired observations and the
+B1 batch-16/32 timeouts in `results/e1b-20261130T123600Z`. D batch 32
+was budget-pending. Combined measured-data figures there include the clean
+and isolated-core results, with failed/partial processes excluded. The native
+reference passed every emitted sample. See that directory's README for
+placement, measured ratios and scope. E2 follows this committed result.

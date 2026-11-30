@@ -1,0 +1,14 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   0c99ec7..6e2a18a  main       -> origin/main
+Previous HEAD position was d1997b7 Correct reference reduction rounding without changing validation tolerance
+HEAD is now at 0c99ec7 Prepare adjacent-ring pipeline decode with four microbatches and stage-zero timing
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+[1/5] Building CUDA object CMakeFiles/transport_probe.dir/transport_probe.cu.o
+[2/5] Linking CUDA executable transport_probe
+[3/5] Building CUDA object CMakeFiles/moe_decode.dir/moe_decode.cu.o
+[4/5] Linking CUDA executable CMakeFiles/moe_decode.dir/cmake_device_link.o
+[5/5] Linking CUDA executable moe_decode
+Failed paired cases: ['stress-b1-16', 'stress-b1-32']; raw evidence retained
