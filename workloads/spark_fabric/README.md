@@ -1,0 +1,43 @@
+# Spark fabric experiments
+
+The sequence is P0, E0, EP=2 decode (E1/E1b), then the four-stage physical
+ring (E2). Runs use the Sparks only. Each request records its source commit,
+container image digest, host, driver, raw JSONL, logs and exit codes. Failed
+runs remain evidence. No performance results have been collected yet.
+
+## P0: direct GPU submission
+
+`p0_probe` creates one RC queue pair per host on the adjacent 10.100.0.0/30
+link, with GID index 3. A custom mlx5 allocator supplies SQ and CQ storage
+through `cudaHostAlloc`; the probe verifies that both queue ranges belong to
+those allocations. The payload is also pinned and registered with verbs.
+The probe attempts to register the mlx5 doorbell page using
+`cudaHostRegisterIoMemory | cudaHostRegisterMapped`. On success, one GPU
+thread constructs an RDMA-write WQE, advances its doorbell record, performs
+a system MMIO store, polls its CQ and verifies the peer's incoming marker.
+There is no host send or receive progress in this tested path.
+
+A successful run requires both a successful send CQE and the exact incoming
+peer marker at both hosts. A failed mapping establishes failure of this
+mapping path on the tested configuration; it does not prove every possible
+mapping method impossible. A setup failure or timeout is recorded separately
+and cannot establish either a working direct path or its impossibility.
+The initial request uses the standard RDMA container permissions, without
+privileged mode. The single-thread descriptor proxy is the fallback if P0
+cannot establish a usable direct path.
+
+The image pins NCCL 2.28.9 for CUDA 13.0, a version present in NVIDIA's
+Ubuntu 24.04 SBSA package index. The index does not provide NCCL 2.29.7
+for CUDA 13.0. No GIN or low-latency EP result is implied by this dependency.
+
+Implementation references: the upstream
+[mlx5 direct-verbs interfaces](https://github.com/linux-rdma/rdma-core/blob/master/providers/mlx5/mlx5dv.h),
+[send posting implementation](https://github.com/linux-rdma/rdma-core/blob/master/providers/mlx5/qp.c),
+and [CUDA 13.0 pinned memory guidance](https://docs.nvidia.com/cuda/archive/13.0.3/cuda-for-tegra-appnote/index.html).
+
+## Analysis
+
+`analyze.py RESULT_DIRECTORY` reads only collected JSONL. For P0 it produces
+an explicit capability report; for timing runs it will group measured trials
+and draw per-task GPU and process CPU times. Missing or failed measurements
+are never replaced by estimates.

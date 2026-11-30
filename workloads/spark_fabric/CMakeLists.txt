@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.24)
+set(CMAKE_CUDA_ARCHITECTURES 121 CACHE STRING "CUDA architecture")
+project(DamerSpark LANGUAGES CXX CUDA)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CUDA_STANDARD 17)
+add_executable(p0_probe p0_probe.cu)
+target_link_libraries(p0_probe PRIVATE ibverbs mlx5)
+target_compile_options(p0_probe PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:-lineinfo>)
