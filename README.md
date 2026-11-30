@@ -21,6 +21,22 @@ damer-compile
         +--> bpftime runtime manifest
 ```
 
+## Multi-Spark control and transport
+
+The [measured phase-1 report](workloads/spark_fabric/results/summary-20261130T134100Z/README.md)
+contains E0 launch paths, E1 synthetic EP=2 steps with CPU interference, and
+four-stage same-RC pipeline measurements. It retains negative results and
+failures. The descriptor path uses one forwarding core per host; E1 regresses
+at large clean batches and E2 latency gains are modest. These are synthetic
+MoE/control measurements, not complete application decode.
+
+[Phase-2 preparation](workloads/spark_fabric/README.md) adds live-count static
+graphs with matched WMMA device graphs, compiled bpftime descriptor policies,
+pinned NCCL EP source builds, and revision-pinned real serving weights.
+CUDA 13 local compilation passes; native phase-2 measurements are pending.
+The separate manuscript now includes phase-1 evidence and verified citations,
+compiles with latexmk, and fits 12 body pages.
+
 ## GB10 GPU Runtime
 
 The standalone [CUDA backend](workloads/gpu_runtime/README.md) runs accepted

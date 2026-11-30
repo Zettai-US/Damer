@@ -517,3 +517,13 @@ Spark per-descriptor and whole-step measurements remain pending.
 container, without a source clone or host installation. Build logs and
 library hashes must establish readiness before an EP=2 run. No NCCL EP
 execution or performance result is claimed by this preparation.
+
+`bench_serving.py` prepares closed-loop streaming client measurements at
+explicit concurrency and output-length settings. Raw SSE responses and client
+timestamps are retained, including errors. TTFT ends at the first nonempty
+content/reasoning delta; TPOT uses the server-reported completion token count
+and the first-to-last generation interval. Missing usage leaves TPOT
+unavailable; chunks are never counted as tokens. Warmup is separate. The
+client does not export router traces; those require a separate engine
+instrumentation pass outside the timed serving campaign. No serving
+measurement has been produced by this client yet.
