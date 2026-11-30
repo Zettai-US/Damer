@@ -1,0 +1,7 @@
+PASS dag=static n=33 steps=1
+PASS dag=static n=1025 steps=7
+PASS dag=static n=256 steps=65
+PASS dag=dynamic n=33 steps=1
+PASS dag=dynamic n=1025 steps=7
+PASS dag=dynamic n=256 steps=65
+All launch-path contracts passed.

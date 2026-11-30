@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "utc": "2026-11-30T11:14:51Z",
+  "commit": "0c8b40da93af7cf95de8dd0d6d0dd2e0370327ce",
+  "image_digest": "sha256:42465a4e969f64e7ae16383b25b91148362e81877016008a5a08f0f9f7efb584",
+  "host": "spark-9773",
+  "request": "006-e0-cuda13",
+  "machine": "aarch64",
+  "driver": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=name,driver_version",
+      "--format=csv,noheader"
+    ],
+    "returncode": 0,
+    "stdout": "NVIDIA GB10, 580.173.02\n",
+    "stderr": ""
+  },
+  "cuda": {
+    "command": [
+      "/usr/local/cuda/bin/nvcc",
+      "--version"
+    ],
+    "returncode": 0,
+    "stdout": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:57:39_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0\n",
+    "stderr": ""
+  },
+  "packages": {
+    "command": [
+      "dpkg-query",
+      "-W",
+      "libnccl2",
+      "libibverbs1",
+      "libmlx5-1"
+    ],
+    "returncode": 0,
+    "stdout": "libibverbs1:arm64\t50.0-2ubuntu0.2\nlibmlx5-1\t\nlibnccl2\t2.28.9-1+cuda13.0\n",
+    "stderr": ""
+  }
+}

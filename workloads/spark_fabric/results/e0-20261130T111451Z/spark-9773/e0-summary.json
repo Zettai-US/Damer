@@ -1,0 +1,2645 @@
+{
+  "points": [
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 19.424000382400003,
+        "minimum": 19.1839993,
+        "maximum": 19.9584007263
+      },
+      "process_cpu_ms": {
+        "median": 17.0496,
+        "minimum": 10.4688,
+        "maximum": 32.764799999999994
+      },
+      "device_task_ns": {
+        "median": 8.0608,
+        "minimum": 7.9872,
+        "maximum": 8.2208
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.34239991009,
+        "minimum": 4.23679985106,
+        "maximum": 5.33440001309
+      },
+      "process_cpu_ms": {
+        "median": 4.45120000001,
+        "minimum": 2.9104,
+        "maximum": 26.640000000000004
+      },
+      "device_task_ns": {
+        "median": 1.3312000000000002,
+        "minimum": 1.3056,
+        "maximum": 1.3344
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 6.400000303979999,
+        "minimum": 6.2912002205799995,
+        "maximum": 7.58719965816
+      },
+      "process_cpu_ms": {
+        "median": 15.7136,
+        "minimum": 13.606399999999999,
+        "maximum": 26.574399999999997
+      },
+      "device_task_ns": {
+        "median": 2.6879999999999997,
+        "minimum": 2.6176000000000004,
+        "maximum": 3.0848
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.38079982996,
+        "minimum": 4.15039993823,
+        "maximum": 5.47519996762
+      },
+      "process_cpu_ms": {
+        "median": 3.2784,
+        "minimum": 3.0288,
+        "maximum": 23.080000000000002
+      },
+      "device_task_ns": {
+        "median": 0.46399999999999997,
+        "minimum": 0.45120000000000005,
+        "maximum": 0.46719999999999995
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 14.441600441899999,
+        "minimum": 14.3935993314,
+        "maximum": 15.334400534600002
+      },
+      "process_cpu_ms": {
+        "median": 6.361600000000001,
+        "minimum": 4.0352,
+        "maximum": 39.1632
+      },
+      "device_task_ns": {
+        "median": 5.2512,
+        "minimum": 5.1744,
+        "maximum": 5.2864
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 10.559999942775,
+        "minimum": 10.2300003171,
+        "maximum": 10.6027998030125
+      },
+      "process_cpu_ms": {
+        "median": 2.1046,
+        "minimum": 0.7672,
+        "maximum": 2.373
+      },
+      "device_task_ns": {
+        "median": 9.0564,
+        "minimum": 8.9436,
+        "maximum": 9.2024
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 1.740800030525,
+        "minimum": 1.6300000250375,
+        "maximum": 1.83959994465
+      },
+      "process_cpu_ms": {
+        "median": 1.4584,
+        "minimum": 0.35140000000000005,
+        "maximum": 4.893800000000001
+      },
+      "device_task_ns": {
+        "median": 1.2836,
+        "minimum": 1.2672,
+        "maximum": 1.2924
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 31.598800420750003,
+        "minimum": 11.8115998804625,
+        "maximum": 172.15000390999998
+      },
+      "process_cpu_ms": {
+        "median": 25.241000000000003,
+        "minimum": 12.6842,
+        "maximum": 78.6018
+      },
+      "device_task_ns": {
+        "median": 31.123200000000004,
+        "minimum": 11.521600000000001,
+        "maximum": 171.61759999999998
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.685200002045,
+        "minimum": 0.67119998857375,
+        "maximum": 0.8643999695775
+      },
+      "process_cpu_ms": {
+        "median": 0.6902,
+        "minimum": 0.394,
+        "maximum": 2.4402
+      },
+      "device_task_ns": {
+        "median": 0.2756,
+        "minimum": 0.274,
+        "maximum": 0.27680000000000005
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 6.4360000193125,
+        "minimum": 6.2767997384125005,
+        "maximum": 6.532800197599999
+      },
+      "process_cpu_ms": {
+        "median": 1.7559999999999998,
+        "minimum": 1.6004,
+        "maximum": 3.2748
+      },
+      "device_task_ns": {
+        "median": 5.1688,
+        "minimum": 5.164,
+        "maximum": 5.1848
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 9.512049704796876,
+        "minimum": 9.27864983678125,
+        "maximum": 9.62354987859375
+      },
+      "process_cpu_ms": {
+        "median": 0.28955000000000003,
+        "minimum": 0.153475,
+        "maximum": 0.408575
+      },
+      "device_task_ns": {
+        "median": 9.333200000000001,
+        "minimum": 9.1182,
+        "maximum": 9.4468
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 1.3231500051921876,
+        "minimum": 1.312850043178125,
+        "maximum": 1.33520001545625
+      },
+      "process_cpu_ms": {
+        "median": 0.16,
+        "minimum": 0.104375,
+        "maximum": 0.3869
+      },
+      "device_task_ns": {
+        "median": 1.2581,
+        "minimum": 1.2497,
+        "maximum": 1.2833
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 18.33200007671875,
+        "minimum": 14.482299983499999,
+        "maximum": 23.316949605937502
+      },
+      "process_cpu_ms": {
+        "median": 20.624325,
+        "minimum": 15.3326,
+        "maximum": 21.9918
+      },
+      "device_task_ns": {
+        "median": 18.29885,
+        "minimum": 14.4445,
+        "maximum": 23.277700000000003
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.3094499930734375,
+        "minimum": 0.29519998934062497,
+        "maximum": 0.31290000770312504
+      },
+      "process_cpu_ms": {
+        "median": 0.20257500000000003,
+        "minimum": 0.0991,
+        "maximum": 0.291725
+      },
+      "device_task_ns": {
+        "median": 0.25270000000000004,
+        "minimum": 0.25225,
+        "maximum": 0.25275
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 5.301750078796875,
+        "minimum": 5.256300047046875,
+        "maximum": 5.326199904078125
+      },
+      "process_cpu_ms": {
+        "median": 0.34775,
+        "minimum": 0.098175,
+        "maximum": 0.4991
+      },
+      "device_task_ns": {
+        "median": 5.1494,
+        "minimum": 5.11395,
+        "maximum": 5.184900000000001
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 9.487149864453125,
+        "minimum": 9.20601263640625,
+        "maximum": 9.576100111015624
+      },
+      "process_cpu_ms": {
+        "median": 0.1390125,
+        "minimum": 0.0960875,
+        "maximum": 0.15284999999999999
+      },
+      "device_task_ns": {
+        "median": 9.443225,
+        "minimum": 9.161750000000001,
+        "maximum": 9.5343625
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 1.2990624643867188,
+        "minimum": 1.2749374844140626,
+        "maximum": 1.301562506707031
+      },
+      "process_cpu_ms": {
+        "median": 0.06174375000000001,
+        "minimum": 0.04025625,
+        "maximum": 0.07421249999999999
+      },
+      "device_task_ns": {
+        "median": 1.28305,
+        "minimum": 1.2594375,
+        "maximum": 1.2876125
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 18.597812950625002,
+        "minimum": 15.8039867878125,
+        "maximum": 39.934074878515624
+      },
+      "process_cpu_ms": {
+        "median": 20.63336875,
+        "minimum": 15.67064375,
+        "maximum": 41.36286875
+      },
+      "device_task_ns": {
+        "median": 18.58845,
+        "minimum": 15.794075000000001,
+        "maximum": 39.924437499999996
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.2659375080839844,
+        "minimum": 0.26553750503789064,
+        "maximum": 0.2694749971851563
+      },
+      "process_cpu_ms": {
+        "median": 0.06265,
+        "minimum": 0.035181250000000004,
+        "maximum": 0.077225
+      },
+      "device_task_ns": {
+        "median": 0.2504625,
+        "minimum": 0.2502125,
+        "maximum": 0.25055
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 5.1957875490234375,
+        "minimum": 5.115762352929687,
+        "maximum": 5.261487513789063
+      },
+      "process_cpu_ms": {
+        "median": 0.08058125000000001,
+        "minimum": 0.06488125,
+        "maximum": 0.12297499999999999
+      },
+      "device_task_ns": {
+        "median": 5.1585875,
+        "minimum": 5.077775000000001,
+        "maximum": 5.220375
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 22.7584004402,
+        "minimum": 22.540800273400002,
+        "maximum": 24.019199609799998
+      },
+      "process_cpu_ms": {
+        "median": 9.6496,
+        "minimum": 7.222399999999999,
+        "maximum": 29.212799999999998
+      },
+      "device_task_ns": {
+        "median": 11.040000000000001,
+        "minimum": 10.8032,
+        "maximum": 11.1232
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 8.74560028315,
+        "minimum": 7.9039998352500005,
+        "maximum": 9.196799993519999
+      },
+      "process_cpu_ms": {
+        "median": 8.704,
+        "minimum": 2.4512,
+        "maximum": 36.4656
+      },
+      "device_task_ns": {
+        "median": 4.368,
+        "minimum": 4.3456,
+        "maximum": 4.4
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 11.7343999445,
+        "minimum": 10.886400193,
+        "maximum": 12.4512001872
+      },
+      "process_cpu_ms": {
+        "median": 12.075199999999999,
+        "minimum": 5.9728,
+        "maximum": 17.5456
+      },
+      "device_task_ns": {
+        "median": 6.9024,
+        "minimum": 6.656000000000001,
+        "maximum": 7.151999999999999
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.5983999967599996,
+        "minimum": 4.52160015702,
+        "maximum": 5.33119998872
+      },
+      "process_cpu_ms": {
+        "median": 6.478399999999999,
+        "minimum": 3.2960000000000003,
+        "maximum": 14.807999999999998
+      },
+      "device_task_ns": {
+        "median": 1.4304000000000001,
+        "minimum": 1.4272,
+        "maximum": 1.4304000000000001
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 17.401599884,
+        "minimum": 17.260800302,
+        "maximum": 18.147200345999998
+      },
+      "process_cpu_ms": {
+        "median": 15.1376,
+        "minimum": 12.942400000000001,
+        "maximum": 28.014400000000002
+      },
+      "device_task_ns": {
+        "median": 8.3584,
+        "minimum": 8.2624,
+        "maximum": 8.3712
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 13.168799877125002,
+        "minimum": 13.069599866875,
+        "maximum": 13.33319991825
+      },
+      "process_cpu_ms": {
+        "median": 2.5073999999999996,
+        "minimum": 1.524,
+        "maximum": 3.8961999999999994
+      },
+      "device_task_ns": {
+        "median": 11.727599999999999,
+        "minimum": 11.6884,
+        "maximum": 11.9168
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.4599998742375,
+        "minimum": 4.3791998177750004,
+        "maximum": 4.47360016405
+      },
+      "process_cpu_ms": {
+        "median": 0.7826,
+        "minimum": 0.5194,
+        "maximum": 1.5916000000000001
+      },
+      "device_task_ns": {
+        "median": 4.0124,
+        "minimum": 3.9788000000000006,
+        "maximum": 4.0248
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 23.146800696874998,
+        "minimum": 19.663199782375,
+        "maximum": 211.83240413624998
+      },
+      "process_cpu_ms": {
+        "median": 20.0088,
+        "minimum": 18.756800000000002,
+        "maximum": 60.904399999999995
+      },
+      "device_task_ns": {
+        "median": 22.7284,
+        "minimum": 19.256,
+        "maximum": 211.35920000000002
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 1.3451999984625,
+        "minimum": 1.3256000354875,
+        "maximum": 1.4755999669375002
+      },
+      "process_cpu_ms": {
+        "median": 0.9638,
+        "minimum": 0.3938,
+        "maximum": 4.4144000000000005
+      },
+      "device_task_ns": {
+        "median": 0.8695999999999999,
+        "minimum": 0.8676,
+        "maximum": 0.8712
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 9.065999835725,
+        "minimum": 9.014800190925,
+        "maximum": 9.179200232025
+      },
+      "process_cpu_ms": {
+        "median": 2.2912,
+        "minimum": 1.7494,
+        "maximum": 3.1626000000000003
+      },
+      "device_task_ns": {
+        "median": 7.864,
+        "minimum": 7.8252,
+        "maximum": 7.9244
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 12.120100110765625,
+        "minimum": 11.9906499981875,
+        "maximum": 12.351799756281249
+      },
+      "process_cpu_ms": {
+        "median": 0.32687499999999997,
+        "minimum": 0.15165,
+        "maximum": 0.4505
+      },
+      "device_task_ns": {
+        "median": 11.94165,
+        "minimum": 11.8041,
+        "maximum": 12.18205
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.0219500660937495,
+        "minimum": 3.97404991090625,
+        "maximum": 4.036799818281251
+      },
+      "process_cpu_ms": {
+        "median": 0.22880000000000003,
+        "minimum": 0.052575,
+        "maximum": 0.546675
+      },
+      "device_task_ns": {
+        "median": 3.96575,
+        "minimum": 3.92415,
+        "maximum": 3.97035
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 34.999948739999994,
+        "minimum": 19.3908005953125,
+        "maximum": 68.72360110281251
+      },
+      "process_cpu_ms": {
+        "median": 20.750975,
+        "minimum": 15.881975,
+        "maximum": 70.658475
+      },
+      "device_task_ns": {
+        "median": 34.9508,
+        "minimum": 19.33645,
+        "maximum": 68.6808
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.8623500354593749,
+        "minimum": 0.8604999631640625,
+        "maximum": 0.8739000186328125
+      },
+      "process_cpu_ms": {
+        "median": 0.12390000000000001,
+        "minimum": 0.0729,
+        "maximum": 0.287375
+      },
+      "device_task_ns": {
+        "median": 0.80535,
+        "minimum": 0.8044,
+        "maximum": 0.8056000000000001
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 7.97580033540625,
+        "minimum": 7.919950038187499,
+        "maximum": 8.0122999846875
+      },
+      "process_cpu_ms": {
+        "median": 0.148275,
+        "minimum": 0.128375,
+        "maximum": 0.38180000000000003
+      },
+      "device_task_ns": {
+        "median": 7.83185,
+        "minimum": 7.783150000000001,
+        "maximum": 7.857850000000001
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 12.065387517226563,
+        "minimum": 11.925975233320312,
+        "maximum": 12.126137316210938
+      },
+      "process_cpu_ms": {
+        "median": 0.13268125000000003,
+        "minimum": 0.07135,
+        "maximum": 0.15102500000000002
+      },
+      "device_task_ns": {
+        "median": 12.019725,
+        "minimum": 11.879962500000001,
+        "maximum": 12.080625000000001
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 3.939275071015625,
+        "minimum": 3.923349827539062,
+        "maximum": 3.9744500070703124
+      },
+      "process_cpu_ms": {
+        "median": 0.09095625,
+        "minimum": 0.0811875,
+        "maximum": 0.10242499999999999
+      },
+      "device_task_ns": {
+        "median": 3.9239375,
+        "minimum": 3.908925,
+        "maximum": 3.9594250000000004
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 19.801113009453125,
+        "minimum": 19.615912437421876,
+        "maximum": 47.49096333984375
+      },
+      "process_cpu_ms": {
+        "median": 20.76899375,
+        "minimum": 18.389625000000002,
+        "maximum": 21.134175
+      },
+      "device_task_ns": {
+        "median": 19.7892875,
+        "minimum": 19.604425,
+        "maximum": 47.4786875
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.820349995046875,
+        "minimum": 0.8146249689179687,
+        "maximum": 0.8213874883945312
+      },
+      "process_cpu_ms": {
+        "median": 0.0669125,
+        "minimum": 0.028718749999999998,
+        "maximum": 0.12088125000000001
+      },
+      "device_task_ns": {
+        "median": 0.8008625,
+        "minimum": 0.7998125,
+        "maximum": 0.8009375000000001
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 7.87374973296875,
+        "minimum": 7.8268997371093745,
+        "maximum": 7.975262403476563
+      },
+      "process_cpu_ms": {
+        "median": 0.15113749999999998,
+        "minimum": 0.12609374999999998,
+        "maximum": 0.19385625
+      },
+      "device_task_ns": {
+        "median": 7.832825,
+        "minimum": 7.786462500000001,
+        "maximum": 7.9375375
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 71.9488024712,
+        "minimum": 71.4528024197,
+        "maximum": 72.31360077859999
+      },
+      "process_cpu_ms": {
+        "median": 13.664000000000001,
+        "minimum": 7.300800000000001,
+        "maximum": 25.022399999999998
+      },
+      "device_task_ns": {
+        "median": 59.6288,
+        "minimum": 59.5712,
+        "maximum": 59.753600000000006
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 56.0223996639,
+        "minimum": 55.567997694000006,
+        "maximum": 56.6784024239
+      },
+      "process_cpu_ms": {
+        "median": 15.7216,
+        "minimum": 3.8912,
+        "maximum": 21.121599999999997
+      },
+      "device_task_ns": {
+        "median": 52.8864,
+        "minimum": 52.8,
+        "maximum": 52.924800000000005
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 57.801598310500005,
+        "minimum": 57.635200023699994,
+        "maximum": 59.155201911899994
+      },
+      "process_cpu_ms": {
+        "median": 9.8,
+        "minimum": 5.977600000000001,
+        "maximum": 15.950400000000002
+      },
+      "device_task_ns": {
+        "median": 54.112,
+        "minimum": 54.032000000000004,
+        "maximum": 54.2848
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 56.6079974174,
+        "minimum": 55.676800012600005,
+        "maximum": 57.71520137790001
+      },
+      "process_cpu_ms": {
+        "median": 22.176000000000002,
+        "minimum": 19.0384,
+        "maximum": 40.392
+      },
+      "device_task_ns": {
+        "median": 52.7552,
+        "minimum": 52.7264,
+        "maximum": 52.784000000000006
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 66.2591993809,
+        "minimum": 65.61279892920001,
+        "maximum": 67.0687973499
+      },
+      "process_cpu_ms": {
+        "median": 23.8096,
+        "minimum": 9.2848,
+        "maximum": 34.192
+      },
+      "device_task_ns": {
+        "median": 56.540800000000004,
+        "minimum": 56.416,
+        "maximum": 56.6016
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 56.04959726337499,
+        "minimum": 55.8968007565,
+        "maximum": 56.132000684750004
+      },
+      "process_cpu_ms": {
+        "median": 2.4852,
+        "minimum": 2.1692,
+        "maximum": 4.551399999999999
+      },
+      "device_task_ns": {
+        "median": 54.652,
+        "minimum": 54.5068,
+        "maximum": 54.6712
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 47.241601347875005,
+        "minimum": 47.106000781,
+        "maximum": 47.278800606749996
+      },
+      "process_cpu_ms": {
+        "median": 2.1534000000000004,
+        "minimum": 0.7626000000000001,
+        "maximum": 3.1231999999999998
+      },
+      "device_task_ns": {
+        "median": 46.738,
+        "minimum": 46.6456,
+        "maximum": 46.808800000000005
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 349.29120540625,
+        "minimum": 329.42841053,
+        "maximum": 387.87200450874997
+      },
+      "process_cpu_ms": {
+        "median": 89.45920000000001,
+        "minimum": 61.840999999999994,
+        "maximum": 100.9338
+      },
+      "device_task_ns": {
+        "median": 348.7452,
+        "minimum": 329.044,
+        "maximum": 387.3304
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 46.641999483125,
+        "minimum": 46.478798985500006,
+        "maximum": 46.798399090749996
+      },
+      "process_cpu_ms": {
+        "median": 3.3156,
+        "minimum": 0.9665999999999999,
+        "maximum": 5.0358
+      },
+      "device_task_ns": {
+        "median": 46.0752,
+        "minimum": 46.0084,
+        "maximum": 46.096000000000004
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 51.63879990575,
+        "minimum": 51.608800888,
+        "maximum": 55.757200717875
+      },
+      "process_cpu_ms": {
+        "median": 1.492,
+        "minimum": 0.7076,
+        "maximum": 3.6734
+      },
+      "device_task_ns": {
+        "median": 50.4956,
+        "minimum": 50.474000000000004,
+        "maximum": 54.4216
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 54.128152132031246,
+        "minimum": 53.936851024687506,
+        "maximum": 54.27610278125
+      },
+      "process_cpu_ms": {
+        "median": 0.490225,
+        "minimum": 0.29074999999999995,
+        "maximum": 0.626375
+      },
+      "device_task_ns": {
+        "median": 53.9433,
+        "minimum": 53.75765,
+        "maximum": 54.0952
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 46.08440101140625,
+        "minimum": 46.06310129171875,
+        "maximum": 46.632149815625
+      },
+      "process_cpu_ms": {
+        "median": 0.46724999999999994,
+        "minimum": 0.37885,
+        "maximum": 0.62255
+      },
+      "device_task_ns": {
+        "median": 46.02905,
+        "minimum": 45.99525,
+        "maximum": 46.5706
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 288.1093025203125,
+        "minimum": 169.8731541640625,
+        "maximum": 438.2817268375
+      },
+      "process_cpu_ms": {
+        "median": 86.71995000000001,
+        "minimum": 55.77385,
+        "maximum": 110.17875
+      },
+      "device_task_ns": {
+        "median": 288.04795,
+        "minimum": 169.82895000000002,
+        "maximum": 438.23109999999997
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 45.33315002921875,
+        "minimum": 45.31260132796875,
+        "maximum": 45.411750674218744
+      },
+      "process_cpu_ms": {
+        "median": 0.5137250000000001,
+        "minimum": 0.239925,
+        "maximum": 0.562775
+      },
+      "device_task_ns": {
+        "median": 45.2753,
+        "minimum": 45.2269,
+        "maximum": 45.3254
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 49.9623000621875,
+        "minimum": 49.9090999365625,
+        "maximum": 49.99215006828125
+      },
+      "process_cpu_ms": {
+        "median": 0.329775,
+        "minimum": 0.22480000000000003,
+        "maximum": 0.5792499999999999
+      },
+      "device_task_ns": {
+        "median": 49.806,
+        "minimum": 49.771750000000004,
+        "maximum": 49.8375
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 54.05211448671874,
+        "minimum": 53.83137464531249,
+        "maximum": 54.23120260234375
+      },
+      "process_cpu_ms": {
+        "median": 0.12875,
+        "minimum": 0.09668125,
+        "maximum": 0.1641125
+      },
+      "device_task_ns": {
+        "median": 54.0060625,
+        "minimum": 53.786362499999996,
+        "maximum": 54.185162500000004
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 46.015301346875,
+        "minimum": 45.9652006625,
+        "maximum": 46.108651161328126
+      },
+      "process_cpu_ms": {
+        "median": 0.09064375,
+        "minimum": 0.060512500000000004,
+        "maximum": 0.14674375
+      },
+      "device_task_ns": {
+        "median": 45.999787500000004,
+        "minimum": 45.951912500000006,
+        "maximum": 46.0915375
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 246.40848636640627,
+        "minimum": 192.74097681054687,
+        "maximum": 293.5330867765625
+      },
+      "process_cpu_ms": {
+        "median": 69.55910625,
+        "minimum": 56.209443750000005,
+        "maximum": 72.90844374999999
+      },
+      "device_task_ns": {
+        "median": 246.3954375,
+        "minimum": 192.7262125,
+        "maximum": 293.5218125
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 45.23704946054688,
+        "minimum": 45.180976391015626,
+        "maximum": 45.335412025390625
+      },
+      "process_cpu_ms": {
+        "median": 0.130025,
+        "minimum": 0.067975,
+        "maximum": 0.21470625000000002
+      },
+      "device_task_ns": {
+        "median": 45.219625,
+        "minimum": 45.162037500000004,
+        "maximum": 45.314225
+      }
+    },
+    {
+      "dag": "dynamic",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 49.77233707890625,
+        "minimum": 49.73607361328125,
+        "maximum": 49.824261665234374
+      },
+      "process_cpu_ms": {
+        "median": 0.13510625,
+        "minimum": 0.13411875,
+        "maximum": 0.16435
+      },
+      "device_task_ns": {
+        "median": 49.73355,
+        "minimum": 49.6914875,
+        "maximum": 49.785125
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 19.043199718,
+        "minimum": 18.7775999308,
+        "maximum": 19.4943994284
+      },
+      "process_cpu_ms": {
+        "median": 10.9488,
+        "minimum": 5.7424,
+        "maximum": 22.345599999999997
+      },
+      "device_task_ns": {
+        "median": 8.224,
+        "minimum": 8.0352,
+        "maximum": 8.236799999999999
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.29119989276,
+        "minimum": 4.25279997289,
+        "maximum": 4.97599989176
+      },
+      "process_cpu_ms": {
+        "median": 2.8240000000000003,
+        "minimum": 2.7328,
+        "maximum": 10.5744
+      },
+      "device_task_ns": {
+        "median": 1.3216,
+        "minimum": 1.312,
+        "maximum": 1.3312000000000002
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 5.25440014899,
+        "minimum": 4.94720004499,
+        "maximum": 6.61119967699
+      },
+      "process_cpu_ms": {
+        "median": 5.171200000000001,
+        "minimum": 5.0272,
+        "maximum": 14.8656
+      },
+      "device_task_ns": {
+        "median": 2.5824000000000003,
+        "minimum": 2.4576000000000002,
+        "maximum": 2.7359999999999998
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 5.4880000650900005,
+        "minimum": 4.25920002162,
+        "maximum": 8.399999886749999
+      },
+      "process_cpu_ms": {
+        "median": 8.28,
+        "minimum": 3.3135999999999997,
+        "maximum": 28.0736
+      },
+      "device_task_ns": {
+        "median": 0.4288,
+        "minimum": 0.4288,
+        "maximum": 0.44160000000000005
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 1,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 14.8607999086,
+        "minimum": 14.4991993904,
+        "maximum": 15.2480006218
+      },
+      "process_cpu_ms": {
+        "median": 7.972799999999999,
+        "minimum": 5.8944,
+        "maximum": 14.793600000000001
+      },
+      "device_task_ns": {
+        "median": 5.2256,
+        "minimum": 5.168,
+        "maximum": 5.264
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 10.537199676037499,
+        "minimum": 10.2995999157375,
+        "maximum": 10.615199804300001
+      },
+      "process_cpu_ms": {
+        "median": 1.7535999999999998,
+        "minimum": 1.033,
+        "maximum": 3.7854
+      },
+      "device_task_ns": {
+        "median": 9.2004,
+        "minimum": 8.9564,
+        "maximum": 9.24
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 1.73840001225,
+        "minimum": 1.5992000699,
+        "maximum": 1.7855999991249998
+      },
+      "process_cpu_ms": {
+        "median": 1.7111999999999998,
+        "minimum": 1.3384,
+        "maximum": 4.5576
+      },
+      "device_task_ns": {
+        "median": 1.2772000000000001,
+        "minimum": 1.2556,
+        "maximum": 1.284
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.1476000100374995,
+        "minimum": 4.0451999753750005,
+        "maximum": 4.226399958137501
+      },
+      "process_cpu_ms": {
+        "median": 3.2994,
+        "minimum": 2.2624,
+        "maximum": 4.8176
+      },
+      "device_task_ns": {
+        "median": 3.6128,
+        "minimum": 3.5271999999999997,
+        "maximum": 3.6683999999999997
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.7124000228937499,
+        "minimum": 0.56719998829125,
+        "maximum": 0.8507999591525
+      },
+      "process_cpu_ms": {
+        "median": 1.8183999999999998,
+        "minimum": 0.638,
+        "maximum": 3.675
+      },
+      "device_task_ns": {
+        "median": 0.2384,
+        "minimum": 0.2364,
+        "maximum": 0.23879999999999998
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 8,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 6.28999993205,
+        "minimum": 6.1620000749875,
+        "maximum": 6.536400318149999
+      },
+      "process_cpu_ms": {
+        "median": 2.4564,
+        "minimum": 2.2725999999999997,
+        "maximum": 2.875
+      },
+      "device_task_ns": {
+        "median": 5.1292,
+        "minimum": 5.1164000000000005,
+        "maximum": 5.2016
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 9.655550122265627,
+        "minimum": 9.583350270984376,
+        "maximum": 9.684350341562501
+      },
+      "process_cpu_ms": {
+        "median": 0.35165,
+        "minimum": 0.1526,
+        "maximum": 0.475075
+      },
+      "device_task_ns": {
+        "median": 9.46485,
+        "minimum": 9.3831,
+        "maximum": 9.50275
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 1.2996000237765626,
+        "minimum": 1.2830999679859374,
+        "maximum": 1.3143500313156251
+      },
+      "process_cpu_ms": {
+        "median": 0.16852499999999998,
+        "minimum": 0.10385,
+        "maximum": 0.340825
+      },
+      "device_task_ns": {
+        "median": 1.24805,
+        "minimum": 1.2363,
+        "maximum": 1.2575
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.103299975390625,
+        "minimum": 4.087749868625,
+        "maximum": 4.115600138906251
+      },
+      "process_cpu_ms": {
+        "median": 2.16565,
+        "minimum": 2.084375,
+        "maximum": 2.3501250000000002
+      },
+      "device_task_ns": {
+        "median": 4.0354,
+        "minimum": 4.02095,
+        "maximum": 4.04195
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.2794499974703125,
+        "minimum": 0.26165000162968755,
+        "maximum": 0.29639999847812504
+      },
+      "process_cpu_ms": {
+        "median": 0.204425,
+        "minimum": 0.092375,
+        "maximum": 0.349175
+      },
+      "device_task_ns": {
+        "median": 0.21430000000000002,
+        "minimum": 0.21415,
+        "maximum": 0.21430000000000002
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 64,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 5.294650048015624,
+        "minimum": 5.265050008890626,
+        "maximum": 5.3133498877343746
+      },
+      "process_cpu_ms": {
+        "median": 0.39814999999999995,
+        "minimum": 0.13265,
+        "maximum": 0.470325
+      },
+      "device_task_ns": {
+        "median": 5.14025,
+        "minimum": 5.1071,
+        "maximum": 5.164
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 9.359387308359375,
+        "minimum": 9.183612465859376,
+        "maximum": 9.477187693125
+      },
+      "process_cpu_ms": {
+        "median": 0.1222,
+        "minimum": 0.06208125000000001,
+        "maximum": 0.143875
+      },
+      "device_task_ns": {
+        "median": 9.3148625,
+        "minimum": 9.1404625,
+        "maximum": 9.4325875
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 1.2799249961953125,
+        "minimum": 1.2535125017148439,
+        "maximum": 1.2910749763242186
+      },
+      "process_cpu_ms": {
+        "median": 0.06021875,
+        "minimum": 0.0261,
+        "maximum": 0.0654875
+      },
+      "device_task_ns": {
+        "median": 1.267725,
+        "minimum": 1.2352875,
+        "maximum": 1.27355
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.099300131210937,
+        "minimum": 4.0956124663281255,
+        "maximum": 4.567474871875
+      },
+      "process_cpu_ms": {
+        "median": 2.5855437500000003,
+        "minimum": 2.50663125,
+        "maximum": 2.97533125
+      },
+      "device_task_ns": {
+        "median": 4.0805875,
+        "minimum": 4.073600000000001,
+        "maximum": 4.5516125
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.225574988871875,
+        "minimum": 0.22538749035429687,
+        "maximum": 0.23222500458359377
+      },
+      "process_cpu_ms": {
+        "median": 0.03208125,
+        "minimum": 0.016349999999999996,
+        "maximum": 0.08544375000000001
+      },
+      "device_task_ns": {
+        "median": 0.2115125,
+        "minimum": 0.2112625,
+        "maximum": 0.2116625
+      }
+    },
+    {
+      "dag": "static",
+      "n": 256,
+      "tasks_per_submission": 256,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 5.180662497890625,
+        "minimum": 5.092800036054688,
+        "maximum": 5.216125026328125
+      },
+      "process_cpu_ms": {
+        "median": 0.09153125,
+        "minimum": 0.08553124999999999,
+        "maximum": 0.09998749999999998
+      },
+      "device_task_ns": {
+        "median": 5.144362500000001,
+        "minimum": 5.0580875,
+        "maximum": 5.175375000000001
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 22.6272001863,
+        "minimum": 22.537599504,
+        "maximum": 24.0639999509
+      },
+      "process_cpu_ms": {
+        "median": 12.417599999999998,
+        "minimum": 7.291200000000001,
+        "maximum": 16.4992
+      },
+      "device_task_ns": {
+        "median": 11.0272,
+        "minimum": 10.7136,
+        "maximum": 11.3216
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 8.59519988298,
+        "minimum": 7.99359977245,
+        "maximum": 9.312000125649998
+      },
+      "process_cpu_ms": {
+        "median": 8.793600000000001,
+        "minimum": 2.6544,
+        "maximum": 20.3024
+      },
+      "device_task_ns": {
+        "median": 4.3744,
+        "minimum": 4.3488,
+        "maximum": 4.396800000000001
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 10.412800312,
+        "minimum": 10.3744000196,
+        "maximum": 12.703999877
+      },
+      "process_cpu_ms": {
+        "median": 5.1056,
+        "minimum": 4.672,
+        "maximum": 38.4016
+      },
+      "device_task_ns": {
+        "median": 6.956799999999999,
+        "minimum": 6.937600000000001,
+        "maximum": 7.321600000000001
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.73919995129,
+        "minimum": 4.6208001673200005,
+        "maximum": 6.460800021889999
+      },
+      "process_cpu_ms": {
+        "median": 5.24,
+        "minimum": 3.5936,
+        "maximum": 23.904
+      },
+      "device_task_ns": {
+        "median": 1.4016,
+        "minimum": 1.3984,
+        "maximum": 1.4112
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 1,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 16.7263999581,
+        "minimum": 16.5215998888,
+        "maximum": 17.286400497000002
+      },
+      "process_cpu_ms": {
+        "median": 8.8736,
+        "minimum": 4.552,
+        "maximum": 18.1552
+      },
+      "device_task_ns": {
+        "median": 8.336,
+        "minimum": 8.300799999999999,
+        "maximum": 8.345600000000001
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 13.337199389875002,
+        "minimum": 13.052000105375,
+        "maximum": 13.44680041075
+      },
+      "process_cpu_ms": {
+        "median": 2.0582000000000003,
+        "minimum": 1.1018000000000001,
+        "maximum": 3.9646
+      },
+      "device_task_ns": {
+        "median": 11.8864,
+        "minimum": 11.6956,
+        "maximum": 11.9852
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 4.4456001371125,
+        "minimum": 4.3763998895875,
+        "maximum": 4.4851999729875
+      },
+      "process_cpu_ms": {
+        "median": 1.764,
+        "minimum": 1.4056000000000002,
+        "maximum": 2.4774000000000003
+      },
+      "device_task_ns": {
+        "median": 3.9356,
+        "minimum": 3.8984,
+        "maximum": 3.9444000000000004
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 6.6684000194125,
+        "minimum": 6.632000207900001,
+        "maximum": 6.812000274662499
+      },
+      "process_cpu_ms": {
+        "median": 3.0302,
+        "minimum": 2.5162,
+        "maximum": 4.0826
+      },
+      "device_task_ns": {
+        "median": 6.2216000000000005,
+        "minimum": 6.212400000000001,
+        "maximum": 6.2412
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 1.1215999722475,
+        "minimum": 1.1152000166474998,
+        "maximum": 1.2508000247125
+      },
+      "process_cpu_ms": {
+        "median": 0.4368,
+        "minimum": 0.3766,
+        "maximum": 3.8406000000000007
+      },
+      "device_task_ns": {
+        "median": 0.7716000000000001,
+        "minimum": 0.7716000000000001,
+        "maximum": 0.774
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 8,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 8.981599658724999,
+        "minimum": 8.8639996945875,
+        "maximum": 9.167200326925
+      },
+      "process_cpu_ms": {
+        "median": 1.0314,
+        "minimum": 0.729,
+        "maximum": 3.1188
+      },
+      "device_task_ns": {
+        "median": 7.8268,
+        "minimum": 7.726000000000001,
+        "maximum": 7.860000000000001
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 12.04800009728125,
+        "minimum": 12.01810017228125,
+        "maximum": 12.977549433703127
+      },
+      "process_cpu_ms": {
+        "median": 0.26555,
+        "minimum": 0.22007500000000002,
+        "maximum": 0.47257499999999997
+      },
+      "device_task_ns": {
+        "median": 11.8687,
+        "minimum": 11.84495,
+        "maximum": 12.776900000000001
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 3.9007999002968754,
+        "minimum": 3.880149871109375,
+        "maximum": 3.919349983328125
+      },
+      "process_cpu_ms": {
+        "median": 0.2575,
+        "minimum": 0.119875,
+        "maximum": 0.41395
+      },
+      "device_task_ns": {
+        "median": 3.84465,
+        "minimum": 3.8356000000000003,
+        "maximum": 3.867
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 6.22910000384375,
+        "minimum": 6.207549944515625,
+        "maximum": 6.2457498162968745
+      },
+      "process_cpu_ms": {
+        "median": 2.2065,
+        "minimum": 2.0851499999999996,
+        "maximum": 2.29035
+      },
+      "device_task_ns": {
+        "median": 6.1582,
+        "minimum": 6.15425,
+        "maximum": 6.1594
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.7574500050390626,
+        "minimum": 0.7424000184984375,
+        "maximum": 0.7616499904546875
+      },
+      "process_cpu_ms": {
+        "median": 0.20222500000000002,
+        "minimum": 0.088325,
+        "maximum": 0.31227499999999997
+      },
+      "device_task_ns": {
+        "median": 0.6947,
+        "minimum": 0.6942,
+        "maximum": 0.6949
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 64,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 7.872349768875,
+        "minimum": 7.869149744515624,
+        "maximum": 7.914750278000001
+      },
+      "process_cpu_ms": {
+        "median": 0.24979999999999997,
+        "minimum": 0.13247499999999998,
+        "maximum": 0.49667500000000003
+      },
+      "device_task_ns": {
+        "median": 7.728400000000001,
+        "minimum": 7.72105,
+        "maximum": 7.754099999999999
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 12.035825103515625,
+        "minimum": 12.019212543945311,
+        "maximum": 12.147100269804687
+      },
+      "process_cpu_ms": {
+        "median": 0.12151874999999998,
+        "minimum": 0.09734999999999999,
+        "maximum": 0.22075
+      },
+      "device_task_ns": {
+        "median": 11.9927875,
+        "minimum": 11.9716125,
+        "maximum": 12.0978875
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 3.890462592246094,
+        "minimum": 3.856100142003906,
+        "maximum": 3.8956250995390618
+      },
+      "process_cpu_ms": {
+        "median": 0.07463125000000001,
+        "minimum": 0.0461875,
+        "maximum": 0.08900625
+      },
+      "device_task_ns": {
+        "median": 3.875175,
+        "minimum": 3.8412374999999996,
+        "maximum": 3.8801500000000004
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 6.162625178710938,
+        "minimum": 6.1618998646875,
+        "maximum": 6.171087548125
+      },
+      "process_cpu_ms": {
+        "median": 3.8057937500000003,
+        "minimum": 3.77509375,
+        "maximum": 3.83109375
+      },
+      "device_task_ns": {
+        "median": 6.1478875,
+        "minimum": 6.144762500000001,
+        "maximum": 6.1498125
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 0.7019374985234375,
+        "minimum": 0.6972000002851563,
+        "maximum": 0.7054124958828124
+      },
+      "process_cpu_ms": {
+        "median": 0.08061875,
+        "minimum": 0.030162500000000002,
+        "maximum": 0.11303125
+      },
+      "device_task_ns": {
+        "median": 0.68625,
+        "minimum": 0.6861875000000001,
+        "maximum": 0.6863625
+      }
+    },
+    {
+      "dag": "static",
+      "n": 4096,
+      "tasks_per_submission": 256,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 7.790175080312499,
+        "minimum": 7.740762829765626,
+        "maximum": 7.85553753375
+      },
+      "process_cpu_ms": {
+        "median": 0.09564375,
+        "minimum": 0.06804375,
+        "maximum": 0.19023125
+      },
+      "device_task_ns": {
+        "median": 7.7494749999999994,
+        "minimum": 7.70505,
+        "maximum": 7.814324999999999
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 71.6992020607,
+        "minimum": 70.7488000393,
+        "maximum": 72.1888005733
+      },
+      "process_cpu_ms": {
+        "median": 18.9536,
+        "minimum": 9.0384,
+        "maximum": 32.3264
+      },
+      "device_task_ns": {
+        "median": 59.446400000000004,
+        "minimum": 59.3888,
+        "maximum": 59.5616
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 55.5072009563,
+        "minimum": 55.35680055620001,
+        "maximum": 56.0320019722
+      },
+      "process_cpu_ms": {
+        "median": 13.177600000000002,
+        "minimum": 3.5471999999999992,
+        "maximum": 22.9136
+      },
+      "device_task_ns": {
+        "median": 52.7136,
+        "minimum": 52.688,
+        "maximum": 52.7232
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 58.6431980133,
+        "minimum": 57.734400034,
+        "maximum": 58.771198987999995
+      },
+      "process_cpu_ms": {
+        "median": 16.6576,
+        "minimum": 11.473600000000001,
+        "maximum": 24.616
+      },
+      "device_task_ns": {
+        "median": 53.958400000000005,
+        "minimum": 53.900800000000004,
+        "maximum": 54.0384
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 56.761598586999995,
+        "minimum": 56.69440031050001,
+        "maximum": 58.0799996853
+      },
+      "process_cpu_ms": {
+        "median": 15.720000000000002,
+        "minimum": 14.2544,
+        "maximum": 26.723200000000002
+      },
+      "device_task_ns": {
+        "median": 52.6496,
+        "minimum": 52.5696,
+        "maximum": 52.678399999999996
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 1,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 66.37120246890001,
+        "minimum": 65.51359891889999,
+        "maximum": 66.4255976677
+      },
+      "process_cpu_ms": {
+        "median": 12.1344,
+        "minimum": 8.552,
+        "maximum": 25.7584
+      },
+      "device_task_ns": {
+        "median": 56.4448,
+        "minimum": 56.345600000000005,
+        "maximum": 56.5024
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 54.917198419625,
+        "minimum": 54.79400157924999,
+        "maximum": 55.09319901462501
+      },
+      "process_cpu_ms": {
+        "median": 2.3012,
+        "minimum": 1.9204,
+        "maximum": 3.539599999999999
+      },
+      "device_task_ns": {
+        "median": 53.418000000000006,
+        "minimum": 53.2472,
+        "maximum": 53.5616
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 46.08519971375,
+        "minimum": 46.023601293625,
+        "maximum": 46.12840116025
+      },
+      "process_cpu_ms": {
+        "median": 1.815,
+        "minimum": 0.49240000000000006,
+        "maximum": 2.235
+      },
+      "device_task_ns": {
+        "median": 45.6184,
+        "minimum": 45.577600000000004,
+        "maximum": 45.648
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 48.4320014715,
+        "minimum": 48.379600048125,
+        "maximum": 49.22760128975
+      },
+      "process_cpu_ms": {
+        "median": 3.6835999999999998,
+        "minimum": 3.0398,
+        "maximum": 4.8414
+      },
+      "device_task_ns": {
+        "median": 47.9212,
+        "minimum": 47.9,
+        "maximum": 48.8224
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 45.484000444375,
+        "minimum": 45.423600077625,
+        "maximum": 45.498400926624996
+      },
+      "process_cpu_ms": {
+        "median": 3.3171999999999997,
+        "minimum": 2.6314,
+        "maximum": 4.1526000000000005
+      },
+      "device_task_ns": {
+        "median": 44.956,
+        "minimum": 44.8744,
+        "maximum": 44.972
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 8,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 50.592797994625,
+        "minimum": 50.4256010055,
+        "maximum": 50.6340026855
+      },
+      "process_cpu_ms": {
+        "median": 2.4546,
+        "minimum": 0.7444,
+        "maximum": 3.239
+      },
+      "device_task_ns": {
+        "median": 49.3772,
+        "minimum": 49.2872,
+        "maximum": 49.4572
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 52.93415188796875,
+        "minimum": 52.8203010559375,
+        "maximum": 53.03000211718751
+      },
+      "process_cpu_ms": {
+        "median": 0.43512500000000004,
+        "minimum": 0.29057499999999997,
+        "maximum": 0.75605
+      },
+      "device_task_ns": {
+        "median": 52.7418,
+        "minimum": 52.6169,
+        "maximum": 52.83475
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 44.83979940421875,
+        "minimum": 44.82634961609375,
+        "maximum": 45.337450504375
+      },
+      "process_cpu_ms": {
+        "median": 0.51005,
+        "minimum": 0.27737500000000004,
+        "maximum": 0.632
+      },
+      "device_task_ns": {
+        "median": 44.78165,
+        "minimum": 44.763850000000005,
+        "maximum": 45.2778
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 47.2447991371875,
+        "minimum": 47.22724854953125,
+        "maximum": 47.262901067656244
+      },
+      "process_cpu_ms": {
+        "median": 2.2751,
+        "minimum": 2.11925,
+        "maximum": 2.289775
+      },
+      "device_task_ns": {
+        "median": 47.1712,
+        "minimum": 47.1512,
+        "maximum": 47.1853
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 44.073399901406255,
+        "minimum": 44.026550650625,
+        "maximum": 44.56984996796875
+      },
+      "process_cpu_ms": {
+        "median": 0.40584999999999993,
+        "minimum": 0.316575,
+        "maximum": 0.5482500000000001
+      },
+      "device_task_ns": {
+        "median": 44.0072,
+        "minimum": 43.96,
+        "maximum": 44.50165
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 64,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 48.630449175781244,
+        "minimum": 48.5909491778125,
+        "maximum": 48.759448528281254
+      },
+      "process_cpu_ms": {
+        "median": 0.377475,
+        "minimum": 0.28242500000000004,
+        "maximum": 0.463875
+      },
+      "device_task_ns": {
+        "median": 48.476600000000005,
+        "minimum": 48.44605,
+        "maximum": 48.62
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "conditional",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 52.70295143125001,
+        "minimum": 52.52058506015626,
+        "maximum": 52.884674072265625
+      },
+      "process_cpu_ms": {
+        "median": 0.13835625000000001,
+        "minimum": 0.12333125,
+        "maximum": 0.19259374999999998
+      },
+      "device_task_ns": {
+        "median": 52.66005,
+        "minimum": 52.474712499999995,
+        "maximum": 52.839549999999996
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "graph",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 44.710373878515625,
+        "minimum": 44.651773571875,
+        "maximum": 44.8160886765625
+      },
+      "process_cpu_ms": {
+        "median": 0.12326875000000001,
+        "minimum": 0.09684374999999999,
+        "maximum": 0.15346875
+      },
+      "device_task_ns": {
+        "median": 44.6947,
+        "minimum": 44.637225,
+        "maximum": 44.798825
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "host",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 47.10789918906251,
+        "minimum": 47.05477356914062,
+        "maximum": 47.27482497695313
+      },
+      "process_cpu_ms": {
+        "median": 28.47398125,
+        "minimum": 28.432468749999998,
+        "maximum": 28.509168750000004
+      },
+      "device_task_ns": {
+        "median": 47.0929375,
+        "minimum": 47.0324375,
+        "maximum": 47.2557625
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "persistent",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 43.92788708203125,
+        "minimum": 43.880411982421876,
+        "maximum": 44.041812419921875
+      },
+      "process_cpu_ms": {
+        "median": 0.10324375,
+        "minimum": 0.06516875000000001,
+        "maximum": 0.20484375
+      },
+      "device_task_ns": {
+        "median": 43.911475,
+        "minimum": 43.86385,
+        "maximum": 44.0244
+      }
+    },
+    {
+      "dag": "static",
+      "n": 65536,
+      "tasks_per_submission": 256,
+      "mode": "tail",
+      "trials": 5,
+      "gpu_ms": {
+        "median": 48.57357442382813,
+        "minimum": 48.4087258578125,
+        "maximum": 48.61179888242187
+      },
+      "process_cpu_ms": {
+        "median": 0.15035,
+        "minimum": 0.0710375,
+        "maximum": 0.18878124999999998
+      },
+      "device_task_ns": {
+        "median": 48.53175,
+        "minimum": 48.3715375,
+        "maximum": 48.5755
+      }
+    }
+  ],
+  "failed": []
+}

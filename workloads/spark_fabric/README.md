@@ -3,7 +3,7 @@
 The sequence is P0, E0, EP=2 decode (E1/E1b), then the four-stage physical
 ring (E2). Runs use the Sparks only. Each request records its source commit,
 container image digest, host, driver, raw JSONL, logs and exit codes. Failed
-runs remain evidence. P0 has a negative hardware outcome; no timing results have been collected yet.
+runs remain evidence. P0 has a negative hardware outcome. E0 has validated native timing results.
 
 ## P0: direct GPU submission
 
@@ -180,3 +180,15 @@ observed p50/p99, plus matched clean/stress latency ratios. Five samples do
 not characterize a stable latency tail. NIC payload lengths are reported
 for the descriptor path only; physical wire bytes remain unmeasured.
 No full E1/E1b native run has completed yet.
+
+## E0 result
+
+Request `006-e0-cuda13` completed on spark-9773: all 600 observations (120
+configurations, five trials each), launch contracts and eight conditional/tail
+sanitizer runs passed. Measured figures, raw JSONL, manifest, logs, analysis
+scope and per-path values are in
+[results/e0-20261130T111451Z](results/e0-20261130T111451Z/README.md).
+The dynamic branch is selected from device data. The fixed graph path uses
+generic kernels that read this branch; conditional and tail paths choose
+explicit branch bodies. These one-block integer microbenchmarks do not
+measure expert GEMM, networking or full decode.

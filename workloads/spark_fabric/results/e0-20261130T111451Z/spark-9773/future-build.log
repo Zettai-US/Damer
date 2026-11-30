@@ -1,0 +1,5 @@
+[1/5] Building CUDA object CMakeFiles/transport_probe.dir/transport_probe.cu.o
+[2/5] Linking CUDA executable transport_probe
+[3/5] Building CUDA object CMakeFiles/moe_decode.dir/moe_decode.cu.o
+[4/5] Linking CUDA executable CMakeFiles/moe_decode.dir/cmake_device_link.o
+[5/5] Linking CUDA executable moe_decode

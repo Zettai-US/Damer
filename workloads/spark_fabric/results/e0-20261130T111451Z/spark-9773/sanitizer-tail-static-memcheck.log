@@ -1,0 +1,3 @@
+========= COMPUTE-SANITIZER
+{"experiment":"e0","mode":"tail","dag":"static","n":1025,"tasks_per_submission":17,"repeats":2,"gpu_ms":2.16880011559,"wall_ms":3.275305,"process_cpu_ms":0.248576,"device_task_ns":2067008,"host_submission_calls":2,"host_route_readbacks":0,"branch0":34,"branch1":0,"route_trace":17648496587303788996,"error":0,"cuda_runtime":13000,"cuda_driver":13000,"device":"NVIDIA GB10","valid":true}
+========= ERROR SUMMARY: 0 errors

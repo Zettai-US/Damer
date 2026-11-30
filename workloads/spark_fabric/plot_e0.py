@@ -30,7 +30,7 @@ def main():
             values = [p[metric] * scale / denom(p) for p in points]
             item[metric] = dict(median=statistics.median(values), minimum=min(values), maximum=max(values))
         summary.append(item)
-    (args.directory / 'e0-summary.json').write_text(json.dumps(dict(points=summary, failed=failed), indent=2) + '\n')
+    (args.directory / 'e0-summary.json').write_text(json.dumps(dict(units={metric: 'us/task' for metric in ('gpu_ms', 'process_cpu_ms', 'device_task_ns')}, points=summary, failed=failed), indent=2) + '\n')
     if not rows:
         return
     import matplotlib
