@@ -1,0 +1,23 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   523e53f..4a032d4  main       -> origin/main
+Previous HEAD position was 523e53f Prepare revision-pinned Qwen weight downloads with retained progress
+HEAD is now at 2253a0e Add live-count static tensor-core graphs and matched device-controlled kernels
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+[1/5] Building CUDA object CMakeFiles/transport_probe.dir/transport_probe.cu.o
+[2/5] Linking CUDA executable transport_probe
+[3/5] Building CUDA object CMakeFiles/moe_decode.dir/moe_decode.cu.o
+[4/5] Linking CUDA executable CMakeFiles/moe_decode.dir/cmake_device_link.o
+[5/5] Linking CUDA executable moe_decode
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+[1/3] Building CUDA object CMakeFiles/pipeline_decode.dir/pipeline_decode.cu.o
+[2/3] Linking CUDA executable CMakeFiles/pipeline_decode.dir/cmake_device_link.o
+[3/3] Linking CUDA executable pipeline_decode
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+ninja: no work to do.

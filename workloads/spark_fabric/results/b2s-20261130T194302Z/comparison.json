@@ -1,0 +1,515 @@
+{
+  "request": "019-live-count-graphs",
+  "source_commit": "2253a0e",
+  "counts": [
+    {
+      "experiment": "e1",
+      "valid": "True",
+      "rows": 180
+    },
+    {
+      "experiment": "e1-smoke",
+      "valid": "True",
+      "rows": 40
+    },
+    {
+      "experiment": "e2-smoke",
+      "valid": "True",
+      "rows": 24
+    },
+    {
+      "experiment": "transport_contract",
+      "valid": "True",
+      "rows": 4
+    }
+  ],
+  "matched": [
+    {
+      "batch": 1,
+      "trial": 0,
+      "static_ns": 120879552,
+      "device_ns": 485150208,
+      "up_tiles": 10560,
+      "down_tiles": 42240,
+      "rdma_payload_bytes": 1057728
+    },
+    {
+      "batch": 1,
+      "trial": 1,
+      "static_ns": 119644256,
+      "device_ns": 486252384,
+      "up_tiles": 10560,
+      "down_tiles": 42240,
+      "rdma_payload_bytes": 1057728
+    },
+    {
+      "batch": 1,
+      "trial": 2,
+      "static_ns": 120367520,
+      "device_ns": 486429856,
+      "up_tiles": 10560,
+      "down_tiles": 42240,
+      "rdma_payload_bytes": 1008576
+    },
+    {
+      "batch": 1,
+      "trial": 3,
+      "static_ns": 121448384,
+      "device_ns": 489274112,
+      "up_tiles": 10560,
+      "down_tiles": 42240,
+      "rdma_payload_bytes": 910272
+    },
+    {
+      "batch": 1,
+      "trial": 4,
+      "static_ns": 120983392,
+      "device_ns": 485306976,
+      "up_tiles": 10560,
+      "down_tiles": 42240,
+      "rdma_payload_bytes": 1033152
+    },
+    {
+      "batch": 2,
+      "trial": 0,
+      "static_ns": 207776064,
+      "device_ns": 801418176,
+      "up_tiles": 18496,
+      "down_tiles": 73984,
+      "rdma_payload_bytes": 14746560
+    },
+    {
+      "batch": 2,
+      "trial": 1,
+      "static_ns": 206526048,
+      "device_ns": 809245504,
+      "up_tiles": 18640,
+      "down_tiles": 74560,
+      "rdma_payload_bytes": 14721984
+    },
+    {
+      "batch": 2,
+      "trial": 2,
+      "static_ns": 207551936,
+      "device_ns": 795992416,
+      "up_tiles": 18368,
+      "down_tiles": 73472,
+      "rdma_payload_bytes": 14746560
+    },
+    {
+      "batch": 2,
+      "trial": 3,
+      "static_ns": 203598496,
+      "device_ns": 800892160,
+      "up_tiles": 18176,
+      "down_tiles": 72704,
+      "rdma_payload_bytes": 14574528
+    },
+    {
+      "batch": 2,
+      "trial": 4,
+      "static_ns": 208368224,
+      "device_ns": 797649952,
+      "up_tiles": 18432,
+      "down_tiles": 73728,
+      "rdma_payload_bytes": 14697408
+    },
+    {
+      "batch": 4,
+      "trial": 0,
+      "static_ns": 339650784,
+      "device_ns": 1279788384,
+      "up_tiles": 29456,
+      "down_tiles": 117824,
+      "rdma_payload_bytes": 29418432
+    },
+    {
+      "batch": 4,
+      "trial": 1,
+      "static_ns": 339992288,
+      "device_ns": 1303436512,
+      "up_tiles": 29824,
+      "down_tiles": 119296,
+      "rdma_payload_bytes": 29393856
+    },
+    {
+      "batch": 4,
+      "trial": 2,
+      "static_ns": 341618592,
+      "device_ns": 1307883904,
+      "up_tiles": 29856,
+      "down_tiles": 119424,
+      "rdma_payload_bytes": 29590464
+    },
+    {
+      "batch": 4,
+      "trial": 3,
+      "static_ns": 337592608,
+      "device_ns": 1278927808,
+      "up_tiles": 29264,
+      "down_tiles": 117056,
+      "rdma_payload_bytes": 28926912
+    },
+    {
+      "batch": 4,
+      "trial": 4,
+      "static_ns": 346780928,
+      "device_ns": 1293365056,
+      "up_tiles": 29696,
+      "down_tiles": 118784,
+      "rdma_payload_bytes": 28853184
+    },
+    {
+      "batch": 8,
+      "trial": 0,
+      "static_ns": 555953728,
+      "device_ns": 2080308192,
+      "up_tiles": 47920,
+      "down_tiles": 191680,
+      "rdma_payload_bytes": 59081664
+    },
+    {
+      "batch": 8,
+      "trial": 1,
+      "static_ns": 550689280,
+      "device_ns": 2044729664,
+      "up_tiles": 47296,
+      "down_tiles": 189184,
+      "rdma_payload_bytes": 59130816
+    },
+    {
+      "batch": 8,
+      "trial": 2,
+      "static_ns": 559080736,
+      "device_ns": 2072620192,
+      "up_tiles": 47616,
+      "down_tiles": 190464,
+      "rdma_payload_bytes": 58811328
+    },
+    {
+      "batch": 8,
+      "trial": 3,
+      "static_ns": 545730240,
+      "device_ns": 2010165504,
+      "up_tiles": 46816,
+      "down_tiles": 187264,
+      "rdma_payload_bytes": 58762176
+    },
+    {
+      "batch": 8,
+      "trial": 4,
+      "static_ns": 565179744,
+      "device_ns": 2090132768,
+      "up_tiles": 47904,
+      "down_tiles": 191616,
+      "rdma_payload_bytes": 58295232
+    },
+    {
+      "batch": 16,
+      "trial": 0,
+      "static_ns": 903555744,
+      "device_ns": 3197438624,
+      "up_tiles": 74752,
+      "down_tiles": 299008,
+      "rdma_payload_bytes": 118285248
+    },
+    {
+      "batch": 16,
+      "trial": 1,
+      "static_ns": 901513376,
+      "device_ns": 3226420896,
+      "up_tiles": 75616,
+      "down_tiles": 302464,
+      "rdma_payload_bytes": 118236096
+    },
+    {
+      "batch": 16,
+      "trial": 2,
+      "static_ns": 909917856,
+      "device_ns": 3266899296,
+      "up_tiles": 75568,
+      "down_tiles": 302272,
+      "rdma_payload_bytes": 118113216
+    },
+    {
+      "batch": 16,
+      "trial": 3,
+      "static_ns": 887572160,
+      "device_ns": 3175897024,
+      "up_tiles": 74288,
+      "down_tiles": 297152,
+      "rdma_payload_bytes": 117646272
+    },
+    {
+      "batch": 16,
+      "trial": 4,
+      "static_ns": 907031680,
+      "device_ns": 3273821952,
+      "up_tiles": 75872,
+      "down_tiles": 303488,
+      "rdma_payload_bytes": 116958144
+    },
+    {
+      "batch": 32,
+      "trial": 0,
+      "static_ns": 1397617728,
+      "device_ns": 4880553152,
+      "up_tiles": 120256,
+      "down_tiles": 481024,
+      "rdma_payload_bytes": 236151744
+    },
+    {
+      "batch": 32,
+      "trial": 1,
+      "static_ns": 1430072160,
+      "device_ns": 4938829184,
+      "up_tiles": 121936,
+      "down_tiles": 487744,
+      "rdma_payload_bytes": 235783104
+    },
+    {
+      "batch": 32,
+      "trial": 2,
+      "static_ns": 1434967424,
+      "device_ns": 5015064192,
+      "up_tiles": 120832,
+      "down_tiles": 483328,
+      "rdma_payload_bytes": 235881408
+    },
+    {
+      "batch": 32,
+      "trial": 3,
+      "static_ns": 1390994656,
+      "device_ns": 4854660416,
+      "up_tiles": 119344,
+      "down_tiles": 477376,
+      "rdma_payload_bytes": 235193280
+    },
+    {
+      "batch": 32,
+      "trial": 4,
+      "static_ns": 1411801120,
+      "device_ns": 4934546816,
+      "up_tiles": 119648,
+      "down_tiles": 478592,
+      "rdma_payload_bytes": 234357696
+    },
+    {
+      "batch": 64,
+      "trial": 0,
+      "static_ns": 2244360512,
+      "device_ns": 7197761728,
+      "up_tiles": 191456,
+      "down_tiles": 765824,
+      "rdma_payload_bytes": 473236416
+    },
+    {
+      "batch": 64,
+      "trial": 1,
+      "static_ns": 2238170592,
+      "device_ns": 7321202464,
+      "up_tiles": 192704,
+      "down_tiles": 770816,
+      "rdma_payload_bytes": 471368640
+    },
+    {
+      "batch": 64,
+      "trial": 2,
+      "static_ns": 2244520384,
+      "device_ns": 7248485472,
+      "up_tiles": 190832,
+      "down_tiles": 763328,
+      "rdma_payload_bytes": 472916928
+    },
+    {
+      "batch": 64,
+      "trial": 3,
+      "static_ns": 2167996480,
+      "device_ns": 7114918176,
+      "up_tiles": 188544,
+      "down_tiles": 754176,
+      "rdma_payload_bytes": 471933888
+    },
+    {
+      "batch": 64,
+      "trial": 4,
+      "static_ns": 2194876000,
+      "device_ns": 7194834816,
+      "up_tiles": 189728,
+      "down_tiles": 758912,
+      "rdma_payload_bytes": 471122880
+    },
+    {
+      "batch": 128,
+      "trial": 0,
+      "static_ns": 3485744608,
+      "device_ns": 10043894816,
+      "up_tiles": 295024,
+      "down_tiles": 1180096,
+      "rdma_payload_bytes": 944358336
+    },
+    {
+      "batch": 128,
+      "trial": 1,
+      "static_ns": 3473857536,
+      "device_ns": 10182995360,
+      "up_tiles": 294976,
+      "down_tiles": 1179904,
+      "rdma_payload_bytes": 944235456
+    },
+    {
+      "batch": 128,
+      "trial": 2,
+      "static_ns": 3421440800,
+      "device_ns": 10064406784,
+      "up_tiles": 294784,
+      "down_tiles": 1179136,
+      "rdma_payload_bytes": 946299840
+    },
+    {
+      "batch": 128,
+      "trial": 3,
+      "static_ns": 3464724832,
+      "device_ns": 9991319456,
+      "up_tiles": 291664,
+      "down_tiles": 1166656,
+      "rdma_payload_bytes": 943621056
+    },
+    {
+      "batch": 128,
+      "trial": 4,
+      "static_ns": 3431479584,
+      "device_ns": 9973001120,
+      "up_tiles": 292352,
+      "down_tiles": 1169408,
+      "rdma_payload_bytes": 944210880
+    },
+    {
+      "batch": 256,
+      "trial": 0,
+      "static_ns": 5327516832,
+      "device_ns": 13332842112,
+      "up_tiles": 441120,
+      "down_tiles": 1764480,
+      "rdma_payload_bytes": 1886749632
+    },
+    {
+      "batch": 256,
+      "trial": 1,
+      "static_ns": 5293459584,
+      "device_ns": 13423418720,
+      "up_tiles": 440272,
+      "down_tiles": 1761088,
+      "rdma_payload_bytes": 1888003008
+    },
+    {
+      "batch": 256,
+      "trial": 2,
+      "static_ns": 5273132864,
+      "device_ns": 13399203392,
+      "up_tiles": 442384,
+      "down_tiles": 1769536,
+      "rdma_payload_bytes": 1888420800
+    },
+    {
+      "batch": 256,
+      "trial": 3,
+      "static_ns": 5184872704,
+      "device_ns": 13294975136,
+      "up_tiles": 438544,
+      "down_tiles": 1754176,
+      "rdma_payload_bytes": 1888175040
+    },
+    {
+      "batch": 256,
+      "trial": 4,
+      "static_ns": 5265331200,
+      "device_ns": 13341827232,
+      "up_tiles": 440896,
+      "down_tiles": 1763584,
+      "rdma_payload_bytes": 1888052160
+    }
+  ],
+  "comparisons": [
+    {
+      "batch": 1,
+      "static_ms": 120.87955199999999,
+      "device_ms": 486.252384,
+      "device_over_static": 4.022619011691903,
+      "static_process_cpu_ms_token": 242.43865599999998,
+      "device_process_cpu_ms_token": 971.463648
+    },
+    {
+      "batch": 2,
+      "static_ms": 207.55193599999998,
+      "device_ms": 800.89216,
+      "device_over_static": 3.858755429773491,
+      "static_process_cpu_ms_token": 206.93376,
+      "device_process_cpu_ms_token": 795.713048
+    },
+    {
+      "batch": 4,
+      "static_ms": 339.992288,
+      "device_ms": 1293.365056,
+      "device_over_static": 3.8041011565532923,
+      "static_process_cpu_ms_token": 170.03423200000003,
+      "device_process_cpu_ms_token": 646.00086
+    },
+    {
+      "batch": 8,
+      "static_ms": 555.953728,
+      "device_ms": 2072.620192,
+      "device_over_static": 3.7280444173943916,
+      "static_process_cpu_ms_token": 139.07560800000002,
+      "device_process_cpu_ms_token": 518.3084339999999
+    },
+    {
+      "batch": 16,
+      "static_ms": 903.555744,
+      "device_ms": 3226.420896,
+      "device_over_static": 3.5708044771170204,
+      "static_process_cpu_ms_token": 110.821916,
+      "device_process_cpu_ms_token": 401.856945
+    },
+    {
+      "batch": 32,
+      "static_ms": 1411.80112,
+      "device_ms": 4934.546816,
+      "device_over_static": 3.4952138414509824,
+      "static_process_cpu_ms_token": 87.80742,
+      "device_process_cpu_ms_token": 304.759655
+    },
+    {
+      "batch": 64,
+      "static_ms": 2238.1705920000004,
+      "device_ms": 7197.761728,
+      "device_over_static": 3.2159129217975178,
+      "static_process_cpu_ms_token": 68.523231,
+      "device_process_cpu_ms_token": 223.121915
+    },
+    {
+      "batch": 128,
+      "static_ms": 3464.724832,
+      "device_ms": 10043.894816,
+      "device_over_static": 2.8989011546415355,
+      "static_process_cpu_ms_token": 52.846571875,
+      "device_process_cpu_ms_token": 155.11827525
+    },
+    {
+      "batch": 256,
+      "static_ms": 5273.132864,
+      "device_ms": 13341.827232000001,
+      "device_over_static": 2.530151918432678,
+      "static_process_cpu_ms_token": 40.744193124999995,
+      "device_process_cpu_ms_token": 103.7717349375
+    }
+  ],
+  "maximum_absolute_error": 2.53319740295e-07,
+  "limitations": [
+    "Synthetic BF16 constant matrices; no attention, trained parameters or application decode",
+    "Both paths use the WMMA backend; default cuBLAS D was not measured in this request",
+    "Fixed case order; five successive routed steps, no significance or stable-tail claim",
+    "Clean means no stress workers; owned downloads ran in the background",
+    "Pipeline evidence is two stages only; no PP=4 observation in this request"
+  ]
+}
