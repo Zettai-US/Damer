@@ -1,0 +1,1166 @@
+[
+  {
+    "path": "028-serving-stress.sh",
+    "sha256": "f63293d03efafe461119eb5e5bb4284c9645e6324f7a360479f4db26e9f91f0c"
+  },
+  {
+    "path": "029-serving-after.sh",
+    "sha256": "eeeec2d65c889c01bdb5fe8ca51033ac99b40e304d8108f146bf74ac47c44b77"
+  },
+  {
+    "path": "README.md",
+    "sha256": "f2e0779deda81395e82b53df9d65ba54dbe61d62b6aa47be56c7c3b7f497e692"
+  },
+  {
+    "path": "clean/campaign-manifest.json",
+    "sha256": "226de377d8613f7b2757b94f93016f8abc05100b6824b70143f05740499293e0"
+  },
+  {
+    "path": "clean/campaign-status.jsonl",
+    "sha256": "d8ae8876b59be82a76bc11ab66abe718a0fb17ec5265721f058acac800e96cb5"
+  },
+  {
+    "path": "clean/input-target-1000/bench-manifest.json",
+    "sha256": "3a0a90f6d94313b873232539d0645bf403ed7bce57c3b7a4992c83a2b3b669f6"
+  },
+  {
+    "path": "clean/input-target-1000/point-1.json",
+    "sha256": "53dc8ceed3dc74167865384ccfa1a4b19b072a92a6646687ae0df61a24d204ec"
+  },
+  {
+    "path": "clean/input-target-1000/point-16.json",
+    "sha256": "0e48ba5296055e556507b812a6043d0779caa42bfd6f3f0a36982d1278759502"
+  },
+  {
+    "path": "clean/input-target-1000/point-32.json",
+    "sha256": "c79641a773f6208887b6c74440db6b72648cb1e1edd2da1a27c9036703c8b56b"
+  },
+  {
+    "path": "clean/input-target-1000/point-4.json",
+    "sha256": "f5e0f908d6858cb98380ac4e019d72606dcdb7948f2c76bbb1afd53513fd52f5"
+  },
+  {
+    "path": "clean/input-target-1000/raw.jsonl",
+    "sha256": "c932e7be97d5e88a4a207626c9982f7d72630d2b1d3469ced06f811928c393ab"
+  },
+  {
+    "path": "clean/input-target-1000/summary.json",
+    "sha256": "914a852159ed880f22ba0d4e5a4830b4d74c41b038b1536468a830a9e784624b"
+  },
+  {
+    "path": "clean/input-target-1000/warmup.jsonl",
+    "sha256": "9763842b0b5492c850b8dcb4e404ac4944ac01c716ba3eb7709d0dc9e5cdd0cc"
+  },
+  {
+    "path": "clean/input-target-32000/bench-manifest.json",
+    "sha256": "59b3e3b87057549476e1f6813e1ddc62528ba0caaf663d3c1376fef8876ba621"
+  },
+  {
+    "path": "clean/input-target-32000/point-1.json",
+    "sha256": "c3169a2706bd24f3ae494db4040be399b3ed28169a9d295441d8e3e7a1bc038e"
+  },
+  {
+    "path": "clean/input-target-32000/point-16.json",
+    "sha256": "0e1ab1a874ac712764bd8ae3b86db76db7b0c0e8972c97a33a02ed785f88b27d"
+  },
+  {
+    "path": "clean/input-target-32000/point-32.json",
+    "sha256": "4d1e9a9c06c0fe0db0fc31e116bae897e0ca464dff0c4cec4f9d17c2b4c0b1e7"
+  },
+  {
+    "path": "clean/input-target-32000/point-4.json",
+    "sha256": "5b3488698e8f33ab81e0d7b50c9e24a3281a721a14e0e8a486aa2de901b3b8b9"
+  },
+  {
+    "path": "clean/input-target-32000/raw.jsonl",
+    "sha256": "6435680b5783a1dfe6802c8f5bc02480aba80362ec6939f1663fc0137004574f"
+  },
+  {
+    "path": "clean/input-target-32000/summary.json",
+    "sha256": "4f9cd4a0b375c0779997a721a00d8af7cab3e4dd8e5a8369681b7659a797d1d7"
+  },
+  {
+    "path": "clean/input-target-32000/warmup.jsonl",
+    "sha256": "35b4ff62241a1c5ed1056bf7a96cf5e495cc6c0c4b9ed621d706c6f4a5e5cc7d"
+  },
+  {
+    "path": "clean/input-target-8000/bench-manifest.json",
+    "sha256": "7d9ce5bfc727d6ade710bfe10dd698193eaeffbd3ddc8d42b32642724f37272a"
+  },
+  {
+    "path": "clean/input-target-8000/point-1.json",
+    "sha256": "08bef4d374ae605b4135e42a6ce77a5e096d2ab2f62a5ac950b01bdef8b71ba8"
+  },
+  {
+    "path": "clean/input-target-8000/point-16.json",
+    "sha256": "8f3034dfdb66f9701eed18b4c427d1cddbdc89ea8006c9c3e11895f96ffa75d4"
+  },
+  {
+    "path": "clean/input-target-8000/point-32.json",
+    "sha256": "c2ce108468bcd97cbab8f3b194dd1d8e17e23b2b9d5e6e000adecb55be79f051"
+  },
+  {
+    "path": "clean/input-target-8000/point-4.json",
+    "sha256": "b25a6ca4b43daffe08759a54fc4e94e9f02e3ae1e7be3225f8f6c9cfa814af10"
+  },
+  {
+    "path": "clean/input-target-8000/raw.jsonl",
+    "sha256": "aca8a34c371c0c2cb578a1825ba0b29b21f3a0285a7ec0def9a14bce9b2f2604"
+  },
+  {
+    "path": "clean/input-target-8000/summary.json",
+    "sha256": "6e3f29a10c19a2f1851a6d204a37fc164617460fdf01c109a2926cd3c6da52e7"
+  },
+  {
+    "path": "clean/input-target-8000/warmup.jsonl",
+    "sha256": "b4242321a278a5462f9a016ef0ec39c3bcdd5a344868fc8f9daa046eaefa45c1"
+  },
+  {
+    "path": "clean/prompt-target-1000.txt",
+    "sha256": "5c962a93cb3cb8d791622cbd1dcb01b6f43c42480828c37789aa4c19f9d33a1d"
+  },
+  {
+    "path": "clean/prompt-target-32000.txt",
+    "sha256": "3ec3c3a7035f97f161fa29d4208d9898d70c6359a5108ea26f19ed8b47b952f9"
+  },
+  {
+    "path": "clean/prompt-target-8000.txt",
+    "sha256": "1e8241d5c00a73972cde86d2e528297d1ad45332037982c506616760d5b1a9c5"
+  },
+  {
+    "path": "clean.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/027-production-live/spark-9773/cuda-binding-api.json",
+    "sha256": "6469e7b4ff5d6c6a87ace166708e45b236394c5597e5d0efe3715a09e671f0a7"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/container-id.txt",
+    "sha256": "cf76be09f415c62b1659b78ba17ebab6dacc2431c1eb1d2d833d680fc5b741db"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/engagement-mid.txt",
+    "sha256": "437a6acff5efb24a579588c883cdd97f2dee7cc47ad49612b6be62d8af1fb808"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/engagement.txt",
+    "sha256": "dba20b88251cf41dabc4c5b562d825760e54278da7e53ea6c61b7035691959ad"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/exit.txt",
+    "sha256": "5f412cd13aef907ba2da57ff2967812f27972b94a95899cfcb6ed89021705f0b"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/placement.txt",
+    "sha256": "af258b474f02c2148a8fb1cd75fb07185cb9c735c4d8956f1d1411662a84f584"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/start-utc.txt",
+    "sha256": "2092a950a9c95a84b0a8c1a3fe4278c27b6345c9e61871dd3b7a60b0931171af"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/stop-utc.txt",
+    "sha256": "22c3d5102de7bafa557a7484330ed1b4e97c737a33dd030eee37ad5028b21b40"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/stop.txt",
+    "sha256": "f113852ce186c2d9720ea296364b83d5a8712dbb6fb757c5fca196fdcb85bcf7"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/stress.log",
+    "sha256": "485fce133a2f86c4e4c96a1cbd9552c58355e3a4fd257c21c9d9a98e65ee4dad"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/system.txt",
+    "sha256": "65beac597c86ca0487b7cff8fee642eeff37dff3aecd3380a1e25231fd28d092"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/version.txt",
+    "sha256": "47ac806356a9b2d0750b2c040d2c4f54b0485be1abce2333f81de0b52094666e"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial/workers.txt",
+    "sha256": "58ab4c3d22f666589908bc06e2c4971933d344223f62a32d8d1dcddf3b2cea4c"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/container-id.txt",
+    "sha256": "f6bc73541b7dc57e07127c6e744c107a7d4099ea35ed815369967efce3ceb77c"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/exit.txt",
+    "sha256": "3bb9cd67b8403a79ad077cb13072d6514f8bd8c4a15c8f4a1638adfe4ddb1415"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/placement.txt",
+    "sha256": "105a0cf4eba2909b5c2b9b5605965907d0312c9510775499c8bd8d709ded60f1"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/start-utc.txt",
+    "sha256": "d0f389bdf8b450505ba5776295545e4a4e0d176056264237cb75d5e4ad40345e"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/stop-utc.txt",
+    "sha256": "490fc70c3df377c7e079eb021b6fee8c9cc5925ac47e8688008fadf8358911f1"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/stop.txt",
+    "sha256": "f113852ce186c2d9720ea296364b83d5a8712dbb6fb757c5fca196fdcb85bcf7"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/stress.log",
+    "sha256": "c08e758ba24b5158cddcdb15d573a1f9b5a9d4f23442ad6b87dbf04bdd0b5421"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/partial-start-failed/workers.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/container-id.txt",
+    "sha256": "96ad35645dc13ee27f506d16b08d6e81524b4b5f433753d8533a29325ac7b794"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/engagement.txt",
+    "sha256": "efc761bffbeef551f3688b07a59d654f7bb88fe5e04abb217270004b563b482b"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/exit.txt",
+    "sha256": "cf063a02105cfd0b4ab6a7ce7fe31e5c5fa046060c76bb59b0e7899ae0f48de2"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/library-files.sha256",
+    "sha256": "4ba8b3dc1f07c5afa8cd768f77210cbc788e9405c3dd400e456acd525161eb2a"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/nccl-mesh-runtime.tar.sha256",
+    "sha256": "4dcda3124af13bb9bc4232af9a54de3d2be503aeaafb8f08c00911c721bfc2c6"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/placement.txt",
+    "sha256": "30c5608181528798f53291e19d5b939f6a16dfce1fb3e53b67ec435224f70a01"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/preserved-runtime-source.txt",
+    "sha256": "7258245fe0ffd9d8f194614bf039122e507a08f608c1a3adcb6aaa7868373366"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/start-utc.txt",
+    "sha256": "be40705a6d999cd2a99ddc12161128e211f87d9dae509fd9eb309b4f23c60b40"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/stop-utc.txt",
+    "sha256": "d115c60e985b598681678a699ef57ec7928a5b6c6e75968edff7cf4d760bf080"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/stop.txt",
+    "sha256": "393c9863107f364ef12479a764127464d4c940a8af832c8de88f88cbc601e6e9"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/stress.log",
+    "sha256": "a2baf98ebed03a112acbe74af4c545d06d4fa3c36f613d961505badea98e8c85"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress/workers.txt",
+    "sha256": "c81ece0a35183b55ecd26214232f7f81f60428fb2e3df5b54c09930f8dd5efca"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress-start-failed/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-44d7/stress-start-failed/stop-utc.txt",
+    "sha256": "d6a162e9a6477b960289acd9735ce9cc74d2f1f157b9b5ad99ac031218e9a901"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/container-id.txt",
+    "sha256": "cad98f13bc6c7887d34eeb9769837485a5a937145f95e0e87e2e26224f7217dd"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/engagement-mid.txt",
+    "sha256": "f81885bea3ebdd4bb4f5bd29312ea2016dcc5b177fd623e7fe88eea81da46337"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/engagement.txt",
+    "sha256": "1a8f7c27edecdde1bb12c40c8044b53ef600d5a868d7a6dcf78295c47596cb88"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/exit.txt",
+    "sha256": "bc94dba97dda9ddf2e9063a371a59bbf609a05f7c2727007f124dfda63b1a8fc"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/placement.txt",
+    "sha256": "483c45902878c7327f5f4506447c78239ea18e43c490672e09e1855273ec6b46"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/start-utc.txt",
+    "sha256": "2092a950a9c95a84b0a8c1a3fe4278c27b6345c9e61871dd3b7a60b0931171af"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/stop-utc.txt",
+    "sha256": "f80dae8c4e7450bccc9e5eca581b14ec2974826767d0f0f88e2b7e154c15dec8"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/stop.txt",
+    "sha256": "f113852ce186c2d9720ea296364b83d5a8712dbb6fb757c5fca196fdcb85bcf7"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/stress.log",
+    "sha256": "fe4c8952474d79b51cbecf43e4b220f75bd96afdd573b5c00f6dbdb6d16f3657"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/system.txt",
+    "sha256": "65beac597c86ca0487b7cff8fee642eeff37dff3aecd3380a1e25231fd28d092"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/version.txt",
+    "sha256": "47ac806356a9b2d0750b2c040d2c4f54b0485be1abce2333f81de0b52094666e"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial/workers.txt",
+    "sha256": "f759084902a0a8bc6c6f6e0b3d2b5576d4df2a797f76d0aff94e9637ccd75ed9"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/container-id.txt",
+    "sha256": "94d2a86c8dce2a5b3863787440fed267d2d33b1595f573cb420a5f1b6cd5429a"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/exit.txt",
+    "sha256": "bf94836d4353e57966eed00dff113d6f10b632f54d9d0a8defc04f724b97201d"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/placement.txt",
+    "sha256": "0f18691d716c6adf68277a10a918028f452cf72d5ebe5106c8bf1b6fc5ee6f85"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/start-utc.txt",
+    "sha256": "199cf76cdbaa4659fe1999c5e3b22c12777e1c01ef88cf71b228c2cd4dfe608b"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/stop-utc.txt",
+    "sha256": "40a0365e19688f3e4c03251e6116885ae3e69f00d849c7cdda2db9a045706735"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/stop.txt",
+    "sha256": "f113852ce186c2d9720ea296364b83d5a8712dbb6fb757c5fca196fdcb85bcf7"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/stress.log",
+    "sha256": "c08e758ba24b5158cddcdb15d573a1f9b5a9d4f23442ad6b87dbf04bdd0b5421"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/partial-start-failed/workers.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/container-id.txt",
+    "sha256": "78f49094538885524c7ea31bbb604e08a7450ba2a98ff8ea3a03c8359b2b26d9"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/engagement.txt",
+    "sha256": "1193e6bbcd7b8ef8b610cc36653be1e620b20a379e02b1b5d03561d6b6ecd98c"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/exit.txt",
+    "sha256": "55764a7715af8913644921b8c054dc0e66551c3ece9f595bfa9783c1fbf9562b"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/library-files.sha256",
+    "sha256": "4ba8b3dc1f07c5afa8cd768f77210cbc788e9405c3dd400e456acd525161eb2a"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/nccl-mesh-runtime.tar.sha256",
+    "sha256": "0e05cf6e2718121ce04bde06c5da8047173814bc064427800ccef95947089c8a"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/placement.txt",
+    "sha256": "b850f0f393360a825aefad067cc23293d57b9fafe9daf061fdccc3b8f3082680"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/preserved-runtime-source.txt",
+    "sha256": "8b1452f236002cbefa57dc72b435daea5367aece61bfd12ab7cae11b586de8f9"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/start-utc.txt",
+    "sha256": "96d2cc2fb3a59fdd945607e31fe56d7f79986f795c3b0503c7500b51494baa87"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/stop-utc.txt",
+    "sha256": "df76b5f03f8f4b642cb48b6257ed9bdd9a09d71513b9eb199d9e811ba01d8b87"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/stop.txt",
+    "sha256": "393c9863107f364ef12479a764127464d4c940a8af832c8de88f88cbc601e6e9"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/stress.log",
+    "sha256": "d1823dee7fd16eab825b68c4d5a47e83f238b09260a441f28d3d2ee31f842ecb"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress/workers.txt",
+    "sha256": "9e27b93d1a5063fa7b798a39ee48b17c3366b2375251425a8bad42c1c539136e"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress-start-failed/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-9773/stress-start-failed/stop-utc.txt",
+    "sha256": "0a7dbb73ce7a1c4db7e3de54c5f4f0723424428f5d66e8e58c46b53681a09547"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/container-id.txt",
+    "sha256": "1d3db937a47582cf4c5a4465f3b1da6f33e983ad02aea9308e28af62fb254ce4"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/engagement-mid.txt",
+    "sha256": "2b5cbd5c26dc457aaf609704b6ce88f629f9389811bf3a8af251a614437d9a77"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/engagement.txt",
+    "sha256": "fa868afa73589e408ca61fbae8070b292148954bab9dccc75713211a90fdffe8"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/exit.txt",
+    "sha256": "ca9b0b489bf551d283a6ff889064924dcd6e40900d2d52d420940043506acd54"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/placement.txt",
+    "sha256": "c6fdab3c7e7a99f04677bc9b6d99a1fd92f84f6dcdcf37f1b59c364f4989d05b"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/start-utc.txt",
+    "sha256": "8a03263c229ae2c253a4143934d894640ff686563c2488290768084f2e8b2064"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/stop-utc.txt",
+    "sha256": "298db7b21ca5279ff2eb2d40373cd2dd45b3544b3f76aefb466be38172f3d02c"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/stop.txt",
+    "sha256": "f113852ce186c2d9720ea296364b83d5a8712dbb6fb757c5fca196fdcb85bcf7"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/stress.log",
+    "sha256": "238280c41706471637d830b7fa6407737ec4011385921af353990b219585aabe"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/system.txt",
+    "sha256": "77d0134d58b4097e83d3cd9295be98ac5b8d4c4125f758bf5f9768e2d05e958d"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/version.txt",
+    "sha256": "e60df42607aaefc14ca2dc38d9324a1f5adef2b2062bfe23a40638210243133d"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial/workers.txt",
+    "sha256": "6a0f1cbeaf055d1bf3da0f03f832406cbe2be3264b6d439dca6bd9344e05e280"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/container-id.txt",
+    "sha256": "d17b2ee0ca43d948ca5f611ba2fb3f92e7ede971e65325ef09f1c5db4767b2f1"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/exit.txt",
+    "sha256": "6241b4319bedd8c8bfe6985f77001c9d620fb267b0cf969cb7f4a554275b4e83"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/placement.txt",
+    "sha256": "99fe6fa26b3ccc901d3cf5295bc68b07e8f22fbe3f3e8b2003720716724dad68"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/start-utc.txt",
+    "sha256": "aeab971f0a360825be18795a2122f832e735ef9fef72a60f9aabfd450f0dceb3"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/stop-utc.txt",
+    "sha256": "40a0365e19688f3e4c03251e6116885ae3e69f00d849c7cdda2db9a045706735"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/stop.txt",
+    "sha256": "f113852ce186c2d9720ea296364b83d5a8712dbb6fb757c5fca196fdcb85bcf7"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/stress.log",
+    "sha256": "c08e758ba24b5158cddcdb15d573a1f9b5a9d4f23442ad6b87dbf04bdd0b5421"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/partial-start-failed/workers.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/container-id.txt",
+    "sha256": "135842bb29f2c3342a31bc35af1c35971740e04c931727e79a4c5c44bce84e69"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/engagement.txt",
+    "sha256": "7ea897f493c2278c06440da166750e16cf4883ac4aa94a9515de94d488e4c8a2"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/exit.txt",
+    "sha256": "56a6a6060f9b5d093b3ed871fbc1ee6a0099c96cfc1be02cb6301aabdbb220ae"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/library-files.sha256",
+    "sha256": "4ba8b3dc1f07c5afa8cd768f77210cbc788e9405c3dd400e456acd525161eb2a"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/nccl-mesh-runtime.tar.sha256",
+    "sha256": "a74f9bb298d5780a05be2db3495ccbf2fb34073b0959dbbb0f0d079ca2e46d4d"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/placement.txt",
+    "sha256": "2f5e091a9b7a453acfbf96f37f2bb04f02d757d70354a09a093d828a4d4b0851"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/preserved-runtime-source.txt",
+    "sha256": "22a53f186f436f543b7c188afa69e6bed0d672d9ffd5f88483e9431a2f15e015"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/start-utc.txt",
+    "sha256": "be40705a6d999cd2a99ddc12161128e211f87d9dae509fd9eb309b4f23c60b40"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/stop-utc.txt",
+    "sha256": "d115c60e985b598681678a699ef57ec7928a5b6c6e75968edff7cf4d760bf080"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/stop.txt",
+    "sha256": "393c9863107f364ef12479a764127464d4c940a8af832c8de88f88cbc601e6e9"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/stress.log",
+    "sha256": "4e8afd8fcec1c45e7f385508fc6bdf260c5f8a06983d01b9e9dee64f293dfe9b"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress/workers.txt",
+    "sha256": "457e546625ad421ebf87927ea9f0c934f0bf96cd170727e735eb67fdea4fe21d"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress-start-failed/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d1d8/stress-start-failed/stop-utc.txt",
+    "sha256": "d6a162e9a6477b960289acd9735ce9cc74d2f1f157b9b5ad99ac031218e9a901"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/container-id.txt",
+    "sha256": "1b05ea702a88281218fd0c02a1d46835e5e6ecd4dcaee7cd4edf420ddd2101fa"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/engagement-mid.txt",
+    "sha256": "6b9105dd35e5cabdabc9e679e45967c9d589567d08d17e0b3bc00e59db6cc064"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/engagement.txt",
+    "sha256": "6e563e5edc9e2cd2bd70d34db457e48e75de0a8f511bdec7b37c23a39b218df1"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/exit.txt",
+    "sha256": "596ce1c58fd4b4f95be695ea6d10fc050237a603be1812a133c98760f7b45bc6"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/placement.txt",
+    "sha256": "4322248a60320d5dca7fbb65e79f9daeb0cdde1c8fe28abac5746ee47e3b9a6c"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/start-utc.txt",
+    "sha256": "2092a950a9c95a84b0a8c1a3fe4278c27b6345c9e61871dd3b7a60b0931171af"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/stop-utc.txt",
+    "sha256": "f80dae8c4e7450bccc9e5eca581b14ec2974826767d0f0f88e2b7e154c15dec8"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/stop.txt",
+    "sha256": "f113852ce186c2d9720ea296364b83d5a8712dbb6fb757c5fca196fdcb85bcf7"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/stress.log",
+    "sha256": "90842595d138433df58b38556c1ada7e1f055e13b13f63406316a2ccf46bcf33"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/system.txt",
+    "sha256": "65beac597c86ca0487b7cff8fee642eeff37dff3aecd3380a1e25231fd28d092"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/version.txt",
+    "sha256": "47ac806356a9b2d0750b2c040d2c4f54b0485be1abce2333f81de0b52094666e"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial/workers.txt",
+    "sha256": "f84512722cef12697abb92f4401179cb5365bcd80aa6690dd2cae2661b22fb1a"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/container-id.txt",
+    "sha256": "fc355e7a11185db850571ce97a8e26baad31deaa6d70759fc8b55a8e384c29c1"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/exit.txt",
+    "sha256": "0435a3506944f676dfe05cb6c146442e3009230fc57b307bc85c4d2d94897a65"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/placement.txt",
+    "sha256": "e7833b575a0a7a8e28d4aec11282ec16c8cda9e50d38b46b03867cf34027705a"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/start-utc.txt",
+    "sha256": "199cf76cdbaa4659fe1999c5e3b22c12777e1c01ef88cf71b228c2cd4dfe608b"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/stop-utc.txt",
+    "sha256": "40a0365e19688f3e4c03251e6116885ae3e69f00d849c7cdda2db9a045706735"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/stop.txt",
+    "sha256": "f113852ce186c2d9720ea296364b83d5a8712dbb6fb757c5fca196fdcb85bcf7"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/stress.log",
+    "sha256": "c08e758ba24b5158cddcdb15d573a1f9b5a9d4f23442ad6b87dbf04bdd0b5421"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/partial-start-failed/workers.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/container-id.txt",
+    "sha256": "20dc41eb0c4deeff23c34c3c53342f09e04649dc64651c5ec4f6289696273640"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/engagement.txt",
+    "sha256": "980c0af8c994b910fda70f8c1ae1fbbfb13aa03ccabd107e09329c4109233495"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/exit.txt",
+    "sha256": "9cc7681c250943b4908a9ce1c57d8c22992803a12886767f609a61fc8a4a0916"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/library-files.sha256",
+    "sha256": "4ba8b3dc1f07c5afa8cd768f77210cbc788e9405c3dd400e456acd525161eb2a"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/nccl-mesh-runtime.tar.sha256",
+    "sha256": "56e78cf4655249331294ffb98722a30d508b58e17d100baaed9ec69f5566a50d"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/placement.txt",
+    "sha256": "701ec72d2092eaeea127ba0fc62eb6936c9260846bcf5159d636d48e12cf9f42"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/preserved-runtime-source.txt",
+    "sha256": "79b759d74cfae3bb7418bbb8a0057be4fd9f82ec3282d39201e77c556bd26a3e"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/start-utc.txt",
+    "sha256": "fedfd5602509673838cce1f8e5ffee9ade11b846292e71f5ee5b243ae141ca74"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/stop-utc.txt",
+    "sha256": "afacef2957f10e1fbb617863278e92a4c7bdc35520b91f7dbe8d81142a6269bf"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/stop.txt",
+    "sha256": "393c9863107f364ef12479a764127464d4c940a8af832c8de88f88cbc601e6e9"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/stress.log",
+    "sha256": "199e099e427529ac7cb1579af0b90c78dd37c0dae5004e3c0820e16aff4f3945"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/window-deadline.txt",
+    "sha256": "10879ae63cf136cb5cab244ec1aa7d5717d3b3af5480ad7d5fa476837b6a747f"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress/workers.txt",
+    "sha256": "356b9fdd28ca361727c9f5bdf2083bfa250dc0bab0ae1a07b619ec70e7f3ab0d"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress-start-failed/remaining.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "host-evidence/028-serving-stress/spark-d5fe/stress-start-failed/stop-utc.txt",
+    "sha256": "d6a162e9a6477b960289acd9735ce9cc74d2f1f157b9b5ad99ac031218e9a901"
+  },
+  {
+    "path": "host-evidence/029-serving-after/spark-44d7/containers.txt",
+    "sha256": "d7eed2f48c02ef1cbb023a90c2497b30fff2b67e3c71d0ea62a288be068e7643"
+  },
+  {
+    "path": "host-evidence/029-serving-after/spark-44d7/production-after.json",
+    "sha256": "87c7e9c210bac2f9b516515442e432f3bf915df9a7abcbd162b7392db422f4d8"
+  },
+  {
+    "path": "host-evidence/029-serving-after/spark-9773/containers.txt",
+    "sha256": "8c5d1c41674302420859a9c30f414390c7470d798ca8981c0b631b4dd633590a"
+  },
+  {
+    "path": "host-evidence/029-serving-after/spark-9773/production-after.json",
+    "sha256": "de9400efc5dade9ceef4f2ae4df6c840e9594b502a6e18081db01460163c0e67"
+  },
+  {
+    "path": "host-evidence/029-serving-after/spark-d1d8/containers.txt",
+    "sha256": "c1af5bc496d84731ce1775423f1576800a2563d286b5071f60997dc33ccd63b2"
+  },
+  {
+    "path": "host-evidence/029-serving-after/spark-d1d8/production-after.json",
+    "sha256": "b5daff20151f4fcae134e0aa44dafdec051d00b9f6091d9703eb83ce281597a0"
+  },
+  {
+    "path": "host-evidence/029-serving-after/spark-d5fe/containers.txt",
+    "sha256": "69fbd97f3f8968173b86f9c582d6d4cc3b67d60358982559592c1b02dc6e76fd"
+  },
+  {
+    "path": "host-evidence/029-serving-after/spark-d5fe/production-after.json",
+    "sha256": "40bc5c1bd8b0862e64f225450499e6efeb06f030efb4cd58f1ea78a837b442f7"
+  },
+  {
+    "path": "host-evidence/030-serving-metrics/spark-9773/metrics-first.json",
+    "sha256": "ab8ef7b8972f9a3d9873867fdadae561f4723608b3f8cd48a5c501c12adef3d5"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-44d7/files.txt",
+    "sha256": "8209507aa70599ff0780e389b6bc3a6fc78d524418537e7a9180b78936751cf1"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-44d7/image-mounts.json",
+    "sha256": "624cbe3489b51f7178b8f2584cf492d1c783cc9da580a83c3eaef59339ee4383"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-44d7/library-files.sha256",
+    "sha256": "4ba8b3dc1f07c5afa8cd768f77210cbc788e9405c3dd400e456acd525161eb2a"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-44d7/nccl-mesh-runtime.tar.sha256",
+    "sha256": "4dcda3124af13bb9bc4232af9a54de3d2be503aeaafb8f08c00911c721bfc2c6"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-44d7/runtime-environment.json",
+    "sha256": "f4299e739f4e25d5feafa21c90e5e5ce67fd032bd70d347d72638a11dca8ec58"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-9773/files.txt",
+    "sha256": "8209507aa70599ff0780e389b6bc3a6fc78d524418537e7a9180b78936751cf1"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-9773/image-mounts.json",
+    "sha256": "eab4ced9ca81561a75189b80927fb3a54f1f303cd37877b8f563413e9818be00"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-9773/library-files.sha256",
+    "sha256": "4ba8b3dc1f07c5afa8cd768f77210cbc788e9405c3dd400e456acd525161eb2a"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-9773/nccl-mesh-runtime.tar.sha256",
+    "sha256": "0e05cf6e2718121ce04bde06c5da8047173814bc064427800ccef95947089c8a"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-9773/runtime-environment.json",
+    "sha256": "d9d1bdb23446ce5fb1dbda892d9cea78592630f57dde55f219f5065b52f10492"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d1d8/files.txt",
+    "sha256": "8209507aa70599ff0780e389b6bc3a6fc78d524418537e7a9180b78936751cf1"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d1d8/image-mounts.json",
+    "sha256": "da1e392d8d1d8faf6f0a735217c2ee01fbe3d20585600550d88f6dd165f28f22"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d1d8/library-files.sha256",
+    "sha256": "4ba8b3dc1f07c5afa8cd768f77210cbc788e9405c3dd400e456acd525161eb2a"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d1d8/nccl-mesh-runtime.tar.sha256",
+    "sha256": "a74f9bb298d5780a05be2db3495ccbf2fb34073b0959dbbb0f0d079ca2e46d4d"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d1d8/runtime-environment.json",
+    "sha256": "39f2d8ab4fbf6558944a01aa747433be5afc68f6cb06d2908782874fcd227159"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d5fe/files.txt",
+    "sha256": "8209507aa70599ff0780e389b6bc3a6fc78d524418537e7a9180b78936751cf1"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d5fe/image-mounts.json",
+    "sha256": "4c8263d241d9e24f9966856dd8f84f6e65163b4d933f8a322ac1452e221dd1ea"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d5fe/library-files.sha256",
+    "sha256": "4ba8b3dc1f07c5afa8cd768f77210cbc788e9405c3dd400e456acd525161eb2a"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d5fe/nccl-mesh-runtime.tar.sha256",
+    "sha256": "56e78cf4655249331294ffb98722a30d508b58e17d100baaed9ec69f5566a50d"
+  },
+  {
+    "path": "host-evidence/031-serving-runtime/spark-d5fe/runtime-environment.json",
+    "sha256": "ff1bce13ac4f6494f335e21cda6409965ec31f7b499440aa6cab08ddbe33708d"
+  },
+  {
+    "path": "partial/campaign-manifest.json",
+    "sha256": "38681e595a22f760501747708e3ae54723cd4be3f40e249f75faacaae098d40c"
+  },
+  {
+    "path": "partial/campaign-status.jsonl",
+    "sha256": "353ebd16bde7daac520356f7e40014159d08fef98063255be87d07dd0989c02e"
+  },
+  {
+    "path": "partial/input-target-1000/bench-manifest.json",
+    "sha256": "e15d3ebe07ffaabdb09c24240830a96b2b7cd8b057a973c62ff22455754238e3"
+  },
+  {
+    "path": "partial/input-target-1000/point-1.json",
+    "sha256": "0023066bb6d385378debbf06525f5d7f7f6408b3df357e2542527f8fd381696a"
+  },
+  {
+    "path": "partial/input-target-1000/point-16.json",
+    "sha256": "796cb6dfe9871e27a4f7e12db08691a8a0cd1a72f17397ad0cbb5277a6d1007a"
+  },
+  {
+    "path": "partial/input-target-1000/point-32.json",
+    "sha256": "2e5b17a62e5439ae79c03886bed9a892a94714d2dc8cdf964c022be63ef4bb67"
+  },
+  {
+    "path": "partial/input-target-1000/point-4.json",
+    "sha256": "700b370b2154e9fb309501b729bf171167b3b2a8c4c0ed6782cac560de762d77"
+  },
+  {
+    "path": "partial/input-target-1000/raw.jsonl",
+    "sha256": "550755f63e99910427b905832472364d857f8087762d08777edb1f7d55c54814"
+  },
+  {
+    "path": "partial/input-target-1000/summary.json",
+    "sha256": "d7775250b8ba02c03e92251e1c0dcc60d74f533dde284778ddd4c7eebb386af5"
+  },
+  {
+    "path": "partial/input-target-1000/warmup.jsonl",
+    "sha256": "a3db8ebbb00bdca3292e19ca3f2a51dd2dd20f27a30e75ab6ba68bca06fe11ea"
+  },
+  {
+    "path": "partial/input-target-32000/bench-manifest.json",
+    "sha256": "86d6c15a8540d8752a06ab33f105e27449ef5e2683f1d3d803f48777bf9d1216"
+  },
+  {
+    "path": "partial/input-target-32000/point-1.json",
+    "sha256": "45349e04dfda5ba67c19d579680112e0a93e0fa98463a301c657eb23b10b2efe"
+  },
+  {
+    "path": "partial/input-target-32000/point-16.json",
+    "sha256": "46eb4f1fc44a4ed30526c8329508f0803f8980d9d6c9ef402ad8ce2e816bcae5"
+  },
+  {
+    "path": "partial/input-target-32000/point-32.json",
+    "sha256": "723d88e7ac56d03382054e1c2934faa7bb9559726e33fb88e515100cabbbef26"
+  },
+  {
+    "path": "partial/input-target-32000/point-4.json",
+    "sha256": "ce885475faa3ac42741d93f4376b449d555851b1ca8a13deb9019b796ba51e1f"
+  },
+  {
+    "path": "partial/input-target-32000/raw.jsonl",
+    "sha256": "e9a5c9d72ebfcfc11b928d266b917c504f8f09308b1e4c14e18aa9040f12adcd"
+  },
+  {
+    "path": "partial/input-target-32000/summary.json",
+    "sha256": "79f658e165a7954e8b36f13f3a5849994c513851049b4f165499c987fcbb0369"
+  },
+  {
+    "path": "partial/input-target-32000/warmup.jsonl",
+    "sha256": "8f810ec568916d2c3afe04c8d084f38e9e227647c3d5a431b810a120d7d51bf9"
+  },
+  {
+    "path": "partial/input-target-8000/bench-manifest.json",
+    "sha256": "49925b11936f0f5e4a41ff82c40b956507b53e760c32c8797531dc709b20f9c4"
+  },
+  {
+    "path": "partial/input-target-8000/point-1.json",
+    "sha256": "fe0850a46f86ccd313a21a4c5d9a5ca410bc335c970df2ff4c15e05cbb09ea82"
+  },
+  {
+    "path": "partial/input-target-8000/point-16.json",
+    "sha256": "4c0e00f241bd8bd55801be886d0225fc58ec8d98a38a9649e741f40cd85355ac"
+  },
+  {
+    "path": "partial/input-target-8000/point-32.json",
+    "sha256": "dff1cfb0185c1729e8418e04bdcd2826257192e3a3c7c79633f1733d888c49da"
+  },
+  {
+    "path": "partial/input-target-8000/point-4.json",
+    "sha256": "a42dd0295aa38512f0f25d10792ae7dc1f989d5bee5861f8fe05d45332e9bdaf"
+  },
+  {
+    "path": "partial/input-target-8000/raw.jsonl",
+    "sha256": "2f201b9dcf37270d7faa7054c4d5aadf79394f69ef71a28c85bc3ee46d766168"
+  },
+  {
+    "path": "partial/input-target-8000/summary.json",
+    "sha256": "1bfdba9a338ba126e5d64f1d77826078ddbf1a21cba2fca80b6e85494f7faf48"
+  },
+  {
+    "path": "partial/input-target-8000/warmup.jsonl",
+    "sha256": "a134679168ae665e039019f3f1cfe21f0dda5db889f00f11f869a1f280f208ad"
+  },
+  {
+    "path": "partial/prompt-target-1000.txt",
+    "sha256": "5c962a93cb3cb8d791622cbd1dcb01b6f43c42480828c37789aa4c19f9d33a1d"
+  },
+  {
+    "path": "partial/prompt-target-32000.txt",
+    "sha256": "3ec3c3a7035f97f161fa29d4208d9898d70c6359a5108ea26f19ed8b47b952f9"
+  },
+  {
+    "path": "partial/prompt-target-8000.txt",
+    "sha256": "1e8241d5c00a73972cde86d2e528297d1ad45332037982c506616760d5b1a9c5"
+  },
+  {
+    "path": "partial.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "result-review.md",
+    "sha256": "31ff1072d61ec2375e521289779bbfd6b22b6d37e9c2f09af1198ef577276987"
+  },
+  {
+    "path": "server-comparison.json",
+    "sha256": "5888300a93ab41c922d7beef90baf48a9918c283464ee3cab1f2d9f173574a36"
+  },
+  {
+    "path": "serving-metrics.pdf",
+    "sha256": "c2bc755bc9fa64be4805982ee1d476648395f9a0eb1064e6110e03802e48e30a"
+  },
+  {
+    "path": "serving-metrics.png",
+    "sha256": "f18a23cdef3d3c64dcf6010ab278a1c2bfc490c4526bde4982a1e04778cc5b37"
+  },
+  {
+    "path": "serving-summary.csv",
+    "sha256": "3b3daf31447585639f0d6db24197ff34efcc75f1d3f14813eb28230dba114d62"
+  },
+  {
+    "path": "serving-summary.json",
+    "sha256": "e5803830163365c11bbcf9e861e2b5e273dd44ed225520c8a0f530c907a0f4ea"
+  },
+  {
+    "path": "stress/campaign-manifest.json",
+    "sha256": "695798080487322c59b0a17b5ff80521fd4251f2e8d0a1603e971cc8236951c3"
+  },
+  {
+    "path": "stress/campaign-status.jsonl",
+    "sha256": "49ef7c1a058a863c705c949bab8b5f07430eedc5c4f299d72fb01e5837e56f0e"
+  },
+  {
+    "path": "stress/input-target-1000/bench-manifest.json",
+    "sha256": "bab3c7aac1e1233e29a1e1ab6a2e0139a6c78c411a5df10e8d5e08a111c6ea9c"
+  },
+  {
+    "path": "stress/input-target-1000/point-1.json",
+    "sha256": "59523eebe63bdf6fbde5452283d88b960b83f6ca3b217e010e0cb070f7475c14"
+  },
+  {
+    "path": "stress/input-target-1000/point-16.json",
+    "sha256": "90c81935941552208d1a84f8b9cea6be5ecd75f72a1890ced77823e0dcf55576"
+  },
+  {
+    "path": "stress/input-target-1000/point-32.json",
+    "sha256": "1e3c7b64a5c116f7d3ddbfa08fb53b52b86f108ae1dde53ae26a6ddf87feadfc"
+  },
+  {
+    "path": "stress/input-target-1000/point-4.json",
+    "sha256": "78b11a2688441b2df3cda09f894debb7c1ebedfd6bdd1e99ad388b479235a4a1"
+  },
+  {
+    "path": "stress/input-target-1000/raw.jsonl",
+    "sha256": "6d861ef049c39c820bb96e48db1dba35f73bc1142625f58f29b4a102430c749e"
+  },
+  {
+    "path": "stress/input-target-1000/summary.json",
+    "sha256": "4b1b31271fd6e47714c973b23cbe307a01b7f4d9a0f9e0038cd7b67d9c03658c"
+  },
+  {
+    "path": "stress/input-target-1000/warmup.jsonl",
+    "sha256": "f8caff5d9df944107b286ad1b8782b4cef3bee0b2ea91a09a25907ab61275f88"
+  },
+  {
+    "path": "stress/input-target-32000/bench-manifest.json",
+    "sha256": "5c71f1089ec8745de41dc17a6c755cf87948c50dcd3c95aa305bbc867fb92806"
+  },
+  {
+    "path": "stress/input-target-32000/point-1.json",
+    "sha256": "2912a375a65dc9f9cc4141ba9e99b2cd093c6f9084fc8a3436bf1cb80124650a"
+  },
+  {
+    "path": "stress/input-target-32000/point-16.json",
+    "sha256": "795b25e6f068aecf79e763e4fde6027ea61a5a7f65d3f5fd47567b8f5836345e"
+  },
+  {
+    "path": "stress/input-target-32000/point-32.json",
+    "sha256": "88c0fe13462b0a4bb40052e50c1d2d9c993b0111ec36177ebbeeac221c6ac0a6"
+  },
+  {
+    "path": "stress/input-target-32000/point-4.json",
+    "sha256": "06939c58b86df2c2574a4108ee0236b356e1b766fdc32a1bfb7068c8dba527b6"
+  },
+  {
+    "path": "stress/input-target-32000/raw.jsonl",
+    "sha256": "9f45b96aecd34d114c85a3d2f832a04ad083c25f5263d0b5577c40a650a169f9"
+  },
+  {
+    "path": "stress/input-target-32000/summary.json",
+    "sha256": "05222830dee02417badf8df9b2274748e4d32208e0df0820a1c3ef065aee3fb3"
+  },
+  {
+    "path": "stress/input-target-32000/warmup.jsonl",
+    "sha256": "a779d8c9093d60870f2d285179714628f1142ecd35b91730f1fef88b68780361"
+  },
+  {
+    "path": "stress/input-target-8000/bench-manifest.json",
+    "sha256": "f45ed4daccd3fa86c72d03c21a237825928ad08ecb1d5e27a1c95a5099d34a39"
+  },
+  {
+    "path": "stress/input-target-8000/point-1.json",
+    "sha256": "bb7c13a959677f05fe641e4918ddaf86c35b49e1c304865a8b2332ad953ce5d6"
+  },
+  {
+    "path": "stress/input-target-8000/point-16.json",
+    "sha256": "720763ab68f23fafe926e6797bc8ac6971ec99f353082f87abc3c1f80a42a78d"
+  },
+  {
+    "path": "stress/input-target-8000/point-32.json",
+    "sha256": "819bdd80a2286e1909b0e622fc031facec608718cea2211a9230eb5bf15006bb"
+  },
+  {
+    "path": "stress/input-target-8000/point-4.json",
+    "sha256": "2886d675f14037189c6eb5410dff08bcc2c9cd15a6f3f221ca3a13e519f9c080"
+  },
+  {
+    "path": "stress/input-target-8000/raw.jsonl",
+    "sha256": "be05de25011a685921995dcd8b1e2c5da71e5c51add9ceb239bee2a1a958d6b6"
+  },
+  {
+    "path": "stress/input-target-8000/summary.json",
+    "sha256": "edb930294e20c64aa9608bde43a8b4c2bded9e79b959f63d6ce814a9b8f4f7e4"
+  },
+  {
+    "path": "stress/input-target-8000/warmup.jsonl",
+    "sha256": "216931413ec9f03262fd7cad0e1dd4551e3804a762f5f82d1232c98ebf97ec17"
+  },
+  {
+    "path": "stress/prompt-target-1000.txt",
+    "sha256": "5c962a93cb3cb8d791622cbd1dcb01b6f43c42480828c37789aa4c19f9d33a1d"
+  },
+  {
+    "path": "stress/prompt-target-32000.txt",
+    "sha256": "3ec3c3a7035f97f161fa29d4208d9898d70c6359a5108ea26f19ed8b47b952f9"
+  },
+  {
+    "path": "stress/prompt-target-8000.txt",
+    "sha256": "1e8241d5c00a73972cde86d2e528297d1ad45332037982c506616760d5b1a9c5"
+  },
+  {
+    "path": "stress.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "window-done.txt",
+    "sha256": "c06aa318b703c40a380f659dbdf2022c44f214bffdb6fb9f5e85f97f0d8796c1"
+  },
+  {
+    "path": "window-ready.txt",
+    "sha256": "dcd70241177b1862b93e8cdbeae41d118296735a0409d9e1c605298bd7072268"
+  }
+]

@@ -1,0 +1,5 @@
+2026-11-30T20:34:07Z serving window still open (opened 20:21:31Z); deadline 22:51:31Z. Same authorization as below.
+2026-11-30T20:21:31Z serving window open (four Sparks: spark-9773 spark-d1d8 spark-44d7 spark-d5fe).
+Production DeepSeek TP4 keeps running; damer-deepseek reaches it; local-large and local-small now go to the hosted zai/glm-5.3 (gateway config-revision damer-serving-window-20261130, checked: zero DeepSeek chat requests in the minute after the switch).
+Authorized: your client against damer-deepseek, and damer-stress containers (stress-ng) on the four Sparks per your conditions. Stop every damer-stress container before window-done.
+Window ends by 2026-11-30T22:51:31Z at the latest; write window-done as soon as the serving runs finish.

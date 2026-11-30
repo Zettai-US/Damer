@@ -1,0 +1,1439 @@
+{
+  "utc": "2026-11-30T22:21:06.186668+00:00",
+  "argv": [
+    "/opt/sglang/bin/python3",
+    "-m",
+    "sglang.launch_server",
+    "--model-path",
+    "/models/DeepSeek-V4.1-Flash",
+    "--served-model-name",
+    "deepseek-v4.1-flash",
+    "--trust-remote-code",
+    "--load-format",
+    "safetensors",
+    "--tp",
+    "4",
+    "--ep-size",
+    "1",
+    "--attention-backend",
+    "dsv4",
+    "--moe-runner-backend",
+    "flashinfer_mxfp4",
+    "--mem-fraction-static",
+    "0.78",
+    "--chunked-prefill-size",
+    "8192",
+    "--context-length",
+    "1048576",
+    "--max-running-requests",
+    "16",
+    "--cuda-graph-max-bs-decode",
+    "16",
+    "--random-seed",
+    "0",
+    "--enable-decoder-swa-bounded-replay",
+    "--tool-call-parser",
+    "deepseekv41",
+    "--reasoning-parser",
+    "deepseek-v41",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8000",
+    "--speculative-algorithm",
+    "DSPARK",
+    "--speculative-dspark-block-size",
+    "5",
+    "--nnodes",
+    "4",
+    "--node-rank",
+    "2",
+    "--dist-init-addr",
+    "100.75.68.65:29541",
+    "--max-total-tokens",
+    "4194304",
+    "--watchdog-timeout",
+    "1800",
+    "--min-free-slots-delay",
+    "1",
+    "--enable-deepseek-v4-fp4-indexer",
+    "--enable-cache-report",
+    "--sleep-on-idle",
+    "--swa-prefix-tails",
+    "128",
+    "--prefill-decode-interval",
+    "2",
+    "--enable-metrics",
+    "--fp8-gemm-backend",
+    "flashinfer_cutlass",
+    "--api-key",
+    "REDACTED"
+  ],
+  "sources": [
+    {
+      "path": "srt/managers/scheduler_pp_mixin.py",
+      "sha256": "e0ce198887296031f10b886ed619f0a24fa2fe69d40c49c2baf99b55d3405813"
+    },
+    {
+      "path": "srt/managers/scheduler.py",
+      "sha256": "48bac60098a1f617d4f10f9dbce8067fbec8e251c948ce8f93fe944c938060b5"
+    },
+    {
+      "path": "srt/managers/scheduler_input_blocker.py",
+      "sha256": "edfe07948d75b3871bae173997914397878aca66aba0b42ffb8e26eb7e97102d"
+    },
+    {
+      "path": "srt/managers/schedule_batch.py",
+      "sha256": "0c3c412ecb216770b215476d17146f19c1c7c03033d5bf0b05848ce0fe23141c"
+    },
+    {
+      "path": "srt/managers/tp_worker.py",
+      "sha256": "0153488b4061f944c91e092f790cf2bd454c9f4982bd9d8920f35430de12ae78"
+    },
+    {
+      "path": "srt/model_executor/model_runner.py",
+      "sha256": "a6c91db3d13f55bf04a9ce691a34aad2af79456b0c3a40e70c86b959cec44c17"
+    },
+    {
+      "path": "srt/server_args.py",
+      "sha256": "3cd1458f789e0d7598130383e65487ee1747924d488697cb5de859a046da3b83"
+    },
+    {
+      "path": "srt/models/deepseek_v41_vit.py",
+      "sha256": "92238941a564e091709c4fdec6372c98f0fbaef6208867ad65d71f5ac1075de3"
+    },
+    {
+      "path": "srt/models/deepseek_v4_nextn.py",
+      "sha256": "1d06c0b29ad302fa450be55d6fa7bd2dd80a09793c49ec8e1d6c24a63c15f866"
+    },
+    {
+      "path": "srt/models/deepseek_v4.py",
+      "sha256": "e9723f925f758c1b30f4cb8e2f85040aa29666e21ef4ebcc197dbaf4139abc86"
+    },
+    {
+      "path": "srt/models/deepseek_v4_dspark.py",
+      "sha256": "66dc14d6ea71f3d8b6f24e4b103a6bce9f11c4764531637963a7ce61a9c5b9c8"
+    }
+  ],
+  "affinities": [
+    {
+      "pid": 59,
+      "tid": 59,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 61,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 62,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 63,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 64,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 65,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 66,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 67,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 68,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 69,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 70,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 71,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 72,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 73,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 74,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 75,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 76,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 77,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 78,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 79,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 81,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 82,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 83,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 84,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 85,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 86,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 87,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 88,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 89,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 90,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 91,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 92,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 93,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 94,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 95,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 96,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 97,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 98,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 99,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 100,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 108,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 960,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 961,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 962,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 963,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 964,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 59,
+      "tid": 965,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 110,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 130,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 131,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 132,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 133,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 134,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 135,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 136,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 137,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 138,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 139,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 140,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 141,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 142,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 143,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 144,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 145,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 146,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 147,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 148,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 152,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 172,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 173,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 174,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 175,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 176,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 177,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 178,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 179,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 180,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 181,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 182,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 183,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 184,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 185,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 186,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 187,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 188,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 189,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 190,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 290,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 291,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 292,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 293,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 294,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 295,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 296,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 297,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 298,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 299,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 300,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 301,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 302,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 303,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 304,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 305,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 306,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 307,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 308,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 309,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 310,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 311,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 312,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 313,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 314,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 315,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 316,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 317,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 318,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 319,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 320,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 321,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 322,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 323,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 324,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 325,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 326,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 327,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 328,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 329,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 330,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 331,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 332,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 333,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 334,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 335,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 336,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 337,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 338,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 339,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 340,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 341,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 342,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 343,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 344,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 345,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 346,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 347,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 348,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 349,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 350,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 351,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 352,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 353,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 354,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 355,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 356,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 357,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 360,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 361,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 362,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 363,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 364,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 365,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 366,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 367,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 368,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 369,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 370,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 371,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 372,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 373,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 374,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 375,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 376,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 377,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 378,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 379,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 380,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 381,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 382,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 383,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 384,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 385,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 386,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 387,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 388,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 389,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 390,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 391,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 392,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 393,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 394,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 395,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 396,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 397,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 398,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 399,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 400,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 401,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 402,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 403,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 404,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 405,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 406,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 407,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 408,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 409,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 410,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 411,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 412,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 413,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 414,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 415,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 416,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 417,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 418,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 419,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 420,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 421,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 422,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 423,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 424,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 425,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 426,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 427,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 428,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 429,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 430,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 431,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 432,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 433,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 434,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 435,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 436,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 437,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 438,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 439,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 440,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 441,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 442,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 443,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 444,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 445,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 446,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 447,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 448,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 449,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 450,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 451,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 452,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 453,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 454,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 455,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 456,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 465,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 545,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 546,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 547,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 548,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 959,
+      "cpus": "0-19"
+    },
+    {
+      "pid": 110,
+      "tid": 1085,
+      "cpus": "0-19"
+    }
+  ],
+  "server_info": [
+    {
+      "endpoint": "/get_server_info",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "endpoint": "/get_model_info",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "endpoint": "/metrics",
+      "data": {
+        "sglang:prefill_effective_tokens_total": 0.0,
+        "sglang:scheduler_idle_seconds_total": 2079.5315087490007,
+        "sglang:scheduler_process_cpu_seconds_total": 12089.340083200004,
+        "sglang:scheduler_stage_seconds_total": 7833.4546263030015,
+        "sglang:cuda_graph_passes_total": 42570.0,
+        "sglang:evicted_tokens_total": 16641280.0
+      }
+    }
+  ],
+  "cgroup": {
+    "cpuset.cpus.effective": "0-19"
+  }
+}

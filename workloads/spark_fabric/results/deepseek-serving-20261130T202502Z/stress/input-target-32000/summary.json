@@ -1,0 +1,226 @@
+[
+  {
+    "concurrency": 1,
+    "completed": 32,
+    "failed": 0,
+    "token_usage_consistent": 10,
+    "wall_ns": 326110001409,
+    "aggregate_output_tokens_per_second": null,
+    "ttft_ns": {
+      "samples": 32,
+      "median": 5392999368.0,
+      "minimum": 5079274172,
+      "maximum": 5699033900
+    },
+    "tpot_ns": {
+      "samples": 10,
+      "median": 17865674.83921569,
+      "minimum": 14415820.705882354,
+      "maximum": 22830673.933333334
+    },
+    "standard_tpot_ns": {
+      "samples": 10,
+      "median": 17908678.243137255,
+      "minimum": 14449961.298039217,
+      "maximum": 22867417.482352942
+    },
+    "end_to_end_ns": {
+      "samples": 32,
+      "median": 10054534292.5,
+      "minimum": 9029304031,
+      "maximum": 12060495160
+    },
+    "output_tokens_per_second": {
+      "samples": 10,
+      "median": 25.448744121258173,
+      "minimum": 22.75967757998135,
+      "maximum": 28.35212981211885
+    },
+    "decode_tokens_per_second": {
+      "samples": 10,
+      "median": 56.00617458750497,
+      "minimum": 43.80072191123434,
+      "maximum": 69.36823233324147
+    },
+    "prompt_tokens": {
+      "samples": 32,
+      "median": 32020.0,
+      "minimum": 32015,
+      "maximum": 32024
+    },
+    "completion_tokens": {
+      "samples": 32,
+      "median": 256.0,
+      "minimum": 256,
+      "maximum": 256
+    }
+  },
+  {
+    "concurrency": 4,
+    "completed": 32,
+    "failed": 0,
+    "token_usage_consistent": 8,
+    "wall_ns": 249899945307,
+    "aggregate_output_tokens_per_second": null,
+    "ttft_ns": {
+      "samples": 32,
+      "median": 13367324744.5,
+      "minimum": 5499163587,
+      "maximum": 29636063232
+    },
+    "tpot_ns": {
+      "samples": 8,
+      "median": 66004780.615686275,
+      "minimum": 44966869.81568628,
+      "maximum": 74214556.75686274
+    },
+    "standard_tpot_ns": {
+      "samples": 8,
+      "median": 66048203.10784314,
+      "minimum": 45014579.05098039,
+      "maximum": 74260689.38431373
+    },
+    "end_to_end_ns": {
+      "samples": 32,
+      "median": 30580743511.0,
+      "minimum": 20208106183,
+      "maximum": 46903162822
+    },
+    "output_tokens_per_second": {
+      "samples": 8,
+      "median": 8.388310424391928,
+      "minimum": 5.4580540969386995,
+      "maximum": 11.162667339329698
+    },
+    "decode_tokens_per_second": {
+      "samples": 8,
+      "median": 15.153423982780158,
+      "minimum": 13.474445495593805,
+      "maximum": 22.238594861036095
+    },
+    "prompt_tokens": {
+      "samples": 32,
+      "median": 32021.0,
+      "minimum": 32017,
+      "maximum": 32024
+    },
+    "completion_tokens": {
+      "samples": 32,
+      "median": 256.0,
+      "minimum": 256,
+      "maximum": 256
+    }
+  },
+  {
+    "concurrency": 16,
+    "completed": 32,
+    "failed": 0,
+    "token_usage_consistent": 13,
+    "wall_ns": 249369211919,
+    "aggregate_output_tokens_per_second": null,
+    "ttft_ns": {
+      "samples": 32,
+      "median": 104262075833.0,
+      "minimum": 5338525214,
+      "maximum": 119951375137
+    },
+    "tpot_ns": {
+      "samples": 13,
+      "median": 66576959.705882356,
+      "minimum": 44134473.36862745,
+      "maximum": 73008058.35294117
+    },
+    "standard_tpot_ns": {
+      "samples": 13,
+      "median": 66606990.11764706,
+      "minimum": 44192779.38039216,
+      "maximum": 73052598.25098039
+    },
+    "end_to_end_ns": {
+      "samples": 32,
+      "median": 116478098209.0,
+      "minimum": 22057562079,
+      "maximum": 138091274078
+    },
+    "output_tokens_per_second": {
+      "samples": 13,
+      "median": 2.198456320395656,
+      "minimum": 1.9917251612021143,
+      "maximum": 11.510572976039409
+    },
+    "decode_tokens_per_second": {
+      "samples": 13,
+      "median": 15.020211262540512,
+      "minimum": 13.697118134079433,
+      "maximum": 22.658024978515773
+    },
+    "prompt_tokens": {
+      "samples": 32,
+      "median": 32020.0,
+      "minimum": 32017,
+      "maximum": 32024
+    },
+    "completion_tokens": {
+      "samples": 32,
+      "median": 256.0,
+      "minimum": 256,
+      "maximum": 256
+    }
+  },
+  {
+    "concurrency": 32,
+    "completed": 32,
+    "failed": 0,
+    "token_usage_consistent": 13,
+    "wall_ns": 253264689992,
+    "aggregate_output_tokens_per_second": null,
+    "ttft_ns": {
+      "samples": 32,
+      "median": 123774216303.5,
+      "minimum": 5597083528,
+      "maximum": 245196298147
+    },
+    "tpot_ns": {
+      "samples": 13,
+      "median": 67295473.24313726,
+      "minimum": 61169082.8117647,
+      "maximum": 72679296.6117647
+    },
+    "standard_tpot_ns": {
+      "samples": 13,
+      "median": 67336608.13725491,
+      "minimum": 61210550.035294116,
+      "maximum": 72720397.16862746
+    },
+    "end_to_end_ns": {
+      "samples": 32,
+      "median": 139432695140.5,
+      "minimum": 21205773787,
+      "maximum": 253246628762
+    },
+    "output_tokens_per_second": {
+      "samples": 13,
+      "median": 2.4510772698313783,
+      "minimum": 1.101127250950868,
+      "maximum": 12.072183857631188
+    },
+    "decode_tokens_per_second": {
+      "samples": 13,
+      "median": 14.859840518351348,
+      "minimum": 13.759076471828823,
+      "maximum": 16.34812807439495
+    },
+    "prompt_tokens": {
+      "samples": 32,
+      "median": 32020.0,
+      "minimum": 32017,
+      "maximum": 32029
+    },
+    "completion_tokens": {
+      "samples": 32,
+      "median": 256.0,
+      "minimum": 256,
+      "maximum": 256
+    }
+  }
+]

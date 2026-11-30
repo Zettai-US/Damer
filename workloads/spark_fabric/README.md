@@ -612,3 +612,10 @@ after execution transferred to the local environment. This snapshot also
 retains interrupted request-023 CUDA compilation logs, without completion or
 EP artifacts. Neither source presence nor successful inspection is a serving
 or NCCL EP performance result.
+
+
+## Measured production serving
+
+[The full production campaign](results/deepseek-serving-20261130T202502Z/README.md) contains 36 completed points and 1,152 successful measured DeepSeek-V4.1-Flash responses through the gateway, plus nine separate warmups. Clean, CPU10-19 partial stress and CPU0-19 all-core stress each cover all three input targets and four offered concurrencies. The native serving configuration and checked source remain unchanged. The affinity-excluding condition has an empty CPU set under production affinity and is retained as unexecuted; partial stress is explicitly distinct.
+
+`analyze_serving.py` recomputes client-visible TTFT, standard/delta TPOT, end-to-end duration and point-wide output throughput from raw streaming records. The installed source supports the primary completion count despite an inconsistent pre-clipping reasoning subcounter; both fields remain raw. The campaign README, complete summaries, figures and independent recomputation describe exact scope and the cleanup-delay incident. `export_paper.py --serving-source ... --output ...` produces the complete serving table from those verified summaries.

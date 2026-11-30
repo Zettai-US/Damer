@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-30T21:02:47.926603+00:00",
+  "pid": 51,
+  "metrics": {
+    "sglang:process_cpu_seconds_total": 88.5299999999997,
+    "sglang:prefill_effective_tokens_total": 7399169.0,
+    "sglang:scheduler_idle_seconds_total": 448.8731009159996,
+    "sglang:scheduler_process_cpu_seconds_total": 6283.321353695992,
+    "sglang:scheduler_stage_seconds_total": 3135.2661311879997,
+    "sglang:cuda_graph_passes_total": 25513.0,
+    "sglang:realtime_tokens_total": 7606738.0,
+    "sglang:evicted_tokens_total": 6688000.0,
+    "sglang:num_running_reqs": 8.0,
+    "sglang:num_queue_reqs": 7.0,
+    "sglang:gen_throughput": 167.13910600647748,
+    "sglang:token_usage": 0.76,
+    "sglang:full_token_usage": 0.7578947368421053,
+    "sglang:swa_token_usage": 0.05454545454545454,
+    "sglang:pending_prealloc_token_usage": 0.0,
+    "sglang:http_requests_total": 1498.0,
+    "sglang:http_responses_total": 1481.0,
+    "sglang:prompt_tokens_total": 7318693.0,
+    "sglang:generation_tokens_total": 204980.0,
+    "sglang:spec_verify_calls_total": 57970.0,
+    "sglang:num_requests_total": 633.0,
+    "sglang:cached_tokens_total": 743168.0,
+    "sglang:num_so_requests_total": 5.0,
+    "sglang:num_aborted_requests_total": 5.0
+  }
+}

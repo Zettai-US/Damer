@@ -1,0 +1,35 @@
+{
+  "image": "ghcr.io/yunwei37/dgx-spark-4-ring-no-switch@sha256:e3f8821c416ab965ea966109c5433a2279d3a2a2c15d5018e4c626327e16150c",
+  "mounts": [
+    {
+      "destination": "/models/DeepSeek-V4.1-Flash",
+      "options": [
+        "rbind",
+        "rprivate",
+        "ro"
+      ],
+      "source": "/var/tmp/models/DeepSeek-V4.1-Flash-1017-pqhaz-12d58ad",
+      "type": "bind"
+    },
+    {
+      "destination": "/opt/nccl-mesh",
+      "options": [
+        "rbind",
+        "rprivate",
+        "ro"
+      ],
+      "source": "/var/lib/kubelet/pods/bad712e5-bf67-42dd-80ca-e0554061b8d1/volumes/kubernetes.io~empty-dir/nccl-mesh-runtime",
+      "type": "bind"
+    },
+    {
+      "destination": "/opt/sglang/lib/python3.12/site-packages/nvidia/nccl/lib",
+      "options": [
+        "rbind",
+        "rprivate",
+        "ro"
+      ],
+      "source": "/var/lib/kubelet/pods/bad712e5-bf67-42dd-80ca-e0554061b8d1/volume-subpaths/nccl-mesh-runtime/sglang/5",
+      "type": "bind"
+    }
+  ]
+}

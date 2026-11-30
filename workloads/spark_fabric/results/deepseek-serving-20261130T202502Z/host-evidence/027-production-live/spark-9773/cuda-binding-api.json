@@ -1,0 +1,8 @@
+{
+  "module": "cuda.bindings.runtime",
+  "graph_type": true,
+  "get_nodes": true,
+  "node_type": true,
+  "instantiate_flags": true,
+  "device_launch_flag": 4
+}

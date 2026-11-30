@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export the archived phase-one measurements as paper tables and figures."""
+"""Export archived Spark and production serving measurements for the paper."""
 import argparse
 import hashlib
 import json
@@ -99,10 +99,38 @@ def export(source, e0_source, output):
     (output / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
 
 
+def export_serving(source, output):
+    points=json.loads(source.read_text())['points']
+    lookup={(p['placement'],p['input_target'],p['concurrency']):p for p in points}
+    keys=sorted({(p['input_target'],p['concurrency']) for p in points})
+    assert len(keys)==12 and len(points)==36
+    assert all(p['complete'] and p['successful']==32 and p['primary_usage_valid']==32 for p in points)
+    lines=[r'\begin{table*}[t]',r'\centering\small',r'\setlength{\tabcolsep}{3pt}',
+           r'\begin{tabular}{rrrrrrrrrrrrrr}',r'\toprule',
+           r'Input & C & \multicolumn{3}{c}{TTFT (s)} & \multicolumn{3}{c}{TPOT (ms)} & \multicolumn{3}{c}{End-to-end (s)} & \multicolumn{3}{c}{Output tokens/s} \\',
+           r'\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-14}',
+           r' & & Clean & 10--19 & 0--19 & Clean & 10--19 & 0--19 & Clean & 10--19 & 0--19 & Clean & 10--19 & 0--19 \\',r'\midrule']
+    for length,concurrency in keys:
+        row=[f'{length//1000}k',str(concurrency)]
+        for metric,scale,digits in [('ttft_ms_median',1000,3),('tpot_ms_median',1,2),('e2e_ms_median',1000,3),('output_tokens_per_second',1,1)]:
+            for placement in ('clean','partial','stress'):
+                row.append(f"{lookup[(placement,length,concurrency)][metric]/scale:.{digits}f}")
+        lines.append(' & '.join(row)+r' \\')
+    lines.extend([r'\bottomrule',r'\end{tabular}',
+        r'\caption{DeepSeek-V4.1-Flash serving on four Sparks. Columns 10--19 and 0--19 give the stress-worker CPU masks on every host; both use 20 workers. C is offered concurrency; admission is 16. Latencies are client medians and output throughput spans all 32 requests at each point. Input labels are approximate targets.}',
+        r'\label{tab:serving}',r'\end{table*}',''])
+    output.mkdir(parents=True,exist_ok=True)
+    (output/'serving_table.tex').write_text('\n'.join(lines))
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', type=Path, default=Path('workloads/spark_fabric/results/summary-20261130T134100Z/report.json'))
     parser.add_argument('--e0', type=Path, default=Path('workloads/spark_fabric/results/e0-20261130T111451Z/e0-summary.json'))
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--serving-source',type=Path,help='Export the completed production serving matrix')
     args = parser.parse_args()
-    export(args.source, args.e0, args.output)
+    if args.serving_source:
+        export_serving(args.serving_source,args.output)
+    else:
+        export(args.source, args.e0, args.output)

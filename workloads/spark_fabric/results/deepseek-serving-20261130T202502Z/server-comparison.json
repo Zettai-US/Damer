@@ -1,0 +1,50 @@
+{
+  "spark-9773": {
+    "argv_equal": true,
+    "checked_source_hashes_equal": true,
+    "affinities": [
+      "0-19"
+    ],
+    "cgroup": {
+      "cpuset.cpus.effective": "0-19"
+    },
+    "partial_cleanup": "2026-11-30T21:21:04Z",
+    "stress_cleanup": "2026-11-30T22:20:42Z"
+  },
+  "spark-d1d8": {
+    "argv_equal": true,
+    "checked_source_hashes_equal": true,
+    "affinities": [
+      "0-19"
+    ],
+    "cgroup": {
+      "cpuset.cpus.effective": "0-19"
+    },
+    "partial_cleanup": "2026-11-30T21:21:05Z",
+    "stress_cleanup": "2026-11-30T22:20:43Z"
+  },
+  "spark-44d7": {
+    "argv_equal": true,
+    "checked_source_hashes_equal": true,
+    "affinities": [
+      "0-19"
+    ],
+    "cgroup": {
+      "cpuset.cpus.effective": "0-19"
+    },
+    "partial_cleanup": "2026-11-30T21:21:06Z",
+    "stress_cleanup": "2026-11-30T22:20:43Z"
+  },
+  "spark-d5fe": {
+    "argv_equal": true,
+    "checked_source_hashes_equal": true,
+    "affinities": [
+      "0-19"
+    ],
+    "cgroup": {
+      "cpuset.cpus.effective": "0-19"
+    },
+    "partial_cleanup": "2026-11-30T21:21:04Z",
+    "stress_cleanup": "2026-11-30T22:20:41Z"
+  }
+}
