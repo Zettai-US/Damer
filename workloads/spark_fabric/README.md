@@ -607,7 +607,8 @@ missing stream termination. These functional tests supply no benchmark data.
 installed images while production was absent. No SGLang package/source was
 found in those selected legacy images; their identity differs across hosts
 and does not establish the engine restored by the coordinator. The common
-current overlay/live deployment is being inspected next. This snapshot also
+current overlay/live inspection script (026) is prepared but was not run
+after execution transferred to the local environment. This snapshot also
 retains interrupted request-023 CUDA compilation logs, without completion or
 EP artifacts. Neither source presence nor successful inspection is a serving
 or NCCL EP performance result.

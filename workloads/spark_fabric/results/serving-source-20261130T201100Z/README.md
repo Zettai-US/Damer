@@ -11,8 +11,10 @@ the older `vllm/vllm-openai:deepseekv41-flash-0909-arm64`. All report no
 installed SGLang distribution or importable source. No SGLang scheduler
 excerpt was produced. Requests to the candidate local server ports failed.
 This evidence does not establish which engine production will restore.
-Request 026 inspects the common current overlay, or the live deployment
-when available, and checks both engine identities. A design note must cite
+Request 026 was prepared to inspect the common current overlay or live
+deployment and both engine identities, but was not run after execution
+transferred to the local environment. Its script and rejection are retained.
+A design note must cite
 that actual source rather than attribute unavailable code to SGLang.
 
 The snapshot also returns interrupted request-023 logs on 9773/d5fe.
