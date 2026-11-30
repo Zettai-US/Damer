@@ -560,3 +560,14 @@ cuBLAS D is 1.095--1.409 times faster in the clean run; shared-core batch 1
 instead favors static WMMA. Arithmetic backends differ, so these ratios do
 not isolate scheduling. All 122 statuses pass. Downloads were paused during
 timing, and the two-Spark window was released before result analysis.
+
+`prepare_e2_phase2.sh` prepares the four-host pipeline and both compiled
+descriptor policies with CUDA 13, then runs CPU-only interpreter probes.
+`run_e2_phase2.sh --plan-only` prints every group without GPU access. The
+measurement batch uses physical order 9773,d1d8,44d7,d5fe, identical cuBLAS
+expert arithmetic and RC transport: B1/D clean and isolated batches
+1/4/16/64, shared-core 1/4/16, then D with direct and size-tiered policies
+at 1/4/16/64. Each uses five successive steps. Group budgets total 1500
+seconds, leaving setup/cleanup within a 30-minute request. Native failures
+and unstarted cases remain evidence; a failed group does not cancel later
+independent groups. Preparation is not a four-stage measurement result.
