@@ -49,8 +49,25 @@ class PairControl:
         return value and peer
 
 
+def counters():
+    root = Path('/sys/class/infiniband')
+    result = {}
+    for device in root.iterdir():
+        for folder in ('counters', 'hw_counters'):
+            directory = device / 'ports' / '1' / folder
+            if not directory.exists():
+                continue
+            for path in directory.iterdir():
+                try:
+                    result[str(path)] = path.read_text().strip()
+                except OSError as exc:
+                    result[str(path)] = dict(error=str(exc))
+    return result
+
+
 def run(command, output, label, timeout):
     start = time.time()
+    before = counters()
     try:
         p = subprocess.run(command, text=True, capture_output=True, timeout=timeout)
         code, stdout, stderr = p.returncode, p.stdout, p.stderr
@@ -62,6 +79,7 @@ def run(command, output, label, timeout):
             stdout = stdout.decode(errors='replace')
         if isinstance(stderr, bytes):
             stderr = stderr.decode(errors='replace')
+    (output / f'{label}.nic-counters.json').write_text(json.dumps(dict(before=before, after=counters(), scope='Whole process, including setup, warmup, timing and validation; raw counter units unchanged'), indent=2) + '\n')
     (output / f'{label}.stdout').write_text(stdout)
     (output / f'{label}.stderr').write_text(stderr)
     rows = []

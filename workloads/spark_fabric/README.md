@@ -128,3 +128,55 @@ The calls now supply that argument. CUDA 13.0.88 is installed in the Workspace
 container, and every target compiled locally with `sm_121` device code. This
 is an x86 host compilation check; it is not an ARM64 build or a GB10 run.
 No direct-submission probe is executed again.
+
+## E1/E1b execution and analysis
+
+`moe_decode --mode b1|b2|d --rank R --local IP --peer IP --device HCA
+--batch B --layers 60 --samples 5` implements the following prepared paths:
+
+- B1 reads routes/counts back, posts grouped NCCL send/recv for crossing
+  token/expert assignments, and issues actual-count expert kernels from the host.
+- B2 captures all 60 layers in one graph per batch, including NCCL sends and
+  receives. Transport and expert grids use worst-case capacity of B tokens
+  for every expert. Only routed outputs enter the result. This capacity is
+  sufficient even when all tokens select the same expert.
+- D selects per-count uploaded expert graphs on the GPU, including their
+  exact token-row grid size. GPU-written descriptors request individual
+  dispatch/combine writes from the pinned proxy core; only the GPU detects
+  receive flags. Tail launches advance both experts and layers.
+
+All three paths use the same projection kernels, BF16 expert coefficients,
+Zipf routes and reference. B1/B2 allocate payload with `cudaMalloc` for NCCL;
+D uses verbs-registered `cudaHostAlloc` storage. These allocations use the
+same Spark physical memory system but have different CUDA memory attributes.
+The projection implementation is a straightforward scalar dense dot product,
+not a production tensor-core GEMM library. This limits conclusions about
+optimized expert implementations. B3 is not implemented; no NCCL EP
+low-latency or GIN performance is claimed. The descriptor executor currently
+posts writes directly; compiled eBPF/bpftime policy evaluation and its cost
+remain unimplemented and unmeasured.
+
+`run_e1.py` first validates the proxy transport, then all paths at one and
+four global tokens with two layers. These shortened cases are labelled
+`e1-smoke` and excluded from E1 figures. Full cases use all 60 layers, global
+batches 1 through 256 and five observed decode samples. Every sample checks
+each owned token's full output against the independent CPU reference.
+Reference checks and pair synchronization occur outside the measured region.
+Host submissions and route readbacks count actual timed calls. Graph replay
+has one timed submission; its captured NCCL nodes still execute on replay.
+
+E1b starts 20 `stress-ng` CPU workers before the same full cases. The paired
+runner keeps both hosts on an identical case sequence and uses rank 0's
+request-budget decision on both hosts. A timeout, invalid result or missing
+case remains recorded. Cases not started before the request budget expires
+are listed separately in `pending.jsonl`. Each case retains stdout, stderr
+and raw NIC counter snapshots around the whole process; these snapshots
+include setup and warmup and are not presented as timed wire bytes.
+
+`plot_e1.py RESULT_DIRECTORY` pairs both ranks' validated observations and
+reports the maximum observed rank duration, tokens/s, summed process CPU
+per global token, and proxy CPU separately. It records sample counts and
+observed p50/p99, plus matched clean/stress latency ratios. Five samples do
+not characterize a stable latency tail. NIC payload lengths are reported
+for the descriptor path only; physical wire bytes remain unmeasured.
+No full E1/E1b native run has completed yet.
