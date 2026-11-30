@@ -1,0 +1,262 @@
+{
+  "request": "025-sglang-source-inspect",
+  "source_commit": "18dd3f4",
+  "hosts": [
+    {
+      "host": "spark-44d7",
+      "image": "vllm/vllm-openai:deepseekv41-flash-0909-arm64",
+      "image_id": "sha256:714a937591e162044e9142b0ba2ed18bd21734edcffb59f651db6ced941a2040",
+      "packages": {
+        "sglang": null,
+        "torch": "2.13.0+cu130",
+        "triton": "3.7.1",
+        "flashinfer-python": "0.6.18",
+        "transformers": "5.17.0"
+      },
+      "source_excerpt_count": 0,
+      "live_production": false,
+      "successful_server_info": [],
+      "nccl_files": [],
+      "nccl_start": null,
+      "nccl_completion": null
+    },
+    {
+      "host": "spark-9773",
+      "image": "ghcr.io/yunwei37/dgx-spark-4-ring-no-switch:deepseek-v41-overlay5-af4336e2-20261002",
+      "image_id": "sha256:2180e2333ef1eef6cf99a8f613f48848b2fa7bfa84e30423c93bb0374aeac2a9",
+      "packages": {
+        "sglang": null,
+        "torch": "2.13.0+cu130",
+        "triton": "3.7.1",
+        "flashinfer-python": "0.7.0rc1",
+        "transformers": "5.17.0"
+      },
+      "source_excerpt_count": 0,
+      "live_production": false,
+      "successful_server_info": [],
+      "nccl_files": [
+        "checkout.txt",
+        "container-id.txt",
+        "nccl-build.log",
+        "nccl-source.json",
+        "packages.log",
+        "start.txt"
+      ],
+      "nccl_start": "2026-11-30T20:01:23Z",
+      "nccl_completion": null
+    },
+    {
+      "host": "spark-d1d8",
+      "image": "vllm/vllm-openai:deepseekv41-flash-0909-arm64",
+      "image_id": "sha256:714a937591e162044e9142b0ba2ed18bd21734edcffb59f651db6ced941a2040",
+      "packages": {
+        "sglang": null,
+        "torch": "2.13.0+cu130",
+        "triton": "3.7.1",
+        "flashinfer-python": "0.6.18",
+        "transformers": "5.17.0"
+      },
+      "source_excerpt_count": 0,
+      "live_production": false,
+      "successful_server_info": [],
+      "nccl_files": [],
+      "nccl_start": null,
+      "nccl_completion": null
+    },
+    {
+      "host": "spark-d5fe",
+      "image": "vllm/vllm-openai:deepseekv41-flash-0909-arm64",
+      "image_id": "sha256:714a937591e162044e9142b0ba2ed18bd21734edcffb59f651db6ced941a2040",
+      "packages": {
+        "sglang": null,
+        "torch": "2.13.0+cu130",
+        "triton": "3.7.1",
+        "flashinfer-python": "0.6.18",
+        "transformers": "5.17.0"
+      },
+      "source_excerpt_count": 0,
+      "live_production": false,
+      "successful_server_info": [],
+      "nccl_files": [
+        "checkout.txt",
+        "container-id.txt",
+        "nccl-build.log",
+        "nccl-source.json",
+        "packages.log",
+        "start.txt"
+      ],
+      "nccl_start": "2026-11-30T20:01:23Z",
+      "nccl_completion": null
+    }
+  ],
+  "files": [
+    {
+      "path": "done",
+      "sha256": "689669886b3303fb34fe7504daa1c917fd29e27a8bf343be4b174f870c7ebc03"
+    },
+    {
+      "path": "request.sh",
+      "sha256": "4746d20d78f575cd818f0bae24f14544979a5d67ffd97327d6d8c717650259e6"
+    },
+    {
+      "path": "run-spark-44d7.log",
+      "sha256": "db621a78eea5bf08ef85f6e526bbff15f3a4070e267ea279fe55beac82021d3d"
+    },
+    {
+      "path": "run-spark-9773.log",
+      "sha256": "db621a78eea5bf08ef85f6e526bbff15f3a4070e267ea279fe55beac82021d3d"
+    },
+    {
+      "path": "run-spark-d1d8.log",
+      "sha256": "db621a78eea5bf08ef85f6e526bbff15f3a4070e267ea279fe55beac82021d3d"
+    },
+    {
+      "path": "run-spark-d5fe.log",
+      "sha256": "db621a78eea5bf08ef85f6e526bbff15f3a4070e267ea279fe55beac82021d3d"
+    },
+    {
+      "path": "spark-44d7/containers.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-44d7/images.txt",
+      "sha256": "2d4ef20d3d458623d423af31ae79d0809611defa15f05cb517d365db73d30dd9"
+    },
+    {
+      "path": "spark-44d7/inspected-image.txt",
+      "sha256": "5625b69dc5e31a6b5c0db8a88c7181b62284e1b32d906357e7d63098d880b695"
+    },
+    {
+      "path": "spark-44d7/memory.txt",
+      "sha256": "351e48f6cda9d59f8be30371b53f872f91fdfb0b9c2d3fd1a54951e0f651521e"
+    },
+    {
+      "path": "spark-44d7/serving-identity.txt",
+      "sha256": "6cc19c69cda1294ba4cec85f78ce3a24dce20e68ccc71d4e7359e517f7014ac7"
+    },
+    {
+      "path": "spark-44d7/sglang-inspection.json",
+      "sha256": "6c85f65c40b40d93c6717b41d5af13d23bdc288bed5fc8bc0ea6eab60baf455a"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/checkout.txt",
+      "sha256": "8e8c3c8ca2d461c6d02c20e8b9c71956b1f158788df5a3258c20932f4832bcf1"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/container-id.txt",
+      "sha256": "6446994675df7f82c0496d264ebdc7b41874ce72b94e233b44600de797aeb88b"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/nccl-build.log",
+      "sha256": "f8c6dfadadb85c1293c3bf43d4b8cd70d22a6cfaa01ed55c2313fde5c33e28e4"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/nccl-source.json",
+      "sha256": "ac62354ce43ef35b1bf0d3429792c3e3ea6d451477f52f26b9a98f683d56f506"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/packages.log",
+      "sha256": "59664f98c803f5f643047cb38ab107a11bc91f8370568ecbdc5e450231d658d2"
+    },
+    {
+      "path": "spark-9773/023-nccl-build/start.txt",
+      "sha256": "f30e3435ec5bcce70d5c15bc580eaa83ad9a6b04c2d28b5f984c05a738f8c440"
+    },
+    {
+      "path": "spark-9773/containers.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-9773/images.txt",
+      "sha256": "9a37727e7b358d21c1843818d660943ad6cedd1026410a0e4faf27eb7d58de5b"
+    },
+    {
+      "path": "spark-9773/inspected-image.txt",
+      "sha256": "6db60b95a72b1cd85a2072da8b2aed6037eb665cff8cd911e0e828d9996c6d11"
+    },
+    {
+      "path": "spark-9773/memory.txt",
+      "sha256": "e3fcc57308c729e752a4b6f7064a7af4b185976240368ec7589b58ac30f7a292"
+    },
+    {
+      "path": "spark-9773/serving-identity.txt",
+      "sha256": "c7093ede18594d6328058f97cbda5b0abbb1e107a9b696665f0bf6da506f6eb9"
+    },
+    {
+      "path": "spark-9773/sglang-inspection.json",
+      "sha256": "cf76dde619a108af4a25a4231ddc7d9bf269b8c88bfc5f15fd0758a12450eb77"
+    },
+    {
+      "path": "spark-d1d8/containers.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "spark-d1d8/images.txt",
+      "sha256": "2d4ef20d3d458623d423af31ae79d0809611defa15f05cb517d365db73d30dd9"
+    },
+    {
+      "path": "spark-d1d8/inspected-image.txt",
+      "sha256": "5625b69dc5e31a6b5c0db8a88c7181b62284e1b32d906357e7d63098d880b695"
+    },
+    {
+      "path": "spark-d1d8/memory.txt",
+      "sha256": "ddab8a38b522e27c54e54abbdd2e4234db437992767cd6da1baacf7bee220a8e"
+    },
+    {
+      "path": "spark-d1d8/serving-identity.txt",
+      "sha256": "6cc19c69cda1294ba4cec85f78ce3a24dce20e68ccc71d4e7359e517f7014ac7"
+    },
+    {
+      "path": "spark-d1d8/sglang-inspection.json",
+      "sha256": "af57365b72cda7b0eb4c5d1e9522446997a953930a38a10c3e1d037dcf3896ac"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/checkout.txt",
+      "sha256": "8e8c3c8ca2d461c6d02c20e8b9c71956b1f158788df5a3258c20932f4832bcf1"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/container-id.txt",
+      "sha256": "20aa92b15e7d070374a8f6a43780ee36fb29e6bf3b1d1b84742ed9742f8b659c"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/nccl-build.log",
+      "sha256": "399a4cff1be5ba2c2c0c450729cb904fa9f0903c3759022f9447a671803f5241"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/nccl-source.json",
+      "sha256": "ac62354ce43ef35b1bf0d3429792c3e3ea6d451477f52f26b9a98f683d56f506"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/packages.log",
+      "sha256": "0b58fdf2595086a26f718433be32594dc301edd94b54b37221e55e01949d8565"
+    },
+    {
+      "path": "spark-d5fe/023-nccl-build/start.txt",
+      "sha256": "f30e3435ec5bcce70d5c15bc580eaa83ad9a6b04c2d28b5f984c05a738f8c440"
+    },
+    {
+      "path": "spark-d5fe/containers.txt",
+      "sha256": "b580720a0b2a859c7f1da0d1a207763cb69a5a583e95fb30312bf747bf37f0f8"
+    },
+    {
+      "path": "spark-d5fe/images.txt",
+      "sha256": "cd7b0c6477852221cd76fbaeed4ca1fac14993db25249dab10794bea18ae48f1"
+    },
+    {
+      "path": "spark-d5fe/inspected-image.txt",
+      "sha256": "5625b69dc5e31a6b5c0db8a88c7181b62284e1b32d906357e7d63098d880b695"
+    },
+    {
+      "path": "spark-d5fe/memory.txt",
+      "sha256": "99a39238503c54796d58a411d53fce552faa4e2bf3045e9618df9074d5a48592"
+    },
+    {
+      "path": "spark-d5fe/serving-identity.txt",
+      "sha256": "6cc19c69cda1294ba4cec85f78ce3a24dce20e68ccc71d4e7359e517f7014ac7"
+    },
+    {
+      "path": "spark-d5fe/sglang-inspection.json",
+      "sha256": "d9644a5bc76b466ba6f4e9846723d18cda0a571c964413cac6acb1db147bd38c"
+    }
+  ]
+}

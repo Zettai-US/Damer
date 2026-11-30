@@ -1,0 +1,27 @@
+{
+  "host": "spark-9773",
+  "request": "025-sglang-source-inspect",
+  "packages": {
+    "sglang": null,
+    "torch": "2.13.0+cu130",
+    "triton": "3.7.1",
+    "flashinfer-python": "0.7.0rc1",
+    "transformers": "5.17.0"
+  },
+  "sources": [],
+  "processes": [],
+  "server_info": [
+    {
+      "port": 8000,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "port": 8080,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "port": 30000,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    }
+  ]
+}

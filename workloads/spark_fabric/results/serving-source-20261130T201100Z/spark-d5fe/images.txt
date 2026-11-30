@@ -1,0 +1,17 @@
+damer-exp:24.04
+kprog-qemu-arm64:24.04
+vllm-dsv41:overlay5
+vllm-dsv41:overlay4
+vllm-dsv41:overlay3
+vllm-dsv41:overlay1
+vllm/vllm-openai:deepseekv41-flash-0909-arm64
+local/qwen38-sglang:qwen38-20260815
+debian:bookworm-slim
+ubuntu:24.04
+vllm/vllm-openai:v0.26.0-aarch64-cu129-ubuntu2404
+nvcr.io/nvidia/nemo-automodel:26.06.00
+alpine:3.22
+python:3.12-alpine
+nvcr.io/nvidia/k8s/dcgm-exporter:4.2.3-4.1.3-ubuntu22.04
+prom/node-exporter:v1.9.1
+gcr.io/cadvisor/cadvisor:v0.52.1

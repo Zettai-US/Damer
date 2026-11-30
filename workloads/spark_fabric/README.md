@@ -602,3 +602,12 @@ This client does not start or stop host stress or reserve the serving
 window; those remain explicit Spark requests. Tests cover unique prefixes,
 fresh connections, usage accounting, missing usage, stream errors and
 missing stream termination. These functional tests supply no benchmark data.
+
+[Request 025](results/serving-source-20261130T201100Z/README.md) inspected
+installed images while production was absent. No SGLang package/source was
+found in those selected legacy images; their identity differs across hosts
+and does not establish the engine restored by the coordinator. The common
+current overlay/live deployment is being inspected next. This snapshot also
+retains interrupted request-023 CUDA compilation logs, without completion or
+EP artifacts. Neither source presence nor successful inspection is a serving
+or NCCL EP performance result.
