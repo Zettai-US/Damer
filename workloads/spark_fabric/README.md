@@ -363,3 +363,13 @@ completed full-ring observations at the same batch and placement. Host
 submission and aggregate logical weight-throughput figures use those same
 validated stage-zero-timed loops. Missing or two-stage cases supply no
 full-ring values.
+
+## E2 four-stage startup failure
+
+Request 014 failed before any measured case: sudo on the cold-start hosts
+removed Docker pass-through environment values, so those containers could
+not write their manifests. The warm hosts timed out waiting for control
+connections. Both cold image builds completed. The
+[failure evidence](results/e2-20261130T125800Z/README.md) preserves every
+available native log and inventory. The retry supplies explicit environment
+values to Docker. This startup failure supplies no PP=4 performance value.
