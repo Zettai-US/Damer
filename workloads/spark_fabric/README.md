@@ -95,9 +95,10 @@ claims are limited to these inputs and this arithmetic.
 The prepared D path chooses an executable expert graph indexed by its live
 count. Both projection grids have exactly that many token rows. GPU-written
 descriptors carry dispatch and combine writes, and GPU-polled flags detect
-arrival. The descriptor proxy is used only if P0 fails to establish a working
-direct path. Expert and layer control remains on the GPU. The small paired checks and full-layer observations below validate this
-path only for the documented synthetic arithmetic.
+arrival. The descriptor proxy is the measured fallback after P0 failed with
+host resets. Expert and layer control remains on the GPU. The small paired
+checks and full-layer observations below validate this path only for the
+documented synthetic arithmetic.
 
 Request `003-p0-inventory` lost both execution connections after native
 compilation (rc=255). Its available logs are retained in `results/p0-20261130T110643Z`.
@@ -148,9 +149,10 @@ All three paths use the same projection kernels, BF16 expert coefficients,
 Zipf routes and reference. B1/B2 allocate payload with `cudaMalloc` for NCCL;
 D uses verbs-registered `cudaHostAlloc` storage. These allocations use the
 same Spark physical memory system but have different CUDA memory attributes.
-The projection implementation is a straightforward scalar dense dot product,
-not a production tensor-core GEMM library. This limits conclusions about
-optimized expert implementations. B3 is not implemented; no NCCL EP
+Request 008 used scalar dense dot-product projections and is retained as
+hand-written-kernel evidence. Requests 010 onward use the cuBLAS BF16
+implementation described below; these backends are analyzed separately.
+B3 is not implemented; no NCCL EP
 low-latency or GIN performance is claimed. The descriptor executor currently
 posts writes directly; compiled eBPF/bpftime policy evaluation and its cost
 remain unimplemented and unmeasured.
@@ -178,8 +180,8 @@ per global token, and proxy CPU separately. It records sample counts and
 observed p50/p99, plus matched clean/stress latency ratios. Five samples do
 not characterize a stable latency tail. NIC payload lengths are reported
 for the descriptor path only; physical wire bytes remain unmeasured.
-The first full-layer clean sweep is recorded below; the matched interference
-sweep remains pending.
+The full-layer clean, isolated-core and shared-core results are recorded
+below, including shared-core timeouts and budget-pending cases.
 
 ## E0 result
 
@@ -274,8 +276,9 @@ Failed cases are retained and excluded from the main comparison.
 The revised CPU reference sums gate/up inputs in FP64 then rounds to FP32
 for activation. This removes sequential FP32 reduction drift at a BF16
 activation rounding boundary. The output tolerance remains unchanged
-(`1e-6 + 1e-3 * abs(reference)`); native reruns are required for the failed
-batches. `reference_reduction` records the revision in each new sample.
+(`1e-6 + 1e-3 * abs(reference)`). Request 011 passed the native reruns
+of the previously failing batches. `reference_reduction` records the revision
+in each new sample.
 `OUTPUT_DIR` selects a separate artifact directory for multiple sweep
 placements within one bounded request.
 
