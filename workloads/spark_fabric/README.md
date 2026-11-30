@@ -200,3 +200,18 @@ decode samples per host). Evidence is in
 These shortened cases are excluded from full-layer figures. New runner
 outputs also retain whole-case elapsed time and validity, while analysis
 pairs ranks within each request and reports ambiguous duplicate records.
+
+## B3 eligibility review
+
+The optional NCCL EP low-latency path was not run. NVIDIA's
+[GIN requirements for NCCL 2.29.7](https://docs.nvidia.com/deeplearning/nccl/archives/nccl_2297/user-guide/docs/usage/deviceapi.html#requirements)
+require DMA-BUF or nvidia-peermem even for the host proxy. The supplied GB10
+configuration supports neither GPUDirect RDMA path. The installed image
+contains NCCL 2.28.9 for CUDA 13.0, as recorded in both native manifests.
+[The 2.28.9 documentation](https://docs.nvidia.com/deeplearning/nccl/archives/nccl_2289/user-guide/docs/usage/deviceapi.html)
+does expose experimental GIN; the version alone does not establish that
+Spark supports its required memory registration. This is a documented
+compatibility limit, not an observed NCCL EP build or runtime failure.
+No B3 timing, correctness or build-success claim is made. The B1/B2 host
+NCCL paths and D's registered pinned-memory proxy passed the small paired
+checks independently of GIN.
