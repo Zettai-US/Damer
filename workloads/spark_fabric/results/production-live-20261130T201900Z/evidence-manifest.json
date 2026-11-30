@@ -20,6 +20,18 @@
     "sha256": "58d0734374a2dc9681584382a0ae6ec9b69dba0510ab80783f65f9d56fc822b3"
   },
   {
+    "path": "spark-9773/graph-backend-source/sglang/srt/model_executor/runner_backend/full_cuda_graph_backend.py",
+    "sha256": "0dc52a9a581636a20f5070cbb81d921bc56e4fb3394a9a1cf601747271c6905b"
+  },
+  {
+    "path": "spark-9773/graph-backend-source/torch/cuda/graphs.py",
+    "sha256": "15b535903f0832cbfbf83070c663ed899a9fd87b5499befde5087b4c2962ed81"
+  },
+  {
+    "path": "spark-9773/graph-backend-source.json",
+    "sha256": "66b2359ec1f8669232a56ef3ebaf46e0505bba7f179a5aa1295318ded0eaf544"
+  },
+  {
     "path": "spark-9773/graph-runner-source.json",
     "sha256": "eccb1ceae21ac299efdd543935eadae250b20bf883b763f29f282bdabe921b27"
   },

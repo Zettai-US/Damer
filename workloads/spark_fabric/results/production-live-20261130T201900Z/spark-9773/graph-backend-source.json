@@ -1,0 +1,10 @@
+[
+  {
+    "path": "sglang/srt/model_executor/runner_backend/full_cuda_graph_backend.py",
+    "sha256": "0dc52a9a581636a20f5070cbb81d921bc56e4fb3394a9a1cf601747271c6905b"
+  },
+  {
+    "path": "torch/cuda/graphs.py",
+    "sha256": "15b535903f0832cbfbf83070c663ed899a9fd87b5499befde5087b4c2962ed81"
+  }
+]
