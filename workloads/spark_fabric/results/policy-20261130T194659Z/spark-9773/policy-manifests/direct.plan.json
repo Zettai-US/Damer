@@ -1,0 +1,90 @@
+{
+  "bpftime": {
+    "helpers": [
+      "damer_emit_edge",
+      "damer_submit_decision"
+    ],
+    "maps": [
+      "damer_edge_events",
+      "damer_node_state",
+      "damer_decisions"
+    ],
+    "program_section": "damer/switchlet/descriptor_route",
+    "runtime": "bpftime"
+  },
+  "descriptor_policy": {
+    "chunk_bytes": 8192,
+    "cold_path": 0,
+    "cold_priority": 2,
+    "hot_max_bytes": 8192,
+    "hot_path": 0,
+    "hot_priority": 10
+  },
+  "edges": [
+    {
+      "actions": [
+        "move"
+      ],
+      "destination": {
+        "arg": "dst",
+        "node": "gpu_memory"
+      },
+      "effect": {
+        "blocking_waits": [],
+        "bounded": true,
+        "max_rdma_ops": 1
+      },
+      "id": "descriptor_route.edge0",
+      "kind": "move",
+      "placement": "gpu_memory",
+      "properties": {
+        "alias_set": "unknown",
+        "bytes": 0,
+        "ordering_requirement": "program_order",
+        "ownership": "borrowed",
+        "priority": 0,
+        "read_write_ratio": "1:1",
+        "reuse_distance": "unknown",
+        "stride": "contiguous",
+        "ttl": 1
+      },
+      "source": {
+        "arg": "src",
+        "node": "gpu_memory"
+      }
+    }
+  ],
+  "frontend": "bpftime",
+  "kind": "damer.ebpf.middleware.plan",
+  "nodes": [
+    {
+      "id": "src",
+      "kind": "gpu_memory",
+      "type": "memref<?xi8, \"gpu\">"
+    },
+    {
+      "id": "dst",
+      "kind": "gpu_memory",
+      "type": "memref<?xi8, \"gpu\">"
+    },
+    {
+      "id": "compute",
+      "kind": "gpu_memory"
+    }
+  ],
+  "switchlet": "descriptor_route",
+  "verifier": {
+    "diagnostics": [],
+    "effect_summary": {
+      "emitted_edges": 1,
+      "epoch_atomic_update": true,
+      "input_events": 1,
+      "max_helper_calls_per_event": 2,
+      "max_rdma_ops_per_event": 1,
+      "no_blocking_waits": true,
+      "retry_ttl_required": true
+    },
+    "ok": true
+  },
+  "version": 1
+}
