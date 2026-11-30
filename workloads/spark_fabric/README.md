@@ -192,3 +192,11 @@ The dynamic branch is selected from device data. The fixed graph path uses
 generic kernels that read this branch; conditional and tail paths choose
 explicit branch bodies. These one-block integer microbenchmarks do not
 measure expert GEMM, networking or full decode.
+
+Request `007-e1-paired-smoke` passed both hosts' descriptor transport and all
+B1/B2/D reference checks at global batches 1 and 4 with two layers (twelve
+decode samples per host). Evidence is in
+[results/e1-20261130T112200Z](results/e1-20261130T112200Z/README.md).
+These shortened cases are excluded from full-layer figures. New runner
+outputs also retain whole-case elapsed time and validity, while analysis
+pairs ranks within each request and reports ambiguous duplicate records.

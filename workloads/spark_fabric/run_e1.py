@@ -88,13 +88,18 @@ def run(command, output, label, timeout):
             row = json.loads(line)
         except ValueError:
             continue
-        row.update(host=os.environ['HOST'], label=label, command=command,
+        row.update(host=os.environ['HOST'], request=os.environ.get('REQ_ID'), label=label, command=command,
                    interference=label.split('-')[0] if label.startswith(('clean-', 'stress-')) else 'smoke',
                    process_returncode=code, start_unix=start)
         rows.append(row)
-    if code or not rows:
+    valid_rows = bool(rows) and all(r.get('valid') is True for r in rows)
+    elapsed = time.time() - start
+    (output / f'{label}.status.json').write_text(json.dumps(dict(
+        request=os.environ.get('REQ_ID'), label=label, returncode=code,
+        elapsed_seconds=elapsed, measured_rows=len(rows), valid=code == 0 and valid_rows), indent=2) + '\n')
+    if code or not valid_rows:
         rows.append(dict(experiment='e1-case-status', status='failed', returncode=code,
-                         host=os.environ['HOST'], label=label, command=command,
+                         host=os.environ['HOST'], request=os.environ.get('REQ_ID'), label=label, command=command,
                          start_unix=start, measured_rows=len(rows)))
     with (output / 'raw.jsonl').open('a') as out:
         for row in rows:

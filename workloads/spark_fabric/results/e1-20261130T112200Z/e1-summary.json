@@ -1,0 +1,11 @@
+{
+  "observations": [],
+  "summary": [],
+  "failed_cases": [],
+  "unpaired": [],
+  "duplicate_rank_records": [],
+  "host_calls_definition": "Kernel and graph submissions; route readbacks and timed NCCL send/recv API calls listed separately",
+  "latency_definition": "Maximum of the two observed per-rank GPU globaltimer durations; no cross-host timestamp subtraction",
+  "cpu_definition": "Sum of measured rank CPU time divided by global batch; proxy CPU also listed separately",
+  "wire_bytes": null
+}
