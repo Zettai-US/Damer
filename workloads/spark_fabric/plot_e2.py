@@ -47,7 +47,10 @@ def main():
         interference = stage0.get('interference', label.split('-')[0])
         if any(r.get('interference', r['label'].split('-')[0]) != interference for r in ranks.values()):
             raise ValueError('Mismatched stage interference placement')
-        observation = dict(request=request, label=label, mode=mode, stages=stages, interference=interference,
+        transport = stage0.get('transport', 'rc' if mode == 'd' else 'nccl')
+        if any(r.get('transport', 'rc' if mode == 'd' else 'nccl') != transport for r in ranks.values()):
+            raise ValueError('Mismatched stage transport')
+        observation = dict(request=request, label=label, mode=mode, transport=transport, stages=stages, interference=interference,
                            batch_per_microbatch=batch, microbatches=4, trial=trial,
                            latency_us=latency, tokens_per_second=tokens * 1e6 / latency,
                            process_cpu_us_per_token=sum(r['process_cpu_seconds'] for r in ranks.values()) * 1e6 / tokens,
@@ -65,29 +68,29 @@ def main():
             observations.append(observation)
     groups = defaultdict(list)
     for row in observations:
-        groups[row['interference'], row['mode'], row['batch_per_microbatch']].append(row)
+        groups[row['interference'], row['mode'], row['transport'], row['batch_per_microbatch']].append(row)
     summary = []
-    for (interference, mode, batch), rows in sorted(groups.items()):
-        record = dict(interference=interference, mode=mode, batch_per_microbatch=batch, microbatches=4, samples=len(rows))
+    for (interference, mode, transport, batch), rows in sorted(groups.items()):
+        record = dict(interference=interference, mode=mode, transport=transport, batch_per_microbatch=batch, microbatches=4, samples=len(rows))
         for metric in ('latency_us', 'tokens_per_second', 'process_cpu_us_per_token', 'proxy_cpu_us_per_token',
                        'host_submissions_per_token', 'route_readbacks_per_token', 'aggregate_logical_weight_gbs'):
             values = [r[metric] for r in rows]
             record[metric] = dict(p50=statistics.median(values), p99=percentile(values, .99))
         summary.append(record)
-    clean = {(r['mode'], r['batch_per_microbatch']): r for r in summary if r['interference'] == 'clean'}
+    clean = {(r['mode'], r['transport'], r['batch_per_microbatch']): r for r in summary if r['interference'] == 'clean'}
     for row in summary:
-        baseline = clean.get((row['mode'], row['batch_per_microbatch']))
+        baseline = clean.get((row['mode'], row['transport'], row['batch_per_microbatch']))
         if baseline and row['interference'] != 'clean':
             row['latency_degradation_p50'] = row['latency_us']['p50'] / baseline['latency_us']['p50']
-    index = {(r['interference'], r['mode'], r['batch_per_microbatch']): r for r in summary}
+    index = {(r['interference'], r['mode'], r['transport'], r['batch_per_microbatch']): r for r in summary}
     comparisons = []
     for row in summary:
         if row['mode'] != 'd':
             continue
-        baseline = index.get((row['interference'], 'b1', row['batch_per_microbatch']))
+        baseline = index.get((row['interference'], 'b1', row['transport'], row['batch_per_microbatch']))
         if baseline:
             comparisons.append(dict(
-                interference=row['interference'], batch_per_microbatch=row['batch_per_microbatch'],
+                interference=row['interference'], transport=row['transport'], batch_per_microbatch=row['batch_per_microbatch'],
                 b1_samples=baseline['samples'], d_samples=row['samples'],
                 b1_latency_us_p50=baseline['latency_us']['p50'], d_latency_us_p50=row['latency_us']['p50'],
                 b1_over_d_latency_p50=baseline['latency_us']['p50'] / row['latency_us']['p50']))
@@ -99,7 +102,7 @@ def main():
                   cpu_definition='Sum of measured process clocks across stages, proxy included and also reported separately',
                   weight_definition='Sum of logical BF16 matrix bytes across stages divided by stage-zero loop duration; not hardware DRAM traffic', wire_bytes=None)
     (args.directory / 'e2-summary.json').write_text(json.dumps(report, indent=2) + '\n')
-    columns = ['interference', 'mode', 'batch_per_microbatch', 'microbatches', 'samples']
+    columns = ['interference', 'mode', 'transport', 'batch_per_microbatch', 'microbatches', 'samples']
     metrics = ('latency_us', 'tokens_per_second', 'process_cpu_us_per_token', 'proxy_cpu_us_per_token',
                'host_submissions_per_token', 'route_readbacks_per_token', 'aggregate_logical_weight_gbs')
     columns += [f'{metric}_{quantile}' for metric in metrics for quantile in ('p50', 'p99')]
@@ -107,7 +110,7 @@ def main():
         writer = csv.DictWriter(output, fieldnames=columns)
         writer.writeheader()
         for row in summary:
-            flat = {column: row[column] for column in columns[:5]}
+            flat = {column: row[column] for column in columns[:6]}
             flat.update({f'{metric}_{quantile}': row[metric][quantile]
                          for metric in metrics for quantile in ('p50', 'p99')})
             writer.writerow(flat)
@@ -124,11 +127,14 @@ def main():
             for comparison, modes in [('primary', ('b1', 'd')), ('all', ('b1', 'b2', 'd'))]:
                 fig, ax = plt.subplots(figsize=(5.2, 3.5))
                 for mode in modes:
-                    rows = sorted((r for r in summary if r['mode'] == mode and r['interference'] == interference),
-                                  key=lambda r: r['batch_per_microbatch'])
-                    if rows:
-                        ax.plot([r['batch_per_microbatch'] for r in rows], [r[metric]['p50'] for r in rows], marker='o',
-                                label='Static graph, capacity-padded' if mode == 'b2' else mode)
+                    for transport in sorted({r['transport'] for r in summary if r['mode'] == mode}):
+                        rows = sorted((r for r in summary if r['mode'] == mode and r['transport'] == transport
+                                       and r['interference'] == interference), key=lambda r: r['batch_per_microbatch'])
+                        if rows:
+                            label = ('Static graph, capacity-padded' if mode == 'b2' else
+                                     'Host-driven, same transport' if mode == 'b1' and transport == 'rc' else mode)
+                            ax.plot([r['batch_per_microbatch'] for r in rows], [r[metric]['p50'] for r in rows],
+                                    marker='o', label=f'{label} ({transport})')
                 ax.set(xscale='log', xlabel='Tokens per microbatch (four in flight)', ylabel=title, title=interference)
                 ax.grid(alpha=.2)
                 if ax.lines:

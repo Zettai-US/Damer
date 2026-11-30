@@ -304,7 +304,9 @@ stage outputs are checked against a CPU reference, including the complete
 returned loop at stage zero. Two-stage checks execute 30 layers in total;
 they are excluded from PP=4 figures.
 
-B1 uses four host submission threads, actual expert counts and NCCL hops.
+B1 uses four host submission threads and actual expert counts. The original
+NCCL hop path is retained with its failed four-stage evidence; the
+`--transport rc` variant below uses direct host-driven RC writes.
 B2 is a **static graph, capacity-padded** baseline: it executes the full
 expert capacity and captures NCCL receive/send with stage work. It is not
 the primary performance comparison. D uses device tail scheduling,
@@ -324,7 +326,7 @@ percentiles, not a stable tail characterization. `run_e2.py` archives each
 case and inventories exact HCA/IP choices; `plot_e2.py` pairs all stages
 within a request, excludes failed or incomplete processes and plots only
 measured full-ring observations. Request 013 passed native two-stage validation;
-four-stage performance still requires its own native result.
+four-stage D results and the baseline transport failures are recorded below.
 
 E1 primary figures compare B1 with D; separate all-path figures explicitly
 label B2's capacity padding. Raw `weight_gbps` is an alias of measured
@@ -391,7 +393,9 @@ The upstream MIT license is retained with that source dependency. No
 additional checkout or host installation is required. The request records
 the dependency revision, source and library hashes and explicitly selects
 `NCCL_NET=Mesh`; native logs must establish the chosen RDMA connections.
-This dependency build has passed locally; native operation remains untested.
+The dependency built natively in request 016, but the attempted Mesh
+cases produced no complete validated four-stage loop. Failed and partial
+records are retained; there is no successful Mesh performance claim.
 
 
 ## E2 same-transport host baseline
