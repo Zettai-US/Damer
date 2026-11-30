@@ -69,3 +69,32 @@ progress loop. These are transport correctness checks, not E1 timings.
 `rdma_payload_bytes` counts the actual lengths passed to verbs; it excludes
 Ethernet, IP, UDP and RDMA protocol overhead. Physical bytes on the wire require
 NIC counter evidence and are not inferred from descriptor lengths.
+
+## E1 arithmetic and routing preparation
+
+`moe.cuh` defines BF16 expert gate/up/down matrices with hidden size 4096,
+intermediate size 1024, 512 routed experts, top-10 routing, 256 experts per
+EP rank, and one replicated shared expert. A token belongs to rank `token % 2`;
+batch denotes the global number of tokens. Routes use a Zipf distribution
+with exponent 1.2 and are regenerated from the step, layer and token index.
+No top-10 expert appears twice for one token. CPU and GPU implement the same
+seeded sampling rule. Rank-local expert lists are built from actual counts.
+
+Synthetic dense matrices use constant, expert-specific BF16 coefficients;
+the kernels execute full dot products rather than substituting an analytical
+result. The coefficients permit an independent CPU reference without reading
+the multi-gigabyte weight arrays back. These weights are reused across the
+60 MoE layers. Each layer applies gate/up, SiLU multiplication, down projection,
+shared-expert contribution, a uniform top-10 average and a scaled residual.
+This measures the specified MoE shapes and transport, not attention, router
+matrix multiplication, trained weights, full parameter residency, sampling,
+or the accuracy or latency of a complete language-generation application.
+The fixed synthetic matrices have limited numerical diversity; correctness
+claims are limited to these inputs and this arithmetic.
+
+The prepared D path chooses an executable expert graph indexed by its live
+count. Both projection grids have exactly that many token rows. GPU-written
+descriptors carry dispatch and combine writes, and GPU-polled flags detect
+arrival. The descriptor proxy is used only if P0 fails to establish a working
+direct path. Expert and layer control remains on the GPU. This header has
+not yet been exercised on the Sparks and supplies no E1 result.
