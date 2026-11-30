@@ -1,0 +1,1477 @@
+{
+  "utc": "2026-11-30T20:21:06.814422+00:00",
+  "host": "spark-d1d8",
+  "argv": [
+    "/opt/sglang/bin/python3",
+    "-m",
+    "sglang.launch_server",
+    "--model-path",
+    "/models/DeepSeek-V4.1-Flash",
+    "--served-model-name",
+    "deepseek-v4.1-flash",
+    "--trust-remote-code",
+    "--load-format",
+    "safetensors",
+    "--tp",
+    "4",
+    "--ep-size",
+    "1",
+    "--attention-backend",
+    "dsv4",
+    "--moe-runner-backend",
+    "flashinfer_mxfp4",
+    "--mem-fraction-static",
+    "0.78",
+    "--chunked-prefill-size",
+    "8192",
+    "--context-length",
+    "1048576",
+    "--max-running-requests",
+    "16",
+    "--cuda-graph-max-bs-decode",
+    "16",
+    "--random-seed",
+    "0",
+    "--enable-decoder-swa-bounded-replay",
+    "--tool-call-parser",
+    "deepseekv41",
+    "--reasoning-parser",
+    "deepseek-v41",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8000",
+    "--speculative-algorithm",
+    "DSPARK",
+    "--speculative-dspark-block-size",
+    "5",
+    "--nnodes",
+    "4",
+    "--node-rank",
+    "1",
+    "--dist-init-addr",
+    "100.75.68.65:29541",
+    "--max-total-tokens",
+    "4194304",
+    "--watchdog-timeout",
+    "1800",
+    "--min-free-slots-delay",
+    "1",
+    "--enable-deepseek-v4-fp4-indexer",
+    "--enable-cache-report",
+    "--sleep-on-idle",
+    "--swa-prefix-tails",
+    "128",
+    "--prefill-decode-interval",
+    "2",
+    "--enable-metrics",
+    "--fp8-gemm-backend",
+    "flashinfer_cutlass",
+    "--api-key",
+    "REDACTED"
+  ],
+  "source_root": "sgl-workspace/sglang/python/sglang",
+  "sources": [
+    {
+      "path": "srt/managers/scheduler.py",
+      "sha256": "48bac60098a1f617d4f10f9dbce8067fbec8e251c948ce8f93fe944c938060b5",
+      "bytes": 256583
+    },
+    {
+      "path": "srt/managers/scheduler_input_blocker.py",
+      "sha256": "edfe07948d75b3871bae173997914397878aca66aba0b42ffb8e26eb7e97102d",
+      "bytes": 3748
+    },
+    {
+      "path": "srt/managers/scheduler_pp_mixin.py",
+      "sha256": "e0ce198887296031f10b886ed619f0a24fa2fe69d40c49c2baf99b55d3405813",
+      "bytes": 62096
+    },
+    {
+      "path": "srt/managers/schedule_batch.py",
+      "sha256": "0c3c412ecb216770b215476d17146f19c1c7c03033d5bf0b05848ce0fe23141c",
+      "bytes": 162655
+    },
+    {
+      "path": "srt/managers/tp_worker.py",
+      "sha256": "0153488b4061f944c91e092f790cf2bd454c9f4982bd9d8920f35430de12ae78",
+      "bytes": 29339
+    },
+    {
+      "path": "srt/model_executor/model_runner.py",
+      "sha256": "a6c91db3d13f55bf04a9ce691a34aad2af79456b0c3a40e70c86b959cec44c17",
+      "bytes": 92194
+    },
+    {
+      "path": "srt/speculative/dspark_disaggregation.py",
+      "sha256": "6cc53a8024c65f3d05ed54d99d8307b74a80460f31df390bd0367da0ae80b64c",
+      "bytes": 1055
+    },
+    {
+      "path": "srt/layers/moe/topk.py",
+      "sha256": "3bbb74064b028a91716a78a45b4de7dcc6dcb418473e2dfb5d791ad525aa6d3e",
+      "bytes": 107983
+    },
+    {
+      "path": "srt/layers/moe/ep_moe/layer.py",
+      "sha256": "99ee4ad9d9f7c40eaa7bb873b5481a287067863c1eac5ba0221b751acdfbab85",
+      "bytes": 12222
+    },
+    {
+      "path": "srt/distributed/parallel_state.py",
+      "sha256": "8ca966ff33bdf0b73f92c154bd3fbd044fe215331f5769d654dbb440ad24ec80",
+      "bytes": 128349
+    },
+    {
+      "path": "srt/server_args.py",
+      "sha256": "3cd1458f789e0d7598130383e65487ee1747924d488697cb5de859a046da3b83",
+      "bytes": 40570
+    },
+    {
+      "path": "srt/models/deepseek_v4.py",
+      "sha256": "e9723f925f758c1b30f4cb8e2f85040aa29666e21ef4ebcc197dbaf4139abc86",
+      "bytes": 234107
+    },
+    {
+      "path": "srt/models/deepseek_v41_vit.py",
+      "sha256": "92238941a564e091709c4fdec6372c98f0fbaef6208867ad65d71f5ac1075de3",
+      "bytes": 5440
+    },
+    {
+      "path": "srt/models/deepseek_v4_dspark.py",
+      "sha256": "66dc14d6ea71f3d8b6f24e4b103a6bce9f11c4764531637963a7ce61a9c5b9c8",
+      "bytes": 47446
+    },
+    {
+      "path": "srt/models/deepseek_v4_nextn.py",
+      "sha256": "1d06c0b29ad302fa450be55d6fa7bd2dd80a09793c49ec8e1d6c24a63c15f866",
+      "bytes": 8646
+    }
+  ],
+  "packages": {},
+  "processes": [
+    {
+      "pid": 58,
+      "threads": [
+        {
+          "tid": 58,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 60,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 61,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 62,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 63,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 64,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 65,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 66,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 67,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 68,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 69,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 70,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 71,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 72,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 73,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 74,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 75,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 76,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 77,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 78,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 80,
+          "name": "cuda00005800017",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 81,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 82,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 83,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 84,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 85,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 86,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 87,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 88,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 89,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 90,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 91,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 92,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 93,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 94,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 95,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 96,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 97,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 98,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 99,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 106,
+          "name": "cuda-EvtHandlr",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 958,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 959,
+          "name": "iou-sqp-1448903",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 960,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 961,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 962,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 963,
+          "name": "python3",
+          "cpus": "0-19"
+        }
+      ]
+    },
+    {
+      "pid": 108,
+      "threads": [
+        {
+          "tid": 108,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 128,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 129,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 130,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 131,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 132,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 133,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 134,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 135,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 136,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 137,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 138,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 139,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 140,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 141,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 142,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 143,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 144,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 145,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 146,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 149,
+          "name": "cuda00005800017",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 151,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 152,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 153,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 154,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 155,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 156,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 157,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 158,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 159,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 160,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 161,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 162,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 163,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 164,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 165,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 166,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 167,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 168,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 169,
+          "name": "python3",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 288,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 289,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 290,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 291,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 292,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 293,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 294,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 295,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 296,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 297,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 298,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 299,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 300,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 301,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 302,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 303,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 304,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 305,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 306,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 307,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 308,
+          "name": "cuda-EvtHandlr",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 309,
+          "name": "pt_nccl_watchdg",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 310,
+          "name": "pt_nccl_heartbt",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 311,
+          "name": "pt_nccl_watchdg",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 312,
+          "name": "pt_nccl_heartbt",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 313,
+          "name": "gloo_tcp_loop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 314,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 315,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 316,
+          "name": "pt_nccl_watchdg",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 317,
+          "name": "gloo_tcp_loop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 318,
+          "name": "pt_nccl_heartbt",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 319,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 320,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 321,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 322,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 323,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 324,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 325,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 326,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 327,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 328,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 329,
+          "name": "ZMQbg/Reaper",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 330,
+          "name": "ZMQbg/IO/0",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 331,
+          "name": "pt_nccl_watchdg",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 332,
+          "name": "pt_nccl_heartbt",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 333,
+          "name": "gloo_tcp_loop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 334,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 335,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 336,
+          "name": "pt_nccl_watchdg",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 337,
+          "name": "pt_nccl_heartbt",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 338,
+          "name": "gloo_tcp_loop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 339,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 340,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 341,
+          "name": "pt_nccl_watchdg",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 342,
+          "name": "pt_nccl_heartbt",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 343,
+          "name": "gloo_tcp_loop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 344,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 345,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 346,
+          "name": "pt_nccl_watchdg",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 347,
+          "name": "pt_nccl_heartbt",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 348,
+          "name": "gloo_tcp_loop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 349,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 350,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 351,
+          "name": "pt_nccl_watchdg",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 352,
+          "name": "pt_nccl_heartbt",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 353,
+          "name": "gloo_tcp_loop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 354,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 355,
+          "name": "pt_gloo_runloop",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 358,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 359,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 360,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 361,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 362,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 363,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 364,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 365,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 366,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 367,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 368,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 369,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 370,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 371,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 372,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 373,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 374,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 375,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 376,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 377,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 378,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 379,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 380,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 381,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 382,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 383,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 384,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 385,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 386,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 387,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 388,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 389,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 390,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 391,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 392,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 393,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 394,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 395,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 396,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 397,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 398,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 399,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 400,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 401,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 402,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 403,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 404,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 405,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 406,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 407,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 408,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 409,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 410,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 411,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 412,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 413,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 414,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 415,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 416,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 417,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 418,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 419,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 420,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 421,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 422,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 423,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 424,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 425,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 426,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 427,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 428,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 429,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 430,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 431,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 432,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 433,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 434,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 435,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 436,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 437,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 438,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 439,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 440,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 441,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 442,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 443,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 444,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 445,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 446,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 447,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 448,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 449,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 450,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 451,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 452,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 453,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 454,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 463,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 543,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 544,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 545,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 546,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 957,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        },
+        {
+          "tid": 1083,
+          "name": "sglang::schedul",
+          "cpus": "0-19"
+        }
+      ]
+    }
+  ],
+  "server_info": [
+    {
+      "endpoint": "/get_server_info",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "endpoint": "/server_info",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "endpoint": "/version",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "endpoint": "/get_model_info",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}

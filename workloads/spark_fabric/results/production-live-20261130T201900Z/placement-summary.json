@@ -1,0 +1,34 @@
+{
+  "spark-9773": {
+    "source_hashes_equal": true,
+    "thread_affinities": [
+      "0-19"
+    ],
+    "affinity_complement": [],
+    "isolated_condition": "unexecutable: all production threads permit CPUs 0-19 and all 20 host CPUs are covered"
+  },
+  "spark-d5fe": {
+    "source_hashes_equal": true,
+    "thread_affinities": [
+      "0-19"
+    ],
+    "affinity_complement": [],
+    "isolated_condition": "unexecutable: all production threads permit CPUs 0-19 and all 20 host CPUs are covered"
+  },
+  "spark-d1d8": {
+    "source_hashes_equal": true,
+    "thread_affinities": [
+      "0-19"
+    ],
+    "affinity_complement": [],
+    "isolated_condition": "unexecutable: all production threads permit CPUs 0-19 and all 20 host CPUs are covered"
+  },
+  "spark-44d7": {
+    "source_hashes_equal": true,
+    "thread_affinities": [
+      "0-19"
+    ],
+    "affinity_complement": [],
+    "isolated_condition": "unexecutable: all production threads permit CPUs 0-19 and all 20 host CPUs are covered"
+  }
+}

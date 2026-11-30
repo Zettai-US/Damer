@@ -1,0 +1,128 @@
+{
+  "packages": {
+    "sglang": "0.0.0.dev1+gda64c5cbb",
+    "torch": "2.13.0+cu130",
+    "triton": "3.7.1",
+    "flashinfer-python": "0.6.18",
+    "transformers": "5.12.1",
+    "tokenizers": "0.22.2"
+  },
+  "files": [
+    {
+      "path": "benchmark/dspark_sps_profiler.py",
+      "sha256": "d58e4881eefaeb5915e2c4085d57e7d1fed310d65fc7e154843e204c2c703bdf"
+    },
+    {
+      "path": "benchmark/dspark_sts_fit.py",
+      "sha256": "0c368ce43608db0134fabc8a75a16e86529df28b8c06aaec1d6ac146fcad5f1f"
+    },
+    {
+      "path": "kernels/ops/speculative/dspark/dspark_accept.py",
+      "sha256": "ec3fbd23ced5c47941dc3d72696f01f091252fd091b4106a06e5e3429dc17636"
+    },
+    {
+      "path": "kernels/ops/speculative/dspark/dspark_attn_metadata.py",
+      "sha256": "9718b4ebb5934bf3eefe57ea7ae6df888d39cd1d8894db11a2b46253513f7a22"
+    },
+    {
+      "path": "kernels/ops/speculative/dspark/dspark_draft_model.py",
+      "sha256": "e88c9f2ca885a9b95a46fb4e48ee5093b9959a07db41af53597ce47e49852516"
+    },
+    {
+      "path": "kernels/ops/speculative/dspark/dspark_schedule.py",
+      "sha256": "420478eac029ecff9a8914b7df4d7db2fea4f61be9dbafa1cf34b1b890292c06"
+    },
+    {
+      "path": "kernels/ops/speculative/dspark/dspark_verify_window.py",
+      "sha256": "72fd69b832d35b81ea85164d92f2a85f9dadde88c5c1524892534e37798f0480"
+    },
+    {
+      "path": "srt/entrypoints/openai/protocol.py",
+      "sha256": "25168a75ddb711e717cc2f76773c6a768a1d03c344cf8cb89705c92ff6120c51"
+    },
+    {
+      "path": "srt/entrypoints/openai/serving_chat.py",
+      "sha256": "c6ce853dfd1c8cca3a227b8a86cfefc210532c02ba24099aed9ff4151d742dcb"
+    },
+    {
+      "path": "srt/entrypoints/openai/serving_completions.py",
+      "sha256": "d015081efb5acf560b755a28e4964113e724c51a73f9151e86e65849125405e9"
+    },
+    {
+      "path": "srt/entrypoints/openai/usage_processor.py",
+      "sha256": "883c4c3ba95eb52fa57d5bf732d128063bac0b032f484776331220f61b7498a5"
+    },
+    {
+      "path": "srt/managers/scheduler_components/memory_usage.py",
+      "sha256": "82844af91ffed25cf1468ce3ee9afa4bf7d170432d6e7a3242971bb886848e40"
+    },
+    {
+      "path": "srt/model_executor/graph_memory_usage.py",
+      "sha256": "e98c9a6d7c4af6eff1302e0a592cd1724098b043cbd47cdb0c25780d3058ae9b"
+    },
+    {
+      "path": "srt/models/deepseek_v4_dspark.py",
+      "sha256": "66dc14d6ea71f3d8b6f24e4b103a6bce9f11c4764531637963a7ce61a9c5b9c8"
+    },
+    {
+      "path": "srt/models/dspark.py",
+      "sha256": "d70ebbbbb81b93c0ad9e5baf1cec73d8fea5ab90851d14ca9128afa23fb1d75a"
+    },
+    {
+      "path": "srt/models/lfm2_dspark.py",
+      "sha256": "e21996ae004aec07bae6d4f6fa7002020a3630ab0a7b54fc46e1b1bbadb18615"
+    },
+    {
+      "path": "srt/parser/reasoning_parser.py",
+      "sha256": "13dfba4ee7996232403ccf19a19f1a3b3c6c3c4aef3aec6709c1a0f880d644cd"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_block_accept_estimator.py",
+      "sha256": "cb475d64d5d10329ba4aca51a64ab9ff925e17dd573ca42d13be139f3be2004c"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_config.py",
+      "sha256": "73c3dc2986fa57eebcf61fdf47a817920a918f35e1414a724a0a0a3e44a7e577"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_draft.py",
+      "sha256": "8a4a0fde8d15148f5d423c1c823f5ee135877f339b579b07d6519acf6caada6f"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_draft_sampler.py",
+      "sha256": "0bb9a7666d0c916ec6001a2c36184b270cb03ccd95e64ece1115377faa69fdf8"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_kv_inject.py",
+      "sha256": "9e601f1afd410e016e07da4338c622b3931f16bad5be1b0cafec6ca3c401b828"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_observability.py",
+      "sha256": "f035502e6fc10cfd6d333eaddc688f9cda6f4b20cc294459a29468c8892c12fb"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_planner.py",
+      "sha256": "db262fc76542e9cface63680040ee0250a04e0d309e2e9156bb0ab7dbc245263"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_sps.py",
+      "sha256": "5bc24190ddc91fad9fd42d723c939b3eb3b32df74d2c3f3e12d247665c424f28"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_sts.py",
+      "sha256": "49b0ebd5fdee14dcbb527b24d6d682d8c9e27de769e87552cbed1bc7942bd06a"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_verify.py",
+      "sha256": "5841d65a2cc1b6e01eb6f3b392dba5fd59ffdab588669702adf00fecefa2c555"
+    },
+    {
+      "path": "srt/speculative/dspark_components/dspark_worker_v2.py",
+      "sha256": "5309eb1065962049a014b16450e2685d37c8e9683996b8b5e55902a6c0739c0b"
+    },
+    {
+      "path": "srt/speculative/dspark_disaggregation.py",
+      "sha256": "6cc53a8024c65f3d05ed54d99d8307b74a80460f31df390bd0367da0ae80b64c"
+    }
+  ]
+}

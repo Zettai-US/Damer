@@ -53,3 +53,7 @@ containers before restoring DeepSeek, because they reduce available KV
 memory. NCCL build launch remains evidence of launch only. Resume its
 bounded effort in a freed GPU window, without competing with production
 serving memory. The released two-host window remains closed.
+
+## 2026-11-30 21:00 UTC, consolidated lane ownership
+
+The current phase assigns all Damer experiments, analysis and manuscript updates to this lane through the submission deadline. The coordinator schedules serving/freed-GPU windows, operates production inference and gateway routing, and reviews pushed work. This supersedes the earlier manuscript handoff above. Code and manuscript edits, builds, commits and pushes use the existing Workspace checkouts and configured identities. An experimental copy of the serving image is authorized for GPU-control work; the production deployment remains unchanged.

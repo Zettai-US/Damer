@@ -1,0 +1,234 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "3b1f4fee2f89852eae37b68da508943047b1efe6ec5d058618cca7b505f2d939"
+  },
+  {
+    "path": "placement-summary.json",
+    "sha256": "6bff33d8f1f1654939bfa424da9761e4dae2655ba3c3613a064fe508e6d49cdc"
+  },
+  {
+    "path": "spark-44d7/containers.txt",
+    "sha256": "e795d747533c5f99e27eae9204aeb43ff940d710e454bdb28d411363971813d7"
+  },
+  {
+    "path": "spark-44d7/production.json",
+    "sha256": "ecfbda6052766c6749d032f35720b2805d916e9b7e5c9d40bb36c7d1702525a6"
+  },
+  {
+    "path": "spark-9773/containers.txt",
+    "sha256": "58d0734374a2dc9681584382a0ae6ec9b69dba0510ab80783f65f9d56fc822b3"
+  },
+  {
+    "path": "spark-9773/production.json",
+    "sha256": "cf349d3054bc09832858aef6d7a5699e627f78cad5b945abb5be012096967ef8"
+  },
+  {
+    "path": "spark-9773/serving-details.json",
+    "sha256": "19f691ac4626bd1e0ccffd35593b5ed4bdaf7e4f9febc7de7d7545f7550720b8"
+  },
+  {
+    "path": "spark-9773/sglang-source/benchmark/dspark_sps_profiler.py",
+    "sha256": "d58e4881eefaeb5915e2c4085d57e7d1fed310d65fc7e154843e204c2c703bdf"
+  },
+  {
+    "path": "spark-9773/sglang-source/benchmark/dspark_sts_fit.py",
+    "sha256": "0c368ce43608db0134fabc8a75a16e86529df28b8c06aaec1d6ac146fcad5f1f"
+  },
+  {
+    "path": "spark-9773/sglang-source/kernels/ops/speculative/dspark/dspark_accept.py",
+    "sha256": "ec3fbd23ced5c47941dc3d72696f01f091252fd091b4106a06e5e3429dc17636"
+  },
+  {
+    "path": "spark-9773/sglang-source/kernels/ops/speculative/dspark/dspark_attn_metadata.py",
+    "sha256": "9718b4ebb5934bf3eefe57ea7ae6df888d39cd1d8894db11a2b46253513f7a22"
+  },
+  {
+    "path": "spark-9773/sglang-source/kernels/ops/speculative/dspark/dspark_draft_model.py",
+    "sha256": "e88c9f2ca885a9b95a46fb4e48ee5093b9959a07db41af53597ce47e49852516"
+  },
+  {
+    "path": "spark-9773/sglang-source/kernels/ops/speculative/dspark/dspark_schedule.py",
+    "sha256": "420478eac029ecff9a8914b7df4d7db2fea4f61be9dbafa1cf34b1b890292c06"
+  },
+  {
+    "path": "spark-9773/sglang-source/kernels/ops/speculative/dspark/dspark_verify_window.py",
+    "sha256": "72fd69b832d35b81ea85164d92f2a85f9dadde88c5c1524892534e37798f0480"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/distributed/parallel_state.py",
+    "sha256": "8ca966ff33bdf0b73f92c154bd3fbd044fe215331f5769d654dbb440ad24ec80"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/entrypoints/openai/protocol.py",
+    "sha256": "25168a75ddb711e717cc2f76773c6a768a1d03c344cf8cb89705c92ff6120c51"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/entrypoints/openai/serving_chat.py",
+    "sha256": "c6ce853dfd1c8cca3a227b8a86cfefc210532c02ba24099aed9ff4151d742dcb"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/entrypoints/openai/serving_completions.py",
+    "sha256": "d015081efb5acf560b755a28e4964113e724c51a73f9151e86e65849125405e9"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/entrypoints/openai/usage_processor.py",
+    "sha256": "883c4c3ba95eb52fa57d5bf732d128063bac0b032f484776331220f61b7498a5"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/layers/moe/ep_moe/layer.py",
+    "sha256": "99ee4ad9d9f7c40eaa7bb873b5481a287067863c1eac5ba0221b751acdfbab85"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/layers/moe/topk.py",
+    "sha256": "3bbb74064b028a91716a78a45b4de7dcc6dcb418473e2dfb5d791ad525aa6d3e"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/detokenizer_manager.py",
+    "sha256": "90042a763006dba5a77d2a0e43abe17937ee287abaff13b9bf4b26f28f139bf4"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/schedule_batch.py",
+    "sha256": "0c3c412ecb216770b215476d17146f19c1c7c03033d5bf0b05848ce0fe23141c"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/scheduler.py",
+    "sha256": "48bac60098a1f617d4f10f9dbce8067fbec8e251c948ce8f93fe944c938060b5"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/scheduler_components/batch_result_processor.py",
+    "sha256": "8b8bccd2af49d16c5a4f2d7e2d9017a9dfcea28441b4c1db0c532f61d06d080d"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/scheduler_components/memory_usage.py",
+    "sha256": "82844af91ffed25cf1468ce3ee9afa4bf7d170432d6e7a3242971bb886848e40"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/scheduler_components/output_streamer.py",
+    "sha256": "67bd9278d0680c6a8b4ead37faa1970e2a5c200b676f62b73125a8461e3ea676"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/scheduler_input_blocker.py",
+    "sha256": "edfe07948d75b3871bae173997914397878aca66aba0b42ffb8e26eb7e97102d"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/scheduler_pp_mixin.py",
+    "sha256": "e0ce198887296031f10b886ed619f0a24fa2fe69d40c49c2baf99b55d3405813"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/tokenizer_manager.py",
+    "sha256": "811b6f1762e7aa94d216f5950ae4c80b3f507f22cde15da8492a75ba56ef9bd2"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/managers/tp_worker.py",
+    "sha256": "0153488b4061f944c91e092f790cf2bd454c9f4982bd9d8920f35430de12ae78"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/model_executor/graph_memory_usage.py",
+    "sha256": "e98c9a6d7c4af6eff1302e0a592cd1724098b043cbd47cdb0c25780d3058ae9b"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/model_executor/model_runner.py",
+    "sha256": "a6c91db3d13f55bf04a9ce691a34aad2af79456b0c3a40e70c86b959cec44c17"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/models/deepseek_v4.py",
+    "sha256": "e9723f925f758c1b30f4cb8e2f85040aa29666e21ef4ebcc197dbaf4139abc86"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/models/deepseek_v41_vit.py",
+    "sha256": "92238941a564e091709c4fdec6372c98f0fbaef6208867ad65d71f5ac1075de3"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/models/deepseek_v4_dspark.py",
+    "sha256": "66dc14d6ea71f3d8b6f24e4b103a6bce9f11c4764531637963a7ce61a9c5b9c8"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/models/deepseek_v4_nextn.py",
+    "sha256": "1d06c0b29ad302fa450be55d6fa7bd2dd80a09793c49ec8e1d6c24a63c15f866"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/models/dspark.py",
+    "sha256": "d70ebbbbb81b93c0ad9e5baf1cec73d8fea5ab90851d14ca9128afa23fb1d75a"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/models/lfm2_dspark.py",
+    "sha256": "e21996ae004aec07bae6d4f6fa7002020a3630ab0a7b54fc46e1b1bbadb18615"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/parser/reasoning_parser.py",
+    "sha256": "13dfba4ee7996232403ccf19a19f1a3b3c6c3c4aef3aec6709c1a0f880d644cd"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/server_args.py",
+    "sha256": "3cd1458f789e0d7598130383e65487ee1747924d488697cb5de859a046da3b83"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_block_accept_estimator.py",
+    "sha256": "cb475d64d5d10329ba4aca51a64ab9ff925e17dd573ca42d13be139f3be2004c"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_config.py",
+    "sha256": "73c3dc2986fa57eebcf61fdf47a817920a918f35e1414a724a0a0a3e44a7e577"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_draft.py",
+    "sha256": "8a4a0fde8d15148f5d423c1c823f5ee135877f339b579b07d6519acf6caada6f"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_draft_sampler.py",
+    "sha256": "0bb9a7666d0c916ec6001a2c36184b270cb03ccd95e64ece1115377faa69fdf8"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_kv_inject.py",
+    "sha256": "9e601f1afd410e016e07da4338c622b3931f16bad5be1b0cafec6ca3c401b828"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_observability.py",
+    "sha256": "f035502e6fc10cfd6d333eaddc688f9cda6f4b20cc294459a29468c8892c12fb"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_planner.py",
+    "sha256": "db262fc76542e9cface63680040ee0250a04e0d309e2e9156bb0ab7dbc245263"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_sps.py",
+    "sha256": "5bc24190ddc91fad9fd42d723c939b3eb3b32df74d2c3f3e12d247665c424f28"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_sts.py",
+    "sha256": "49b0ebd5fdee14dcbb527b24d6d682d8c9e27de769e87552cbed1bc7942bd06a"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_verify.py",
+    "sha256": "5841d65a2cc1b6e01eb6f3b392dba5fd59ffdab588669702adf00fecefa2c555"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_components/dspark_worker_v2.py",
+    "sha256": "5309eb1065962049a014b16450e2685d37c8e9683996b8b5e55902a6c0739c0b"
+  },
+  {
+    "path": "spark-9773/sglang-source/srt/speculative/dspark_disaggregation.py",
+    "sha256": "6cc53a8024c65f3d05ed54d99d8307b74a80460f31df390bd0367da0ae80b64c"
+  },
+  {
+    "path": "spark-9773/token-count-source.json",
+    "sha256": "bf81f2e26be0fb5239dd5e268ff823cf1d2bdda04432346a9cb72eb7636974d1"
+  },
+  {
+    "path": "spark-d1d8/containers.txt",
+    "sha256": "7edb967b4119c634acfe634166fbebac5edce8d9ed83eaaae0851f4248f72888"
+  },
+  {
+    "path": "spark-d1d8/production.json",
+    "sha256": "8c721ba7dd8765f1c46816c0bac2c1ea5617240f8cc7f3128543ce9b6cb3d1cc"
+  },
+  {
+    "path": "spark-d5fe/containers.txt",
+    "sha256": "cdd09394bf2892d21b55629ab9813846793be833870fe4839c2af196f139db1c"
+  },
+  {
+    "path": "spark-d5fe/production.json",
+    "sha256": "e35daabcf69c0cc84f8e2597cd3c6741a4acb5c0a277ed823c10c65e4d96bf01"
+  }
+]
