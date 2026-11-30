@@ -327,3 +327,5 @@ E1 primary figures compare B1 with D; separate all-path figures explicitly
 label B2's capacity padding. Raw `weight_gbps` is an alias of measured
 `effective_weight_gbs` (decimal GB/s), retained for consumers using that
 field name. Neither field measures hardware DRAM traffic.
+
+Request `011-e1-reference-isolated` passed every corrected large-batch clean case and the full isolated-core sweep: 30 clean and 135 isolated paired observations. Combined with request 010, clean and isolated each cover all nine batches 1..256 in B1/B2/D, five trials. Proxy CPU 0 is excluded from the 20 stress workers' CPU 1..19 affinity. Shared-core stress remains pending. Raw evidence, valid-only figures and limitations are in [results/e1-20261130T122100Z](results/e1-20261130T122100Z/README.md).

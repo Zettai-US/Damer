@@ -1,0 +1,15 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   bddc2dc..0c99ec7  main       -> origin/main
+Previous HEAD position was bddc2dc Use cuBLAS BF16 projections in host, captured and device-driven decode
+HEAD is now at d1997b7 Correct reference reduction rounding without changing validation tolerance
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+[1/3] Building CUDA object CMakeFiles/moe_decode.dir/moe_decode.cu.o
+[2/3] Linking CUDA executable CMakeFiles/moe_decode.dir/cmake_device_link.o
+[3/3] Linking CUDA executable moe_decode
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+ninja: no work to do.
