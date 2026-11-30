@@ -35,6 +35,19 @@ __global__ void pp_begin(View v,Hop hop,bool wait) {
   if(wait&&!pp_arrival((uint32_t*)(v.base+v.layout.flags),ticket,hop.queue))v.state->error=11;
   v.state->start=spark::global_ns();
 }
+__global__ void pp_normalize(View v) {
+  if(v.state->step<M||v.state->error)return;
+  __shared__ double sums[256];int t=blockIdx.x;double sum=0;
+  for(int h=threadIdx.x;h<H;h+=blockDim.x){double value=x(v)[size_t(t)*H+h];sum+=value*value;}
+  sums[threadIdx.x]=sum;__syncthreads();
+  for(int stride=128;stride;stride/=2){if(threadIdx.x<stride)sums[threadIdx.x]+=sums[threadIdx.x+stride];__syncthreads();}
+  float scale=float((1.0/256.0)/sqrt(sums[0]/H+1e-12));
+  for(int h=threadIdx.x;h<H;h+=blockDim.x)x(v)[size_t(t)*H+h]*=scale;
+}
+static void normalize_reference(std::vector<float>& values,int batch) {
+  for(int t=0;t<batch;++t){double sum=0;for(int h=0;h<H;++h){double value=values[size_t(t)*H+h];sum+=value*value;}
+    float scale=float((1.0/256.0)/std::sqrt(sum/H+1e-12));for(int h=0;h<H;++h)values[size_t(t)*H+h]*=scale;}
+}
 __global__ void pp_hop(View v,Hop hop) {
   if(threadIdx.x||blockIdx.x||v.state->error)return;
   auto flag=(uint32_t*)(v.base+v.layout.flags);flag[2]=unsigned(v.state->step/M)+1;
@@ -115,7 +128,7 @@ int main(int argc,char** argv) try {
     auto nccl_send=[&](){NC(ncclSend(v.base+layout.x,size_t(batch)*H,ncclFloat,(stage+1)%stages,b.comm,b.stream));};
     if(mode=="b2") {
       CU(cudaStreamBeginCapture(b.stream,cudaStreamCaptureModeThreadLocal));
-      if(stage)nccl_recv();pp_begin<<<1,1,0,b.stream>>>(v,b.hop,false);
+      if(stage)nccl_recv();pp_begin<<<1,1,0,b.stream>>>(v,b.hop,false);if(stage==0)pp_normalize<<<batch,256,0,b.stream>>>(v);
       for(int layer=0;layer<15;++layer) {
         routing<<<1,1,0,b.stream>>>(v);pack<<<128,256,0,b.stream>>>(v);gemm_expert(b.blas,v,b.stream,true,-1,batch);
         combine<<<128,256,0,b.stream>>>(v);end_layer<<<1,1,0,b.stream>>>(v);
@@ -133,7 +146,7 @@ int main(int argc,char** argv) try {
       cudaGraph_t last;CU(cudaGraphCreate(&last,0));n=node(last,nullptr,(void*)combine,va,128,256);n=node(last,n,(void*)end_layer,va);node(last,n,(void*)pp_schedule,va);phases[1]=instantiate(last,true);
       cudaGraph_t hop;CU(cudaGraphCreate(&hop,0));void* hop_args[]={&v,&b.hop};node(hop,nullptr,(void*)pp_hop,hop_args);phases[2]=instantiate(hop,true);
       CU(cudaMemcpy(v.phases,phases,sizeof(phases),cudaMemcpyHostToDevice));
-      cudaGraph_t root;CU(cudaGraphCreate(&root,0));bool wait=stage!=0;void* begin_args[]={&v,&b.hop,&wait};n=node(root,nullptr,(void*)pp_begin,begin_args);node(root,n,(void*)pp_launch,va);b.root=instantiate(root,true);
+      cudaGraph_t root;CU(cudaGraphCreate(&root,0));bool wait=stage!=0;void* begin_args[]={&v,&b.hop,&wait};n=node(root,nullptr,(void*)pp_begin,begin_args);if(stage==0)n=node(root,n,(void*)pp_normalize,va,batch,256);node(root,n,(void*)pp_launch,va);b.root=instantiate(root,true);
     }
     CU(cudaStreamSynchronize(b.stream));
   }
@@ -149,6 +162,7 @@ int main(int argc,char** argv) try {
       else {
         if(stage){NC(ncclRecv(v.base+layout.x,size_t(batch)*H,ncclFloat,(stage+stages-1)%stages,b.comm,b.stream));++b.nccl_calls;}
         pp_begin<<<1,1,0,b.stream>>>(v,b.hop,false);++b.submissions;
+        if(stage==0){pp_normalize<<<batch,256,0,b.stream>>>(v);++b.submissions;}
         for(int layer=0;layer<15;++layer) {
           routing<<<1,1,0,b.stream>>>(v);++b.submissions;
           CU(cudaMemcpyAsync(b.counts.data(),v.counts,(LOCAL+1)*sizeof(int),cudaMemcpyDeviceToHost,b.stream));CU(cudaStreamSynchronize(b.stream));++b.readbacks;
@@ -179,6 +193,7 @@ int main(int argc,char** argv) try {
     for(int m=0;m<M;++m) {
       auto& v=mb[m].view;State state;CU(cudaMemcpy(&state,v.state,sizeof(state),cudaMemcpyDeviceToHost));valid&=state.layer==15&&state.step==trial*M+m&&state.error==0;state_error|=state.error;weight_bytes+=state.weight_bytes;
       std::vector<float> actual(size_t(batch)*H);CU(cudaMemcpy(actual.data(),v.base+layout.x,actual.size()*4,cudaMemcpyDeviceToHost));
+      if(trial)normalize_reference(expected[m],batch);
       auto target=expected[m];advance_reference(target,batch,trial*M+m,(stage==0?stages:stage+1)*15,0,cdf);
       for(size_t j=0;j<actual.size();++j){double delta=std::abs(double(actual[j])-target[j]);error=std::max(error,delta);valid&=std::isfinite(actual[j])&&delta<1e-6+1e-3*std::abs(target[j]);}
       advance_reference(expected[m],batch,trial*M+m,stages*15,0,cdf);

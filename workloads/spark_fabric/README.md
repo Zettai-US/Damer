@@ -291,7 +291,12 @@ and full-parameter-residency exclusions already stated for E1.
 
 Four microbatches have independent buffers, CUDA streams and library
 handles. Batch means tokens per microbatch; one loop completes four times
-that many tokens. Feedback is retained for the next decode round. All
+that many tokens. Feedback is retained for the next decode round. Stage
+zero normalizes each returned token to RMS 1/256 before the next round;
+the first round keeps the specified synthetic input. This timed operation
+keeps repeated positive synthetic residuals finite. Every mode applies the
+same operation, and the CPU reference applies it too. This is a synthetic
+feedback normalization, not a full attention or trained normalization layer. All
 stage outputs are checked against a CPU reference, including the complete
 returned loop at stage zero. Two-stage checks execute 30 layers in total;
 they are excluded from PP=4 figures.
