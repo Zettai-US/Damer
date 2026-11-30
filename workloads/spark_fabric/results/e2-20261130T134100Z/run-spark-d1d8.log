@@ -1,0 +1,11 @@
+From https://github.com/Zettai-US/Damer
+ * branch            main       -> FETCH_HEAD
+   426962a..bdc0242  main       -> origin/main
+Previous HEAD position was 426962a Build pinned subnet-aware NCCL transport for adjacent pipeline hops
+HEAD is now at bdc0242 Add host-driven pipeline hops over the descriptor path RC transport
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric
+[1/3] Building CUDA object CMakeFiles/pipeline_decode.dir/pipeline_decode.cu.o
+[2/3] Linking CUDA executable CMakeFiles/pipeline_decode.dir/cmake_device_link.o
+[3/3] Linking CUDA executable pipeline_decode

@@ -418,5 +418,23 @@ Host worker arrival spinning is included in process CPU. D makes decisions
 through device tail graphs, GPU-written descriptors and GPU flag polling.
 The baseline still reads expert counts to the host and submits expert GEMMs
 individually; D groups actual counts through device graph selection. These
-execution differences are part of the comparison. This path compiles locally;
-its native correctness and timing require the final bounded request.
+execution differences are part of the comparison. Request 017 validated this path natively; its result is recorded below.
+
+
+## E2 final same-transport result
+
+[Request 017 evidence](results/e2-20261130T134100Z/README.md) contains
+80 complete four-stage observations for B1 and D across all eight batches
+1..128, five trials each. All 320 stage references passed exactly and all
+64 case processes exited zero. There are no failed, partial or pending
+cases. These same-revision comparisons use only request 017: B1/D median
+loop ratios are 1.086 at batch 1, 1.040 at 2, and 1.008–1.024 at 4..128.
+B1 is labelled **host-driven, same transport**. Its four host workers and
+D's one pinned proxy are included in measured process CPU; proxy CPU is
+also listed separately. Expert submission organization differs too, so
+the modest observed gap is not an isolated scheduling-cost measurement.
+
+The four-Spark window was released at 13:41 UTC, within 60 minutes of
+12:47 readiness. No more Spark execution follows. Four-stage B2, E2
+interference, count-skipping graph and compiled descriptor-policy results
+remain unavailable; their absence is not replaced by estimates.
