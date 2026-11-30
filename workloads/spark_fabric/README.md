@@ -52,3 +52,20 @@ Request `002-p0-globaltimer` compiled P0 on both GB10 hosts, but the inventory
 step exited 127 because `iproute2` was missing. No probe ran. Both manifests
 and the failure logs are retained in `results/p0-20261130T110200Z`; the image
 now explicitly includes `iproute2`.
+
+## Descriptor transport contract
+
+`transport_probe` exercises the fallback transport independently of expert
+arithmetic: 64 rounds of 8 KiB GPU-produced data, a GPU-polled arrival flag,
+complete element validation, and a receiver acknowledgement before reuse.
+One descriptor proxy thread is pinned to the first CPU in its allowed mask.
+It executes one signalled verbs RDMA write per GPU descriptor and records its
+own thread CPU clock separately from total process CPU time. The same RC QP
+orders each payload before its arrival flag. GPU/CPU descriptors use system
+scope release/acquire atomics; payload flags are polled by the GPU. Queue
+posting and arrival waits have finite time bounds. There is no CPU receive
+progress loop. These are transport correctness checks, not E1 timings.
+
+`rdma_payload_bytes` counts the actual lengths passed to verbs; it excludes
+Ethernet, IP, UDP and RDMA protocol overhead. Physical bytes on the wire require
+NIC counter evidence and are not inferred from descriptor lengths.

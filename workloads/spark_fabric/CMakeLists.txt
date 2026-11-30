@@ -8,3 +8,7 @@ target_link_libraries(p0_probe PRIVATE ibverbs mlx5)
 target_compile_options(p0_probe PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:-lineinfo>)
 
 add_subdirectory(../gpu_runtime gpu_runtime EXCLUDE_FROM_ALL)
+find_package(Threads REQUIRED)
+add_executable(transport_probe transport_probe.cu)
+target_link_libraries(transport_probe PRIVATE ibverbs Threads::Threads)
+target_compile_options(transport_probe PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:-lineinfo>)
