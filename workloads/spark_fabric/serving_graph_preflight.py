@@ -51,9 +51,9 @@ def install():
         raise RuntimeError('Serving capture source differs from the inspected implementation')
     print(json.dumps(dict(path=str(target),original_sha256=hashlib.sha256(target.read_bytes()).hexdigest())))
     source=source.replace(constructor,'graph = torch.cuda.CUDAGraph(keep_graph=True)')
-    source=source.replace(store,'        from damer_graph_preflight import record_capture\n        record_capture(graph, shape_key)\n'+store)
+    source=source.replace(store,'        from sglang.damer_graph_preflight import record_capture\n        record_capture(graph, shape_key)\n'+store)
     target.write_text(source)
-    (root.parent/'damer_graph_preflight.py').write_text(Path(__file__).read_text())
+    (root/'damer_graph_preflight.py').write_text(Path(__file__).read_text())
 
 
 if __name__=='__main__':

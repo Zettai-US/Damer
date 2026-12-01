@@ -4,7 +4,7 @@ import json
 from types import SimpleNamespace
 import torch
 from sglang.srt.managers.schedule_batch import Req
-from damer_finish_control import apply_finish_decision, decide_finish
+from sglang.damer_finish_control import apply_finish_decision, decide_finish
 
 cases = [
     ('continue', 1, [10, 11], False),
