@@ -1,0 +1,26 @@
+[
+  {
+    "raw_path": "043-serving-probe/spark-44d7/server.log",
+    "raw_sha256": "1787bfa00c8a256cae0bf40841f584abe3b3d7dc3ccc194001665de6d43933f6",
+    "sanitized_path": "043-serving-probe/spark-44d7/server.sanitized.log",
+    "sanitized_sha256": "1787bfa00c8a256cae0bf40841f584abe3b3d7dc3ccc194001665de6d43933f6"
+  },
+  {
+    "raw_path": "045-serving-probe/spark-44d7/server.log",
+    "raw_sha256": "fd0a227c87940eb02b5ab3375c6dc47d0adbe5849239df5ee2bc2cef7f37c08e",
+    "sanitized_path": "045-serving-probe/spark-44d7/server.sanitized.log",
+    "sanitized_sha256": "fd0a227c87940eb02b5ab3375c6dc47d0adbe5849239df5ee2bc2cef7f37c08e"
+  },
+  {
+    "raw_path": "050-serving-stock/spark-44d7/server.log",
+    "raw_sha256": "8cb0da3a80c12e2b0383101cb72fb0c98c0da44932b3e6c7b7e2caa0524d3cbc",
+    "sanitized_path": "050-serving-stock/spark-44d7/server.sanitized.log",
+    "sanitized_sha256": "8cb0da3a80c12e2b0383101cb72fb0c98c0da44932b3e6c7b7e2caa0524d3cbc"
+  },
+  {
+    "raw_path": "054-serving-stock/spark-44d7/server.log",
+    "raw_sha256": "f48eb7be937901a731d37f95421c1259046d60dbd19ba78dd5d12cb48bc27905",
+    "sanitized_path": "054-serving-stock/spark-44d7/server.sanitized.log",
+    "sanitized_sha256": "f48eb7be937901a731d37f95421c1259046d60dbd19ba78dd5d12cb48bc27905"
+  }
+]

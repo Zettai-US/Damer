@@ -1,0 +1,57 @@
+{
+  "recipe": "https://github.com/knapcio/DeepSeek-V4.1-Flash-4x-DGX-Spark-TP4.git",
+  "recipe_commit": "cfe3cfb81e27675eaef69e1c65bfc6d63b7315aa",
+  "sglang_commit": "f80c91a4b97e52e17fbcff088aa6b47b6270f6b9",
+  "base_image": "lmsysorg/sglang@sha256:b4a4745fab5393dc0aca573fe754b86477f57691c9e971390b21102d3d94ebf9",
+  "local_patches": [
+    "native-runtime.patch",
+    "dspark-swa-budget.patch",
+    "pce-provenance.patch",
+    "production-profile.patch"
+  ],
+  "kernel_packages": {
+    "sglang-kernel": "0.4.7",
+    "sgl-deep-gemm": "0.2.0"
+  },
+  "backports": [
+    "41303 ed8c3139f1f643544b68102cf8c44504e5e55e3d",
+    "42901 05ce0e980f00aa80864190d6f1cd5d9b685802f1",
+    "44001 9569a3656155a34dc763826b1608f247d3f66832",
+    "41259 fba3ad4b1f4563143f3352beb148c4c28d4be9ed helper-sha256=722cc41b1096977af3bda6c505e7c629b9b8f7308174cda1c7d2c44f9b54c097 test-sha256=fa1adf5c9b51fdf25cb7998e963a7de905c58cb5aa35395cf16d6c75422ecf9e",
+    "45410 aeeb943fe71626a7cea183b716b8bb236a285f2e",
+    "43549 9e0ce2f3fab3b2a456ac97aea04bc880ae2fe7b1",
+    "44751 a038a0dca05cefca1e0edc4ac43e3bfbec2e064c patch-sha256=0851a8f33fd00da18630a5fd4a275b8248e06ca57bb1dd205d7acc1179c36fa2",
+    "45301 117247ea2f9ba77cc8d47005553d3eed18e3a7bc patch-sha256=6cbfa3fef31507cb4bf8d11d38d6a24004375c2b1649fb6a794298a34bf58b19",
+    "40424 720857de766ad8855286da9246418da66724596c patch-sha256=27cfd0e1511733fc853cd0f55679cab9b536c4422f40f2dac902a73b4d7c46e3",
+    "43448 422280382336eba5daa5233f16a26f904646442d patch-sha256=8c559f5c7d5a0ecb520d592c5445680119d8565607223c0ba56d5e69852505ec",
+    "45457 a0206772e54778229648af1187949b1eb0619234 helper-sha256=8e675e59b756678309bc2076c3c71b3525cb02030acdec94e83c0e20d285aa62 test-sha256=5702531ee250205f8c1aff916f05c89090cfdec220bf06d467efe1ba8b344020",
+    "45458 2592a6d211b56f503707760b158a635510baaf9b test-sha256=e1d3bb204617a08abea100c3b5be6de49d8c68483d29de90298c12f10ea204c9",
+    "45663 833e51899fb160b20645a868bf000a98fd3181a4 helper-sha256=993dc3d686f4673b774278110fdbf44a8b1d190af1841c597f9fd7e50d12fbce accept-patch-sha256=8068b7ec44914c5e79627c88ebd5367b6dfc58cc130da9307ab694ce93404e22",
+    "45518 8e85d6cfa9fc9025942c4faf07c362c1ce3d06f4 patch-sha256=a88ed6c2fe8398a998d16f26c222434ccfc664d3f7efe9c10c1e20268a691930",
+    "45450 20189751de186f394abe850b1ad48087df32eb77 patch-sha256=30a3d02028d1db1974456bda9383cdebf7bbaa0c6e1b9e3cc010d3b0d2b9acd9",
+    "45630 741aea0ab6c51ccfbb862203a5a4e4aeaf7e8466 patch-sha256=152571d8705b2fe9b505bd0441c7fecaf1d85ac981553272d85fcb76c25224ba",
+    "45745 3458c1f1900fbbaffc237d74491f30e6f8cf288c patch-sha256=03ec9856e93ff4c34f10ca08585a06d7f0bf64d8c1742b3854a10d8929d371eb",
+    "45793 0de6dd957f4da0b0655ef6d41bfd4b0593a08d12 patch-sha256=a47f2968fe87d98832910907deea20a2c1334ac18d4bfda11a68ee7ae2513638",
+    "45794 b7344253b3136384c522aded59015f79c9bb7a08 patch-sha256=457ad92a20e7ddec054ca9775881213fdfbb26b3f20c24d0ea1e4e980ec4e6a0",
+    "45762 f2aad50c4163d047d740fd61defea2d122ac5d30 patch-sha256=97d324a27255233defa8ee343a0df2b2c63785e919ce69b60696289277e5df66",
+    "45804 af882cfe1e7ff244db2a49bb70fdc72199c68bb9 patch-sha256=47363e10d91939b906bb269ebcd2eb428142930c92c4c04643fba95475f3863c",
+    "45579 ad55c50bc3a45bdf957626eb0a9350ca0f4f5176 patch-sha256=85241d8d32c5e80b746811b00ee3e870c33e15d71206063568a389f77caf16ef",
+    "45726 9d5386fd13f7a91e9e84dc0c0ab61c5b1fbaba98 helper-sha256=4ca6d7d7d79340bb47b9f960d1cf4828674ede86c46f1858f04fe2b6165eb171 integration-patch-sha256=797c0aaab44f66e2c6a89e1277b2d3cd9c7a6dfb061c2b7ae4b98ed982d8a0ea",
+    "45586 99cf403c9e84272b80cf36e7cca953d83be4b1d5 45699 66366028d2dd259372df5066d7c809b4460b8f05 patch-sha256=887219d9ca62158e567fd320b6ba26e109cee2d034f0514d4d0ee53ec2f1196f",
+    "45450-draft-glue 1f8e4f3e6cdc378d94a8a08630a9763c648e88eb patch-sha256=cc4d32729b31be42f1446d1cd458fa9c799f2ab175797821858781075f52ae8d",
+    "44923 6e0355d972cb926f137d2b8bb70caf5c9af5d129 patch-sha256=8dd4c412d1c8c25d8a0adeba743308ae644550761acf0f30c3e21e2a3940514a"
+  ],
+  "b12x_next_commit": "a7d7d29b2ef8869086e0ceaa787321f17544e3c9",
+  "b12x_next_patches": "5555496ebd40f308",
+  "native_extra_pages": "prebuilt sm_121a; opt-in; digests are provenance only",
+  "profile": "v2.6.2 Production; documented NCCL ring fallback",
+  "corrective_patches": [
+    {
+      "name": "token-ID logprob list-or-Tensor result normalization",
+      "source_commit": "be85f0c65f8606d17db9799fe3328fd870b49fe8",
+      "workspace_source_commit": "b95202e81a09dff379d80091650f1bbd99b24c07",
+      "tests": "actual producer + prefill/decode; four regressions before; ten CPU tests pass after",
+      "parent_image": "sha256:234754c5b53aa21c29d96afe2c0e9361d81509c34fc0707eef7a1b40f3797579"
+    }
+  ]
+}

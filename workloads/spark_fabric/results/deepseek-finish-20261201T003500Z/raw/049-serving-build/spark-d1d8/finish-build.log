@@ -1,0 +1,49 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.serving-finish
+#1 transferring dockerfile: 394B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for ghcr.io/yunwei37/dgx-spark-4-ring-no-switch:sglang-cfe3cfb-production-20261030d@sha256:e3f8821c416ab965ea966109c5433a2279d3a2a2c15d5018e4c626327e16150c
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 2.41kB done
+#4 DONE 0.0s
+
+#5 [1/3] FROM ghcr.io/yunwei37/dgx-spark-4-ring-no-switch:sglang-cfe3cfb-production-20261030d@sha256:e3f8821c416ab965ea966109c5433a2279d3a2a2c15d5018e4c626327e16150c
+#5 CACHED
+
+#6 [2/3] COPY workloads/spark_fabric/serving_finish_control.py workloads/spark_fabric/install_finish_control.py /opt/damer/
+#6 DONE 0.1s
+
+#7 [3/3] RUN /opt/sglang/bin/python3 -B /opt/damer/install_finish_control.py
+#7 0.129 [
+#7 0.129   {
+#7 0.129     "path": "srt/managers/utils.py",
+#7 0.129     "original_sha256": "4d4de1f3ad96e44150deb62467d9fc9aaedd3d0b20ce940319fac25a4e50a0ec"
+#7 0.129   },
+#7 0.129   {
+#7 0.129     "path": "srt/managers/utils.py",
+#7 0.129     "original_sha256": "70ea64061eac0d5d315e219f018f02cf0dd48800a361cfe4ccca58013c9cbebe"
+#7 0.129   },
+#7 0.129   {
+#7 0.129     "path": "srt/speculative/dspark_components/dspark_worker_v2.py",
+#7 0.129     "original_sha256": "5309eb1065962049a014b16450e2685d37c8e9683996b8b5e55902a6c0739c0b"
+#7 0.129   },
+#7 0.129   {
+#7 0.129     "path": "srt/managers/scheduler_components/batch_result_processor.py",
+#7 0.129     "original_sha256": "8b8bccd2af49d16c5a4f2d7e2d9017a9dfcea28441b4c1db0c532f61d06d080d"
+#7 0.129   }
+#7 0.129 ]
+#7 DONE 0.1s
+
+#8 exporting to image
+#8 exporting layers 0.1s done
+#8 writing image sha256:e897999ac3278ef8b218caf105226657fb5d8ad1183c0216be25c79610983e9e done
+#8 naming to docker.io/library/damer-serving-finish:20261130 done
+#8 DONE 0.1s

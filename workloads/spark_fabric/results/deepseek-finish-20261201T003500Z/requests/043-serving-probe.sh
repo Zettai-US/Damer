@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+h=$(hostname -s)
+repo="$HOME/damer-exp"
+out="$repo/results/043-serving-probe/$h"
+secret="$HOME/.cache/damer-serving-20261130"
+mkdir -p "$out/runtime" "$secret"
+chmod 700 "$secret"
+case "$h" in spark-9773) rank=0;dc=(docker);gpu=(--runtime nvidia --gpus all);;spark-d1d8) rank=1;dc=(sudo -n docker);gpu=(--device nvidia.com/gpu=all);;spark-44d7) rank=2;dc=(sudo -n docker);gpu=(--device nvidia.com/gpu=all);;spark-d5fe)rank=3;dc=(docker);gpu=(--runtime nvidia --gpus all);;*)exit 2;;esac
+cd "$repo"
+git diff --quiet
+git diff --cached --quiet
+git fetch origin main
+git checkout --detach 9098a2f
+test "$(cat "$repo/results/037-serving-preflight-build/$h/status")" = 0
+"${dc[@]}" run --rm --cpus 2 --memory 4g -v "$repo/results/031-serving-runtime/$h:/archive:ro" -v "$out/runtime:/runtime" -v "$secret:/secret" --entrypoint bash damer-serving-preflight:20261130 -c 'set -eu;tar xf /archive/nccl-mesh-runtime.tar -C /runtime;umask 077;/opt/sglang/bin/python3 -c "import secrets,pathlib;pathlib.Path(\"/secret/api-key\").write_text(secrets.token_urlsafe(32))"'
+"${dc[@]}" run -d --name damer-serving-probe "${gpu[@]}" --network host --ipc host --device /dev/infiniband --ulimit memlock=-1 --cap-add IPC_LOCK -e HOST="$h" -e RANK="$rank" -e SGLANG_DSPARK_FOLDED_SAMPLING=2 -e NCCL_ALGO=Ring -e NCCL_RUNTIME_CONNECT=1 -e NCCL_IB_PRESERVE_PCI_DOMAIN=1 -e NCCL_SWITCHLESS_RING_ONLY=1 -e NCCL_SOCKET_IFNAME=tailscale0 -e NCCL_NVLS_ENABLE=0 -e NCCL_NET=IB -e NCCL_MAX_NCHANNELS=4 -e NCCL_IB_EXTENDED_IPV4_GIDS=1 -e NCCL_IB_SUBNET_AWARE_ROUTING=1 -e NCCL_IGNORE_CPU_AFFINITY=1 -e NCCL_CUMEM_ENABLE=1 -e LD_LIBRARY_PATH=/opt/nccl-mesh/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64:/usr/local/cuda/lib64 -v "$out/runtime:/opt/nccl-mesh:ro" -v "$out/runtime/lib:/opt/sglang/lib/python3.12/site-packages/nvidia/nccl/lib:ro" -v /var/tmp/models/DeepSeek-V4.1-Flash-1017-pqhaz-12d58ad:/models/DeepSeek-V4.1-Flash:ro -v "$repo:/repo:ro" -v "$out:/out" -v "$secret:/secret:ro" --entrypoint bash damer-serving-preflight:20261130 -c '
+set +e
+date -u +%FT%TZ > /out/start.txt
+/opt/sglang/bin/python3 -m sglang.launch_server --model-path /models/DeepSeek-V4.1-Flash --served-model-name damer-deepseek --trust-remote-code --load-format safetensors --tp 4 --ep-size 1 --attention-backend dsv4 --moe-runner-backend flashinfer_mxfp4 --mem-fraction-static .78 --chunked-prefill-size 8192 --context-length 1048576 --max-running-requests 16 --cuda-graph-max-bs-decode 16 --random-seed 0 --enable-decoder-swa-bounded-replay --tool-call-parser deepseekv41 --reasoning-parser deepseek-v41 --host 127.0.0.1 --port 8001 --speculative-algorithm DSPARK --speculative-dspark-block-size 5 --nnodes 4 --node-rank "$RANK" --dist-init-addr 100.75.68.65:29542 --max-total-tokens 4194304 --watchdog-timeout 1800 --min-free-slots-delay 1 --enable-deepseek-v4-fp4-indexer --enable-cache-report --sleep-on-idle --swa-prefix-tails 128 --prefill-decode-interval 2 --enable-metrics --fp8-gemm-backend flashinfer_cutlass --api-key="$(cat /secret/api-key)" > /out/server.log 2>&1
+rc=$?
+echo "$rc" > /out/status
+date -u +%FT%TZ > /out/end.txt
+' > "$out/container-id.txt"
+cat "$out/container-id.txt"
