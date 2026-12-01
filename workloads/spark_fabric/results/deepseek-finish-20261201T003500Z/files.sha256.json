@@ -1,8 +1,8 @@
 [
   {
     "path": "README.md",
-    "bytes": 3822,
-    "sha256": "3bfef49eab40a74b011f094ffdf5d6aa31b4549903949972d494b7e949fec9a1"
+    "bytes": 4475,
+    "sha256": "4c3d4535300386a771ea68208e94b22c1cdce821398995040644d790e9b90046"
   },
   {
     "path": "raw/043-serving-probe/spark-44d7/container-id.txt",
@@ -1080,6 +1080,446 @@
     "sha256": "ada89816e09e938fad9f4e7620007cf5610af43165945c3a9002552ca270e60c"
   },
   {
+    "path": "raw/055-gpu-partial/spark-44d7/affinity.txt",
+    "bytes": 25,
+    "sha256": "85b1773579455d36e33073a26f335cb063c845d891e88ddc45072bf526ca3db8"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/container-end.json",
+    "bytes": 8189,
+    "sha256": "3ff7d62e736a4d192e20ce53a297021ea1327154940739a62ab88fe3cea262d8"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/container-id.txt",
+    "bytes": 65,
+    "sha256": "196378ff8dea278746103b02f559e673daf85fcc13c9d8b1c19060e0f2eb19cf"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/container-start.json",
+    "bytes": 8385,
+    "sha256": "353f5069e60f1794b424ecb5b855ecd9e9ea0d5da0080d86b192d9965cba34fe"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/docker-exit.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/end.txt",
+    "bytes": 21,
+    "sha256": "f85f1fd654975c5e350a4484c48b7fe2309dd5b749b4a04a09a44a43b263a4c4"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/no-active-stress.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/start.txt",
+    "bytes": 21,
+    "sha256": "662326186b94921251d7222cff40c5393ed87158eea8be31dbe51e611f560ba6"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/stopped.txt",
+    "bytes": 21,
+    "sha256": "57a25998f33b0984c6ccb9209a4c00e720451a3ad5178ab8b1f807de1342c2be"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-44d7/stress.log",
+    "bytes": 854,
+    "sha256": "d3610d123dabfd1be2312b2ae46ca1dc046104f74a69cdf8ebc2a068c82f6734"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/affinity.txt",
+    "bytes": 25,
+    "sha256": "85b1773579455d36e33073a26f335cb063c845d891e88ddc45072bf526ca3db8"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/container-end.json",
+    "bytes": 8188,
+    "sha256": "9eb65419c2ee10163cc8ad6ae89a08f7f92709c8b5114741dce9d5d9f4b5d8d0"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "c136423c1f9f3766f5735329bad899e86ec7081fe9535f7da27391267f30b784"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/container-start.json",
+    "bytes": 8384,
+    "sha256": "efa063c3e50d4454e4bb56f6ea2e688d14355c20666c539a52d3a0ede42b130d"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/docker-exit.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/end.txt",
+    "bytes": 21,
+    "sha256": "aefccf4e1856ebe29ad175228436a8c4cf9940dd4675dc5ef54fac3f95f7c1df"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/no-active-stress.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/start.txt",
+    "bytes": 21,
+    "sha256": "46125abe0fd70ae57ec16e76cb003aa49da632875bea24736cf469f08aec3fb0"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/stopped.txt",
+    "bytes": 21,
+    "sha256": "57eb31b98b11815aaba11d12803906bd8286fadb642fe0d82f45cefe372f5fb7"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-9773/stress.log",
+    "bytes": 854,
+    "sha256": "3fefa10507edc45888ca06a4a177d9c86e6bb68b8f1b4636d9b8875ef02cb7dd"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/affinity.txt",
+    "bytes": 25,
+    "sha256": "85b1773579455d36e33073a26f335cb063c845d891e88ddc45072bf526ca3db8"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/container-end.json",
+    "bytes": 8189,
+    "sha256": "594011fd1cb81d42111bfe2c8a085637b98918a84b597052cdd4fff4603f97b9"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/container-id.txt",
+    "bytes": 65,
+    "sha256": "8bb273c2bccf7349f94a0119e23c117838fb57a3c0d0f45c3b83ce17835b1118"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/container-start.json",
+    "bytes": 8385,
+    "sha256": "fde3000f2d449a5e46f0b5769c975193517f3bf02913278973fabc151f522021"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/docker-exit.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/end.txt",
+    "bytes": 21,
+    "sha256": "57eb31b98b11815aaba11d12803906bd8286fadb642fe0d82f45cefe372f5fb7"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/no-active-stress.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/start.txt",
+    "bytes": 21,
+    "sha256": "0ea1f34c8ebdc8612b6b5ff929673c3f79e8df24e1ba1282a25fccf96be60980"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/stopped.txt",
+    "bytes": 21,
+    "sha256": "57eb31b98b11815aaba11d12803906bd8286fadb642fe0d82f45cefe372f5fb7"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d1d8/stress.log",
+    "bytes": 854,
+    "sha256": "a7d954dfd9b063240755ccadb9e44f7ec843ed107a10ac8c6e9c94bdabb9e0a4"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/affinity.txt",
+    "bytes": 25,
+    "sha256": "85b1773579455d36e33073a26f335cb063c845d891e88ddc45072bf526ca3db8"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/container-end.json",
+    "bytes": 8189,
+    "sha256": "0e74524c4af6451718080f916d626d94aa3bf446ac01ecef93b1f4dd5dc03d12"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "93e1794d379e2236545a9bc2f3d3f117d80dac17412c90b484247e138b2e7274"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/container-start.json",
+    "bytes": 8384,
+    "sha256": "35f8819749f90cdb563f22c699f24b93ac5f33a0ae22f8101835db6347c8d8ce"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/docker-exit.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/end.txt",
+    "bytes": 21,
+    "sha256": "aefccf4e1856ebe29ad175228436a8c4cf9940dd4675dc5ef54fac3f95f7c1df"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/no-active-stress.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/start.txt",
+    "bytes": 21,
+    "sha256": "46125abe0fd70ae57ec16e76cb003aa49da632875bea24736cf469f08aec3fb0"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/stopped.txt",
+    "bytes": 21,
+    "sha256": "57eb31b98b11815aaba11d12803906bd8286fadb642fe0d82f45cefe372f5fb7"
+  },
+  {
+    "path": "raw/055-gpu-partial/spark-d5fe/stress.log",
+    "bytes": 854,
+    "sha256": "80ac851cf44653a4f6a108b97783ca20b006c5701bbb021a2b34f2b1393ffdad"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/affinity.txt",
+    "bytes": 24,
+    "sha256": "d59b9737682a512ac453b5745035eb42a7534e5729713dcef6e0e4c90619ed08"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/container-end.json",
+    "bytes": 8185,
+    "sha256": "92200e83e4476d124b9751c2de4c54f1ad404aa50211f330bcc305c256bc4a79"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/container-id.txt",
+    "bytes": 65,
+    "sha256": "1d354f4e5ead9ced20b0ab26f85064eceb18be7b9844a69c985a5e62704dcd25"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/container-start.json",
+    "bytes": 8381,
+    "sha256": "c42d9f0479653bacc25ef444477a12d69fa6ac953101680c705ff762a1ff13e0"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/docker-exit.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/end.txt",
+    "bytes": 21,
+    "sha256": "d6ab120a58afc0609e837e5e812dcc00c7dbde1333554ccf0f220e955917aa61"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/no-active-stress.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/start.txt",
+    "bytes": 21,
+    "sha256": "c39ac43d8cb67a6e863f5c1d089fc00571182ab903fed4431bebf2d0ec221039"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/stopped.txt",
+    "bytes": 21,
+    "sha256": "d6ab120a58afc0609e837e5e812dcc00c7dbde1333554ccf0f220e955917aa61"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-44d7/stress.log",
+    "bytes": 853,
+    "sha256": "eaaf85c9acd0f8cff9392e0e049e44a106c269efbd15cc4799571c4def8c6561"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/affinity.txt",
+    "bytes": 24,
+    "sha256": "d59b9737682a512ac453b5745035eb42a7534e5729713dcef6e0e4c90619ed08"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/container-end.json",
+    "bytes": 8185,
+    "sha256": "062c7e70e20b55e82dbc57c568b3cfbf8367cd042ab10abe9ddca3977b6637bb"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "d5fd35e97d79f35ad1d594b20d70b50cff230dc9dde372ceb3e9843a69a51d1d"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/container-start.json",
+    "bytes": 8380,
+    "sha256": "e203baedc8f1b02d240b127007997ebdcd831d964877c87ef7c0c3e58de8e16e"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/docker-exit.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/end.txt",
+    "bytes": 21,
+    "sha256": "4ca020cbb8b505c139b5ac476a0ffee6946b3a6ecd3bd37b650537e1f01f18e7"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/no-active-stress.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/start.txt",
+    "bytes": 21,
+    "sha256": "e12f94b451d24618f46ffaffb5f0308f0b336c84be7f25a551d5a5a1050cc720"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/stopped.txt",
+    "bytes": 21,
+    "sha256": "d6ab120a58afc0609e837e5e812dcc00c7dbde1333554ccf0f220e955917aa61"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-9773/stress.log",
+    "bytes": 853,
+    "sha256": "df64b8ed1f2bb233a468459f3f86971f561defa7cad83ee0eccaa420174f4abe"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/affinity.txt",
+    "bytes": 24,
+    "sha256": "d59b9737682a512ac453b5745035eb42a7534e5729713dcef6e0e4c90619ed08"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/container-end.json",
+    "bytes": 8185,
+    "sha256": "a177e8801f163646e28ec1a6bb635bb56f6411041c6c21dadaea81f108ba4d66"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/container-id.txt",
+    "bytes": 65,
+    "sha256": "fd3ebf95dc306f715f530ee5312504ab20bdddfae40f5553df6c0d7990fa5747"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/container-start.json",
+    "bytes": 8381,
+    "sha256": "957c49494f92ffc47b3914d5fec13ee85bc3aa5dcaaba23e764473579198c5c8"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/docker-exit.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/end.txt",
+    "bytes": 21,
+    "sha256": "6f44d395789e33325a87b22b1f9ed0c90a5d8e9142be829ac2897dd1cd95ba87"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/no-active-stress.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/start.txt",
+    "bytes": 21,
+    "sha256": "28ae1859bd55ba3071edd30a6c804ef62222627ab054050359edec941c82ac39"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/stopped.txt",
+    "bytes": 21,
+    "sha256": "6f44d395789e33325a87b22b1f9ed0c90a5d8e9142be829ac2897dd1cd95ba87"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d1d8/stress.log",
+    "bytes": 853,
+    "sha256": "ed4a2f82b9e1ea5b0450d2c2151d03dbc91f0f2a0c9d80662e6fa83b51f44ed0"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/affinity.txt",
+    "bytes": 24,
+    "sha256": "d59b9737682a512ac453b5745035eb42a7534e5729713dcef6e0e4c90619ed08"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/container-end.json",
+    "bytes": 8185,
+    "sha256": "028adcdceb246e7a990a2ea88159e3f220d3a2a3c9d4c0258c11e038af5ab89d"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "367123b313e495a0db9972c826f844a8335b57aeca35d3933e5163365609af51"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/container-start.json",
+    "bytes": 8380,
+    "sha256": "c49889aaf26239d1b00fcca4a1c912fb784b4519bdefce2dcedd7a825c9c279c"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/docker-exit.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/end.txt",
+    "bytes": 21,
+    "sha256": "d6ab120a58afc0609e837e5e812dcc00c7dbde1333554ccf0f220e955917aa61"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/no-active-stress.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/start.txt",
+    "bytes": 21,
+    "sha256": "c39ac43d8cb67a6e863f5c1d089fc00571182ab903fed4431bebf2d0ec221039"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/stopped.txt",
+    "bytes": 21,
+    "sha256": "6f44d395789e33325a87b22b1f9ed0c90a5d8e9142be829ac2897dd1cd95ba87"
+  },
+  {
+    "path": "raw/055-gpu-stress/spark-d5fe/stress.log",
+    "bytes": 853,
+    "sha256": "fecc6700f8da13f09ad498c1271461afa658d27e57692f3d064e2865e8684702"
+  },
+  {
     "path": "raw/055-stock-partial/spark-44d7/affinity.txt",
     "bytes": 25,
     "sha256": "85b1773579455d36e33073a26f335cb063c845d891e88ddc45072bf526ca3db8"
@@ -1520,6 +1960,281 @@
     "sha256": "487d92a86166b7cf9e82d3645eec0f44c7e66d749983dc312a0a895727540be2"
   },
   {
+    "path": "raw/059-serving-gpu-finish/spark-44d7/container-id.txt",
+    "bytes": 65,
+    "sha256": "1f5d09d8ec246158057a9bb075ffffa201507d18f55f4706a5567bcdcc9d4eaf"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-44d7/finish-control/worker-110.json",
+    "bytes": 74,
+    "sha256": "1f0d2737cd405c4ab160a17250bddfd2a21aeae8078c4b603d8d7ce8d4b2feb2"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-44d7/snapshot-1k.txt",
+    "bytes": 21,
+    "sha256": "d70ba6368edb0cb12658bb96574fcff75c3012c1345202f4350a3c0c955f743a"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-44d7/start.txt",
+    "bytes": 21,
+    "sha256": "29dbd02b45b0eedb335a32aacac63ee82a299d3515aec7f29f9961d877872f2c"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean/bench-manifest.json",
+    "bytes": 7291,
+    "sha256": "21374083a231aab63aa50f4b8f3f29ba0fd8653c29cc3fab79e1782892190716"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean/point-1.json",
+    "bytes": 61,
+    "sha256": "1f188e4811c3fc15e0c005064789a62d4874d0375f7178fe6baefdf60fa97b3f"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean/point-16.json",
+    "bytes": 61,
+    "sha256": "fee39422a08a475dd72534539cda79a74763b1718d8654f339f8e6fd556219eb"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean/point-32.json",
+    "bytes": 61,
+    "sha256": "2c23f8da976448de381796017aa3b9cd6cb015205815252901c453c72031b991"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean/point-4.json",
+    "bytes": 60,
+    "sha256": "b94b39f7df16c07d804e0dff2bd7e49d40c99d9efb0490e7342fd9cc1286cedb"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean/raw.jsonl",
+    "bytes": 3912997,
+    "sha256": "03064c9578dd18f99ab808fe8b24f7b9e980b404861811a8ecb0c5ad069af534"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean/summary.json",
+    "bytes": 5425,
+    "sha256": "4a5e086b2e47faca4eb86d1dd1d3c93ce18b3b0e825900362a02764608b86901"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean/warmup.jsonl",
+    "bytes": 30106,
+    "sha256": "83292776f065d3b12a90bfd885481e79fc14b9fd77e11ae5112d392cc841bf88"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean-8000.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-clean.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial/bench-manifest.json",
+    "bytes": 7288,
+    "sha256": "0e9035198178afb8461d79c836cba0ddafb7de0a4be48895b00f4260f22e104a"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial/point-1.json",
+    "bytes": 61,
+    "sha256": "ed9668746a73ac34564da4824debbd92caf47e104d521669ef98f3b68e925ceb"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial/point-16.json",
+    "bytes": 61,
+    "sha256": "f93c84a89037ab64416baad6f1f0abef6b273c1ac86c315ed7dde071508438f0"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial/point-32.json",
+    "bytes": 61,
+    "sha256": "133817d65112b797205b76d09a5b1befef6d89181343d3f1f90e6dde1120652f"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial/point-4.json",
+    "bytes": 60,
+    "sha256": "4c10f817d707aed396abd8a9f123dd56028b7af41a396607c4a7d4efa3102c70"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial/raw.jsonl",
+    "bytes": 3896053,
+    "sha256": "e368544bca5dc39aa49c8f841bffd1cc4f2b62b21e2b630349b98786cca24e81"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial/summary.json",
+    "bytes": 5416,
+    "sha256": "fefca1350db89a3eed1190fa93ca3b1278884c8aa76202f73c130fb5f2dedcb9"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial/warmup.jsonl",
+    "bytes": 30691,
+    "sha256": "ff7ac050a08c962fee641e9a02114adfba9476c8e8a47d26d0b8ae5883b124d1"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-partial.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress/bench-manifest.json",
+    "bytes": 7286,
+    "sha256": "59d30feead784bd8dce482b2f0c1b1caddfa5b90a53d428be507fe2b8249e557"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress/point-1.json",
+    "bytes": 61,
+    "sha256": "52990891b9426ce6b045ac2c4335b32a3cd4cc17551b129ef8c30c83716c4276"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress/point-16.json",
+    "bytes": 61,
+    "sha256": "082b27df917609d83ac7797ffc28f06bc1b22c3a37566fc4c5839dbf9e817d34"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress/point-32.json",
+    "bytes": 61,
+    "sha256": "9456812c600c5246b3551515997011c992a7c0d7aece0251f70e16d5c394191e"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress/point-4.json",
+    "bytes": 60,
+    "sha256": "0819c7c6a6526c0882bb8745f0f6a7c2c01b9951efb13643df78dad39807c8ce"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress/raw.jsonl",
+    "bytes": 3892162,
+    "sha256": "3cf7f9450dc1fe3ff6743792912f5bad5698471ee3ab3d770d6ea3e6e08d9062"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress/summary.json",
+    "bytes": 5409,
+    "sha256": "6d66baef482e244f5c11a3a2012cacab2b030d0ef14955d9406c58ea250b30fd"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress/warmup.jsonl",
+    "bytes": 32780,
+    "sha256": "ce223e3ff3e0e53b6eea9507218a70e1d8afc1e4e67f511aafc8787988d4949b"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/client-stress.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "73cf4ca3962d168169fab3720d3aacf6140d25cf606708f93759bcf99f94c349"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/finish-control/worker-103.json",
+    "bytes": 74,
+    "sha256": "2cb97bf3f08d185b79fd737d4d5cbda71ffc2fc2226ae9b8d4cc7c0c623c7322"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/prompt-target-1000.txt",
+    "bytes": 5721,
+    "sha256": "5c962a93cb3cb8d791622cbd1dcb01b6f43c42480828c37789aa4c19f9d33a1d"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/prompt-target-8000.txt",
+    "bytes": 47721,
+    "sha256": "1e8241d5c00a73972cde86d2e528297d1ad45332037982c506616760d5b1a9c5"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/server-info.json",
+    "bytes": 43538,
+    "sha256": "e9383cb147bf5e55025f0fa3940a7524323916baa77e53d2fecb68546ec990ed"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/snapshot-1k.txt",
+    "bytes": 21,
+    "sha256": "2ed793ae0e2e68e9f38b6dbca0421cf8473642d642d75dbe91c58157a72c7701"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/start.txt",
+    "bytes": 21,
+    "sha256": "525a23f0b826c29aea7ec6794246bf8a745e41372eabc2c062441a6036fe1eaa"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/validation/responses.jsonl",
+    "bytes": 22093,
+    "sha256": "b0c8c01a709519599de408cd2045fbc7fcbea5df86b6ffde373ab3c1f556157b"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/validation-comparison.json",
+    "bytes": 356,
+    "sha256": "5c5f8e8e34726078e9effa16d72ae9ec1d526ff36123db319c7f41be26077500"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/validation-comparison.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/validation-driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-9773/validation.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-d1d8/container-id.txt",
+    "bytes": 65,
+    "sha256": "67944d29f760a7f842347fbd6aa66023bac377bf4a5b0df2d7045c66010c2a5d"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-d1d8/finish-control/worker-109.json",
+    "bytes": 74,
+    "sha256": "2cb97bf3f08d185b79fd737d4d5cbda71ffc2fc2226ae9b8d4cc7c0c623c7322"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-d1d8/snapshot-1k.txt",
+    "bytes": 21,
+    "sha256": "be91ac9a1207546935593a89d05260cbbc6912b9736f7ec7f76c4df6b2899303"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-d1d8/start.txt",
+    "bytes": 21,
+    "sha256": "0bda595dce33d08acc92ccb1907181057befd728581761e630ce1069ee62ada4"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "df0756f35a3f5d3a8c15d234b63d6d54e940d061c6a89fb7aed2eb6f44e86278"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-d5fe/finish-control/worker-104.json",
+    "bytes": 74,
+    "sha256": "2cb97bf3f08d185b79fd737d4d5cbda71ffc2fc2226ae9b8d4cc7c0c623c7322"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-d5fe/snapshot-1k.txt",
+    "bytes": 21,
+    "sha256": "be91ac9a1207546935593a89d05260cbbc6912b9736f7ec7f76c4df6b2899303"
+  },
+  {
+    "path": "raw/059-serving-gpu-finish/spark-d5fe/start.txt",
+    "bytes": 21,
+    "sha256": "f389b697460a8d9a88e2987810aeb4ab6dc0bda0b4f3eb2fd7200eee43d05470"
+  },
+  {
     "path": "raw/062-stock-redaction/spark-44d7/files.json",
     "bytes": 1283,
     "sha256": "4e5734c281e7549448dd29241c0840b0924c65172138afcc4d50f49af8e75fb8"
@@ -1626,7 +2341,7 @@
   },
   {
     "path": "serving-finish-summary.json",
-    "bytes": 20277,
-    "sha256": "db30d2dd66b76aeca3ba7bbf3f32b3ec692d846091ba61f85d51c4e3b44f07f0"
+    "bytes": 51719,
+    "sha256": "16b0490f910879e0ab60abd47f558fb57308f62fd594feec9ced9eaa90c11657"
   }
 ]
