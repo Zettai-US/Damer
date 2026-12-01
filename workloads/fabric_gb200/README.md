@@ -108,6 +108,29 @@ and compute capability, and refuses to run on anything else, so a run cannot be
 recorded under the wrong platform. Figure labels are taken from that detection,
 never from the profile name.
 
+### Reported read cost
+
+`read_cost.py` prints the 1 MiB read cost per source for the block the paper's
+simulator comparison uses (size suite, 1 MiB object, host consumer, bulk
+policy), reading the two sealed campaigns directly:
+
+```bash
+python3 workloads/fabric_gb200/read_cost.py
+```
+
+```text
+source       campaigns  requests    campaign    pooled       p10  (us)
+simulator           48       192     1282.13   1284.42   1256.89
+cxl-node1           48       192       21.73     20.76     17.81
+dram-node0          48       192       19.23     18.62     17.32
+```
+
+`campaign` is the median over campaigns of each campaign's median request read,
+`pooled` is the median over all served requests, and `p10` is the median over
+campaigns of each campaign's 10th-percentile read. The expander and DRAM values
+agree across the three summaries to within 1.1 us; the simulator value, where
+the executor adds a per-byte cost, agrees to within 1.5 percent.
+
 ## GB200 readiness
 
 `check_gb200_readiness.sh` records what can be shown without the hardware
