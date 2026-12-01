@@ -127,9 +127,11 @@ dram-node0          48       192       19.23     18.62     17.32
 
 `campaign` is the median over campaigns of each campaign's median request read,
 `pooled` is the median over all served requests, and `p10` is the median over
-campaigns of each campaign's 10th-percentile read. The expander and DRAM values
-agree across the three summaries to within 1.1 us; the simulator value, where
-the executor adds a per-byte cost, agrees to within 1.5 percent.
+campaigns of each campaign's 10th-percentile read. Across the three summaries
+the DRAM value spans 1.9 us, the expander value 3.9 us, and the simulator value
+27.5 us (2.1 percent of its 1.28 ms). The paper's 1 MiB read costs for the two
+hardware tiers fall inside that spread; its simulator value is within 1.1
+percent of the campaign median.
 
 ## GB200 readiness
 
