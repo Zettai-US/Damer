@@ -1,0 +1,711 @@
+{
+  "groups": [
+    {
+      "host": "spark-44d7",
+      "policy": "direct",
+      "bytes": 4,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 214.39856,
+      "runtime_ns_per_call_min": 214.15904,
+      "runtime_ns_per_call_max": 214.65328,
+      "loop_ns_per_call_median": 257.32377,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-44d7",
+      "policy": "direct",
+      "bytes": 8192,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 214.26688,
+      "runtime_ns_per_call_min": 214.10016,
+      "runtime_ns_per_call_max": 214.68,
+      "loop_ns_per_call_median": 257.12217,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-44d7",
+      "policy": "direct",
+      "bytes": 16384,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.85584,
+      "runtime_ns_per_call_min": 216.65632,
+      "runtime_ns_per_call_max": 216.9544,
+      "loop_ns_per_call_median": 259.73433,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-44d7",
+      "policy": "direct",
+      "bytes": 65536,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 217.02848,
+      "runtime_ns_per_call_min": 216.7168,
+      "runtime_ns_per_call_max": 217.60288,
+      "loop_ns_per_call_median": 259.96809,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-44d7",
+      "policy": "size-tiered",
+      "bytes": 4,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 221.13936,
+      "runtime_ns_per_call_min": 221.0576,
+      "runtime_ns_per_call_max": 221.23984,
+      "loop_ns_per_call_median": 265.75433,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-44d7",
+      "policy": "size-tiered",
+      "bytes": 8192,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 221.1216,
+      "runtime_ns_per_call_min": 221.07696,
+      "runtime_ns_per_call_max": 221.44432,
+      "loop_ns_per_call_median": 265.83721,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-44d7",
+      "policy": "size-tiered",
+      "bytes": 16384,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.75728,
+      "runtime_ns_per_call_min": 216.64256,
+      "runtime_ns_per_call_max": 217.06128,
+      "loop_ns_per_call_median": 261.4817,
+      "direct": 0,
+      "chunked": 500000,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        1
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-44d7",
+      "policy": "size-tiered",
+      "bytes": 65536,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.7824,
+      "runtime_ns_per_call_min": 216.60608,
+      "runtime_ns_per_call_max": 218.4384,
+      "loop_ns_per_call_median": 261.53369,
+      "direct": 0,
+      "chunked": 500000,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        1
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-9773",
+      "policy": "direct",
+      "bytes": 4,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 215.46304,
+      "runtime_ns_per_call_min": 215.3192,
+      "runtime_ns_per_call_max": 215.58064,
+      "loop_ns_per_call_median": 259.99001,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-9773",
+      "policy": "direct",
+      "bytes": 8192,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 215.31408,
+      "runtime_ns_per_call_min": 215.21984,
+      "runtime_ns_per_call_max": 215.86432,
+      "loop_ns_per_call_median": 259.83064,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-9773",
+      "policy": "direct",
+      "bytes": 16384,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 217.7832,
+      "runtime_ns_per_call_min": 217.73696,
+      "runtime_ns_per_call_max": 217.99856,
+      "loop_ns_per_call_median": 262.37899,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-9773",
+      "policy": "direct",
+      "bytes": 65536,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 217.664,
+      "runtime_ns_per_call_min": 217.65232,
+      "runtime_ns_per_call_max": 217.79008,
+      "loop_ns_per_call_median": 262.18779,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-9773",
+      "policy": "size-tiered",
+      "bytes": 4,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 221.16304,
+      "runtime_ns_per_call_min": 221.02368,
+      "runtime_ns_per_call_max": 221.49168,
+      "loop_ns_per_call_median": 263.99053,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-9773",
+      "policy": "size-tiered",
+      "bytes": 8192,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 221.06544,
+      "runtime_ns_per_call_min": 221.04928,
+      "runtime_ns_per_call_max": 221.13472,
+      "loop_ns_per_call_median": 263.88685,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-9773",
+      "policy": "size-tiered",
+      "bytes": 16384,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.82544,
+      "runtime_ns_per_call_min": 216.78416,
+      "runtime_ns_per_call_max": 217.95328,
+      "loop_ns_per_call_median": 256.92261,
+      "direct": 0,
+      "chunked": 500000,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        1
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-9773",
+      "policy": "size-tiered",
+      "bytes": 65536,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.73232,
+      "runtime_ns_per_call_min": 216.6696,
+      "runtime_ns_per_call_max": 216.88608,
+      "loop_ns_per_call_median": 256.94229,
+      "direct": 0,
+      "chunked": 500000,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        1
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d1d8",
+      "policy": "direct",
+      "bytes": 4,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 214.524,
+      "runtime_ns_per_call_min": 214.31216,
+      "runtime_ns_per_call_max": 215.28608,
+      "loop_ns_per_call_median": 257.23447,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d1d8",
+      "policy": "direct",
+      "bytes": 8192,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 214.5888,
+      "runtime_ns_per_call_min": 214.29728,
+      "runtime_ns_per_call_max": 214.75776,
+      "loop_ns_per_call_median": 257.37143,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d1d8",
+      "policy": "direct",
+      "bytes": 16384,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.94544,
+      "runtime_ns_per_call_min": 216.84528,
+      "runtime_ns_per_call_max": 217.13632,
+      "loop_ns_per_call_median": 259.83352,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d1d8",
+      "policy": "direct",
+      "bytes": 65536,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.85728,
+      "runtime_ns_per_call_min": 216.62992,
+      "runtime_ns_per_call_max": 217.06512,
+      "loop_ns_per_call_median": 259.75897,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d1d8",
+      "policy": "size-tiered",
+      "bytes": 4,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 221.10432,
+      "runtime_ns_per_call_min": 220.9024,
+      "runtime_ns_per_call_max": 221.88576,
+      "loop_ns_per_call_median": 265.82123,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d1d8",
+      "policy": "size-tiered",
+      "bytes": 8192,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 220.90528,
+      "runtime_ns_per_call_min": 220.82112,
+      "runtime_ns_per_call_max": 221.37696,
+      "loop_ns_per_call_median": 265.72779,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d1d8",
+      "policy": "size-tiered",
+      "bytes": 16384,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.74864,
+      "runtime_ns_per_call_min": 216.62576,
+      "runtime_ns_per_call_max": 217.5592,
+      "loop_ns_per_call_median": 261.30377,
+      "direct": 0,
+      "chunked": 500000,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        1
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d1d8",
+      "policy": "size-tiered",
+      "bytes": 65536,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.61088,
+      "runtime_ns_per_call_min": 216.53536,
+      "runtime_ns_per_call_max": 217.05696,
+      "loop_ns_per_call_median": 261.28729,
+      "direct": 0,
+      "chunked": 500000,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        1
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d5fe",
+      "policy": "direct",
+      "bytes": 4,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 214.23184,
+      "runtime_ns_per_call_min": 214.064,
+      "runtime_ns_per_call_max": 215.13744,
+      "loop_ns_per_call_median": 257.05096,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d5fe",
+      "policy": "direct",
+      "bytes": 8192,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 214.17552,
+      "runtime_ns_per_call_min": 214.10672,
+      "runtime_ns_per_call_max": 214.3424,
+      "loop_ns_per_call_median": 256.93224,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d5fe",
+      "policy": "direct",
+      "bytes": 16384,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.57952,
+      "runtime_ns_per_call_min": 216.54096,
+      "runtime_ns_per_call_max": 283.41632,
+      "loop_ns_per_call_median": 259.40219,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d5fe",
+      "policy": "direct",
+      "bytes": 65536,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.71104,
+      "runtime_ns_per_call_min": 216.5136,
+      "runtime_ns_per_call_max": 216.88944,
+      "loop_ns_per_call_median": 259.48235,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d5fe",
+      "policy": "size-tiered",
+      "bytes": 4,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 221.37376,
+      "runtime_ns_per_call_min": 221.31984,
+      "runtime_ns_per_call_max": 221.67424,
+      "loop_ns_per_call_median": 263.53934,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d5fe",
+      "policy": "size-tiered",
+      "bytes": 8192,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 221.3592,
+      "runtime_ns_per_call_min": 221.2976,
+      "runtime_ns_per_call_max": 221.46112,
+      "loop_ns_per_call_median": 263.42238,
+      "direct": 500000,
+      "chunked": 0,
+      "priorities": [
+        10
+      ],
+      "paths": [
+        0
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d5fe",
+      "policy": "size-tiered",
+      "bytes": 16384,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.8712,
+      "runtime_ns_per_call_min": 216.8496,
+      "runtime_ns_per_call_max": 216.87664,
+      "loop_ns_per_call_median": 258.95178,
+      "direct": 0,
+      "chunked": 500000,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        1
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    },
+    {
+      "host": "spark-d5fe",
+      "policy": "size-tiered",
+      "bytes": 65536,
+      "trials": 5,
+      "calls": 500000,
+      "runtime_ns_per_call_median": 216.99728,
+      "runtime_ns_per_call_min": 216.81328,
+      "runtime_ns_per_call_max": 217.08,
+      "loop_ns_per_call_median": 258.98954,
+      "direct": 0,
+      "chunked": 500000,
+      "priorities": [
+        2
+      ],
+      "paths": [
+        1
+      ],
+      "chunk_bytes": [
+        8192
+      ]
+    }
+  ],
+  "observations": 160,
+  "definition": "runtime_ns is the recorded bracket around descriptor-policy calls; loop_ns also includes probe-loop bookkeeping",
+  "priority_scope": "Recorded decision values; one outstanding descriptor per forwarding core"
+}

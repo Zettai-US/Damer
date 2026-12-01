@@ -1,8 +1,8 @@
 [
   {
     "path": "README.md",
-    "bytes": 2771,
-    "sha256": "a829de091e3e7efd9367b1415cf468bfb796b5271a3dae608c72df1df30d95f0"
+    "bytes": 3464,
+    "sha256": "bfb2f7c6612cf87c8ccac899d36d49b03411e928f5050941e8731debed523938"
   },
   {
     "path": "direct/e2-summary.csv",
@@ -33,6 +33,11 @@
     "path": "disabled-analysis.log",
     "bytes": 0,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "policy-probes.json",
+    "bytes": 15496,
+    "sha256": "bed8f2f84238b0ed947c3cb80637025a8eb39d2fdb10ee7d7103893a4bee6d98"
   },
   {
     "path": "raw/032-serving-image-stage/spark-44d7/image.status",
