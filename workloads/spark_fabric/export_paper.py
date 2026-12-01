@@ -127,7 +127,7 @@ def export(source, e0_source, output, extension_source=None, finish_source=None)
                     scope='Archived completed observations; exported figures and tables perform no execution.',
                     excluded='Failed, partial, unpaired and unavailable comparisons.',
                     e0_trials=report['e0_trials'], e1_completed_pairs=report['e1_completed_pairs'],
-                    e2_complete_loops=report['e2_complete_loops'])
+                    e2_complete_loops=report['e2_complete_loops'] + (len(extension['observations']) if extension_source else 0))
     (output / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
 
 
