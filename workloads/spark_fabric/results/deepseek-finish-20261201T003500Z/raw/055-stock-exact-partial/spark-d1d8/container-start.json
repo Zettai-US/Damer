@@ -1,0 +1,208 @@
+[
+    {
+        "Id": "9e1b9d52187730a9fec28590f42228ea61564fcd265aee6874e6bacb1f7d8e9a",
+        "Created": "2026-12-01T01:35:53.569109398Z",
+        "Path": "bash",
+        "Args": [
+            "-c",
+            "\nset +e\ndate -u +%FT%TZ > /out/start.txt\ngrep Cpus_allowed_list /proc/self/status > /out/affinity.txt\nstress-ng --cpu 20 --cpu-method matrixprod --timeout 1200s --metrics-brief > /out/stress.log 2>&1\nprintf \"%s\\n\" \"$?\" > /out/status\ndate -u +%FT%TZ > /out/end.txt\n"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 1551655,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-01T01:35:53.636318091Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "ResolvConfPath": "/var/lib/docker/containers/9e1b9d52187730a9fec28590f42228ea61564fcd265aee6874e6bacb1f7d8e9a/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/9e1b9d52187730a9fec28590f42228ea61564fcd265aee6874e6bacb1f7d8e9a/hostname",
+        "HostsPath": "/var/lib/docker/containers/9e1b9d52187730a9fec28590f42228ea61564fcd265aee6874e6bacb1f7d8e9a/hosts",
+        "LogPath": "/var/lib/docker/containers/9e1b9d52187730a9fec28590f42228ea61564fcd265aee6874e6bacb1f7d8e9a/9e1b9d52187730a9fec28590f42228ea61564fcd265aee6874e6bacb1f7d8e9a-json.log",
+        "Name": "/damer-serving-stress",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/yunwei37/damer-exp/results/055-stock-exact-partial/spark-d1d8:/out"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "bridge",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 536870912,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "10-19",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 1073741824,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": [],
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "9e1b9d52187730a9fec28590f42228ea61564fcd265aee6874e6bacb1f7d8e9a",
+                "LowerDir": "/var/lib/docker/overlay2/2fb1e94cbf96da1efd0dd6bf63adc31540fe26e41b5ec65d90b8a2a86354804d-init/diff:/var/lib/docker/overlay2/qcjmwok2sdf13f86ach9jcvrc/diff:/var/lib/docker/overlay2/jrbwak08k12kfutfw79hc18gs/diff:/var/lib/docker/overlay2/c366be9e61e0401ae82d98df4d7f076412635e3b424400ab0f4a210a94ae8735/diff",
+                "MergedDir": "/var/lib/docker/overlay2/2fb1e94cbf96da1efd0dd6bf63adc31540fe26e41b5ec65d90b8a2a86354804d/merged",
+                "UpperDir": "/var/lib/docker/overlay2/2fb1e94cbf96da1efd0dd6bf63adc31540fe26e41b5ec65d90b8a2a86354804d/diff",
+                "WorkDir": "/var/lib/docker/overlay2/2fb1e94cbf96da1efd0dd6bf63adc31540fe26e41b5ec65d90b8a2a86354804d/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/yunwei37/damer-exp/results/055-stock-exact-partial/spark-d1d8",
+                "Destination": "/out",
+                "Mode": "",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "9e1b9d521877",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "HOST=spark-d1d8",
+                "ARM=stock-exact",
+                "MODE=partial",
+                "PATH=/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "DEBIAN_FRONTEND=noninteractive",
+                "LD_LIBRARY_PATH=/usr/local/cuda/lib64:/usr/local/cuda-13.0/lib64"
+            ],
+            "Cmd": [
+                "-c",
+                "\nset +e\ndate -u +%FT%TZ > /out/start.txt\ngrep Cpus_allowed_list /proc/self/status > /out/affinity.txt\nstress-ng --cpu 20 --cpu-method matrixprod --timeout 1200s --metrics-brief > /out/stress.log 2>&1\nprintf \"%s\\n\" \"$?\" > /out/status\ndate -u +%FT%TZ > /out/end.txt\n"
+            ],
+            "Image": "damer-exp:24.04",
+            "Volumes": null,
+            "WorkingDir": "/repo",
+            "Entrypoint": [
+                "bash"
+            ],
+            "Labels": {
+                "org.opencontainers.image.version": "24.04"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "7441d595ca63f38facb6452cdadf20f77831517fd5dd754f8206664a8ab43bc5",
+            "SandboxKey": "/var/run/docker/netns/7441d595ca63",
+            "Ports": {},
+            "Networks": {
+                "bridge": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": null,
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "aed6ab3b313b1be09bcec575883c71aaa9f40698fc097873b3b74362a48f6543",
+                    "EndpointID": "3c3300d48884d0801ed3f7f1a558535482657559a2eeeae4afc01674a4cac7db",
+                    "Gateway": "172.17.0.1",
+                    "IPAddress": "172.17.0.2",
+                    "MacAddress": "ee:e6:4a:37:04:16",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": null
+                }
+            }
+        }
+    }
+]

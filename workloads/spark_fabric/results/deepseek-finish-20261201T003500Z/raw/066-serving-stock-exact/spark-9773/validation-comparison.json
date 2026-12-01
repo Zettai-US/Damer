@@ -1,0 +1,14 @@
+{
+  "cases": 8,
+  "exact_match": true,
+  "case_matches": {
+    "cap-1": true,
+    "cap-5": true,
+    "cap-6": true,
+    "cap-7": true,
+    "cap-255": true,
+    "cap-256": true,
+    "forced-eos-3": true,
+    "forced-eos-7": true
+  }
+}
