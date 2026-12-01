@@ -1,0 +1,50 @@
+[1/27] Building CXX object CMakeFiles/policy_probe.dir/policy_probe.cpp.o
+[2/27] Linking CXX executable policy_probe
+[3/27] Building CXX object bpftime/spdlog/CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o
+[4/27] Building CXX object bpftime/spdlog/CMakeFiles/spdlog.dir/src/color_sinks.cpp.o
+[5/27] Building CXX object bpftime/spdlog/CMakeFiles/spdlog.dir/src/file_sinks.cpp.o
+[6/27] Building CXX object bpftime/spdlog/CMakeFiles/spdlog.dir/src/cfg.cpp.o
+[7/27] Building CXX object bpftime/spdlog/CMakeFiles/spdlog.dir/src/async.cpp.o
+[8/27] Creating directories for 'ubpf'
+[9/27] No download step for 'ubpf'
+[10/27] No update step for 'ubpf'
+[11/27] No patch step for 'ubpf'
+[12/27] Performing configure step for 'ubpf'
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Looking for pow in m
+-- Looking for pow in m - found
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /repo/build/spark-fabric/bpftime/compat/ubpf-vm/ubpf
+[13/27] Performing build step for 'ubpf'
+[1/6] Building C object vm/CMakeFiles/ubpf.dir/ubpf_jit.c.o
+[2/6] Building C object vm/CMakeFiles/ubpf.dir/ubpf_loader.c.o
+[3/6] Building C object vm/CMakeFiles/ubpf.dir/ubpf_jit_arm64.c.o
+[4/6] Building C object vm/CMakeFiles/ubpf.dir/ubpf_vm.c.o
+[5/6] Building C object vm/CMakeFiles/ubpf.dir/ubpf_jit_x86_64.c.o
+[6/6] Linking C static library lib/libubpf.a
+[14/27] No install step for 'ubpf'
+[15/27] Completed 'ubpf'
+[16/27] Building CXX object CMakeFiles/damer_policy.dir/descriptor_policy.cpp.o
+[17/27] Building CXX object bpftime/spdlog/CMakeFiles/spdlog.dir/src/spdlog.cpp.o
+[18/27] Building CXX object bpftime/vm-core/CMakeFiles/bpftime_vm.dir/src/ebpf-vm.cpp.o
+[19/27] Building CXX object bpftime/spdlog/CMakeFiles/spdlog.dir/src/bundled_fmtlib_format.cpp.o
+[20/27] Linking CXX static library bpftime/spdlog/libspdlog.a
+[21/27] Building CUDA object CMakeFiles/pipeline_decode.dir/pipeline_decode.cu.o
+[22/27] Linking CUDA executable CMakeFiles/pipeline_decode.dir/cmake_device_link.o
+[23/27] Linking CUDA executable pipeline_decode
+[24/27] Building CXX object bpftime/compat/ubpf-vm/CMakeFiles/bpftime_ubpf_vm_obj.dir/compat_ubpf.cpp.o
+[25/27] Linking CXX static library bpftime/compat/ubpf-vm/libbpftime_ubpf_vm.a
+[26/27] Linking CXX static library bpftime/vm-core/libbpftime_vm.a
+[27/27] Linking CXX shared library libdamer_policy.so

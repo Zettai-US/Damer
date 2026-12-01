@@ -1,0 +1,13 @@
+make: Entering directory '/repo/build/spark-fabric/_deps/nccl-src/contrib/nccl_ep'
+NVCC_GENCODE is -gencode=arch=compute_121,code=sm_121
+Compiling nccl_ep.cc
+Compiling device/low_latency.cu
+Compiling device/hybridep_adapter.cu
+Installing include/nccl_ep.h
+Installing include/common.hpp
+Compiling  ep_test.cu                          > /repo/build/spark-fabric/nccl/test/nccl_ep/ep_test.o
+Device linking
+Creating library /repo/build/spark-fabric/nccl/lib/libnccl_ep.a
+Creating shared library /repo/build/spark-fabric/nccl/lib/libnccl_ep.so
+Linking    /repo/build/spark-fabric/nccl/test/nccl_ep/ep_test.o > /repo/build/spark-fabric/nccl/test/nccl_ep/ep_test
+make: Leaving directory '/repo/build/spark-fabric/_deps/nccl-src/contrib/nccl_ep'

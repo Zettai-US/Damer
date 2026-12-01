@@ -1,0 +1,63 @@
+{
+  "expert_backend": "cublas",
+  "hosts": [
+    "spark-9773",
+    "spark-d1d8",
+    "spark-44d7",
+    "spark-d5fe"
+  ],
+  "layers_per_stage": 15,
+  "microbatches": 4,
+  "samples": 5,
+  "interference": "clean",
+  "transport": "rc",
+  "links": [
+    [
+      "10.100.2.2",
+      "10.100.2.1"
+    ],
+    [
+      "10.100.4.2",
+      "10.100.4.1"
+    ],
+    [
+      "10.100.6.2",
+      "10.100.6.1"
+    ],
+    [
+      "10.100.0.1",
+      "10.100.0.2"
+    ]
+  ],
+  "cases": [
+    {
+      "batch_per_microbatch": 1,
+      "mode": "d"
+    },
+    {
+      "batch_per_microbatch": 4,
+      "mode": "d"
+    },
+    {
+      "batch_per_microbatch": 16,
+      "mode": "d"
+    },
+    {
+      "batch_per_microbatch": 64,
+      "mode": "d"
+    }
+  ],
+  "stage": 2,
+  "incoming": {
+    "local": "10.100.4.1",
+    "peer": "10.100.4.2",
+    "device": "rocep1s0f1",
+    "interface": "enp1s0f1np1"
+  },
+  "outgoing": {
+    "local": "10.100.6.2",
+    "peer": "10.100.6.1",
+    "device": "rocep1s0f0",
+    "interface": "enp1s0f0np0"
+  }
+}

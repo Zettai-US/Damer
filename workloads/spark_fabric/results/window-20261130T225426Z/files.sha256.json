@@ -1,0 +1,4557 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 2771,
+    "sha256": "a829de091e3e7efd9367b1415cf468bfb796b5271a3dae608c72df1df30d95f0"
+  },
+  {
+    "path": "direct/e2-summary.csv",
+    "bytes": 1705,
+    "sha256": "35de2d42bc3b89920ece1619727ed8ebbe0d3433f6108232e564f63081454756"
+  },
+  {
+    "path": "direct/e2-summary.json",
+    "bytes": 33294,
+    "sha256": "deab1497227fd2581a77efb39810ead303ee81269c4afb84e3942eacc98d1983"
+  },
+  {
+    "path": "direct-analysis.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "disabled/e2-summary.csv",
+    "bytes": 6253,
+    "sha256": "1a4abbc0ae74c9341f2b6e4c81b46cdd73204f0bb1ff7e9567c01a300232d9a8"
+  },
+  {
+    "path": "disabled/e2-summary.json",
+    "bytes": 182075,
+    "sha256": "1a39122372c363555bef84c303aca7306ecd2c69148c63df40570bc2ba453da0"
+  },
+  {
+    "path": "disabled-analysis.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-44d7/image.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-44d7/pull.log",
+    "bytes": 10417,
+    "sha256": "72511d9441fe56d059107655ae366ee0016300bc12dce1defc475abd680e6f40"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-44d7/pull.pid",
+    "bytes": 8,
+    "sha256": "5a7cc4a0b24c09638caf52e74b62aa2fa4f306b88066d384d1d4ee6253e6c511"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-9773/image.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-9773/pull.log",
+    "bytes": 10301,
+    "sha256": "e23d7342cfeedeb146d2a3c3b9abb664a79a850381f84032055de3710dc6f6c6"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-9773/pull.pid",
+    "bytes": 7,
+    "sha256": "3c020693babfdb13209ac96854c535866e0c9f8782a105ad17cadac125d3c356"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-d1d8/image.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-d1d8/pull.log",
+    "bytes": 10473,
+    "sha256": "516bac40c0d2cba2be414271a390dbc2df9428d0fc0f25a016e0e892162e7519"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-d1d8/pull.pid",
+    "bytes": 8,
+    "sha256": "7f0e5b6b7cd752670207dce036b7a78bbc9998e85a48d2e1f22d3a034980baab"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-d5fe/image.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-d5fe/pull.log",
+    "bytes": 8895,
+    "sha256": "0c6c932305e03a58ce34e50e65408e57da34e5aa70c4b8fa3ba8b119de6655be"
+  },
+  {
+    "path": "raw/032-serving-image-stage/spark-d5fe/pull.pid",
+    "bytes": 7,
+    "sha256": "1c22f86f053a636b00a4bb0efbc9b66b4c7ea308c2887a911a2dab573355984a"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/container-id.txt",
+    "bytes": 65,
+    "sha256": "b3a059608f033ec85da67540462f411af2da6eeb522c11292d5622cb84b9ebff"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/e2/build.log",
+    "bytes": 2809,
+    "sha256": "87feba27ef4fec6495d0cd84f59cd78e7fd06a76ed63dbb1be58d5980e199290"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/e2/configure.log",
+    "bytes": 531,
+    "sha256": "e183101ee261a361ec313b8144e08ab376fcc0943ef8c6daf59cf7fa0fa9e1e6"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/e2/policy-direct-build.log",
+    "bytes": 73,
+    "sha256": "4140916cf1f77c1858d16200999a94089ac575070d7b41430b1dcc9c31bba34e"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/e2/runtime-sources.log",
+    "bytes": 683,
+    "sha256": "a5cc8687e0e7a526215f5a2c23ee2035e2f1320a3ea48322547352ee30ef6061"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/e2.status",
+    "bytes": 4,
+    "sha256": "743c7850cccfba5e53a9002663ec1ddd1079315a98bdbfdde10e6044f56abefe"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/end.txt",
+    "bytes": 21,
+    "sha256": "8e120f7c27463133654a6fb62235e5acebde68c649eb0e672bc250095ba313e4"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/other-containers.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/prepare.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/start.txt",
+    "bytes": 21,
+    "sha256": "87eebceef2f8a820c31ddb0f7c4b994bf95ef38ba27e9c8941783b9aa86ab34c"
+  },
+  {
+    "path": "raw/033-window-build/spark-44d7/worker.status",
+    "bytes": 4,
+    "sha256": "743c7850cccfba5e53a9002663ec1ddd1079315a98bdbfdde10e6044f56abefe"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "6d2fddb801b87bf132ec0d89d7f92a56f3b3af7ef69796e43a8632aa6af1d4d2"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/e2/build.log",
+    "bytes": 22,
+    "sha256": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/e2/configure.log",
+    "bytes": 215,
+    "sha256": "f14af7ad0e41c66c3fc8a126580405a253874741e3e243cad0b5f0b7a5a28199"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/e2/policy-direct-build.log",
+    "bytes": 73,
+    "sha256": "4140916cf1f77c1858d16200999a94089ac575070d7b41430b1dcc9c31bba34e"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/e2/runtime-sources.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/e2.status",
+    "bytes": 4,
+    "sha256": "743c7850cccfba5e53a9002663ec1ddd1079315a98bdbfdde10e6044f56abefe"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/end.txt",
+    "bytes": 21,
+    "sha256": "03549b0073e38249df04abc6b71a94c391a523cb4116c164418b362b18770444"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/nccl/nccl-artifacts.sha256",
+    "bytes": 342,
+    "sha256": "468ca18993faa9cf005c588c2365c0ac7687faa14c1a9785acf19add3b7cdf04"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/nccl/nccl-build.log",
+    "bytes": 12844,
+    "sha256": "10f7e969354c4ad3d965ca89499857530a01c529d0295758e8bb78a818827619"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/nccl/nccl-ep-build.log",
+    "bytes": 738,
+    "sha256": "0f0da6b6e52f2983aa4aee71f44bb810f82c5d0df42e5c2db6c466d133e57c93"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/nccl/nccl-source.json",
+    "bytes": 184,
+    "sha256": "ac62354ce43ef35b1bf0d3429792c3e3ea6d451477f52f26b9a98f683d56f506"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/nccl-driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/nccl.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/other-containers.txt",
+    "bytes": 57,
+    "sha256": "52be1999414d600adefb9bf47a83293301fad45c6eda6e266ae6a197425edcc8"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/packages.log",
+    "bytes": 20739,
+    "sha256": "f86f28520a9f34c507d94588199526093749051e769051216f94b2de190aa40f"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/prepare.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/start.txt",
+    "bytes": 21,
+    "sha256": "afb2053990322472620112084043bda9f0f912d6ccb0d4f455b50a13d9aae7c1"
+  },
+  {
+    "path": "raw/033-window-build/spark-9773/worker.status",
+    "bytes": 4,
+    "sha256": "743c7850cccfba5e53a9002663ec1ddd1079315a98bdbfdde10e6044f56abefe"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/container-id.txt",
+    "bytes": 65,
+    "sha256": "bcf16a63b0f791337613b517da9e7ec3fcb23346baec3f22fced10410f7fc95f"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/e2/build.log",
+    "bytes": 2809,
+    "sha256": "44cd7b2283962e5a640e4a6d5d8909187994b878b25e7289efbe90ef2b3ff83e"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/e2/configure.log",
+    "bytes": 531,
+    "sha256": "84b62684dcbc7b0c7e799b881cbf399486ad355f461c31c6343b65612f0634f2"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/e2/policy-direct-build.log",
+    "bytes": 73,
+    "sha256": "4140916cf1f77c1858d16200999a94089ac575070d7b41430b1dcc9c31bba34e"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/e2/runtime-sources.log",
+    "bytes": 683,
+    "sha256": "a5cc8687e0e7a526215f5a2c23ee2035e2f1320a3ea48322547352ee30ef6061"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/e2.status",
+    "bytes": 4,
+    "sha256": "743c7850cccfba5e53a9002663ec1ddd1079315a98bdbfdde10e6044f56abefe"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/end.txt",
+    "bytes": 21,
+    "sha256": "595f8d2843d59b0aee071d35182ddf58beae8f0a8243d954cdc49088af8e32ae"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/other-containers.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/prepare.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/start.txt",
+    "bytes": 21,
+    "sha256": "87eebceef2f8a820c31ddb0f7c4b994bf95ef38ba27e9c8941783b9aa86ab34c"
+  },
+  {
+    "path": "raw/033-window-build/spark-d1d8/worker.status",
+    "bytes": 4,
+    "sha256": "743c7850cccfba5e53a9002663ec1ddd1079315a98bdbfdde10e6044f56abefe"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "887b74edc4f109eb496437222b18319e03ecf80cb017f84cb48c953b692ed8f8"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/e2/build.log",
+    "bytes": 22,
+    "sha256": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/e2/configure.log",
+    "bytes": 215,
+    "sha256": "f14af7ad0e41c66c3fc8a126580405a253874741e3e243cad0b5f0b7a5a28199"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/e2/policy-direct-build.log",
+    "bytes": 73,
+    "sha256": "4140916cf1f77c1858d16200999a94089ac575070d7b41430b1dcc9c31bba34e"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/e2/runtime-sources.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/e2.status",
+    "bytes": 4,
+    "sha256": "743c7850cccfba5e53a9002663ec1ddd1079315a98bdbfdde10e6044f56abefe"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/end.txt",
+    "bytes": 21,
+    "sha256": "97d52f47ebd86c6725f4a188279445ad2779dc2b7e6bfedef54e6bdd593e4e90"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/nccl/nccl-artifacts.sha256",
+    "bytes": 342,
+    "sha256": "021e486b735a8056c61b28840501b9f9774c7821e3aef7682027e25c0acf4a9b"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/nccl/nccl-build.log",
+    "bytes": 13414,
+    "sha256": "a05e7b0246c12269a9061f7d98afdc17c93732b76614a1a3b87b222d47443667"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/nccl/nccl-ep-build.log",
+    "bytes": 738,
+    "sha256": "0f0da6b6e52f2983aa4aee71f44bb810f82c5d0df42e5c2db6c466d133e57c93"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/nccl/nccl-source.json",
+    "bytes": 184,
+    "sha256": "ac62354ce43ef35b1bf0d3429792c3e3ea6d451477f52f26b9a98f683d56f506"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/nccl-driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/nccl.status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/other-containers.txt",
+    "bytes": 57,
+    "sha256": "52be1999414d600adefb9bf47a83293301fad45c6eda6e266ae6a197425edcc8"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/packages.log",
+    "bytes": 20739,
+    "sha256": "3b6bbbde85be2a7c05d910bd6f1ee7523ec7aea843aa753e632de6054cfc87ea"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/prepare.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/start.txt",
+    "bytes": 21,
+    "sha256": "87eebceef2f8a820c31ddb0f7c4b994bf95ef38ba27e9c8941783b9aa86ab34c"
+  },
+  {
+    "path": "raw/033-window-build/spark-d5fe/worker.status",
+    "bytes": 4,
+    "sha256": "743c7850cccfba5e53a9002663ec1ddd1079315a98bdbfdde10e6044f56abefe"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-44d7/container-id.txt",
+    "bytes": 65,
+    "sha256": "9a2836041629ea20333af84b89eb8ac6c0d6570f660be2fb89fd54779fe8eec6"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-44d7/packages.log",
+    "bytes": 6908,
+    "sha256": "796cabb66cefe1117819f485d44a33f0ea3545a0296e53c8b641bb560ca8adc6"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-44d7/policy-direct-build.log",
+    "bytes": 81,
+    "sha256": "326ade31e8807220dfae0d23ef96b7fb5cb27c3ab0c6509123594174308bf401"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "06592e3ae3b54efffa89fdceb0addb1ef2aebc71bb17f49df18f85e4cf207edb"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-9773/packages.log",
+    "bytes": 6909,
+    "sha256": "3960ce3e90b09d11d526cb38679f81eeb442eaa4636adecd2c8538deffe79073"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-9773/policy-direct-build.log",
+    "bytes": 81,
+    "sha256": "326ade31e8807220dfae0d23ef96b7fb5cb27c3ab0c6509123594174308bf401"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-d1d8/container-id.txt",
+    "bytes": 65,
+    "sha256": "e2c0b434b091c7729413d9081c8e764ee48e251746dfdefab22c8c57c871ddca"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-d1d8/packages.log",
+    "bytes": 6908,
+    "sha256": "69be48c7000a89abc852e62372c7bbdd5a642c8820ebe2beb2570d7ceca2976a"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-d1d8/policy-direct-build.log",
+    "bytes": 81,
+    "sha256": "326ade31e8807220dfae0d23ef96b7fb5cb27c3ab0c6509123594174308bf401"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "870fd683228cd1f21d8a23deea41c169e651e4a9b98d5da361b9ec071cac4419"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-d5fe/packages.log",
+    "bytes": 6909,
+    "sha256": "5b3f3e8afabd283d396d9f75bf7171ef53a91c2a5181d1100ab3fae67d0b5285"
+  },
+  {
+    "path": "raw/034-policy-prepare/spark-d5fe/policy-direct-build.log",
+    "bytes": 81,
+    "sha256": "326ade31e8807220dfae0d23ef96b7fb5cb27c3ab0c6509123594174308bf401"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/artifacts.sha256",
+    "bytes": 420,
+    "sha256": "30f9c4f4f75594f47541a08b8d3d8193f43da3df43b518bb5a8467c9d7d85425"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/container-id.txt",
+    "bytes": 65,
+    "sha256": "dec2c33d6418c7e5fba8f92a5dcad8fb97e2dfc5fe837890f68e7abffe9b9100"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/packages.log",
+    "bytes": 8797,
+    "sha256": "7b19f0f25d79f8b65c82ea64343c58c9bbd226a2ac60a2944e2cadf10af0146d"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/policy-direct-build.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/policy-size-tiered-build.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/probe-direct/raw.jsonl",
+    "bytes": 3665,
+    "sha256": "c438a5aeb6d89fbc655693d21d108f26b8c74beb75c479b044c48bdc344d7dda"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/probe-direct/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/probe-size-tiered/raw.jsonl",
+    "bytes": 3665,
+    "sha256": "40c860071612d5b6cb6f58caab4f6e8fbf426cb6371aacf1369e5068a8f3bc34"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/probe-size-tiered/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-44d7/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/artifacts.sha256",
+    "bytes": 420,
+    "sha256": "0e12517a7fb1f34c55c8041aeba4e59afbe65c7459d77fbd26173517d65490d7"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "0690fc5f76b3d9d7be40c10a615ffc687aeff5c8c5ee084f81ecef2d80939baa"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/packages.log",
+    "bytes": 8798,
+    "sha256": "8a01198ed044e452d511a40d5a48293ae5a75f05f4365f67c178e71e869a6adf"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/policy-direct-build.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/policy-size-tiered-build.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/probe-direct/raw.jsonl",
+    "bytes": 3665,
+    "sha256": "8b88bdb729c48416a9c1df2388d0d1b4346635381fc250788a17201acb5a787c"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/probe-direct/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/probe-size-tiered/raw.jsonl",
+    "bytes": 3665,
+    "sha256": "b2ebe7cdd6119bc5bc090931f8ed410f7f7b0e8ea40776c2acdad9fc2fb4a1ff"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/probe-size-tiered/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-9773/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/artifacts.sha256",
+    "bytes": 420,
+    "sha256": "ad2a0a6f07e9f1b8ac5f982f93b78f3d748c2d49db442fee5c195f8d66d763be"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/container-id.txt",
+    "bytes": 65,
+    "sha256": "a2a79181dbb8454d4ab42875a6909a09292dd97bb4d3b06cc843d5970b7612b8"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/packages.log",
+    "bytes": 8797,
+    "sha256": "a31f048107632a80d9cbf3e77f6e1aa63597cd517f41dedc257c2b725073c94b"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/policy-direct-build.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/policy-size-tiered-build.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/probe-direct/raw.jsonl",
+    "bytes": 3665,
+    "sha256": "d4c71aa685c1106514a22630faabebfd0b686224ea57b12a31feb41b550e8793"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/probe-direct/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/probe-size-tiered/raw.jsonl",
+    "bytes": 3665,
+    "sha256": "3c26c340097601d03b36a3815ed2c3cb6e543e078b4a30a6a4851156b2ea2815"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/probe-size-tiered/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d1d8/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/artifacts.sha256",
+    "bytes": 420,
+    "sha256": "afde7071a3c055d16b4d6c972ea92a71dce6e97814d78d902009182e1ba7042a"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "214373a24c0a1d904081fcb86bb350d9530a6b734efa3feea408a94ade6753db"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/packages.log",
+    "bytes": 8798,
+    "sha256": "3c9266d4f0faf6d91e6916f5dee4d56f18b34c0af68aa3432d70f6f885b9f14f"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/policy-direct-build.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/policy-size-tiered-build.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/probe-direct/raw.jsonl",
+    "bytes": 3665,
+    "sha256": "be227195de658ee5967072ce15ceb583b96afc1a1341529846f1d79ba397609e"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/probe-direct/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/probe-size-tiered/raw.jsonl",
+    "bytes": 3665,
+    "sha256": "a6d4e0385c0ed1c42c0a9cec9cd7a39ee306f3683637b71c8a5db3c151945712"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/probe-size-tiered/stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/035-policy-ready/spark-d5fe/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-44d7/container-id.txt",
+    "bytes": 65,
+    "sha256": "3472b4651e281d38a525da6159da404274d116ea6b2fb181a77ddabb3b286a6f"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-44d7/driver.log",
+    "bytes": 419,
+    "sha256": "79637f7278ca0a3dd8e78deed89ba76c9466c7930b9f13734c4671b9ed33c25d"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-44d7/end.txt",
+    "bytes": 21,
+    "sha256": "ca75cba115d3ee3f1888d243dde0a4c774a5e77ecef87725c498b775d2aab1ca"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-44d7/other-containers.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-44d7/start.txt",
+    "bytes": 21,
+    "sha256": "ca75cba115d3ee3f1888d243dde0a4c774a5e77ecef87725c498b775d2aab1ca"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-44d7/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "82d29c67201001208e700eceb2ec5a266731d6c07f2bdb68eee3baea06e9b63e"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-9773/driver.log",
+    "bytes": 419,
+    "sha256": "79637f7278ca0a3dd8e78deed89ba76c9466c7930b9f13734c4671b9ed33c25d"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-9773/end.txt",
+    "bytes": 21,
+    "sha256": "0071718e9e50c0c437a946a15e5271b65881883f8689acf4a6090c4e87f8e472"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-9773/other-containers.txt",
+    "bytes": 72,
+    "sha256": "aaf441ea5eb2079ccda31d4dde39ec0a3cdae018f9a68536141c92227775a620"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-9773/start.txt",
+    "bytes": 21,
+    "sha256": "0071718e9e50c0c437a946a15e5271b65881883f8689acf4a6090c4e87f8e472"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-9773/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d1d8/container-id.txt",
+    "bytes": 65,
+    "sha256": "98790617892ad458577efc6e10ca5cdacf91311898a762396e4368cbf249fff7"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d1d8/driver.log",
+    "bytes": 419,
+    "sha256": "79637f7278ca0a3dd8e78deed89ba76c9466c7930b9f13734c4671b9ed33c25d"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d1d8/end.txt",
+    "bytes": 21,
+    "sha256": "0071718e9e50c0c437a946a15e5271b65881883f8689acf4a6090c4e87f8e472"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d1d8/other-containers.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d1d8/start.txt",
+    "bytes": 21,
+    "sha256": "0071718e9e50c0c437a946a15e5271b65881883f8689acf4a6090c4e87f8e472"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d1d8/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "786a64bca13a5ca7bcdb433245c72ce4ec3a3f6c8a121dcf82eb0e4dbd84236e"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d5fe/driver.log",
+    "bytes": 419,
+    "sha256": "79637f7278ca0a3dd8e78deed89ba76c9466c7930b9f13734c4671b9ed33c25d"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d5fe/end.txt",
+    "bytes": 21,
+    "sha256": "0071718e9e50c0c437a946a15e5271b65881883f8689acf4a6090c4e87f8e472"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d5fe/other-containers.txt",
+    "bytes": 72,
+    "sha256": "aaf441ea5eb2079ccda31d4dde39ec0a3cdae018f9a68536141c92227775a620"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d5fe/start.txt",
+    "bytes": 21,
+    "sha256": "0071718e9e50c0c437a946a15e5271b65881883f8689acf4a6090c4e87f8e472"
+  },
+  {
+    "path": "raw/036-e2-interference/spark-d5fe/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-44d7/build.log",
+    "bytes": 1536,
+    "sha256": "610d9f6d9eb3f172ab61cea4b57d1693ab4455d28c28a4760ca8f50a8ba8cf52"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-44d7/driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-44d7/pid",
+    "bytes": 8,
+    "sha256": "fda74ff38826d5c0bfe5f69e79088282453bcead48192947ceeefbc2d45ba3b7"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-44d7/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-9773/build.log",
+    "bytes": 1536,
+    "sha256": "437984c047ddd1d4cf7bc6e3a4a95496c20383e6d997a88558aea419d1ab2efa"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-9773/driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-9773/pid",
+    "bytes": 7,
+    "sha256": "875774573d83b01353785556f44b23ec1aa50468220750cd8fc9558d23d7b685"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-9773/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-d1d8/build.log",
+    "bytes": 1541,
+    "sha256": "7ca224500d28b05b0839d0f9bce2d1494ac0f75d3175b36946cf157e6bc34fec"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-d1d8/driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-d1d8/pid",
+    "bytes": 8,
+    "sha256": "74ed96c4bc74160958fcdb2716823e4c2da14ef837a4efb88f867e33efddeab5"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-d1d8/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-d5fe/build.log",
+    "bytes": 1536,
+    "sha256": "2bd0079d559e7cf65fa053a0d572a4268433cf88081e8732d350917b74c7f52e"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-d5fe/driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-d5fe/pid",
+    "bytes": 7,
+    "sha256": "a2991abce4e5f75beeed37af64246a31757053b2f008fb9760e8daba31f0e5f8"
+  },
+  {
+    "path": "raw/037-serving-preflight-build/spark-d5fe/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "6b5abaaf16369f74e3d691aa32418822f8d7b55d794f583fcd7348a42d20b36c"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/container-stopped.txt",
+    "bytes": 21,
+    "sha256": "0e6974ee2f1addaad8d91e6ba81a3ec93c8b4cd666c8f20624d164744bd384aa"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/end.txt",
+    "bytes": 21,
+    "sha256": "03e5a02a6c381772a1305504bf26df38d729507960a16ea460012b24fcad508d"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/ep-pair.sh",
+    "bytes": 323,
+    "sha256": "63d051b6b16aeb5aa2d2b371cd106e7828c204c0dab34a29365a0efd900a55ec"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/image-id.txt",
+    "bytes": 72,
+    "sha256": "d9b58937b9109d03e0a028089185042d74409641682897f8f52d9e8e59ee4a2d"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/mpi-remote/285.json",
+    "bytes": 897,
+    "sha256": "a3eb1f9b9d061f73a34d0a142b4c932e6d162e518fef105a1211b0ea58275982"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/mpi-remote/62.json",
+    "bytes": 897,
+    "sha256": "f356ba41e27819ab53210781c77dbf5266d7f68075a0615fc294ff5ece9b0be7"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/pair-2/end.txt",
+    "bytes": 21,
+    "sha256": "ef0b2021dbb57a674fafeeff8bd394d88ba8e894a3403153c9a832398989542e"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/pair-2/start.txt",
+    "bytes": 21,
+    "sha256": "abb76e00c852bae1ea612ff42c300545e4ce89d02c65136e62e89812fb9cd034"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/pair-2/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/pair-2/test.log",
+    "bytes": 13643,
+    "sha256": "0d88219fbcbfeeb5345c1cb3d0a66d8a30e90d4891307307ef0d01219cc2ecba"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/start.txt",
+    "bytes": 21,
+    "sha256": "92a3813072e7d2cad874f337b49d79a4b52f7f747a91f8793faa5b485e6c5cf8"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-9773/test.log",
+    "bytes": 13439,
+    "sha256": "6f7509645c7f8c436a556f75a41f6cceb3b7e7c1ab5d3483ce8e63877e0e16eb"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "852a2f9cb45571979f2ec36d01d612f3f6bd98dbc1813bbaf464810e4cda3834"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-d5fe/container-stopped.txt",
+    "bytes": 21,
+    "sha256": "0e6974ee2f1addaad8d91e6ba81a3ec93c8b4cd666c8f20624d164744bd384aa"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-d5fe/ep-pair.sh",
+    "bytes": 323,
+    "sha256": "63d051b6b16aeb5aa2d2b371cd106e7828c204c0dab34a29365a0efd900a55ec"
+  },
+  {
+    "path": "raw/038-nccl-ep/spark-d5fe/image-id.txt",
+    "bytes": 72,
+    "sha256": "5f243e475eddd513526a50477577ca92aa503813b2d5cd408e74620daddea318"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-44d7/container-id.txt",
+    "bytes": 65,
+    "sha256": "3e5a8cad471210d54e09bac07c15acde2844d0e0a5508f6959c27658f6c62e11"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-44d7/driver.log",
+    "bytes": 397,
+    "sha256": "88193c816472090b5902f31b0c5dd0e4f7bcbcc187f0dd88a4f5ac1e6b71fadb"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-44d7/end.txt",
+    "bytes": 21,
+    "sha256": "72cae623bd9f559157bade3cc3f76a901398af661013d74ff4557897e4dd8f6b"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-44d7/other-containers.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-44d7/start.txt",
+    "bytes": 21,
+    "sha256": "72cae623bd9f559157bade3cc3f76a901398af661013d74ff4557897e4dd8f6b"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-44d7/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "1ac248525ce0ddfa3351f92fd45032a38c189de3cfd61cab70d023f2f63f1581"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-9773/driver.log",
+    "bytes": 397,
+    "sha256": "88193c816472090b5902f31b0c5dd0e4f7bcbcc187f0dd88a4f5ac1e6b71fadb"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-9773/end.txt",
+    "bytes": 21,
+    "sha256": "b42600a926993fde35c9e67d01cd40e86134ea54e5d892c73c285b8614bc4012"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-9773/other-containers.txt",
+    "bytes": 77,
+    "sha256": "e347833ea09b9a6b045a4c76b94035627b44dc4db8b10ddba3b6ae9205fac06a"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-9773/start.txt",
+    "bytes": 21,
+    "sha256": "b42600a926993fde35c9e67d01cd40e86134ea54e5d892c73c285b8614bc4012"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-9773/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d1d8/container-id.txt",
+    "bytes": 65,
+    "sha256": "52ac9ad07da544c2500a92729f3f1436b78729ac9aeb833189aab0d4e95a0666"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d1d8/driver.log",
+    "bytes": 397,
+    "sha256": "88193c816472090b5902f31b0c5dd0e4f7bcbcc187f0dd88a4f5ac1e6b71fadb"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d1d8/end.txt",
+    "bytes": 21,
+    "sha256": "b42600a926993fde35c9e67d01cd40e86134ea54e5d892c73c285b8614bc4012"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d1d8/other-containers.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d1d8/start.txt",
+    "bytes": 21,
+    "sha256": "b42600a926993fde35c9e67d01cd40e86134ea54e5d892c73c285b8614bc4012"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d1d8/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "c8c13d278aa302db9a8ab81c51bc18b1f4c670b6dfbb34377eba9bafa5176e23"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d5fe/driver.log",
+    "bytes": 397,
+    "sha256": "88193c816472090b5902f31b0c5dd0e4f7bcbcc187f0dd88a4f5ac1e6b71fadb"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d5fe/end.txt",
+    "bytes": 21,
+    "sha256": "c62d8c12dc13b24b4ec7d422c870dfbd53bac58263a368eac970839b7ec8d6b3"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d5fe/other-containers.txt",
+    "bytes": 77,
+    "sha256": "e347833ea09b9a6b045a4c76b94035627b44dc4db8b10ddba3b6ae9205fac06a"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d5fe/start.txt",
+    "bytes": 21,
+    "sha256": "c62d8c12dc13b24b4ec7d422c870dfbd53bac58263a368eac970839b7ec8d6b3"
+  },
+  {
+    "path": "raw/040-e2-interference/spark-d5fe/status",
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "5df62ee06b882361d7cf2ec738fd9d6595c72a67549e2c6ebd73b7fea1b05a18"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-1.status.json",
+    "bytes": 161,
+    "sha256": "347516f56d16f5d01186fe3ad448c8859222ff01d0aa2e0147bdf639e3786bdf"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-1.stdout",
+    "bytes": 3908,
+    "sha256": "3abce81c1231bdca96a8480c3775f119c1643df55f9848cd2ba8fa8d53538e5e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "421d48784e975a500ef47dac91f1ad44560f82af1a8f335f71df336c9c9b6abf"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-16.status.json",
+    "bytes": 162,
+    "sha256": "a8dff70185509bae6500a64afaee8f001647179b47f1b767a5daf7132f663fb7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-16.stdout",
+    "bytes": 4009,
+    "sha256": "5364b28f8513d2359ab6669c5b83964f1245f72874204d5c335c671f3925cad6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "6a5df0b1e761c2c693948300a8d6d5d85d9d6394fffb1995da225807d5c86bdc"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "777111f52122c06856c035ba73d817aa4c589dbc8bbdd861e85b8f470278e479"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-4.stdout",
+    "bytes": 3912,
+    "sha256": "906f9b5a225c1627a4b7e4d768276310d156d57873109b7d1419103209a3ac17"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "8b1e69e71ba6e83743c7704257668e1ca5c3cea8e465d89d17a66363b2f70dca"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-64.status.json",
+    "bytes": 162,
+    "sha256": "b495e179bdf5d3f0e2f897713345e1b27c0ba9d0023cb548d6cabe08f007fb95"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/clean-d-64.stdout",
+    "bytes": 4018,
+    "sha256": "113f7f326a9832f670d460566642b1890fd8fd8e37d80b3f83e45f79b51e2892"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/ip-addresses.json",
+    "bytes": 8313,
+    "sha256": "548339d1c719ec1bedb317e8730c14ac3dd0d119b3c4d6bc63a83bba08cb1ec6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/manifest.json",
+    "bytes": 1151,
+    "sha256": "8a5db954c28fca2f3c3613a81b486f44ab9fbe1396a2563c89f657844d35f807"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/plan.json",
+    "bytes": 1013,
+    "sha256": "d11c3a718a60a1902ac1494f5e53d0bb7d95cf92b23fedbf6b9be96046acf3c7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/raw.jsonl",
+    "bytes": 28177,
+    "sha256": "2af2c14a213b676c55419a281fa92a146ac7b46f6942bfa2893e6dad138625b5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "9b0e101f8b3c799787af8fa7e9b113aabc6be35b1a3b517972e336266da1d23d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/rdma-links.json",
+    "bytes": 734,
+    "sha256": "4fdad5e62333482ed3501f51ae51d9f61f29cd92b3cabd00d35c95f74cd2d1e9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-direct/routes.json",
+    "bytes": 4372,
+    "sha256": "fbfc37a3008b4ddc5312ebdd33f7a441535992933f9c8cf2fea9b18d84b13dfa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "ac38f6c5e87dc0da5a0c1dcf7bd0d65a44f6f35ca9401f130fd1f8ac2ef76711"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-1.status.json",
+    "bytes": 162,
+    "sha256": "08c4e8ef72987f8fca78428d9e5bf41b84385007d54c3fe1e89ed1eb8f524b09"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-1.stdout",
+    "bytes": 3876,
+    "sha256": "eaaeb2c0c2201e195c699001c312b47548d0ce686d8e98504a40e4570adfc636"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "e78317a26167872092f1ae59a97c7179d3367dc1deb272e7ee540c6bcf66c07d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-16.status.json",
+    "bytes": 164,
+    "sha256": "d85cb10153b3314bb0516953761d940e6ca1c25e140cd6912a467597e218b034"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-16.stdout",
+    "bytes": 3988,
+    "sha256": "d29e8ac5227e6bcc8efcb3d27da33af0f2db25a6f94a0c3672587eb9f7f37270"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "62e2418f095ee0d7904c36539aa75b8294a062d3500e73e2b58e4cacbafb6fdd"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-4.status.json",
+    "bytes": 162,
+    "sha256": "c464f7df12946eded664100f993f2ef3615c637fb40b607bfa521d718d610ef0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-4.stdout",
+    "bytes": 3885,
+    "sha256": "46f65ac9f09766946a69d562f4d112ae075386d1a0037651dc0dd57d09f08eab"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "8e68bf3f41deb3c789cc4d34f807d17fa4994ea4b5756c315123a2d0369ae3d2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-64.status.json",
+    "bytes": 163,
+    "sha256": "60d24c0565d29ee53fc26cfed3e1d57312add14bb002edd436edc9e3a541cd8f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-b1-64.stdout",
+    "bytes": 4000,
+    "sha256": "c5f426c8d8a49b21c1a4ad7c635f2ad48cb2cff9ebd2027c842a2b2c1c5540f2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "87b21a2c68356e07ed8d4a18ca1a4629f6080773a806134fa7069cb0f391aae1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-1.status.json",
+    "bytes": 162,
+    "sha256": "6e2b57dfa818f0aebab9c93d7ebcab0e78df0d743cb12356a40db25c453b2ec7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-1.stdout",
+    "bytes": 3888,
+    "sha256": "5c46c35e275b3fa4be2af95f0361d289b0b38a0d5866a609d38f72ff4a433e12"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "bef62e8171472af63f749f7cd11da8b3621db05b0623703401c14157723746b5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-16.status.json",
+    "bytes": 161,
+    "sha256": "b313f2bc404f6981a6c9b2b2ed77957ec1cb6f57c51fae6144838fe1d2840629"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-16.stdout",
+    "bytes": 3986,
+    "sha256": "698631c201d33313fd1c94538fb00cf842e3aa3e518c09533c1e285fa9fe3cfe"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "aa172c2adcf3e4a9f9db2fc7d01857f26481000a91bb165ca276195e6fd9a60b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "52bb59cfe3fea6a54b52d51a19ad50bff83c1bad599f3d435fdf384c30f54d7c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-4.stdout",
+    "bytes": 3892,
+    "sha256": "8980e203212a0169285ac2b7f2f8543259a2776b2f947edfc2d7934ae6e90faa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "fea6a8bce96f5bede74e206d9d6c4965b236ed0696507f33817eb01f7e290c44"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-64.status.json",
+    "bytes": 163,
+    "sha256": "b28d1a19952870130ac2c04e41990b4d086f8f6dc03fae8ed58fa6d9c1c8acce"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/clean-d-64.stdout",
+    "bytes": 3989,
+    "sha256": "9acc409b122ad41a9fbdb2a0d5967d19a26d2471baa94d3ef6bd22491a10b725"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/ip-addresses.json",
+    "bytes": 8313,
+    "sha256": "66f60d6cff5e55444394d361ad703aad0d3319bf250f8ee855f5fcfe13568151"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "37a52c84cc40ec382233c1027b57700b9cb4cd94c586190739d1ecdece241a1b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/plan.json",
+    "bytes": 1275,
+    "sha256": "d8db6f35c3813eb473a06fcf109e5b7736e18837e5cb66c377fe933b3c8a3f7e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/raw.jsonl",
+    "bytes": 56294,
+    "sha256": "a218feb5af6b72b900855615241ac5da7f8b05d8af01fcfbe4ed20bc71dfcc7f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "9b0e101f8b3c799787af8fa7e9b113aabc6be35b1a3b517972e336266da1d23d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/rdma-links.json",
+    "bytes": 734,
+    "sha256": "4fdad5e62333482ed3501f51ae51d9f61f29cd92b3cabd00d35c95f74cd2d1e9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-disabled/routes.json",
+    "bytes": 4372,
+    "sha256": "fbfc37a3008b4ddc5312ebdd33f7a441535992933f9c8cf2fea9b18d84b13dfa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "e5afcd8fbdbb3e9eed41b28f8fedcee09caf821391d2e661ee4e4ba51a5badce"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-1.status.json",
+    "bytes": 161,
+    "sha256": "a827793116dabf4df1ee614049f34e0e0e01840e5a2957d3762fd2de654ea9fe"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-1.stdout",
+    "bytes": 3912,
+    "sha256": "b7ea2c2b9b068f6a40d537556ef9efe815fe0d88907c8e8948912ecd33ada652"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "50dde2ea5d8ed619ebb206f67dcedcbcef4b67597a94a1170522284b74a93ed5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-16.status.json",
+    "bytes": 161,
+    "sha256": "8e4e774e64b91b20f9123cd190fc1de1f8b8352e8db7676eea99d9bd61bfd1ac"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-16.stdout",
+    "bytes": 4018,
+    "sha256": "9195240ce840457871b83fb496682164c5cbadcfba29298d7a87da50afac3ba6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "cf13f84ddf8e820e94ea436ffc3a8dc590403c9ebb47ee556f6808042ff32ed2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "ccef796e20c0edbdda3955a71079ab6dbde47fa58630d9f289f7d0649b3b921c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-4.stdout",
+    "bytes": 3912,
+    "sha256": "d670f024345da5df1ec602caebcd3115d643e43cb2dd2a68c7a485abeea8e3f9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "0ebb37b748a56b386f4a96923832ca18d6c7fe588aeb90e31345bf935f253b54"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-64.status.json",
+    "bytes": 162,
+    "sha256": "70826c7b37fe27157488c13873acf076126ac9d9d4fce23a5de78cfc816ee176"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/clean-d-64.stdout",
+    "bytes": 4024,
+    "sha256": "58764fa4a0701d007ddc91a9705c50b47fc1f4e82e1a5ae393195f732ad66496"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/ip-addresses.json",
+    "bytes": 8313,
+    "sha256": "5961162e8cf5c6e44de27d1604e92334729833a0fb0052e74198fb479ab3bb4e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/manifest.json",
+    "bytes": 1151,
+    "sha256": "0401b8599e93feb958e169aed01101a7594c5be6474d5cf2e847c66f55778829"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/plan.json",
+    "bytes": 1013,
+    "sha256": "d11c3a718a60a1902ac1494f5e53d0bb7d95cf92b23fedbf6b9be96046acf3c7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/raw.jsonl",
+    "bytes": 28296,
+    "sha256": "8f03e28835afa4368949883bc2db977d95144a55b2398d5ed53774f9431b954e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "9b0e101f8b3c799787af8fa7e9b113aabc6be35b1a3b517972e336266da1d23d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/rdma-links.json",
+    "bytes": 734,
+    "sha256": "4fdad5e62333482ed3501f51ae51d9f61f29cd92b3cabd00d35c95f74cd2d1e9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/clean-size-tiered/routes.json",
+    "bytes": 4372,
+    "sha256": "fbfc37a3008b4ddc5312ebdd33f7a441535992933f9c8cf2fea9b18d84b13dfa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/container-id.txt",
+    "bytes": 65,
+    "sha256": "999e01b94da465962ae50d8be79b19ca642fc2502c1f60a870e96b27c529f62c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/end.txt",
+    "bytes": 21,
+    "sha256": "b59c682494868a40440b85ec2a75dd63d3f8595bccb4c7752310498271fdf8c3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/group-status.jsonl",
+    "bytes": 445,
+    "sha256": "5abcfd1841926ab323dd3f22e0ce65412bdafce7a729a71d0e62ae52b595e742"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/ip-addresses.json",
+    "bytes": 8313,
+    "sha256": "ccae30a299c38ca0eb399f888b17cb48376fd539ea27f8bff95ae9156cd30e49"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "6407f859bfd04c14a1b5ad0219e57feeec7edb0ccbad0cbdff446401230251a1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-1.status.json",
+    "bytes": 165,
+    "sha256": "ad318fa97a4a79a76c1c2e2e5381e4ccbad21254be042353f5f6bc3f7b0d8d94"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-1.stdout",
+    "bytes": 3877,
+    "sha256": "912bf830b8db34c49da6a4eebb770f0edf58c368dc1e3a6df205e5d62ab2cbf8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "27581f1c4679c65e72ab2e6f35da9f52a3d3e7da37666315a74b3d2db1fc28be"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-16.status.json",
+    "bytes": 166,
+    "sha256": "439deed8ffa3ead9410fe944ab3191ead04f3aa83823abcdf4f6c7a0ebb02862"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-16.stdout",
+    "bytes": 3990,
+    "sha256": "9fb6a4b514d621bea43864c6dbc03dcf1c7e2fc4212803be2adafd41967017ee"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "0758a5fa95806a2c6b68da0e6df0f5572c016808e69723b02df42c9a195ac477"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-4.status.json",
+    "bytes": 165,
+    "sha256": "2c56f17b211838affe0fae7d00f038bd7ddedf15650d36200d91911c2a3d3114"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-4.stdout",
+    "bytes": 3882,
+    "sha256": "407eba8c8ecd11e7e75df4b48ebfac6f0726ea4118e341a635527685d902c7b1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "8f0df411344876cc90cec64dbbfeb68e7b01783ef30d0d29703d55ca89c03a82"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-64.status.json",
+    "bytes": 167,
+    "sha256": "556e228c91434084bf527733b33c7d8ab2c70dd13f2f15c38d48415a57cb513e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-b1-64.stdout",
+    "bytes": 3994,
+    "sha256": "817ae052b5cd2038e57e24a3756583a06473b25fffd20a7897c071fd3119d794"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "ff59109b42ba5a6a8cdecc689b3a6d8a2eb7874e3872ebada9a6f46fac729f5d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-1.status.json",
+    "bytes": 164,
+    "sha256": "d2e89fe565d9782412d907c7a574b5fb8120e1c152ba16938945e1025af749be"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-1.stdout",
+    "bytes": 3886,
+    "sha256": "3479e2aaee990ed773ba5d8281535f52916a75515d3f99e4fc1a9d471ac5a0d4"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "6842b8858bc575ed8985739f7092bf0be6d47aa996d2ed7a9d1db0bd8ce91feb"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-16.status.json",
+    "bytes": 166,
+    "sha256": "37b93d12feac6434846ea5e6b7637e63d26aa6f7ef42d86304a9c3eb0bcfbafa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-16.stdout",
+    "bytes": 3992,
+    "sha256": "0aaba50bb216a1c62fd60d7729a11b76f75bc9475c55201dbbc57002e73f3fff"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "e5ed006e7aee593412bb8dc147c0e589c9c28ecf0cb40b2e7108a73afb2594b0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-4.status.json",
+    "bytes": 164,
+    "sha256": "d771dca3aeefd265a20d27aa4280cc16375b214a677921453894647b8db79b8a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-4.stdout",
+    "bytes": 3890,
+    "sha256": "86940ac63ec8579cb7e023ea1da2fb223fa86380bafe8c6e7a1707a1bd3e2863"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "674c23bcf54be0717d2e1d1b5c1427d85d6893d46cb591ac1b4ae5550ad109cb"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-64.status.json",
+    "bytes": 166,
+    "sha256": "fe188934b602767f8c02a8390984c1d9e29fdcefaf6a512147db8e693b1f59e3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/isolated-d-64.stdout",
+    "bytes": 3994,
+    "sha256": "ab3235298365a580cf4d34f3c67c103cbd510fe81f123314b917c2658cb08e78"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "810354ee9916a1b2a87271d13ec5ce19a741655b05d9d30b9ac6252a87c878c5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/plan.json",
+    "bytes": 1278,
+    "sha256": "73606700f7897d2de464992a225b5d7ecdbb03492e734ec9f367a8fb148be184"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/raw.jsonl",
+    "bytes": 56535,
+    "sha256": "371c73aa7c8c8f7794babc1abc0ea84607d74d29468075682f12c40b1487a72e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "9b0e101f8b3c799787af8fa7e9b113aabc6be35b1a3b517972e336266da1d23d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/rdma-links.json",
+    "bytes": 734,
+    "sha256": "4fdad5e62333482ed3501f51ae51d9f61f29cd92b3cabd00d35c95f74cd2d1e9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/routes.json",
+    "bytes": 4372,
+    "sha256": "fbfc37a3008b4ddc5312ebdd33f7a441535992933f9c8cf2fea9b18d84b13dfa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/stress-ng.log",
+    "bytes": 876,
+    "sha256": "e3f0d1896e04b4bbe786f23de3f2c0e70f96e1a33e00a26c6992e2f30b3eefe9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/stress-placement.json",
+    "bytes": 618,
+    "sha256": "af23bd9e3e5cd5b464e9927a6b33fce607bd9909cbd111fecec510abe26b545a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/isolated-disabled/stress-status.json",
+    "bytes": 18,
+    "sha256": "df4d721d233a2334088d2d2e0110346ae9e509ff46bf0b379fbcfa85c715af4d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/other-containers.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/start.txt",
+    "bytes": 21,
+    "sha256": "ba0acdaeb46f5882e6b5af1e9d1ee51617b919ca31b45ad85407635258d5b85c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/ip-addresses.json",
+    "bytes": 8313,
+    "sha256": "99a82ca2d71f396c8b0bb94c6600f70355df9886170bfd8c3696cec3c820afd6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "6e8578ddc49fda7411aae0cc38c017bd540faa2c0849b0020aeb02bc1efb55d8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/plan.json",
+    "bytes": 1145,
+    "sha256": "8898927049f34aeb673577d34d6567fbc851b2b8abc308fd762a5c745ddc0148"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/raw.jsonl",
+    "bytes": 42174,
+    "sha256": "91fecaf0199cf03d2e400706edc02e90ece43e59a2bbb75ac81c2b96ca93a4f7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "9b0e101f8b3c799787af8fa7e9b113aabc6be35b1a3b517972e336266da1d23d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/rdma-links.json",
+    "bytes": 734,
+    "sha256": "4fdad5e62333482ed3501f51ae51d9f61f29cd92b3cabd00d35c95f74cd2d1e9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/routes.json",
+    "bytes": 4372,
+    "sha256": "fbfc37a3008b4ddc5312ebdd33f7a441535992933f9c8cf2fea9b18d84b13dfa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "86195bd3ebdbcad3b19ce761f9b68036c77e1f1b248227a6d409dc66656235ef"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-1.status.json",
+    "bytes": 164,
+    "sha256": "0e494707197fee1150d305ce41241bd1e64934d1eb82b3eee84592e5b7748726"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-1.stdout",
+    "bytes": 3880,
+    "sha256": "72ad8fd255aed9a8e2696bc773c27a85180fe914897c23212aed52d6518b6c31"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "faf4b2c4e0b2a938c2e22696fc19b91ea7c48306310f39f6caea188a29b12b7c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-16.status.json",
+    "bytes": 165,
+    "sha256": "4896f922a00e89c79a65267349c4ad78423c2449a9b7ea7eeae40d46e788d3af"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-16.stdout",
+    "bytes": 3995,
+    "sha256": "65f7b7f0b1b773bc4e995e87dfbf0caeafcd2ff11442bd586ae809e697fce541"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "109cb3d5407bff0dec5f7c91bf6ed609392e9724485558649e8e0288cb8a0b23"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-4.status.json",
+    "bytes": 163,
+    "sha256": "8f7e0f09cf972c1c2d0374468d3ffb2225205110fb059a06c5479a9b3991c932"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-b1-4.stdout",
+    "bytes": 3885,
+    "sha256": "1c1f6a666f0749f4dd274ed62cacc78251ae46731e4cea021ebf20bef436e6d3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "aced759a51eb4e9f822b69ac072009b994a5de9d688ac3049d4720c24e15a94e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-1.status.json",
+    "bytes": 162,
+    "sha256": "4732edb14ad8a5a2071f89f01a2b617bae3df3879a36ec805bc656f46affaf26"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-1.stdout",
+    "bytes": 3886,
+    "sha256": "0391ea115f4141bc5880f644d1b54b31ee91ed59b18522f439780ea20aa62e9f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "21c3872b49f365a4a236fa507c748fee1e1d59fa605d5280e290e79815a110af"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-16.status.json",
+    "bytes": 163,
+    "sha256": "74143a6594e08ca07f4100aef28809fd0a7077dac724ff39bd6102f9903693b5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-16.stdout",
+    "bytes": 3991,
+    "sha256": "0ca14c20ee19b6a729eeb3e08b7acffd2e123e07f54563625dd7d283eb838459"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "695fff0d758377090865dad5f74f8b6798cf0b0de99c011dc8237a2db7b80ee0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-4.status.json",
+    "bytes": 162,
+    "sha256": "8f8f825192a47f03d52883c521deebf3bd037ccd0602c44c14464929a777e414"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-d-4.stdout",
+    "bytes": 3892,
+    "sha256": "1e1d4b821b5755ea4866a5f6804cd6c177113a742050fbc4b9ce07c0811a45f3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-ng.log",
+    "bytes": 874,
+    "sha256": "9e07578a412621f8c2f14d7133f0c3cfa57b828fcfec266df742b46612c1a698"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-placement.json",
+    "bytes": 625,
+    "sha256": "c388e25295f64650590213c7c10d5424b0d457c2135d40fe604095d509e64b59"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-44d7/stress-disabled/stress-status.json",
+    "bytes": 18,
+    "sha256": "df4d721d233a2334088d2d2e0110346ae9e509ff46bf0b379fbcfa85c715af4d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-1.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "852028b9e2eb4771913b85057aa61ad03908c95c6dfc7d2c08063b679c9a91d7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-1.status.json",
+    "bytes": 162,
+    "sha256": "21b26393bc11277153da20f0f255fc2306a772ee9483e53c80810517336b142e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-1.stdout",
+    "bytes": 3932,
+    "sha256": "21e0805193484885e39ebbf4f2d31d9fe45d575f122786b80921eac7d3c1ed99"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-16.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "ff062634aad870c42c163ed81297d689307f28e998dc784cf16df6db9bae6c87"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-16.status.json",
+    "bytes": 163,
+    "sha256": "0166d80e0b568ef03bf2110fcc87185070735c58e82345a5be2b6d0d24107d66"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-16.stdout",
+    "bytes": 4044,
+    "sha256": "73b938f335e2be72546ec137eeab49346aeec62772422f89dd8c232901a4d805"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-4.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "051534eca0c68dad6a9c0dc2e042731f3b539930ff8ae140a6a12471f6f2c54c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "8e7cdac1d5dd369556e17c42a579d626d4c2d8818d2693cb67d7725cdad427e1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-4.stdout",
+    "bytes": 3930,
+    "sha256": "a446e974d1a986e485608ad3c7eec93044b51fafc67d357ac8cf93908ff80062"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-64.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "3c3e24be8f24fe4e9a1a5a43363137c5386e28e6fb102e56f533b1232a5492a7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-64.status.json",
+    "bytes": 163,
+    "sha256": "6a9471019e3e1086766bea58ceff1ec2e52939a0b94e6d4d1bf7c9bb8b5c8321"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/clean-d-64.stdout",
+    "bytes": 4046,
+    "sha256": "28a8d315441309543900229cd536095a64df2e962e3f64849db9310c75ccff1b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/ip-addresses.json",
+    "bytes": 9144,
+    "sha256": "69864acd6a941296987ff4ac73a43e0589b5000cfc1d050fb807c3f1f56cb87c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/manifest.json",
+    "bytes": 1151,
+    "sha256": "0ae41f39123090cd39198df62a508296f857fc777169187efed3cb1b80ebb6bf"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/plan.json",
+    "bytes": 1013,
+    "sha256": "e8ee3f0d2c9898c0386267628a38351b149e1681291464e8eb3403f6f7e0e3c5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/raw.jsonl",
+    "bytes": 28282,
+    "sha256": "ea50002b0ca5af13fd028d8f066a5adb0426c26c620bece822a4762381c0d3d0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "c856ef8fb53c9a992bf2f95054bce46b16f2a011bd621bdeb4dab4186878610e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/rdma-links.json",
+    "bytes": 734,
+    "sha256": "9a936174f1b5fdf478211a29ecc05c98002f03c2a10967184f517b3d7d7a760f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-direct/routes.json",
+    "bytes": 4353,
+    "sha256": "84bc5303296629085743790733d91276ca68f10faf544df8340ce4ae7ab71641"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-1.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "788fe9ccebd14d02dc26c6be4431a0d98a255778bcaa011ece20785c068002b6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-1.status.json",
+    "bytes": 163,
+    "sha256": "3a4010ea467ea58ce57de4ba8667a9d8fb3c601c38e0e453bc9f43c42b8f1378"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-1.stdout",
+    "bytes": 3904,
+    "sha256": "813743838c19408776eb1297501b9235006d2d2644de49ca7d92ced8f6698cc8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-16.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "311d8e650f8003cf88fdee22f692e1d766cb92aefba6a71c0129b8c7a8041476"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-16.status.json",
+    "bytes": 164,
+    "sha256": "b1b62138c726c68094d7910be3c38a8c1116ad6dfc2fe03b85696cded04de737"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-16.stdout",
+    "bytes": 4021,
+    "sha256": "52cd9ff7d422c2d90839c762f3af56c9cf9a24d0aadb525c4be84fd0f11db08e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-4.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "3ac8ceece8bc8738862d34a7b2f94a6fbcda0c911d95de3e51a1de26a615f21d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-4.status.json",
+    "bytes": 162,
+    "sha256": "5cf654858858c6a38d2df4b20cc9f7c044be1716db9a322cb6c8ce7b44b94bcf"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-4.stdout",
+    "bytes": 3909,
+    "sha256": "77c35bb824a14999b3994ecb007888ff93a3a65c2e5e8dab83c4006e56f053b9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-64.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "e37a654e4d6c551a13229b4885e03b893cb046d2f422c8d6dc410f8e7aa195c6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-64.status.json",
+    "bytes": 162,
+    "sha256": "40a114922414a992ee190c5b818a96f52b87d8aa21ebbb959f347262caa2bd24"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-b1-64.stdout",
+    "bytes": 4027,
+    "sha256": "11383cd61dee2d9d2f1b893e99f1955fa4bdbceb739f9fde0036cc93faea0523"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-1.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "688d74d73ab3b51e719528a6ec42e565bbe2bcdf9539e49aa5565e438e90708e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-1.status.json",
+    "bytes": 160,
+    "sha256": "7de567a7838ab65314fc0fd8eef1e620e3332474fd129fcfbcbfa719eb7d3b54"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-1.stdout",
+    "bytes": 3915,
+    "sha256": "9dd6c3a46d4354f7f839e905d0ecd1edce8bdea5cacac2cd6d03cc02fec2a7e0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-16.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "e38ee8e25caa45c4094d5b61d01e5019f593e245b87e74e5e57b93af729b0c9a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-16.status.json",
+    "bytes": 162,
+    "sha256": "ebd43d737b126574b5bb9fac68ea7845ae4aaff080a1efd1ca0d49076110cfb6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-16.stdout",
+    "bytes": 4023,
+    "sha256": "9448efbaebc6fe63749aff033e28e678f11c2edea11e37a77f926ec216b7d5ff"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-4.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "20c1b7cd2fc7a72c385ce6e640b9d34da045b68ce831f5216441c479f734a576"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-4.status.json",
+    "bytes": 162,
+    "sha256": "d85ebe2fa2c12311da938ad736af3f5699cabfa8f90b2ad52712a49647832387"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-4.stdout",
+    "bytes": 3919,
+    "sha256": "fafd7dbab281018804c92f0b99754eefb1fc755bdb9cbe25f5159fced3610a15"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-64.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "953c7d64ca2cc93baacebd9770a6eccead67cb9015172df8b64bcb60a1b7f89b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-64.status.json",
+    "bytes": 162,
+    "sha256": "1ccdbae86a9e57ff6a7cc42bca63fd523a479c6f7e3311dce4a13e7e6c86eb0a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/clean-d-64.stdout",
+    "bytes": 4023,
+    "sha256": "ebfc0606323ea6def445a266db470acfee98167caba7de423fe6f34ee50b49ae"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/ip-addresses.json",
+    "bytes": 9144,
+    "sha256": "7645c19a3091a396853fdeec18c5b9e693bbe2c76a7bdc6f08c197923a910e66"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "be7f55cc71dcafc2ba7cbc56ca87fd7c61f51ff35ce5cde0a5bbe07a40db8de2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/plan.json",
+    "bytes": 1275,
+    "sha256": "2359745e807762e1ce6e68a79818037ac1aa9c9bda892ed8e41b4b3d7dea65da"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/raw.jsonl",
+    "bytes": 56536,
+    "sha256": "b235979b65afe748e63c49bd5eadb45c774875f340bd7f2a8ea134c49703a0b5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "c856ef8fb53c9a992bf2f95054bce46b16f2a011bd621bdeb4dab4186878610e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/rdma-links.json",
+    "bytes": 734,
+    "sha256": "9a936174f1b5fdf478211a29ecc05c98002f03c2a10967184f517b3d7d7a760f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-disabled/routes.json",
+    "bytes": 4353,
+    "sha256": "84bc5303296629085743790733d91276ca68f10faf544df8340ce4ae7ab71641"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-1.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "8e936e161e0a6c409e769b54e84acdbd21b2a1b046ae8c24bbea5d7d5d16cee9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-1.status.json",
+    "bytes": 161,
+    "sha256": "d9fd621f5234a5f98cd54051033dc9f923989a3582d78edccc5aaff1deca361b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-1.stdout",
+    "bytes": 3933,
+    "sha256": "b78d1572a6d2c0a15e660d77ca482d6df20a463e100642d8b21b50568581a21b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-16.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "30ceaf720cae8fd4716007f7767afb2f3c523ef7cc8ef20f9a33d193e02d0ad1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-16.status.json",
+    "bytes": 163,
+    "sha256": "543f565443b801c4343548903c3016fbf328ba7f4e050e1a031d357182d59c11"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-16.stdout",
+    "bytes": 4052,
+    "sha256": "7bc2584b1e11db3098ec1e1faa76c3110471f5e79f1e4c0bab2dacc7c6b1c6c7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-4.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "bb0bf0667e10a819e03a6cb1ecdb2632e5f4d7520dd79566960cdb3f8f8350ce"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "2c467790115c46a74bc3c09675c0051b16f48441a69a353116c0bec0987a2ff7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-4.stdout",
+    "bytes": 3942,
+    "sha256": "a7efab20e25c9a54205dc20e67b6c77dc81b94c34f47f330cb76a551034a8e35"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-64.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "ca5fe4b251b6c640eea7e89cc71d514a9f941ddcaa6421f4f8d0193d06232b71"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-64.status.json",
+    "bytes": 162,
+    "sha256": "0914517d5843915dee71389d62038ca05f7b99d8411ed87d856ca882df952ec0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/clean-d-64.stdout",
+    "bytes": 4055,
+    "sha256": "0742268cc0b5bab13b46162ec26468484e642da0af62b8f81cb1aa8b3861534b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/ip-addresses.json",
+    "bytes": 9144,
+    "sha256": "255af2c3db52111bfe177a4a84847916a9e81788e9b7a5feab54016a3cd22232"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/manifest.json",
+    "bytes": 1151,
+    "sha256": "10b9271f850c64bd83e71396b3ec888993e265a1cf98a98a7afde7e1c92c3a0c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/plan.json",
+    "bytes": 1013,
+    "sha256": "e8ee3f0d2c9898c0386267628a38351b149e1681291464e8eb3403f6f7e0e3c5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/raw.jsonl",
+    "bytes": 28422,
+    "sha256": "5dd992611a818543b7790426b6d635fa8234549535b39e6c4af92553bd0d3e0a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "c856ef8fb53c9a992bf2f95054bce46b16f2a011bd621bdeb4dab4186878610e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/rdma-links.json",
+    "bytes": 734,
+    "sha256": "9a936174f1b5fdf478211a29ecc05c98002f03c2a10967184f517b3d7d7a760f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/clean-size-tiered/routes.json",
+    "bytes": 4353,
+    "sha256": "84bc5303296629085743790733d91276ca68f10faf544df8340ce4ae7ab71641"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/container-id.txt",
+    "bytes": 65,
+    "sha256": "de4cac053e927cb1cc80127e9474446a251c837d9c82548b7bca55828a449688"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/end.txt",
+    "bytes": 21,
+    "sha256": "b59c682494868a40440b85ec2a75dd63d3f8595bccb4c7752310498271fdf8c3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/group-status.jsonl",
+    "bytes": 445,
+    "sha256": "a9fc6e1805195a7857666fa0e029a3aa301a955f17ca2c38752a586fb9313e23"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/ip-addresses.json",
+    "bytes": 9144,
+    "sha256": "f29f54bced9e6988b75194c8b5a56e2ad77e63bd84aa6e9d07611d22731ece9d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-1.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "08fdcc76043e4e7b98077254c09981316f90f049d13e878e6f01b2e7e486a6a9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-1.status.json",
+    "bytes": 166,
+    "sha256": "8dd24d9e62f25e3f3645ef6ff7046965538420489e21e382af7b0ce95c1457b6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-1.stdout",
+    "bytes": 3899,
+    "sha256": "9acb6d4efc8c57154139fe3c910fd21deb843326b31f3f630fbf9135b35e8733"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-16.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "85cc8e53e9a752d2c7f03808018e4a4046f5414e66be38229f205d5156d5c905"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-16.status.json",
+    "bytes": 167,
+    "sha256": "5704108e5a83ee18d0a8b3cc1fee9d2a00f7d16bd573dafac86ffebb9ce39650"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-16.stdout",
+    "bytes": 4021,
+    "sha256": "ea710062561a570fbea94c727592d3b4baf797c84803b6c4a11b16ae9ad898ad"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-4.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "c18de16396096c59c9de30d4795672ad0bfac80c7b8dfca52c3811722d446b74"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-4.status.json",
+    "bytes": 166,
+    "sha256": "d358c93d66eef1ca9986d6e0a045b8342539958a2b2b1f0015e23c21c3e703a5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-4.stdout",
+    "bytes": 3907,
+    "sha256": "82de400bf323264dbbb8326c45595b56506a447a579a060a04a5209d0f6fb34c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-64.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "312dd1da0fb3c94e0bdf33ccf2ca0674ea4ac093fa7ec4b3bfaaffca99d396ef"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-64.status.json",
+    "bytes": 166,
+    "sha256": "77bb11a8b61dabff33b491a202f6c496169c83fffde57b2f922541fed50e2944"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-b1-64.stdout",
+    "bytes": 4030,
+    "sha256": "08bd07e1f899a9ba2e629c449ec954b09ed85190ba1f135d6b5aa9f1152072a9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-1.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "c9ae06a2ff0624de2cd91d24a0862900002e8c5e29a61d66151f9aa72037631d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-1.status.json",
+    "bytes": 164,
+    "sha256": "f99e38765c59baeaf9317de787926a8c354b8817fa4281d9ff37a53b97663acc"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-1.stdout",
+    "bytes": 3910,
+    "sha256": "9368f5ec4a2292b0f90d33ce193c8fd0a8c7cf0c3035e87661dd4cc6ab752433"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-16.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "a9d66dac05ff383c5a3e0323b4c2bc8245f9e95f471c7878e44b018e60001bb5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-16.status.json",
+    "bytes": 166,
+    "sha256": "6f1a8ad1e445dff613aaba67d5304ab46ec68d1da92228a62d392b04bc014eb9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-16.stdout",
+    "bytes": 4018,
+    "sha256": "ddeb2fbf6b1b6a661c0cba774fe59377cf24742b894697efe13023c656614bdf"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-4.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "a6acdceb6acde91e94697a56eb99ba3c3dab77ec1f3a25f8b9058e9da757bc7a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-4.status.json",
+    "bytes": 164,
+    "sha256": "52291912d5a0935f287db87e001cecd15acd33f15be7bba706a6721fb7016127"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-4.stdout",
+    "bytes": 3914,
+    "sha256": "c0edffc22c0b40d5182410367e19f4f703f29efa815298b729d827cf158c5fb8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-64.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "15654e0c80b285a6740bbfeb54253dfa2c7464d6224c06d723abb8c7a17aac36"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-64.status.json",
+    "bytes": 165,
+    "sha256": "9795f7c7ca4f9e21e299ce4e96ee0eb0c8ea00d8c08500258878b691299627e9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/isolated-d-64.stdout",
+    "bytes": 4024,
+    "sha256": "b975e63da22e91422aed784117d9d7c7ab72cde6da6d3b48da98fb430e6ff61d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "f4dad99517227c15069ce4622fde4c305569619eb4072a5046159bfaaf62c141"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/plan.json",
+    "bytes": 1278,
+    "sha256": "70132398d871e1ecf88d3ae015517d5be9b3968c4e9eb69bdd0a7a264dba3fae"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/raw.jsonl",
+    "bytes": 56763,
+    "sha256": "609d7b5b8ebfb9df5c8029bb2e7bf813f847b4f0e6531468e507b8f63fd56081"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "c856ef8fb53c9a992bf2f95054bce46b16f2a011bd621bdeb4dab4186878610e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/rdma-links.json",
+    "bytes": 734,
+    "sha256": "9a936174f1b5fdf478211a29ecc05c98002f03c2a10967184f517b3d7d7a760f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/routes.json",
+    "bytes": 4353,
+    "sha256": "84bc5303296629085743790733d91276ca68f10faf544df8340ce4ae7ab71641"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/stress-ng.log",
+    "bytes": 876,
+    "sha256": "85a85da5b9cb649fdce7d45a3c1c7ae8c1c93b2508257cf67dd8fe1e6b782fb5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/stress-placement.json",
+    "bytes": 618,
+    "sha256": "af23bd9e3e5cd5b464e9927a6b33fce607bd9909cbd111fecec510abe26b545a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/isolated-disabled/stress-status.json",
+    "bytes": 18,
+    "sha256": "df4d721d233a2334088d2d2e0110346ae9e509ff46bf0b379fbcfa85c715af4d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/other-containers.txt",
+    "bytes": 72,
+    "sha256": "293e6be3da4e236c305cb60c57877cdea318f942dd944b1a826070ccd109b74b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/start.txt",
+    "bytes": 21,
+    "sha256": "ba0acdaeb46f5882e6b5af1e9d1ee51617b919ca31b45ad85407635258d5b85c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/ip-addresses.json",
+    "bytes": 9144,
+    "sha256": "9fd382e33b60525301d6786858815f5068d234258472795a3a7256d0658821bb"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "c6a548c5fb9cf51413907e0e3d0cf55ac095b49d7aef3bb8202a2c89bcc8de9c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/plan.json",
+    "bytes": 1145,
+    "sha256": "11f1329f62052e946e21769365b2ab1cf8a1f01b80fcd93cab30198b3d9bae6f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/raw.jsonl",
+    "bytes": 42329,
+    "sha256": "6938d4557e949eb3a0cd7c825d716d5b73f3924f95d9f4182a166de542aeae98"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "c856ef8fb53c9a992bf2f95054bce46b16f2a011bd621bdeb4dab4186878610e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/rdma-links.json",
+    "bytes": 734,
+    "sha256": "9a936174f1b5fdf478211a29ecc05c98002f03c2a10967184f517b3d7d7a760f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/routes.json",
+    "bytes": 4353,
+    "sha256": "84bc5303296629085743790733d91276ca68f10faf544df8340ce4ae7ab71641"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-1.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "19091967ab7ec8f89203ecf392683619bc873b4c9db582dd422a9f0baa643ac9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-1.status.json",
+    "bytes": 162,
+    "sha256": "cfaa65dfbde1cbc1f3e9cca747da9baec1360168bff1c57070f2b7172ba24ede"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-1.stdout",
+    "bytes": 3903,
+    "sha256": "10371c8f74b67310e5e63399628b1e62df7aebb4cf2b5f739c636c6340de7ee0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-16.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "4c145fdee2bcd6938d102eeae8f2ea0f30817526b9b1ab7d8216059af7a14f9f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-16.status.json",
+    "bytes": 165,
+    "sha256": "242babf9a18016d11ef4025c70944da10b403dd74166957c3b91383e9d9b0bdb"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-16.stdout",
+    "bytes": 4023,
+    "sha256": "6941b590bf931043547ebecca05c7f67fdf98f7a6b2edd9aa5295105a36c4a9c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-4.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "1a5b25806d22ae318167bf40ddb42ac8acbd2a306df9c9d584ee4380b83f4413"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-4.status.json",
+    "bytes": 163,
+    "sha256": "e43feca7e53cc2d74b2a0228cfa2fd586987dbaed1af25e9c451d1a9a1777ed7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-b1-4.stdout",
+    "bytes": 3910,
+    "sha256": "027e974a8a5fb80ca1e3689bfae34fe4fbe39514610f46a75f548cc437d9afd8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-1.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "b85206f0fc79ca03cc64e3f3e44ce959c35a772da90034d1855fb4ab20c718b8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-1.status.json",
+    "bytes": 162,
+    "sha256": "1eb46aab32a66de06219aeea4e0d368297ab0eac987460e75fd36ad14fb5b570"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-1.stdout",
+    "bytes": 3912,
+    "sha256": "7f5ab69b1132318202c218fea068448c940fd380ba997cfb83d7d69893b000dd"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-16.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "b818bbb46dc6f6af8c894539b56baf62563f99af19c926b817fbf29f48af23ad"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-16.status.json",
+    "bytes": 164,
+    "sha256": "a12cecf4b7dd5c3949fc351c90e3b1bf82133117f02c071373740bb9b19c263a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-16.stdout",
+    "bytes": 4023,
+    "sha256": "89d37a106efe9752a7d6212d5b7580f151263e976665c04fdae3f174b6497320"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-4.nic-counters.json",
+    "bytes": 36593,
+    "sha256": "8d9903bfd80866caa4ab65ef518ea66e4ee40f87019e6101b6558a97e6888247"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-4.status.json",
+    "bytes": 162,
+    "sha256": "a8cfe37b659655dbf99c112c0030f6331721790bb289c68919339a124ba5bfcc"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-d-4.stdout",
+    "bytes": 3913,
+    "sha256": "ec247c72b6c000d44d5f6743215da96b6df869787091175f53520b81d6cb13d8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-ng.log",
+    "bytes": 874,
+    "sha256": "7f5c47b4ac693a2f92ed4492c92f9627d5473f75ec2c7097697f3f8ef87f0fba"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-placement.json",
+    "bytes": 625,
+    "sha256": "c388e25295f64650590213c7c10d5424b0d457c2135d40fe604095d509e64b59"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-9773/stress-disabled/stress-status.json",
+    "bytes": 18,
+    "sha256": "df4d721d233a2334088d2d2e0110346ae9e509ff46bf0b379fbcfa85c715af4d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "7a938e87ed506fec41ee2076d48f38224ed8638b8dc5775b3db652c30fa4b723"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-1.status.json",
+    "bytes": 161,
+    "sha256": "34d5cafa6905e36c31ca2c249bc6389604edfeeba7ea3faa4511f1a45d1aae61"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-1.stdout",
+    "bytes": 3907,
+    "sha256": "7d8714810202bc9209a3a47633fc00ca05f6ce4bf0e4958d497f783f0ebac15b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "6a2b2a6462c243950b8af255c247763296844db3814f1aae90a2a14961ad3ee6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-16.status.json",
+    "bytes": 163,
+    "sha256": "19deb0b056b0636e62c315e54bccb29f7bb9f9d9a7e58d948da8f2b5df2bce39"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-16.stdout",
+    "bytes": 4012,
+    "sha256": "b194cd3b0e80060d42cb36469813984faad08db3ec66b0e135c68e8376690054"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "4509cc91787b72ae3a0fb0d137d7abe217704fe5d3667034b61fb98de8530656"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "dbab5fbfd78272a6160e17ef5ae8518af9e5e7fb1a0dbd8c79336329806ab920"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-4.stdout",
+    "bytes": 3913,
+    "sha256": "8c92e18bccfe780afdf2cb724de17dd01ab869f77e320dd07e2f0af964e6ce78"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "be7a63f653f2f3d740baa24de3dbe01959546a0c432787bb3b0ba1c0a92d2b99"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-64.status.json",
+    "bytes": 162,
+    "sha256": "c38777afa959f814b650e62eccbccb8da2f2afe309a3b605e24dc93ca2e9903c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/clean-d-64.stdout",
+    "bytes": 4013,
+    "sha256": "1d4e3a8bf6ea9a372b3f08005dc94341b69b1ff3d24f2f5dfc0d6043281f8347"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/ip-addresses.json",
+    "bytes": 8635,
+    "sha256": "993eabba4d305a793e7b69e3315980f859b0636165bb0c6f2a0e20d8b039fa94"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/manifest.json",
+    "bytes": 1151,
+    "sha256": "b93d5e523596e93a67b58fd158a3f10a5159b173e6ac78ac00dc98f4bc7d686d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/plan.json",
+    "bytes": 1013,
+    "sha256": "e5e7b41da551a23546d7d64d08422995812a88506f7aa778730817fda9479d5c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/raw.jsonl",
+    "bytes": 28175,
+    "sha256": "39273bf02d676bdb81883b86787eddef47f01c4c5f07524ac4a524e8d4217846"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "1804991d4c3a674109cade4bc7dc21e1f7ca5440a971a752f26ebd4b526c9aab"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/rdma-links.json",
+    "bytes": 734,
+    "sha256": "6c3451c4bab8be81cf722d8ac39f36f6749a07518ff155aabdd4fc4bb860da3e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-direct/routes.json",
+    "bytes": 4372,
+    "sha256": "0a90ab7fe3fcd24cc1c350e9ca0fbf7e46ae10b9b9747a6f8e7bf8482580697f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "f2d53cdaa39a044fc65fea9f6cb6aeb34d796e242fb8474e89a673a89e3b77be"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-1.status.json",
+    "bytes": 161,
+    "sha256": "b45f09f455844d01a3fcdf112eeba916d8c51cf688af209602a6285b033aa5df"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-1.stdout",
+    "bytes": 3879,
+    "sha256": "99ffe9fa40bbad166efa531744ea3db81af0efd5f060b382e445b791f2ad1f23"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "056fc24dff4fb213f1d2d4e514553784061e7b12fdc04ee50f169092fa0e7003"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-16.status.json",
+    "bytes": 164,
+    "sha256": "41ae5e591373662adc5848269e1843f8f516d65adfc54dc0ae0c6c93e03f39b1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-16.stdout",
+    "bytes": 3990,
+    "sha256": "90ffca3527d7d0dde3b52ba96685d895d3257389d7c1aabd8f0019fe6cf47a45"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "a049bed9f705474adace89f3807ab3927121a9361a81a4c74e053e3d6a5e2236"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-4.status.json",
+    "bytes": 161,
+    "sha256": "ee25405ab70b2c094d95d916685176cad6da3aa347e166e903acd16238ff6b21"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-4.stdout",
+    "bytes": 3881,
+    "sha256": "017098ef949adb49d1cbe4fb1162f04fc2463de4c921cc1881a9dba9d26cd3f0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "aedb6ff6be0aeebf71747bd504cd20e0147a590abed2dfb26a17e96312b46eba"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-64.status.json",
+    "bytes": 163,
+    "sha256": "b9285cb6cd9f2358dcd439ee46a72d9345b4588565cf7dc4fe6637dcb26b5418"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-b1-64.stdout",
+    "bytes": 3989,
+    "sha256": "5e1f91aec2573a77429d9d1316025335055bbf7ba3e3038f63813224f74eaccc"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "292e639682ba9473678d9a0f7507f8e28127b1435bf22a7ecac237586e640d53"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-1.status.json",
+    "bytes": 162,
+    "sha256": "43ed548a71bc006203c7e810cdda97daa7ff61a7cb6cbc63e05b5f3fc9aef994"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-1.stdout",
+    "bytes": 3886,
+    "sha256": "1fa7990a54b60b08ccca13aae59eda5c2d68aa9d569f4ced6d9e0231c9bb3c31"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "6036741296b42276c67a4f4a54de43e110d95f10adc79a12da59f1de85b2157c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-16.status.json",
+    "bytes": 161,
+    "sha256": "e06149c45f6bc1cad5ce4fcc3034b9a803db2410ff8c9960d3bd3eadeceac0f8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-16.stdout",
+    "bytes": 3990,
+    "sha256": "7334a18bc591647fce55e1a36f8d535f300871e1f782aa5f0330c699915d6f11"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "8e2d8334dca241306d6ff4b1df0bc51068b6033e5ab6024032bd2a9bb1e2c58d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "2324391569b74934ad65b4057c60636bfeb12b0ac9116f3f91b9d6c069839b51"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-4.stdout",
+    "bytes": 3890,
+    "sha256": "c9dce4f4cac1ce0686ab3d27607143c9b3232ba437431930b0e169465391f969"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "01040471dd29a4413008482735fe290405c395e1f364827a2e14686041fd8d7f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-64.status.json",
+    "bytes": 162,
+    "sha256": "25d7eafc6c52d5a5520b77b768d39c76fd3bbb8089274d4a2dfe49677a827335"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/clean-d-64.stdout",
+    "bytes": 3992,
+    "sha256": "dc1400d23fb49af4ee17b699cf49cca528f9622ccbf4a97c3d3826bd5ac6efc8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/ip-addresses.json",
+    "bytes": 8635,
+    "sha256": "73b26f6e72395ff41d113f6e4b1af9feb6f3592d37cddda658e73763423e3785"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "7657e79a98410d4201edc036368ce1f965a71bf039a0a3f420802082fdd85de7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/plan.json",
+    "bytes": 1275,
+    "sha256": "dc0428c4df8381fb686d95bf0aa4ac1673113f9e517a5785c942fd2826f2fd4a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/raw.jsonl",
+    "bytes": 56282,
+    "sha256": "5c852079a2edc98795205a2d59c7c8ee35345072958c77932d775c702a5d7ca0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "1804991d4c3a674109cade4bc7dc21e1f7ca5440a971a752f26ebd4b526c9aab"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/rdma-links.json",
+    "bytes": 734,
+    "sha256": "6c3451c4bab8be81cf722d8ac39f36f6749a07518ff155aabdd4fc4bb860da3e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-disabled/routes.json",
+    "bytes": 4372,
+    "sha256": "0a90ab7fe3fcd24cc1c350e9ca0fbf7e46ae10b9b9747a6f8e7bf8482580697f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "699536cd43e5ed0fdf4fe0a780b27b97f2ed15ca779594ff063d9b7caa6e259a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-1.status.json",
+    "bytes": 161,
+    "sha256": "5a047eadf6d5657b4a7cfb70e1b2a29e8b76eb0662729d60a632c5af82248239"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-1.stdout",
+    "bytes": 3914,
+    "sha256": "6518c194ddd5e0bc803ca306530b4ee624752b8ae745d3878639a6cd43b0f6f2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "68367967b5951ce7558dad6a805364c20ac25338833f224e7333799677c00d2b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-16.status.json",
+    "bytes": 163,
+    "sha256": "b6c6b14410f234b7bbb6ff13ffae8fe806e543c02ded5b29f9693ba82f48a389"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-16.stdout",
+    "bytes": 4022,
+    "sha256": "a02b8d964eb3463e52763c9359501fbb4c9567bd2b6ef9c59f0afb55266de151"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "ce49452c7f5cf7cdc6acdc68b2af0f1a2fff4fc5aed2a5758fc14aa3d2446f17"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "93aa37aafc4e50e4bf95f3e3e597ecc6792a9e16cb01a94baec62d34dfd33633"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-4.stdout",
+    "bytes": 3917,
+    "sha256": "5ca82a2305ef84e51b9aaf081f03dfe4d6e896c4e8a120008ade6479d0eca215"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "7cb69614efb1d340afdf03a652b520ee89ee6a81bb88421b56e07b01c51f675c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-64.status.json",
+    "bytes": 162,
+    "sha256": "5b44cd7ec8f04a3580304b383144329cdea563257f7f5516966ce976ce7aeec5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/clean-d-64.stdout",
+    "bytes": 4024,
+    "sha256": "ad29d6f14c446cc934d199d236ceaf8494ca0fa063b489983630048815f9ad14"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/ip-addresses.json",
+    "bytes": 8635,
+    "sha256": "126351e1fe825305eeff51e0b68ecba1da77f15fb56df463483ae16f14030de5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/manifest.json",
+    "bytes": 1151,
+    "sha256": "a4f881f65f76e8129b4d387093100b8899ef4d9af64d52755f25665ba01824ba"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/plan.json",
+    "bytes": 1013,
+    "sha256": "e5e7b41da551a23546d7d64d08422995812a88506f7aa778730817fda9479d5c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/raw.jsonl",
+    "bytes": 28312,
+    "sha256": "4389f2d546ed22eb84c90de821f792361b0154f403415b68940fb9385d594f67"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "1804991d4c3a674109cade4bc7dc21e1f7ca5440a971a752f26ebd4b526c9aab"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/rdma-links.json",
+    "bytes": 734,
+    "sha256": "6c3451c4bab8be81cf722d8ac39f36f6749a07518ff155aabdd4fc4bb860da3e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/clean-size-tiered/routes.json",
+    "bytes": 4372,
+    "sha256": "0a90ab7fe3fcd24cc1c350e9ca0fbf7e46ae10b9b9747a6f8e7bf8482580697f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/container-id.txt",
+    "bytes": 65,
+    "sha256": "2f5c20c4ba4843f9aa0ba13a81369dc21db1fab8067a0ef194d5fb23761120bb"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/end.txt",
+    "bytes": 21,
+    "sha256": "b59c682494868a40440b85ec2a75dd63d3f8595bccb4c7752310498271fdf8c3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/group-status.jsonl",
+    "bytes": 445,
+    "sha256": "aef429aa820093d9b3a9f4ece495adcdd1bc9720bbc629ff279cad03471e22d2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/ip-addresses.json",
+    "bytes": 8635,
+    "sha256": "21c2243b048ab18ad5554c7ccf6c31f765116bb36dbeb2d7512e2d3754f1e23a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "62f8fc0af7fcbc2295f751acc56a55ffd9cf942ea47964468ff45e3825db49b6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-1.status.json",
+    "bytes": 165,
+    "sha256": "38763eceb36a3cc907b1436ed857fe630c558de4b03174fea0f413ef9156d49c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-1.stdout",
+    "bytes": 3874,
+    "sha256": "1483279ea371a6088b354c043079852ab842ecc5562ff343aed50b84312cc1b7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "a09a9ec2dd62a2da4142193ea2d02a64f08911e051ade98db8f4e460be96f1e1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-16.status.json",
+    "bytes": 167,
+    "sha256": "1e84f4ab26b73b54974ca83dca396a3ca76e1d92a1804548852a98fe30a33cfd"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-16.stdout",
+    "bytes": 3992,
+    "sha256": "5cb542d6de5137649aeb243061408ea746837e5b497032e901318d6070ed8968"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "8ffff38577bf528803ac1a9ce78455bb8e01b91f6a3f353b22b190e319d80001"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-4.status.json",
+    "bytes": 165,
+    "sha256": "6824ef0edf92a63b59b88be66a73fcfb5d92bab7ca9478e05fef78db849ceb77"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-4.stdout",
+    "bytes": 3884,
+    "sha256": "978493528a2e3f1f25831d188b533476dba908785dca145bf8356b03e30a3fee"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "41917ef3141c3eb6b5e4077a120f2cdc3dd1b760390234df2e57ba3c362199b2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-64.status.json",
+    "bytes": 166,
+    "sha256": "fbeb76dcf71d767c05f17733ad5a7c5c272a4906a211bc21fd9f16dc6e472fce"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-b1-64.stdout",
+    "bytes": 3989,
+    "sha256": "9a981578dd22fcb560744e5b337ea7487ed1bff030c76c5e1e87c09f05f9597b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "8a81e64ec5881e3857af168ce264d08639b2c203a3a51dd03c0e13ac8f79041a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-1.status.json",
+    "bytes": 165,
+    "sha256": "c29767534f9dc89d8e7f893aecf5fdb63bd87766060b39d044dd0a1401acb4b7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-1.stdout",
+    "bytes": 3885,
+    "sha256": "9e0b3134675e5c129006260681e96bb0e5334ca3a847ca43e7b1a7aac9e0301b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "e14ad4886d194cc404eea160059c3c270860652ab3702ee9b9161f02b9f9a296"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-16.status.json",
+    "bytes": 165,
+    "sha256": "23e7457f6dead4b0224945aac68b54a77891233a2f60bd94cd5507066ee8921c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-16.stdout",
+    "bytes": 3988,
+    "sha256": "d8938c8f9c6c002ea6d4a3fafc62d793793bba3afe414de0bc55bd10c21f6a49"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "5297876eaf1b094356c5157f17e60b31b0f8f641aa2080d084c2bb8e85b8fd17"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-4.status.json",
+    "bytes": 164,
+    "sha256": "b0537d1eb1ac78a5cfbeb685a67b056f725080c2090ec57a920b11183b0914ee"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-4.stdout",
+    "bytes": 3893,
+    "sha256": "b812ebcb7e3d3d3440062ca355a628ceb8c3d0383bd25c9f09181733a5ea4728"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-64.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "f4898f84af463643e2eeea96f2035ef6fbd7cabc4fd053542f461b8b3e289ea5"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-64.status.json",
+    "bytes": 165,
+    "sha256": "46819dcc5da7519d51311443ab3389779ad29466a6db52b02a8cb4e4375d4545"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/isolated-d-64.stdout",
+    "bytes": 3991,
+    "sha256": "b234f61ca8260af2e6bed8ec90d11335c49793de82c847275aab3b00aeec170e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "9eef6e05147b8039580576957cb381fde1ea1a7513b853e1ebd4dfcf81ddb494"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/plan.json",
+    "bytes": 1278,
+    "sha256": "ca540abf34fed2312158fb7c3ed98207c269a243c8461ea6dba8f7e65c371d60"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/raw.jsonl",
+    "bytes": 56526,
+    "sha256": "19ef6069d01f6b311ed1fde2febcc875a2ee0dbe1c7b058f0bf629a1f2b25ba8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "1804991d4c3a674109cade4bc7dc21e1f7ca5440a971a752f26ebd4b526c9aab"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/rdma-links.json",
+    "bytes": 734,
+    "sha256": "6c3451c4bab8be81cf722d8ac39f36f6749a07518ff155aabdd4fc4bb860da3e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/routes.json",
+    "bytes": 4372,
+    "sha256": "0a90ab7fe3fcd24cc1c350e9ca0fbf7e46ae10b9b9747a6f8e7bf8482580697f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/stress-ng.log",
+    "bytes": 876,
+    "sha256": "1da23b762f2541e4e4c87107cb440fee069994d203233de528a43d266f131a85"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/stress-placement.json",
+    "bytes": 618,
+    "sha256": "af23bd9e3e5cd5b464e9927a6b33fce607bd9909cbd111fecec510abe26b545a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/isolated-disabled/stress-status.json",
+    "bytes": 18,
+    "sha256": "df4d721d233a2334088d2d2e0110346ae9e509ff46bf0b379fbcfa85c715af4d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/other-containers.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/start.txt",
+    "bytes": 21,
+    "sha256": "6ff484fb53e6c07c0c370c13d15c2716c6f7af10dd37a6232242673b2e5068ba"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/ip-addresses.json",
+    "bytes": 8635,
+    "sha256": "42bb6041a387fea67a4803d17eb15c2f8acb6f3bed44172e60dc89806236fa64"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "06f37c70af8ec956aa6cc45eff3a60c6962876dd906a8916ba0b496a63b3e902"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/plan.json",
+    "bytes": 1145,
+    "sha256": "fa3a52beffca5e245f159067f56293b2ba5cf37760200141f888252a543674b3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/raw.jsonl",
+    "bytes": 42160,
+    "sha256": "c0eaf8564af55a9099f1244e9c398d91e61b4dfad3dba565a8fabbcdd82adf16"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/rdma-devices.json",
+    "bytes": 2140,
+    "sha256": "1804991d4c3a674109cade4bc7dc21e1f7ca5440a971a752f26ebd4b526c9aab"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/rdma-links.json",
+    "bytes": 734,
+    "sha256": "6c3451c4bab8be81cf722d8ac39f36f6749a07518ff155aabdd4fc4bb860da3e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/routes.json",
+    "bytes": 4372,
+    "sha256": "0a90ab7fe3fcd24cc1c350e9ca0fbf7e46ae10b9b9747a6f8e7bf8482580697f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "1270bfc8d73125896cb4dd14463c0a4a0433d3291c5ad496b69ab0aa23e459a1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-1.status.json",
+    "bytes": 163,
+    "sha256": "a080fc3439454facdbb5dc8f2fdda27385c615ab26921f22384fde118a4887b3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-1.stdout",
+    "bytes": 3879,
+    "sha256": "90a365da83b39eb85963f34209634fdb2b49e5275449111d7bfc519e2bb8fe8b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "b4fc2a7a91da3c5f5224397965d198d517c906642dc37e5b6960d27fa3d19d5b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-16.status.json",
+    "bytes": 164,
+    "sha256": "e410a1a46d7169a4b8567941e65fbcfba94ae17c9185015c44562fef72b36437"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-16.stdout",
+    "bytes": 3991,
+    "sha256": "4756c2f97bf229075e7be0f88fbe75076c01bdab88c39270b99a2ecf9c62c24e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "16a99665472903600ef033b7364d89fe6b7eafaf6be8fad53e095d555fc81592"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-4.status.json",
+    "bytes": 163,
+    "sha256": "95eeddab3fd424738419ad375960509bb156ac73c35e5d0e36f1b81e7e38ee75"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-b1-4.stdout",
+    "bytes": 3885,
+    "sha256": "a6e745c9e6a6266b9c47a688d685cf2b39725cc0e9d880df1d43dc5f9c6ca3a6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-1.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "0826eaffa621cd4a9511176b74f284c061ed49216ad7339a517fb17545db04e4"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-1.status.json",
+    "bytes": 162,
+    "sha256": "45c1d92db0859f1838bb21fbc3252d82f0a2c732c1dac3d1e25a2cbe5d947c17"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-1.stdout",
+    "bytes": 3885,
+    "sha256": "9e772a70b3dc3979504390ecb1f951cd9933225ab6623632f9250c67155d75f3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-16.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "175c40b5b2f7c5171b32839d3d1d0ee5ebf29210ba6dde1de82833406cfadbeb"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-16.status.json",
+    "bytes": 164,
+    "sha256": "9bd5f056aa6c14618a3efeb1c217b320d60129ab8bbbb3d6d83810a70e7ccad4"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-16.stdout",
+    "bytes": 3988,
+    "sha256": "0ce7ba8924ef1390adf6c622623184d87f039efe0b5fc3f73b92d546bd9e1383"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-4.nic-counters.json",
+    "bytes": 36657,
+    "sha256": "030c00fafc0e94e6f637677e9fc06b444eb04a83bb4f0b75a62253add6d25059"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-4.status.json",
+    "bytes": 162,
+    "sha256": "f1c17293529825b382c3c3460863623a7622a4a46233f082350e991cb86f8d02"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-d-4.stdout",
+    "bytes": 3887,
+    "sha256": "47c8e856c664ec6d46d11eb096190b822eae44909e7341a11cef08ecb10693ec"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-ng.log",
+    "bytes": 874,
+    "sha256": "a1e91438c6c787fff786e4e2f463310d2d90f130bafb1fa566a3afe617165ef2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-placement.json",
+    "bytes": 625,
+    "sha256": "c388e25295f64650590213c7c10d5424b0d457c2135d40fe604095d509e64b59"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d1d8/stress-disabled/stress-status.json",
+    "bytes": 18,
+    "sha256": "df4d721d233a2334088d2d2e0110346ae9e509ff46bf0b379fbcfa85c715af4d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-1.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "1f69e721375fb5c13138ac2a821522fa5dae58d0475a22ecf6084b875423abdd"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-1.status.json",
+    "bytes": 162,
+    "sha256": "71956a5cc344572b5f6e5ab9c33e3eb8b2d08fb9dfb2b184e5300caffedadabf"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-1.stdout",
+    "bytes": 3905,
+    "sha256": "7e8800b5d96c32c42bf5fced957d6296e9a089df9f7b69a0b36e4784491fb308"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-16.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "3d7ffd92d0bcb991ae5196d4883f266afa498e17a5d469c7d06a0b2f5d075cd1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-16.status.json",
+    "bytes": 163,
+    "sha256": "86ce9cbefb87b581e26bb3f1a8eb0431beeb84c9686ca8c05ef6f12db6481589"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-16.stdout",
+    "bytes": 4012,
+    "sha256": "5d68688f195e797d9586786e72c98aa139279b8630dd116c52fc9344252bbd02"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-4.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "a38fb81a652080ec56865d32f4c8c9fff5304ea06a667c30715f7acf2aa0288d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "7b69d6cf8e347070cbd9bef3eee41f2738d6721be2f143fa3a9d78f3e2c98a48"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-4.stdout",
+    "bytes": 3913,
+    "sha256": "3572708a667736c4c491017fa7380e248854baeca283fd83e1acc0bd615ad147"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-64.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "d1c73a89d410afeb146f424cfcf6432b4e3b15efee96f830572c37cd40dc0e1d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-64.status.json",
+    "bytes": 162,
+    "sha256": "ec09d5b8e67eff06b9d0c8efff66a812c1f5b704475a6840685b77550455bcdd"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/clean-d-64.stdout",
+    "bytes": 4013,
+    "sha256": "873273fceea226b6cead9177adb03a36fe6c6206dbb7b80c24939e07372c7354"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/ip-addresses.json",
+    "bytes": 8824,
+    "sha256": "48aca0f06f137c3112d03426e162cb6a27a2265423f317da0bc03b974fd1a8d0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/manifest.json",
+    "bytes": 1151,
+    "sha256": "414cd63f2d57e5be0f15e9fd6604a362d7eba2003a7707502f20e9a9703516bf"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/plan.json",
+    "bytes": 1005,
+    "sha256": "aac4bc387c2977394ffb137293de13fd2c7c5bc7729da47fe25d5d8df5abfe85"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/raw.jsonl",
+    "bytes": 28013,
+    "sha256": "7da4373e7037f3695e66ba0c2fb53be9250337e809c11a9842914dbf8bdfa86e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/rdma-devices.json",
+    "bytes": 2120,
+    "sha256": "e492be11b525221169d3bf0010b087218ee20b38397e4ed0a82b37816811e64f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/rdma-links.json",
+    "bytes": 714,
+    "sha256": "2779163d41d4666550c74aba07c03769228bea1f501afa5d37d2e063f54d1363"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-direct/routes.json",
+    "bytes": 4353,
+    "sha256": "6357f873b5e2e133015429c9de20ccbb9d9ba31147cece78265565eb70874e37"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-1.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "c9fb364d3e2d901e4ebb5d61bed462c6d58e35b39201fe4b18108dbd20413812"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-1.status.json",
+    "bytes": 162,
+    "sha256": "04f8960f51aefad6acbe4b2ad4c3414747167a0b5764a81db6c1351ff7220f00"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-1.stdout",
+    "bytes": 3876,
+    "sha256": "5119706eb5687341fe94dae193497496238c078d1bfc754cc5c3ea876cd84dbc"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-16.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "7c7a2ec82b01a931f6c0cd6db64902f7cd64b2058de143ee87bead0ec1eedf3c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-16.status.json",
+    "bytes": 164,
+    "sha256": "e77ac2223c6a9fd761d875a7cf16ae22f7bfabbadfa8a960a1f679d9030c832a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-16.stdout",
+    "bytes": 3994,
+    "sha256": "23d5647bdfabde9acdae5d583b1c02f6a98efbe43fa02d11fbf3729a51dfe49f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-4.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "c3250203e782dac56cffa3f3317974120603e1cf2b6c0adbaf478ac0420a77b2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-4.status.json",
+    "bytes": 162,
+    "sha256": "648cba9d530bfdd5bb5bad632bd77860f8e041ff885e6aa694a75d3e57464ec6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-4.stdout",
+    "bytes": 3883,
+    "sha256": "57ceb1eca0e5bb3efa5e948d480f73c312a4d2a2fbf487b8502e0193392f9f2f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-64.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "a37b8c02cb458726e28374b42a1ecf7f7615846d5014f8a8ccb34b7c53ca30e2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-64.status.json",
+    "bytes": 163,
+    "sha256": "e27a922b104518c9bdc043fbbdc12355acba5900dfb9009ab279eccce12689cc"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-b1-64.stdout",
+    "bytes": 3998,
+    "sha256": "d6248e4099af8ea181dcbadd5e3fe50c2ae8dd0207306fba3e3fdc969659c2c6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-1.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "66461ebea9aca9d747269ef67b345ead2ff9d28c1361a466b64bca6271336836"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-1.status.json",
+    "bytes": 162,
+    "sha256": "887dd1e7782aa6820f760c7dda8c5d5fab81fee32de9b0aac6c95e97c8f99d41"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-1.stdout",
+    "bytes": 3887,
+    "sha256": "069300073bbe9bdd261f750a64329e7fb763537fb11baef379ef065c50bbab83"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-16.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "ec9849224383d15ef391cea7b52dae7584bcb25036d265919178c1169aba0f7b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-16.status.json",
+    "bytes": 162,
+    "sha256": "06447536d3a347643d5f00e3236b384a0a2fb8004adaf9e93c75c17d2b5c4af1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-16.stdout",
+    "bytes": 3986,
+    "sha256": "5e9cb45fda3032c0f19ae62970b766a168133cb6421591717944b0539c9ab58a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-4.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "a6075d6b9d0507168b80a138ec3becc0b2ad67ff5f217a43d55fd9c507a4f250"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-4.status.json",
+    "bytes": 161,
+    "sha256": "43be640f3644c13c6a7180405f877aa7664cea85ca69ce2b5651c9f4640fdca9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-4.stdout",
+    "bytes": 3892,
+    "sha256": "6cc37dae15806d670f3b0464518c0b734539ba76fe9d3d918e93dbaef1f488b9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-64.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "8fea9ac55c0a204a644806dff483946ff0c05278206e101b51f83a46873f9b38"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-64.status.json",
+    "bytes": 162,
+    "sha256": "7acd66d389d556b5509906440113d9ce781398b6305edc2f8f4b734e2fba5edd"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/clean-d-64.stdout",
+    "bytes": 3990,
+    "sha256": "00e67e6e30e14decc5097ae35607fdd9da2e067853df03578194b1c3246701e1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/ip-addresses.json",
+    "bytes": 8824,
+    "sha256": "34e8ff4428e09e59c855526526cc88e0cc88a40d4d5f9b65fc86025cbd806198"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "43ec8d2b1bccdbc37129fa1531ad772ff1cb19d8cb20061028c32190d2b25eb9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/plan.json",
+    "bytes": 1267,
+    "sha256": "15fdc08d24bfa1cf58530df1c274a68371db6327ad7e9c7a857a9b9ba3c21238"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/raw.jsonl",
+    "bytes": 55971,
+    "sha256": "be62759ed42d13efdfdf6b79bb3feed15b88dcae7f2a32ae262894c0ac18b180"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/rdma-devices.json",
+    "bytes": 2120,
+    "sha256": "e492be11b525221169d3bf0010b087218ee20b38397e4ed0a82b37816811e64f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/rdma-links.json",
+    "bytes": 714,
+    "sha256": "2779163d41d4666550c74aba07c03769228bea1f501afa5d37d2e063f54d1363"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-disabled/routes.json",
+    "bytes": 4353,
+    "sha256": "6357f873b5e2e133015429c9de20ccbb9d9ba31147cece78265565eb70874e37"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-1.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "2d1e4e22d864f1b91bb29b374a1a587a653580af491a5d40a232ecac2b3cda91"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-1.status.json",
+    "bytes": 161,
+    "sha256": "8fd35a4f5f8e2c9e2cec03143e206c87ae5026b42b73e4391fbab9630d888068"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-1.stdout",
+    "bytes": 3914,
+    "sha256": "f87f461f50d08e975f70baac685e464bc729b7de663f32a84a273f769950af0c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-16.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "a4c4dbca3e0d4ee736a8e5922b81844d09047d7a138bd0f8f85068b7e101d422"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-16.status.json",
+    "bytes": 163,
+    "sha256": "49a1eac1bd5baa1d5fc1b1cb7cce4f3829ebd72baad5fb4c8332c5980c9a10aa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-16.stdout",
+    "bytes": 4022,
+    "sha256": "887b426dbf4ee17b06ecad886cb25e995f0e10734edc2bc665cf532d21d39136"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-4.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "ee7765f04ae9bed03b33e8fcc372bbbc68207a9e64cebf71f239a8f059ec481d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-4.status.json",
+    "bytes": 162,
+    "sha256": "bb3b61a1c5bbbc2a4384f4f6f6e825399cdab529ea05d97a0bf59cf44c824365"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-4.stdout",
+    "bytes": 3918,
+    "sha256": "81e403b6860ea313c77cc5fd5582ea94c1269b512c4c3956080130e6935f7318"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-64.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "6a97772ad8c27293c34b5f3d6beb466bc82a0f930ebe79a76c6730480bf40611"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-64.status.json",
+    "bytes": 161,
+    "sha256": "a0b4238e9367c1ae90c71fb0bb36e4c62a709701af22ad8aa077e5f4ee686ea9"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/clean-d-64.stdout",
+    "bytes": 4028,
+    "sha256": "ccb4af53f7e6e3e7587b213650e4bd3e712455ac4675b792276187425fe99544"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/ip-addresses.json",
+    "bytes": 8824,
+    "sha256": "50f40cdc080a99b4e4a08c91d3f016fa365f19893b729e61c3df09b93f804ea1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/manifest.json",
+    "bytes": 1151,
+    "sha256": "bc5a360c54a72ab3fe7ba0b9b1db631a0bfce2dcf49b6f4c5cbb3f638f43db37"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/plan.json",
+    "bytes": 1005,
+    "sha256": "aac4bc387c2977394ffb137293de13fd2c7c5bc7729da47fe25d5d8df5abfe85"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/raw.jsonl",
+    "bytes": 28152,
+    "sha256": "fa8c30e8eb3349d9970588c719a7d9a90bb8b8162af1859b72208c667acf75f2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/rdma-devices.json",
+    "bytes": 2120,
+    "sha256": "e492be11b525221169d3bf0010b087218ee20b38397e4ed0a82b37816811e64f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/rdma-links.json",
+    "bytes": 714,
+    "sha256": "2779163d41d4666550c74aba07c03769228bea1f501afa5d37d2e063f54d1363"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/clean-size-tiered/routes.json",
+    "bytes": 4353,
+    "sha256": "6357f873b5e2e133015429c9de20ccbb9d9ba31147cece78265565eb70874e37"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/container-id.txt",
+    "bytes": 65,
+    "sha256": "135ae6cf44dca3158acd88250c8cf7ecc97fae78ca6700496f731a33729eb098"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/driver.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/end.txt",
+    "bytes": 21,
+    "sha256": "b59c682494868a40440b85ec2a75dd63d3f8595bccb4c7752310498271fdf8c3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/group-status.jsonl",
+    "bytes": 445,
+    "sha256": "581408cc7571470622b9bcdc0f4d63004819d969a3de5855fda86778cd576bb8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/ip-addresses.json",
+    "bytes": 8824,
+    "sha256": "582276faf044f806ea8e4d9be32e670d83bf388a0765c95cf353ba7d8ff8ff31"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-1.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "16b19eb6b6d86e80eaeee308e715ae142f629374df7c191c1f06e17a472f6398"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-1.status.json",
+    "bytes": 165,
+    "sha256": "9be0f1934c48469a6d71d76588da75ebe4eca0f38aaa46c18aa4c9342ff1883b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-1.stdout",
+    "bytes": 3876,
+    "sha256": "7d420b7454225553506be0b45efa20e84a2fc054178db4c34577e5ac80acfae1"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-16.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "933cac896be7229cf0fc100b27a13985fa15b931d5e7a8184315d4e17fbf59f7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-16.status.json",
+    "bytes": 167,
+    "sha256": "cdf5df61f03cdd13ebee08c9b208090341605cc9d62df27caacbb5f68d11321e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-16.stdout",
+    "bytes": 3994,
+    "sha256": "43920c8024fbd803a031bf228de8350cb028a4e1324ec2474a0ba96bbad4216f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-4.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "d9c158fc8fa7a05b52860f79e7387de52af9e4c1d99056daaecb74b1ec3cbdd6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-4.status.json",
+    "bytes": 165,
+    "sha256": "6f75dc3ff3820c4541243229594c69dba58a3788f54f527b22467192c605a311"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-4.stdout",
+    "bytes": 3880,
+    "sha256": "41d236521def9f2f4f6087387b0e048ff9ed31c50337a4c60fe252bc670a3893"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-64.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "4eea7e3bd24340f912327df7f6bdce6e5de45c7cd2cea9981fe578a58734d05c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-64.status.json",
+    "bytes": 166,
+    "sha256": "d870ebce6afe96c40f07c4c3bee85c98104655fb396a3b65f2edc5650869cff2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-b1-64.stdout",
+    "bytes": 3998,
+    "sha256": "676a653556d688db61ace27a2d22141b2833a897b5ce899aedf8d030354abf4d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-1.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "c86bb79105907b382d7cdf36f1f65edd47826d9314f779f977566b5f89600337"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-1.status.json",
+    "bytes": 164,
+    "sha256": "66c8b47aa84e488924631b43bcbf0720be0918be28be71675cd390a38d918f72"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-1.stdout",
+    "bytes": 3889,
+    "sha256": "e764e66938464e721d8574f4c21069be9e0400615f7a205a9a2e3c206629106c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-16.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "b6ea0a4ae8d00aaa10c686e5b7370e240ed1bbb5400f2c1b303963eb7970410f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-16.status.json",
+    "bytes": 165,
+    "sha256": "e89241e3a3d0b5422338f7c01292d7c899fee933c21f8e201c5ce3fd50f7a948"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-16.stdout",
+    "bytes": 3992,
+    "sha256": "fb46c9e1c6f4b90ad311f9b63dbb0bfa955c1241a9026b195391476f56485ae3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-4.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "222ee9969b76f89049bdb94c5bc09966ce6683742ab41b3c7e7a5ea70efdb8ed"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-4.status.json",
+    "bytes": 164,
+    "sha256": "fccf193f9d55d3926f4c3a1154f2d462d2b193a266c645f998e3b5356b457d48"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-4.stdout",
+    "bytes": 3892,
+    "sha256": "4f11c8de04b8a3aa7a42fa200745091c84b0d8fe953d8224b02c66ca9b2aec9f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-64.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "c7808a4341fbb2e4c92aac3ecc9433d99ada955db1277c82ca0001a7cb00732f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-64.status.json",
+    "bytes": 166,
+    "sha256": "92c50a22931c17b0070ff92126a1ce800c4dbeef6d5cdadd5e580f2a753b42d8"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-64.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/isolated-d-64.stdout",
+    "bytes": 3994,
+    "sha256": "cb74565de7f404d6c9544ffe6aaf230b5c5475bf3a39eaca2be90ed46fcfd3a7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "fd6edb1fda6183d7480f4ebf4658897c1c134cb415c455fc03c03f45b387fc3d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/plan.json",
+    "bytes": 1270,
+    "sha256": "2c26d6fe1b7624fa039312d4ffd2d8164427c0b4aace57e8ec7efb82b8257f8d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/raw.jsonl",
+    "bytes": 56225,
+    "sha256": "4e86db39083bac9d39089c2a7f4958a2ed36f25a6cd65204f89746e8755a809c"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/rdma-devices.json",
+    "bytes": 2120,
+    "sha256": "e492be11b525221169d3bf0010b087218ee20b38397e4ed0a82b37816811e64f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/rdma-links.json",
+    "bytes": 714,
+    "sha256": "2779163d41d4666550c74aba07c03769228bea1f501afa5d37d2e063f54d1363"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/routes.json",
+    "bytes": 4353,
+    "sha256": "6357f873b5e2e133015429c9de20ccbb9d9ba31147cece78265565eb70874e37"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/stress-ng.log",
+    "bytes": 876,
+    "sha256": "add0e0342b8f99b3959cb98e79feec14a71e22f0cbe301d92ca48e41c8da2012"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/stress-placement.json",
+    "bytes": 618,
+    "sha256": "af23bd9e3e5cd5b464e9927a6b33fce607bd9909cbd111fecec510abe26b545a"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/isolated-disabled/stress-status.json",
+    "bytes": 18,
+    "sha256": "df4d721d233a2334088d2d2e0110346ae9e509ff46bf0b379fbcfa85c715af4d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/other-containers.txt",
+    "bytes": 72,
+    "sha256": "293e6be3da4e236c305cb60c57877cdea318f942dd944b1a826070ccd109b74b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/start.txt",
+    "bytes": 21,
+    "sha256": "0acfa66b39f4b47522a5fb16847dbf1460e458d8bd24205a66ad62e86802d4b7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/ip-addresses.json",
+    "bytes": 8824,
+    "sha256": "8ed923973526ec27c0edcfc5a7213604a423a0c684720e10e0fac87dc23525a6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/manifest.json",
+    "bytes": 1151,
+    "sha256": "658bbc4b6a67ba6ed61950011bf92cdd4ddd2400a74094740d6cc3d88f69b17f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/plan.json",
+    "bytes": 1137,
+    "sha256": "98c064a95c5f91639703862204a8e2e99971027ef83b07a65a9a782c68bd715d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/raw.jsonl",
+    "bytes": 41928,
+    "sha256": "acc7225bae9a2aeccfdf03f617230c19808bd8b32bdf6b4d3aff150672fc3655"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/rdma-devices.json",
+    "bytes": 2120,
+    "sha256": "e492be11b525221169d3bf0010b087218ee20b38397e4ed0a82b37816811e64f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/rdma-links.json",
+    "bytes": 714,
+    "sha256": "2779163d41d4666550c74aba07c03769228bea1f501afa5d37d2e063f54d1363"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/routes.json",
+    "bytes": 4353,
+    "sha256": "6357f873b5e2e133015429c9de20ccbb9d9ba31147cece78265565eb70874e37"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-1.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "7e92a33cd2c2ef32a4c4fbd5ad8374c057cab252cf6f0cd8ec8e4c4e0b953b1f"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-1.status.json",
+    "bytes": 163,
+    "sha256": "5a4f4ef9ec0853f6082b4cb052b9b41247a485fec77b227b0be5b9ea02b9cbf2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-1.stdout",
+    "bytes": 3878,
+    "sha256": "40db29b7c88c50bf832d83278ce730fd1bde14c4431e7fe3f7bb043a30be242b"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-16.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "c171eb53da3d18a2757de77475fff9cf2f53ff7aafdab28b130e43c5551886a2"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-16.status.json",
+    "bytes": 164,
+    "sha256": "a86d198732859e38e184ccfc636411b5d32f973cb17e598111f52f61f17dc593"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-16.stdout",
+    "bytes": 3995,
+    "sha256": "7a46a24fa71989749552c0cdfe06380bb6ed5a3f3f00c5a58e539ff4c9f5773d"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-4.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "b480e2fb64fb7758125d0f0faaa029553fb81f2c26fb80166b0359f67ed2f05e"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-4.status.json",
+    "bytes": 163,
+    "sha256": "72d614465107db7f5fc050641018e7e937002efefbd00f823b19726e694eada3"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-b1-4.stdout",
+    "bytes": 3882,
+    "sha256": "7931a144174cd4be44af04fe74a223ae886f8bacbaeddb424978aacbcc47c5dd"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-1.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "a5a20c72cfe5079bbce3877d819f1ad2c2be594da515e73530f9287cc9298eba"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-1.status.json",
+    "bytes": 162,
+    "sha256": "2e8d1a31759a0332cbcfe576f738a650d0dfc0bb947b74f503e4df1851331b43"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-1.stdout",
+    "bytes": 3888,
+    "sha256": "ef0b45599c3e326c170622211073b8d3abb14a1f5571c460e651efa0bb0678fd"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-16.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "997f61e906bfbad1270eff0536d8112ca32b912da32262a891cf1d7b7e0492c6"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-16.status.json",
+    "bytes": 163,
+    "sha256": "8844a4d16cda7fe602adb7b7bba64c18dcc407d87b128d8fd039349afcdda4c0"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-16.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-16.stdout",
+    "bytes": 3993,
+    "sha256": "9d2b0fdaa9b491c7ba7ca13fb108a1e064844b4fae2e0d4ac5aa0e9f2b6dd540"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-4.nic-counters.json",
+    "bytes": 34473,
+    "sha256": "763dd125d0c9a367e161699a845095438dccdcde112153e4d18d9079576cbb60"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-4.status.json",
+    "bytes": 162,
+    "sha256": "640c5cbcf5ea9516a6562a9a20c226fc5a0ec415bb18bbcf170e23313ae085fd"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-4.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-d-4.stdout",
+    "bytes": 3892,
+    "sha256": "4e3d5fef88b6fd62e90c5f9e93c44327b9e85db49800741ad81ed3d5a6b906c7"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-ng.log",
+    "bytes": 874,
+    "sha256": "d7aa1213e75a397db3b281757eab146783f5314adab36a44dba142e1c68cb5ac"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-placement.json",
+    "bytes": 625,
+    "sha256": "c388e25295f64650590213c7c10d5424b0d457c2135d40fe604095d509e64b59"
+  },
+  {
+    "path": "raw/041-e2-interference/spark-d5fe/stress-disabled/stress-status.json",
+    "bytes": 18,
+    "sha256": "df4d721d233a2334088d2d2e0110346ae9e509ff46bf0b379fbcfa85c715af4d"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/collection.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/end.txt",
+    "bytes": 21,
+    "sha256": "de3390d66e39a947211845380b55b529d50d54ba95cdc5506797ba77d5f6170f"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/image-id.txt",
+    "bytes": 72,
+    "sha256": "106c73727ca91d1fa9c49420544fe42093471a048750ae4a4d8623b67d707ee0"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/image.txt",
+    "bytes": 152,
+    "sha256": "7f21c11730589a44451f3d42e3cc43afbe72cc0db30d3a58d628c3a2b06fd2b9"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/source/srt/environ.py",
+    "bytes": 106796,
+    "sha256": "2797236725953e853a3f99b3e66cef1c3dcca41da48ddaddc0c04f3ea0da00e5"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/source/srt/managers/utils.py",
+    "bytes": 19535,
+    "sha256": "4d4de1f3ad96e44150deb62467d9fc9aaedd3d0b20ce940319fac25a4e50a0ec"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/source/srt/model_executor/runner_utils/shared_read_event.py",
+    "bytes": 1821,
+    "sha256": "5a2c608f566aa44952a1abd1cf8ef4c2af180a9eca765d79e61a00bde16f1aee"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/source/srt/speculative/dflash_info_v2.py",
+    "bytes": 11710,
+    "sha256": "c66fd2a9629c5f0f36ad4eca34f2910dc8e8af509fd8c6b2fa3fd2722f18004f"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/source/srt/speculative/draft_worker_common.py",
+    "bytes": 5879,
+    "sha256": "7d4d18102c6914ee8996a3753fb5cb74984420ce7fb5168b0d42ea4fb2b78516"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/source/srt/speculative/ragged_verify.py",
+    "bytes": 11273,
+    "sha256": "5226da18ce2fd3e21ef32863ee4971f70c8c82ac6b6369d58b87f1eeca1ddded"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/source/srt/speculative/spec_utils.py",
+    "bytes": 44416,
+    "sha256": "38c50fbd58119bdc31f865081d59c0a702c45634770d0b08ac2471fad273081f"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/source.sha256",
+    "bytes": 702,
+    "sha256": "07f1d66e6c31f2af8b52c976f09e2b3a92f16ff5a70b9790d38c49e2eea1b0bf"
+  },
+  {
+    "path": "raw/044-serving-decision-source/spark-9773/start.txt",
+    "bytes": 21,
+    "sha256": "0f56755f55a9ef62201a9c0bdd6df30e3f6bfce286b9923b7913ed27b85332da"
+  },
+  {
+    "path": "requests/032-serving-image-stage.sh",
+    "bytes": 708,
+    "sha256": "9f2a7e52113f3732ffcfbe9cc19068abb875f13f8dcbdc9b9620138a343a4aea"
+  },
+  {
+    "path": "requests/033-window-build.sh",
+    "bytes": 1638,
+    "sha256": "0f3ba821340b0a7c63d35dd02afd64c7948111596848740d3f170a4aadff0a55"
+  },
+  {
+    "path": "requests/034-policy-prepare.sh",
+    "bytes": 1124,
+    "sha256": "18e25d5346b245e759743263adc13006400e0b23ec7f8129a585409980bebb75"
+  },
+  {
+    "path": "requests/035-policy-ready.sh",
+    "bytes": 1125,
+    "sha256": "661938e926321159d2286b8f89c26e41723084f4f6bef6cfbdc8edd3e1101983"
+  },
+  {
+    "path": "requests/036-e2-interference.sh",
+    "bytes": 1119,
+    "sha256": "be3a99c95e611869799ad8b302833ba8ca189733e33159bf28c4aa772a4d203e"
+  },
+  {
+    "path": "requests/037-serving-preflight-build.sh",
+    "bytes": 773,
+    "sha256": "22c000472c032571033c606a9aa2e4b17930b6dbbe29075ecf2b1b80d7afa743"
+  },
+  {
+    "path": "requests/038-ep-container.sh",
+    "bytes": 923,
+    "sha256": "676d4e861bcd986a454fa6afdca21d2c79cfaecedbb1f984326fb81dd096542d"
+  },
+  {
+    "path": "requests/039-ep-launch.sh",
+    "bytes": 973,
+    "sha256": "1fbb5d75857c8f377df6a785074033adbea489c8d58379f4d0c959ce81e9c376"
+  },
+  {
+    "path": "requests/040-e2-interference.sh",
+    "bytes": 1209,
+    "sha256": "e76699c0aa543535028ac9982d6bcafb6e2e766e8bb804f9c6ad26638bdf6d16"
+  },
+  {
+    "path": "requests/041-e2-interference.sh",
+    "bytes": 1241,
+    "sha256": "50bedebb66c6996313a96a9bd87d483527818158eb2ac5c0f2e9e945ef2097c9"
+  },
+  {
+    "path": "requests/042-ep-pair.sh",
+    "bytes": 1287,
+    "sha256": "51a70caff08fbe7faccbb04e869ca8e7a8dc78c41eedc6bfb981583072e78439"
+  },
+  {
+    "path": "result-review.md",
+    "bytes": 3247,
+    "sha256": "7356128d10a6beffd4ccf01513016febf1a88f04dfba12a07e2e4f78bd338dc6"
+  },
+  {
+    "path": "size-tiered/e2-summary.csv",
+    "bytes": 1675,
+    "sha256": "1bd9bff6e71e4902a5ce89c58cc7dc42ce59fcd15312cdf8bdf960b546f4816b"
+  },
+  {
+    "path": "size-tiered/e2-summary.json",
+    "bytes": 33224,
+    "sha256": "1dbafad46a124fec0e132aad168189303834fe643d09b10cba3e19d39d73c644"
+  },
+  {
+    "path": "size-tiered-analysis.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

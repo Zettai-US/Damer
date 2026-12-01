@@ -1,0 +1,181 @@
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+Authorization required, but no authorization protocol specified
+
+spark-9773:63:63 [0] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+spark-9773:63:63 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+spark-9773:63:63 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to tailscale0
+spark-9773:63:63 [0] NCCL INFO Bootstrap: Using tailscale0:100.75.68.65<0>
+spark-9773:63:63 [0] NCCL INFO cudaDriverVersion 13000
+spark-9773:63:63 [0] NCCL INFO NCCL version 2.30.3+cuda13.0
+spark-9773:63:63 [0] NCCL INFO NCCL git version unknown unknown
+spark-d5fe:58:58 [0] NCCL INFO ncclOsDlopen(libnccl-env.so) failed: libnccl-env.so: cannot open shared object file: No such file or directory
+spark-d5fe:58:58 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+spark-d5fe:58:58 [0] NCCL INFO cudaDriverVersion 13000
+spark-d5fe:58:58 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to tailscale0
+spark-d5fe:58:58 [0] NCCL INFO Bootstrap: Using tailscale0:100.65.79.47<0>
+spark-d5fe:58:58 [0] NCCL INFO NCCL version 2.30.3+cuda13.0
+spark-d5fe:58:58 [0] NCCL INFO NCCL git version unknown unknown
+spark-9773:63:63 [0] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+spark-9773:63:63 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+spark-9773:63:63 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to tailscale0
+spark-9773:63:63 [0] NCCL INFO NCCL_IB_HCA set to rocep1s0f0
+spark-9773:63:63 [0] NCCL INFO NET/IB : Using [0]rocep1s0f0:1/RoCE [RO]; OOB tailscale0:100.75.68.65<0>
+spark-9773:63:63 [0] NCCL INFO Initialized NET plugin IB
+spark-9773:63:63 [0] NCCL INFO Assigned NET plugin IB to comm
+spark-9773:63:63 [0] NCCL INFO NCCL_GIN_PLUGIN set by environment to none
+spark-9773:63:63 [0] NCCL INFO NCCL_GIN_TYPE set by environment to 2.
+spark-9773:63:63 [0] NCCL INFO Assigned GIN plugin GIN_IB_PROXY to comm
+spark-9773:63:63 [0] NCCL INFO Assigned RMA plugin GIN_IB_PROXY to comm
+spark-9773:63:63 [0] NCCL INFO Using network IB
+spark-9773:63:63 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+spark-9773:63:63 [0] NCCL INFO NCCL_DMABUF_ENABLE set by environment to 0.
+spark-9773:63:63 [0] NCCL INFO [Rank 0] ncclCommInitRank comm 0xc496864da4b0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0x5b15edf56e176eb7 - Init START
+spark-d5fe:58:58 [0] NCCL INFO ncclOsDlopen(libnccl-net.so) failed: libnccl-net.so: cannot open shared object file: No such file or directory
+spark-d5fe:58:58 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+spark-d5fe:58:58 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to tailscale0
+spark-d5fe:58:58 [0] NCCL INFO NCCL_IB_HCA set to rocep1s0f0
+spark-d5fe:58:58 [0] NCCL INFO NET/IB : No device found.
+spark-d5fe:58:58 [0] NCCL INFO NET/IB : Using [RO]; OOB tailscale0:100.65.79.47<0>
+spark-d5fe:58:58 [0] NCCL INFO Failed to initialize NET plugin IB
+spark-d5fe:58:58 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to tailscale0
+spark-d5fe:58:58 [0] NCCL INFO NET/Socket : Using [0]tailscale0:100.65.79.47<0>
+spark-d5fe:58:58 [0] NCCL INFO Initialized NET plugin Socket
+spark-d5fe:58:58 [0] NCCL INFO Assigned NET plugin Socket to comm
+spark-d5fe:58:58 [0] NCCL INFO NCCL_GIN_PLUGIN set by environment to none
+spark-d5fe:58:58 [0] NCCL INFO NCCL_GIN_TYPE set by environment to 2.
+spark-d5fe:58:58 [0] NCCL INFO Failed to initialize any GIN plugin
+spark-d5fe:58:58 [0] NCCL INFO Using network Socket
+spark-d5fe:58:58 [0] NCCL INFO Loaded NVML from libnvidia-ml.so.1
+spark-d5fe:58:58 [0] NCCL INFO NCCL_DMABUF_ENABLE set by environment to 0.
+spark-d5fe:58:58 [0] NCCL INFO [Rank 1] ncclCommInitRank comm 0xc2d7b5633250 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0x5b15edf56e176eb7 - Init START
+spark-9773:63:63 [0] NCCL INFO RAS client listening socket at 127.0.0.1<28028>
+spark-d5fe:58:58 [0] NCCL INFO RAS client listening socket at 127.0.0.1<28028>
+spark-9773:63:63 [0] NCCL INFO Bootstrap timings total 0.176160 (create 0.000036, send 0.000159, recv 0.147217, ring 0.000925, delay 0.000000)
+spark-d5fe:58:58 [0] NCCL INFO Bootstrap timings total 0.031253 (create 0.000035, send 0.002110, recv 0.002283, ring 0.025678, delay 0.000000)
+spark-9773:63:63 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-9773:63:63 [0] NCCL INFO NCCL_NVLS_ENABLE set by environment to 0.
+spark-9773:63:63 [0] NCCL INFO Rank 0: 1 Net devices
+spark-9773:63:63 [0] NCCL INFO Rank 0: 0 CollNet devices
+spark-9773:63:63 [0] NCCL INFO Local Net device counts across ranks: min 1 max 1
+spark-9773:63:63 [0] NCCL INFO Local CollNet device counts across ranks: min 0 max 0
+spark-9773:63:63 [0] NCCL INFO comm 0xc496864da4b0 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+spark-9773:63:63 [0] NCCL INFO Channel 00/02 : 0 1
+spark-9773:63:63 [0] NCCL INFO Channel 01/02 : 0 1
+spark-9773:63:63 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] -1/-1/-1->0->1
+spark-9773:63:63 [0] NCCL INFO P2P Chunksize set to 262144
+spark-9773:63:63 [0] NCCL INFO Tuning P2P operations with maxP2pPeers = 2
+spark-9773:63:63 [0] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+spark-9773:63:63 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+spark-9773:63:63 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-9773:63:72 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 18
+spark-d5fe:58:58 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-19).
+spark-d5fe:58:58 [0] NCCL INFO NCCL_NVLS_ENABLE set by environment to 0.
+spark-9773:63:71 [0] NCCL INFO [Proxy Service] Device 0 CPU core 2
+spark-d5fe:58:58 [0] NCCL INFO Rank 1: 1 Net devices
+spark-d5fe:58:58 [0] NCCL INFO Rank 1: 0 CollNet devices
+spark-d5fe:58:58 [0] NCCL INFO comm 0xc2d7b5633250 rank 1 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+spark-d5fe:58:58 [0] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] 0/-1/-1->1->-1
+spark-d5fe:58:58 [0] NCCL INFO P2P Chunksize set to 262144
+spark-d5fe:58:58 [0] NCCL INFO Tuning P2P operations with maxP2pPeers = 2
+spark-d5fe:58:58 [0] NCCL INFO ncclOsDlopen(libnccl-profiler.so) failed: libnccl-profiler.so: cannot open shared object file: No such file or directory
+spark-d5fe:58:58 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+spark-d5fe:58:58 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+spark-9773:63:63 [0] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+spark-9773:63:63 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+spark-9773:63:63 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+spark-9773:63:63 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+spark-9773:63:63 [0] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 0
+spark-d5fe:58:64 [0] NCCL INFO [Proxy Service] Device 0 CPU core 11
+spark-d5fe:58:65 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 14
+spark-9773:63:63 [0] NCCL INFO CC Off, workFifoBytes 1048576
+spark-9773:63:63 [0] NCCL INFO ncclCommInitRank comm 0xc496864da4b0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0x5b15edf56e176eb7 - Init COMPLETE
+spark-9773:63:63 [0] NCCL INFO Init timings - ncclCommInitRank: rank 0 nranks 2 total 0.40 (kernels 0.17, alloc 0.04, bootstrap 0.18, allgathers 0.01, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+Rank 0: Testing ncclEpCreateGroup with algorithm: LOW_LATENCY
+spark-9773:63:63 [0] NCCL INFO Symmetric VA size=124GB
+spark-d5fe:58:58 [0] NCCL INFO ncclOsDlopen(libnccl-tuner.so) failed: libnccl-tuner.so: cannot open shared object file: No such file or directory
+spark-d5fe:58:58 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+spark-d5fe:58:58 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+spark-d5fe:58:58 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+spark-d5fe:58:58 [0] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 0
+spark-d5fe:58:58 [0] NCCL INFO ncclCommInitRank comm 0xc2d7b5633250 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId f01000 commId 0x5b15edf56e176eb7 - Init COMPLETE
+spark-d5fe:58:58 [0] NCCL INFO Init timings - ncclCommInitRank: rank 1 nranks 2 total 0.26 (kernels 0.18, alloc 0.04, bootstrap 0.03, allgathers 0.00, topo 0.01, graphs 0.00, connections 0.00, rest 0.00)
+Rank 1: Testing ncclEpCreateGroup with algorithm: LOW_LATENCY
+spark-d5fe:58:58 [0] NCCL INFO Symmetric VA size=124GB
+spark-9773:63:73 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 14
+spark-9773:63:63 [0] NCCL INFO Channel 00/0 : 1[0] -> 0[0] [receive] via NET/IB/0
+spark-9773:63:63 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/IB/0
+spark-9773:63:63 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/IB/0
+spark-9773:63:63 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/IB/0
+spark-d5fe:58:66 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 11
+spark-d5fe:58:58 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+spark-d5fe:58:58 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+spark-d5fe:58:58 [0] NCCL INFO Channel 00/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+spark-d5fe:58:58 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+
+[2026-11-30 23:38:18] spark-9773:63:71 [0] misc/socket.cc:341 NCCL WARN socketFinalizeAccept from 100.65.79.47<46628>: wrong type 3 != 4
+spark-9773:63:71 [0] NCCL INFO misc/socket.cc:388 -> 3
+spark-9773:63:71 [0] NCCL INFO misc/socket.cc:491 -> 3
+spark-9773:63:71 [0] NCCL INFO transport/net_ib/connect.cc:1190 -> 3
+spark-9773:63:71 [0] NCCL INFO transport/net.cc:1038 -> 3
+spark-9773:63:63 [0] NCCL INFO transport/net.cc:565 -> 3
+spark-9773:63:63 [0] NCCL INFO transport.cc:233 -> 3
+spark-9773:63:63 [0] NCCL INFO transport/generic.cc:28 -> 3
+spark-9773:63:63 [0] NCCL INFO group.cc:156 -> 3
+spark-9773:63:63 [0] NCCL INFO group.cc:216 -> 3
+spark-9773:63:63 [0] NCCL INFO group.cc:83 -> 3 [Async thread]
+spark-9773:63:63 [0] NCCL INFO group.cc:667 -> 3
+spark-9773:63:63 [0] NCCL INFO group.cc:849 -> 3
+spark-9773:63:63 [0] NCCL INFO enqueue.cc:3053 -> 3
+NCCL error 3 at nccl_ep.cc:122
+NCCL error 3 at nccl_ep.cc:122
+
+[2026-11-30 23:38:18] spark-d5fe:58:64 [0] misc/socket.cc:341 NCCL WARN socketFinalizeAccept from 100.75.68.65<55646>: wrong type 4 != 3
+spark-d5fe:58:64 [0] NCCL INFO misc/socket.cc:388 -> 3
+spark-d5fe:58:64 [0] NCCL INFO misc/socket.cc:491 -> 3
+spark-d5fe:58:64 [0] NCCL INFO transport/net_socket.cc:503 -> 3
+spark-d5fe:58:64 [0] NCCL INFO transport/net.cc:1038 -> 3
+spark-d5fe:58:58 [0] NCCL INFO transport/net.cc:565 -> 3
+spark-d5fe:58:58 [0] NCCL INFO transport.cc:233 -> 3
+spark-d5fe:58:58 [0] NCCL INFO transport/generic.cc:28 -> 3
+spark-d5fe:58:58 [0] NCCL INFO group.cc:156 -> 3
+spark-d5fe:58:58 [0] NCCL INFO group.cc:216 -> 3
+spark-d5fe:58:58 [0] NCCL INFO group.cc:83 -> 3 [Async thread]
+spark-d5fe:58:58 [0] NCCL INFO group.cc:667 -> 3
+spark-d5fe:58:58 [0] NCCL INFO group.cc:849 -> 3
+spark-d5fe:58:58 [0] NCCL INFO enqueue.cc:3053 -> 3
+
+[2026-11-30 23:38:18] spark-9773:63:71 [0] misc/socket.cc:32 NCCL WARN socketProgress: Connection closed by remote peer spark-d5fe.tail35a0a2.ts.net<58329>
+spark-9773:63:71 [0] NCCL INFO misc/socket.cc:565 -> 6
+spark-9773:63:71 [0] NCCL INFO transport/net_ib/connect.cc:716 -> 6
+spark-9773:63:71 [0] NCCL INFO transport/net.cc:872 -> 6
+
+[2026-11-30 23:38:18] spark-9773:63:71 [0] misc/socket.cc:341 NCCL WARN socketFinalizeAccept from 100.65.79.47<53760>: wrong type 3 != 4
+spark-9773:63:71 [0] NCCL INFO misc/socket.cc:388 -> 3
+spark-9773:63:71 [0] NCCL INFO misc/socket.cc:413 -> 3
+spark-9773:63:71 [0] NCCL INFO transport/net_ib/connect.cc:1199 -> 3
+spark-9773:63:71 [0] NCCL INFO transport/net.cc:1038 -> 3
+
+[2026-11-30 23:38:18] spark-9773:63:71 [0] misc/socket.cc:32 NCCL WARN socketProgress: Connection closed by remote peer spark-d5fe.tail35a0a2.ts.net<42235>
+spark-9773:63:71 [0] NCCL INFO misc/socket.cc:565 -> 6
+spark-9773:63:71 [0] NCCL INFO transport/net_ib/connect.cc:716 -> 6
+spark-9773:63:71 [0] NCCL INFO transport/net.cc:872 -> 6
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun detected that one or more processes exited with non-zero status, thus causing
+the job to be terminated. The first process to do so was:
+
+  Process name: [[16546,1],1]
+  Exit code:    1
+--------------------------------------------------------------------------

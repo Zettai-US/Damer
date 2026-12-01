@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/repo/workloads/spark_fabric/manifest.py", line 29, in <module>
+    main()
+  File "/repo/workloads/spark_fabric/manifest.py", line 20, in main
+    commit=os.environ['SOURCE_COMMIT'], image_digest=os.environ['IMAGE_DIGEST'],
+                                                     ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 685, in __getitem__
+KeyError: 'IMAGE_DIGEST'

@@ -1,0 +1,982 @@
+{
+  "source_directories": [
+    "workloads/spark_fabric/results/window-20261130T225426Z/size-tiered",
+    "workloads/spark_fabric/results/window-20261130T225426Z/raw/041-e2-interference/spark-9773/clean-size-tiered",
+    "workloads/spark_fabric/results/window-20261130T225426Z/raw/041-e2-interference/spark-d1d8/clean-size-tiered",
+    "workloads/spark_fabric/results/window-20261130T225426Z/raw/041-e2-interference/spark-44d7/clean-size-tiered",
+    "workloads/spark_fabric/results/window-20261130T225426Z/raw/041-e2-interference/spark-d5fe/clean-size-tiered"
+  ],
+  "observations": [
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-1",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 1,
+      "microbatches": 4,
+      "trial": 0,
+      "latency_us": 296424.096,
+      "tokens_per_second": 13.494179636462482,
+      "process_cpu_us_per_token": 241947.72,
+      "proxy_cpu_us_per_token": 241575.212,
+      "host_submissions_per_token": 4.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 224.1308188386952,
+      "aggregate_logical_weight_bytes": 66437775360,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65552.0,
+      "proxy_descriptors_per_token": 8.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-1",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 1,
+      "microbatches": 4,
+      "trial": 1,
+      "latency_us": 286439.808,
+      "tokens_per_second": 13.96453945395746,
+      "process_cpu_us_per_token": 234216.128,
+      "proxy_cpu_us_per_token": 233864.096,
+      "host_submissions_per_token": 4.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 231.9432338119707,
+      "aggregate_logical_weight_bytes": 66437775360,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65552.0,
+      "proxy_descriptors_per_token": 8.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-1",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 1,
+      "microbatches": 4,
+      "trial": 2,
+      "latency_us": 289512.416,
+      "tokens_per_second": 13.816333182753722,
+      "process_cpu_us_per_token": 236353.3,
+      "proxy_cpu_us_per_token": 236010.524,
+      "host_submissions_per_token": 4.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 229.48161007367642,
+      "aggregate_logical_weight_bytes": 66437775360,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65552.0,
+      "proxy_descriptors_per_token": 8.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-1",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 1,
+      "microbatches": 4,
+      "trial": 3,
+      "latency_us": 287965.216,
+      "tokens_per_second": 13.890566560650157,
+      "process_cpu_us_per_token": 235805.344,
+      "proxy_cpu_us_per_token": 235474.68399999998,
+      "host_submissions_per_token": 4.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 230.71458519490076,
+      "aggregate_logical_weight_bytes": 66437775360,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65552.0,
+      "proxy_descriptors_per_token": 8.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-1",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 1,
+      "microbatches": 4,
+      "trial": 4,
+      "latency_us": 290054.176,
+      "tokens_per_second": 13.790527187583054,
+      "process_cpu_us_per_token": 236099.256,
+      "proxy_cpu_us_per_token": 235773.77599999998,
+      "host_submissions_per_token": 4.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 229.05298684615389,
+      "aggregate_logical_weight_bytes": 66437775360,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65552.0,
+      "proxy_descriptors_per_token": 8.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-16",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 16,
+      "microbatches": 4,
+      "trial": 0,
+      "latency_us": 2016689.248,
+      "tokens_per_second": 31.73518183997379,
+      "process_cpu_us_per_token": 102807.50725,
+      "proxy_cpu_us_per_token": 102741.44,
+      "host_submissions_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 231.15694410445926,
+      "aggregate_logical_weight_bytes": 466171723776,
+      "maximum_absolute_error": 2.45869159698e-07,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65537.0,
+      "proxy_descriptors_per_token": 0.5,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-16",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 16,
+      "microbatches": 4,
+      "trial": 1,
+      "latency_us": 2019676.512,
+      "tokens_per_second": 31.68824295363197,
+      "process_cpu_us_per_token": 103160.16,
+      "proxy_cpu_us_per_token": 103091.76225,
+      "host_submissions_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 233.03298208975755,
+      "aggregate_logical_weight_bytes": 470651240448,
+      "maximum_absolute_error": 1.05053186417e-06,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65537.0,
+      "proxy_descriptors_per_token": 0.5,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-16",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 16,
+      "microbatches": 4,
+      "trial": 2,
+      "latency_us": 2033832.256,
+      "tokens_per_second": 31.467688552580412,
+      "process_cpu_us_per_token": 103594.9135,
+      "proxy_cpu_us_per_token": 103524.83574999998,
+      "host_submissions_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 229.75297921128063,
+      "aggregate_logical_weight_bytes": 467279020032,
+      "maximum_absolute_error": 1.86264514923e-08,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65537.0,
+      "proxy_descriptors_per_token": 0.5,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-16",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 16,
+      "microbatches": 4,
+      "trial": 3,
+      "latency_us": 2024735.68,
+      "tokens_per_second": 31.609064152018107,
+      "process_cpu_us_per_token": 103223.58975000001,
+      "proxy_cpu_us_per_token": 103154.204,
+      "host_submissions_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 232.1399773268183,
+      "aggregate_logical_weight_bytes": 470022094848,
+      "maximum_absolute_error": 5.58793544769e-09,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65537.0,
+      "proxy_descriptors_per_token": 0.5,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-16",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 16,
+      "microbatches": 4,
+      "trial": 4,
+      "latency_us": 2037798.496,
+      "tokens_per_second": 31.406441866369892,
+      "process_cpu_us_per_token": 103747.7215,
+      "proxy_cpu_us_per_token": 103678.20449999999,
+      "host_submissions_per_token": 0.25,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 230.1332203162054,
+      "aggregate_logical_weight_bytes": 468965130240,
+      "maximum_absolute_error": 1.86264514923e-09,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65537.0,
+      "proxy_descriptors_per_token": 0.5,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-4",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 4,
+      "microbatches": 4,
+      "trial": 0,
+      "latency_us": 783729.472,
+      "tokens_per_second": 20.415207761894656,
+      "process_cpu_us_per_token": 159412.679,
+      "proxy_cpu_us_per_token": 159295.424,
+      "host_submissions_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 229.91007264302547,
+      "aggregate_logical_weight_bytes": 180187299840,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65540.0,
+      "proxy_descriptors_per_token": 2.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-4",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 4,
+      "microbatches": 4,
+      "trial": 1,
+      "latency_us": 788152.096,
+      "tokens_per_second": 20.300650193284522,
+      "process_cpu_us_per_token": 160966.507,
+      "proxy_cpu_us_per_token": 160841.574,
+      "host_submissions_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 230.95086077395905,
+      "aggregate_logical_weight_bytes": 182024404992,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65540.0,
+      "proxy_descriptors_per_token": 2.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-4",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 4,
+      "microbatches": 4,
+      "trial": 2,
+      "latency_us": 783362.464,
+      "tokens_per_second": 20.424772356720936,
+      "process_cpu_us_per_token": 160259.293,
+      "proxy_cpu_us_per_token": 160137.39899999998,
+      "host_submissions_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 229.37527851730204,
+      "aggregate_logical_weight_bytes": 179683983360,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65540.0,
+      "proxy_descriptors_per_token": 2.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-4",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 4,
+      "microbatches": 4,
+      "trial": 3,
+      "latency_us": 780289.44,
+      "tokens_per_second": 20.5052115020293,
+      "process_cpu_us_per_token": 158996.787,
+      "proxy_cpu_us_per_token": 158878.38199999998,
+      "host_submissions_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 230.9236683249231,
+      "aggregate_logical_weight_bytes": 180187299840,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65540.0,
+      "proxy_descriptors_per_token": 2.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-4",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 4,
+      "microbatches": 4,
+      "trial": 4,
+      "latency_us": 773976.0,
+      "tokens_per_second": 20.672475632319347,
+      "process_cpu_us_per_token": 157681.144,
+      "proxy_cpu_us_per_token": 157553.9,
+      "host_submissions_per_token": 1.0,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 231.31165815994294,
+      "aggregate_logical_weight_bytes": 179029671936,
+      "maximum_absolute_error": 0,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65540.0,
+      "proxy_descriptors_per_token": 2.0,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-64",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 64,
+      "microbatches": 4,
+      "trial": 0,
+      "latency_us": 4938240.224,
+      "tokens_per_second": 51.84032942663098,
+      "process_cpu_us_per_token": 62781.000062499996,
+      "proxy_cpu_us_per_token": 62742.812375,
+      "host_submissions_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 224.6569901205357,
+      "aggregate_logical_weight_bytes": 1109410185216,
+      "maximum_absolute_error": 2.45869159698e-07,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65536.25,
+      "proxy_descriptors_per_token": 0.125,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-64",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 64,
+      "microbatches": 4,
+      "trial": 1,
+      "latency_us": 4983134.784,
+      "tokens_per_second": 51.373284307294384,
+      "process_cpu_us_per_token": 63354.3533125,
+      "proxy_cpu_us_per_token": 63315.384625,
+      "host_submissions_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 224.08239493928968,
+      "aggregate_logical_weight_bytes": 1116632776704,
+      "maximum_absolute_error": 1.05053186417e-06,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65536.25,
+      "proxy_descriptors_per_token": 0.125,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-64",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 64,
+      "microbatches": 4,
+      "trial": 2,
+      "latency_us": 4888340.576,
+      "tokens_per_second": 52.36950986125398,
+      "process_cpu_us_per_token": 62134.288625,
+      "proxy_cpu_us_per_token": 62095.882249999995,
+      "host_submissions_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 225.77134190250823,
+      "aggregate_logical_weight_bytes": 1103647211520,
+      "maximum_absolute_error": 1.86264514923e-08,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65536.25,
+      "proxy_descriptors_per_token": 0.125,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-64",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 64,
+      "microbatches": 4,
+      "trial": 3,
+      "latency_us": 4824484.64,
+      "tokens_per_second": 53.06266246087583,
+      "process_cpu_us_per_token": 61530.918875,
+      "proxy_cpu_us_per_token": 61493.1676875,
+      "host_submissions_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 229.86545692640033,
+      "aggregate_logical_weight_bytes": 1108982366208,
+      "maximum_absolute_error": 3.72529029846e-08,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65536.25,
+      "proxy_descriptors_per_token": 0.125,
+      "host_rdma_writes_per_token": 0.0
+    },
+    {
+      "request": "041-e2-interference",
+      "label": "clean-d-64",
+      "mode": "d",
+      "transport": "rc",
+      "stages": 4,
+      "interference": "clean",
+      "batch_per_microbatch": 64,
+      "microbatches": 4,
+      "trial": 4,
+      "latency_us": 4899334.08,
+      "tokens_per_second": 52.251999112499796,
+      "process_cpu_us_per_token": 62499.2115,
+      "proxy_cpu_us_per_token": 62462.9035,
+      "host_submissions_per_token": 0.0625,
+      "route_readbacks_per_token": 0.0,
+      "aggregate_logical_weight_gbs": 226.3896498717638,
+      "aggregate_logical_weight_bytes": 1109158526976,
+      "maximum_absolute_error": 1.86264514923e-09,
+      "completed": true,
+      "source_commit": "889f412",
+      "source_hosts": [
+        "spark-44d7",
+        "spark-9773",
+        "spark-d1d8",
+        "spark-d5fe"
+      ],
+      "source_images": [
+        "sha256:5a183e247a95d51335df7d23dcb3ef446def96d6eddc12dcc73a1efac74276c8",
+        "sha256:b9a7c8dfbe39dbd911bbf37ce919a4397715583d17b9a20d46c305e8c1cea965",
+        "sha256:c79951fd44ec2cf663bfb7d58b19dcea3e365aa9870e3b4b20fe49b8e751dcb4",
+        "sha256:e6a15a0d5a5d3e65182119d7d6770f0b71fb4866fdea021aaf664010d6f1bbb1"
+      ],
+      "rdma_payload_bytes_per_token": 65536.25,
+      "proxy_descriptors_per_token": 0.125,
+      "host_rdma_writes_per_token": 0.0
+    }
+  ],
+  "summary": [
+    {
+      "interference": "clean",
+      "mode": "d",
+      "transport": "rc",
+      "batch_per_microbatch": 1,
+      "microbatches": 4,
+      "samples": 5,
+      "source_requests": [
+        "041-e2-interference"
+      ],
+      "source_commits": [
+        "889f412"
+      ],
+      "latency_us": {
+        "p50": 289512.416,
+        "p99": 296169.2992
+      },
+      "tokens_per_second": {
+        "p50": 13.816333182753722,
+        "p99": 13.961580538225169
+      },
+      "process_cpu_us_per_token": {
+        "p50": 236099.256,
+        "p99": 241723.9432
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 235773.77599999998,
+        "p99": 241352.62448
+      },
+      "host_submissions_per_token": {
+        "p50": 4.0,
+        "p99": 4.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "aggregate_logical_weight_gbs": {
+        "p50": 229.48161007367642,
+        "p99": 231.8940878672879
+      },
+      "rdma_payload_bytes_per_token": {
+        "p50": 65552.0,
+        "p99": 65552.0
+      },
+      "proxy_descriptors_per_token": {
+        "p50": 8.0,
+        "p99": 8.0
+      },
+      "host_rdma_writes_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "transport": "rc",
+      "batch_per_microbatch": 4,
+      "microbatches": 4,
+      "samples": 5,
+      "source_requests": [
+        "041-e2-interference"
+      ],
+      "source_commits": [
+        "889f412"
+      ],
+      "latency_us": {
+        "p50": 783362.464,
+        "p99": 787975.1910400001
+      },
+      "tokens_per_second": {
+        "p50": 20.424772356720936,
+        "p99": 20.665785067107745
+      },
+      "process_cpu_us_per_token": {
+        "p50": 159412.679,
+        "p99": 160938.21844000003
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 159295.424,
+        "p99": 160813.407
+      },
+      "host_submissions_per_token": {
+        "p50": 1.0,
+        "p99": 1.0
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "aggregate_logical_weight_gbs": {
+        "p50": 230.9236683249231,
+        "p99": 231.2972262645036
+      },
+      "rdma_payload_bytes_per_token": {
+        "p50": 65540.0,
+        "p99": 65540.0
+      },
+      "proxy_descriptors_per_token": {
+        "p50": 2.0,
+        "p99": 2.0
+      },
+      "host_rdma_writes_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "transport": "rc",
+      "batch_per_microbatch": 16,
+      "microbatches": 4,
+      "samples": 5,
+      "source_requests": [
+        "041-e2-interference"
+      ],
+      "source_commits": [
+        "889f412"
+      ],
+      "latency_us": {
+        "p50": 2024735.68,
+        "p99": 2037639.8464000002
+      },
+      "tokens_per_second": {
+        "p50": 31.609064152018107,
+        "p99": 31.733304284520116
+      },
+      "process_cpu_us_per_token": {
+        "p50": 103223.58975000001,
+        "p99": 103741.60918
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 103154.204,
+        "p99": 103672.06975
+      },
+      "host_submissions_per_token": {
+        "p50": 0.25,
+        "p99": 0.25
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "aggregate_logical_weight_gbs": {
+        "p50": 231.15694410445926,
+        "p99": 232.99726189924
+      },
+      "rdma_payload_bytes_per_token": {
+        "p50": 65537.0,
+        "p99": 65537.0
+      },
+      "proxy_descriptors_per_token": {
+        "p50": 0.5,
+        "p99": 0.5
+      },
+      "host_rdma_writes_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    },
+    {
+      "interference": "clean",
+      "mode": "d",
+      "transport": "rc",
+      "batch_per_microbatch": 64,
+      "microbatches": 4,
+      "samples": 5,
+      "source_requests": [
+        "041-e2-interference"
+      ],
+      "source_commits": [
+        "889f412"
+      ],
+      "latency_us": {
+        "p50": 4899334.08,
+        "p99": 4981339.0016
+      },
+      "tokens_per_second": {
+        "p50": 52.251999112499796,
+        "p99": 53.03493635689095
+      },
+      "process_cpu_us_per_token": {
+        "p50": 62499.2115,
+        "p99": 63331.4191825
+      },
+      "proxy_cpu_us_per_token": {
+        "p50": 62462.9035,
+        "p99": 63292.481735
+      },
+      "host_submissions_per_token": {
+        "p50": 0.0625,
+        "p99": 0.0625
+      },
+      "route_readbacks_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      },
+      "aggregate_logical_weight_gbs": {
+        "p50": 225.77134190250823,
+        "p99": 229.72642464421486
+      },
+      "rdma_payload_bytes_per_token": {
+        "p50": 65536.25,
+        "p99": 65536.25
+      },
+      "proxy_descriptors_per_token": {
+        "p50": 0.125,
+        "p99": 0.125
+      },
+      "host_rdma_writes_per_token": {
+        "p50": 0.0,
+        "p99": 0.0
+      }
+    }
+  ],
+  "primary_comparisons": [],
+  "comparison_exclusions": [],
+  "two_stage_checks": [],
+  "failed": [],
+  "partial": [],
+  "unpaired": [],
+  "duplicate": [],
+  "latency_definition": "Stage-zero GPU globaltimer from before four submissions until every returned microbatch completes; no cross-host clock subtraction",
+  "tokens_definition": "Four times batch_per_microbatch per completed loop",
+  "cpu_definition": "Sum of measured process clocks across stages, proxy included and also reported separately",
+  "host_calls_definition": "Explicit stage-work kernel/graph submissions; route readbacks, cuBLAS, NCCL and direct/proxy RC posts are separate counters. Timing kernels, events, synchronization and other runtime calls are not counted; no complete API trace was collected",
+  "weight_definition": "Sum of logical BF16 matrix bytes across stages divided by stage-zero loop duration; not hardware DRAM traffic",
+  "wire_bytes": null
+}
