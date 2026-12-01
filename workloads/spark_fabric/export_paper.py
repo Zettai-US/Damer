@@ -101,6 +101,17 @@ def export(source, e0_source, output, extension_source=None, finish_source=None)
             ax.plot([p['concurrency'] for p in points],[p['gpu_over_stock_tpot_ms_median'] for p in points],marker='o',markersize=3,label=label)
         ax.axhline(1,color='grey',linewidth=.6,linestyle=':')
         ax.set_xscale('log',base=2);ax.set_xticks([1,4,16,32],[1,4,16,32])
+        rows=[]
+        for length in [1000,8000,32000]:
+            cells=[p for p in comparison if p['input_target']==length]
+            row=[f'{length//1000}k',str(len(cells))]
+            for metric in ['ttft_ms_median','tpot_ms_median','e2e_ms_median','output_tokens_per_second']:
+                values=[p['gpu_over_stock_'+metric] for p in cells]
+                row.append(f'{min(values):.3f}--{max(values):.3f}')
+            rows.append(row)
+        table(output/'serving_finish_table.tex','lrrrrr',r'Input & Cells & TTFT & TPOT & E2E & Tok./s',rows,
+            'Private TP4 serving: GPU finish-control / official stock ratios, spanning cell medians for latency and whole-point output rates. '
+            '1k covers three CPU placements; 8k/32k cover clean execution. Each cell has 32 requests per arm; output cap256.', 'tab:serving-finish')
         ax.set_title('DeepSeek finish control');ax.set_ylabel('GPU / stock TPOT')
         ax.set_xlabel('Offered concurrency');ax.legend(frameon=False,fontsize=7)
     else:
