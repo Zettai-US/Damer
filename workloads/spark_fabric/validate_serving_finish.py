@@ -21,10 +21,11 @@ for attempt in range(1200):
         time.sleep(1)
 else:
     raise SystemExit('Private server readiness timeout')
+failures=0
 with (a.output/'responses.jsonl').open('x') as out:
     for cap in [1,5,6,7,255,256]:
         request=dict(text='Give a concise explanation of why the sky looks blue.',
-                     sampling_params=dict(temperature=0,max_new_tokens=cap,seed=0),
+                     sampling_params=dict(temperature=0,max_new_tokens=cap,sampling_seed=0),
                      return_logprob=True,logprob_start_len=-1,return_text_in_logprobs=False,stream=False)
         row=dict(cap=cap,request=request)
         try:
@@ -32,4 +33,8 @@ with (a.output/'responses.jsonl').open('x') as out:
             with urllib.request.urlopen(req,timeout=300) as r:row.update(status=r.status,response=json.load(r))
         except Exception as error:
             row['error']=str(error)
+            failures+=1
         out.write(json.dumps(row)+'\n');out.flush()
+
+if failures:
+    raise SystemExit(f'{failures} deterministic validation requests failed')
