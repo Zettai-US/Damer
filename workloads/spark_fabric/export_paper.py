@@ -6,9 +6,9 @@ import json
 from pathlib import Path
 
 
-def table(path, columns, header, rows, caption, label):
+def table(path, columns, header, rows, caption, label, font="small"):
     path.write_text('\n'.join([
-        r'\begin{table}[t]', r'\centering\small',
+        r'\begin{table}[t]', r'\centering' + chr(92) + font,
         r'\setlength{\tabcolsep}{3pt}',
         r'\begin{tabular}{' + columns + '}', r'\toprule',
         header + r' \\', r'\midrule',
@@ -111,7 +111,7 @@ def export(source, e0_source, output, extension_source=None, finish_source=None)
             rows.append(row)
         table(output/'serving_finish_table.tex','lrrrrr',r'Input & Cells & TTFT & TPOT & E2E & Tok./s',rows,
             'Private TP4 serving: GPU finish-control / official stock ratios, spanning cell medians for latency and whole-point output rates. '
-            '1k covers three CPU placements; 8k/32k cover clean execution. Each cell has 32 requests per arm; output cap256.', 'tab:serving-finish')
+            '1k covers three CPU placements; 8k/32k cover clean execution. Each cell has 32 requests per arm; output cap 256.', 'tab:serving-finish', font='footnotesize')
         ax.set_title('DeepSeek finish control');ax.set_ylabel('GPU / stock TPOT')
         ax.set_xlabel('Offered concurrency');ax.legend(frameon=False,fontsize=7)
     else:
