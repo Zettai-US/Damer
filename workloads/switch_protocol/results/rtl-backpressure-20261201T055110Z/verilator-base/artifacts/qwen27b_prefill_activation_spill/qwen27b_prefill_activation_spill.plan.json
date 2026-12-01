@@ -1,0 +1,83 @@
+{
+  "bpftime": {
+    "helpers": [
+      "damer_emit_edge",
+      "damer_submit_decision"
+    ],
+    "maps": [
+      "damer_edge_events",
+      "damer_node_state",
+      "damer_decisions"
+    ],
+    "program_section": "damer/switchlet/qwen27b_prefill_activation_spill",
+    "runtime": "bpftime"
+  },
+  "edges": [
+    {
+      "actions": [
+        "move",
+        "compress"
+      ],
+      "destination": {
+        "arg": "dst",
+        "node": "cxl_memory_device"
+      },
+      "effect": {
+        "blocking_waits": [],
+        "bounded": true,
+        "max_rdma_ops": 1
+      },
+      "id": "qwen27b_prefill_activation_spill.edge0",
+      "kind": "move+compress",
+      "placement": "switch_compute_engine",
+      "properties": {
+        "alias_set": "qwen27b_prefill_activation",
+        "bytes": 33554432,
+        "ordering_requirement": "program_order",
+        "ownership": "destination",
+        "priority": 4,
+        "read_write_ratio": "1:1",
+        "reuse_distance": 128,
+        "stride": 1,
+        "ttl": 6
+      },
+      "source": {
+        "arg": "src",
+        "node": "gpu_memory"
+      }
+    }
+  ],
+  "frontend": "bpftime",
+  "kind": "damer.ebpf.middleware.plan",
+  "nodes": [
+    {
+      "id": "src",
+      "kind": "gpu_memory",
+      "type": "memref<?xf16, \"gpu\">"
+    },
+    {
+      "id": "dst",
+      "kind": "cxl_memory_device",
+      "type": "memref<?xi8, \"cxl\">"
+    },
+    {
+      "id": "compute",
+      "kind": "switch_compute_engine"
+    }
+  ],
+  "switchlet": "qwen27b_prefill_activation_spill",
+  "verifier": {
+    "diagnostics": [],
+    "effect_summary": {
+      "emitted_edges": 1,
+      "epoch_atomic_update": true,
+      "input_events": 1,
+      "max_helper_calls_per_event": 2,
+      "max_rdma_ops_per_event": 1,
+      "no_blocking_waits": true,
+      "retry_ttl_required": true
+    },
+    "ok": true
+  },
+  "version": 1
+}

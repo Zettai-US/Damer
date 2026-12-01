@@ -1,0 +1,36 @@
+{
+  "artifacts": {
+    "systemverilog": "damer_cxl_switch_hwjit_qwen27b_kv_replica_refresh.sv",
+    "verilator_harness": "damer_cxl_switch_hwjit_qwen27b_kv_replica_refresh_tb.cpp"
+  },
+  "edge_count": 1,
+  "execution_model": {
+    "control": "near-Type-2 small core hardware-JIT",
+    "dataflow": "local Von Neumann island: queue, DMA, memory, transform engines",
+    "observation": [
+      "event_valid",
+      "cmd_valid",
+      "observe_valid",
+      "cmd_ttl",
+      "cmd_max_ops"
+    ]
+  },
+  "kind": "damer.cxl_switch.hardware_jit.manifest",
+  "module": "damer_cxl_switch_hwjit_qwen27b_kv_replica_refresh",
+  "switchlet": "qwen27b_kv_replica_refresh",
+  "target": "cxl_switch_compute_engine",
+  "verifier": {
+    "diagnostics": [],
+    "effect_summary": {
+      "emitted_edges": 1,
+      "epoch_atomic_update": true,
+      "input_events": 1,
+      "max_helper_calls_per_event": 2,
+      "max_rdma_ops_per_event": 2,
+      "no_blocking_waits": true,
+      "retry_ttl_required": true
+    },
+    "ok": true
+  },
+  "version": 1
+}

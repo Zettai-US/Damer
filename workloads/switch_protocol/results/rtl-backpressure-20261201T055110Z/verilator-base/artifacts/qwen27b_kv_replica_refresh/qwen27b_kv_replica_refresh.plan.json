@@ -1,0 +1,83 @@
+{
+  "bpftime": {
+    "helpers": [
+      "damer_emit_edge",
+      "damer_submit_decision"
+    ],
+    "maps": [
+      "damer_edge_events",
+      "damer_node_state",
+      "damer_decisions"
+    ],
+    "program_section": "damer/switchlet/qwen27b_kv_replica_refresh",
+    "runtime": "bpftime"
+  },
+  "edges": [
+    {
+      "actions": [
+        "move",
+        "replicate"
+      ],
+      "destination": {
+        "arg": "dst",
+        "node": "gpu_memory"
+      },
+      "effect": {
+        "blocking_waits": [],
+        "bounded": true,
+        "max_rdma_ops": 2
+      },
+      "id": "qwen27b_kv_replica_refresh.edge0",
+      "kind": "move+replicate",
+      "placement": "switch_compute_engine",
+      "properties": {
+        "alias_set": "qwen27b_kv_replica",
+        "bytes": 2097152,
+        "ordering_requirement": "acquire_release",
+        "ownership": "shared",
+        "priority": 7,
+        "read_write_ratio": "1:2",
+        "reuse_distance": 8,
+        "stride": 1,
+        "ttl": 4
+      },
+      "source": {
+        "arg": "src",
+        "node": "cxl_memory_device"
+      }
+    }
+  ],
+  "frontend": "bpftime",
+  "kind": "damer.ebpf.middleware.plan",
+  "nodes": [
+    {
+      "id": "src",
+      "kind": "cxl_memory_device",
+      "type": "memref<?xi8, \"cxl\">"
+    },
+    {
+      "id": "dst",
+      "kind": "gpu_memory",
+      "type": "memref<?xi8, \"gpu\">"
+    },
+    {
+      "id": "compute",
+      "kind": "switch_compute_engine"
+    }
+  ],
+  "switchlet": "qwen27b_kv_replica_refresh",
+  "verifier": {
+    "diagnostics": [],
+    "effect_summary": {
+      "emitted_edges": 1,
+      "epoch_atomic_update": true,
+      "input_events": 1,
+      "max_helper_calls_per_event": 2,
+      "max_rdma_ops_per_event": 2,
+      "no_blocking_waits": true,
+      "retry_ttl_required": true
+    },
+    "ok": true
+  },
+  "version": 1
+}

@@ -1,0 +1,65 @@
+{
+  "headers": [
+    "include/damer/bpftime_frontend.h"
+  ],
+  "helpers": [
+    "damer_emit_edge",
+    "damer_submit_decision"
+  ],
+  "kind": "damer.bpftime.middleware.manifest",
+  "maps": [
+    "damer_edge_events",
+    "damer_node_state",
+    "damer_decisions"
+  ],
+  "object": "qwen27b_attention_mask_filter.bpf.o",
+  "schema": {
+    "actions": [
+      "move",
+      "checksum",
+      "compress",
+      "filter",
+      "persist",
+      "quantize",
+      "reduce",
+      "replicate",
+      "scatter_gather"
+    ],
+    "edge": [
+      "bytes",
+      "stride",
+      "reuse_distance",
+      "read_write_ratio",
+      "source",
+      "destination",
+      "ordering_requirement",
+      "alias_set",
+      "ownership",
+      "transformation"
+    ],
+    "nodes": [
+      "accelerator",
+      "cxl_memory_device",
+      "gpu_memory",
+      "host_memory",
+      "switch_compute_engine",
+      "unknown"
+    ]
+  },
+  "section": "damer/switchlet/qwen27b_attention_mask_filter",
+  "switchlet": "qwen27b_attention_mask_filter",
+  "verifier": {
+    "diagnostics": [],
+    "effect_summary": {
+      "emitted_edges": 1,
+      "epoch_atomic_update": true,
+      "input_events": 1,
+      "max_helper_calls_per_event": 2,
+      "max_rdma_ops_per_event": 1,
+      "no_blocking_waits": true,
+      "retry_ttl_required": true
+    },
+    "ok": true
+  },
+  "version": 1
+}

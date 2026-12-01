@@ -1,0 +1,1687 @@
+{
+  "boundary": "switch command acceptance and field stability under ready/valid backpressure",
+  "build_failures": [],
+  "cases": [
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_logits_move/damer_cxl_switch_hwjit_qwen27b_logits_move.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_logits_move/damer_cxl_switch_hwjit_qwen27b_logits_move.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_logits_move",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_logits_move"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_kv_pack/damer_cxl_switch_hwjit_qwen27b_kv_pack.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_kv_pack/damer_cxl_switch_hwjit_qwen27b_kv_pack.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_kv_pack",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_kv_pack"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_prefill_activation_spill/damer_cxl_switch_hwjit_qwen27b_prefill_activation_spill.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_prefill_activation_spill/damer_cxl_switch_hwjit_qwen27b_prefill_activation_spill.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_prefill_activation_spill",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_prefill_activation_spill"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_decode_kv_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_decode_kv_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_decode_kv_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_decode_kv_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_attention_mask_filter/damer_cxl_switch_hwjit_qwen27b_attention_mask_filter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_attention_mask_filter/damer_cxl_switch_hwjit_qwen27b_attention_mask_filter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_attention_mask_filter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_attention_mask_filter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_tp_logits_reduce/damer_cxl_switch_hwjit_qwen27b_tp_logits_reduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_tp_logits_reduce/damer_cxl_switch_hwjit_qwen27b_tp_logits_reduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_tp_logits_reduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_tp_logits_reduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_tensor_shard_exchange/damer_cxl_switch_hwjit_qwen27b_tensor_shard_exchange.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_tensor_shard_exchange/damer_cxl_switch_hwjit_qwen27b_tensor_shard_exchange.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_tensor_shard_exchange",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_tensor_shard_exchange"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_kv_replica_refresh.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_kv_replica_refresh.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_kv_replica_refresh",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_kv_replica_refresh"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_checkpoint_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_checkpoint_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_checkpoint_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_checkpoint_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_rdma_fetch/damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_rdma_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_rdma_fetch/damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_rdma_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_dpu_decode_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_rdma_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_dpu_decode_kv_rdma_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_logits_reduce/damer_cxl_switch_hwjit_qwen27b_dpu_decode_logits_reduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_logits_reduce/damer_cxl_switch_hwjit_qwen27b_dpu_decode_logits_reduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_dpu_decode_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_dpu_decode_logits_reduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_dpu_decode_logits_reduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_token_scatter/damer_cxl_switch_hwjit_qwen27b_dpu_decode_token_scatter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_token_scatter/damer_cxl_switch_hwjit_qwen27b_dpu_decode_token_scatter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_dpu_decode_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_dpu_decode_token_scatter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_dpu_decode_token_scatter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_replica_refresh.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_replica_refresh.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_dpu_decode_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_dpu_decode_kv_replica_refresh",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_dpu_decode_kv_replica_refresh"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_aof_persist/damer_cxl_switch_hwjit_qwen27b_dpu_decode_aof_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_aof_persist/damer_cxl_switch_hwjit_qwen27b_dpu_decode_aof_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_dpu_decode_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_dpu_decode_aof_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_dpu_decode_aof_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_qp_timeout_redirect/damer_cxl_switch_hwjit_qwen27b_dpu_decode_qp_timeout_redirect.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_dpu_decode_qp_timeout_redirect/damer_cxl_switch_hwjit_qwen27b_dpu_decode_qp_timeout_redirect.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_dpu_decode_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_dpu_decode_qp_timeout_redirect",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_dpu_decode_qp_timeout_redirect"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_decode_hot_kv_fetch/damer_cxl_switch_hwjit_qwen27b_longctx_decode_hot_kv_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_decode_hot_kv_fetch/damer_cxl_switch_hwjit_qwen27b_longctx_decode_hot_kv_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_long_context_cxl_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_longctx_decode_hot_kv_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_longctx_decode_hot_kv_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_prefix_cache_replicate/damer_cxl_switch_hwjit_qwen27b_longctx_prefix_cache_replicate.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_prefix_cache_replicate/damer_cxl_switch_hwjit_qwen27b_longctx_prefix_cache_replicate.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_long_context_cxl_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_longctx_prefix_cache_replicate",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_longctx_prefix_cache_replicate"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_cold_kv_evict_compress/damer_cxl_switch_hwjit_qwen27b_longctx_cold_kv_evict_compress.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_cold_kv_evict_compress/damer_cxl_switch_hwjit_qwen27b_longctx_cold_kv_evict_compress.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_long_context_cxl_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_longctx_cold_kv_evict_compress",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_longctx_cold_kv_evict_compress"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_block_table_filter/damer_cxl_switch_hwjit_qwen27b_longctx_block_table_filter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_block_table_filter/damer_cxl_switch_hwjit_qwen27b_longctx_block_table_filter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_long_context_cxl_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_longctx_block_table_filter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_longctx_block_table_filter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_sequence_migrate/damer_cxl_switch_hwjit_qwen27b_longctx_sequence_migrate.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_sequence_migrate/damer_cxl_switch_hwjit_qwen27b_longctx_sequence_migrate.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_long_context_cxl_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_longctx_sequence_migrate",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_longctx_sequence_migrate"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_attention_reduce/damer_cxl_switch_hwjit_qwen27b_longctx_attention_reduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_longctx_attention_reduce/damer_cxl_switch_hwjit_qwen27b_longctx_attention_reduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_long_context_cxl_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_longctx_attention_reduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_longctx_attention_reduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_adapter_delta_reduce/damer_cxl_switch_hwjit_qwen27b_lora_adapter_delta_reduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_adapter_delta_reduce/damer_cxl_switch_hwjit_qwen27b_lora_adapter_delta_reduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_lora_adapter_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_lora_adapter_delta_reduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_lora_adapter_delta_reduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_adapter_quantized_push/damer_cxl_switch_hwjit_qwen27b_lora_adapter_quantized_push.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_adapter_quantized_push/damer_cxl_switch_hwjit_qwen27b_lora_adapter_quantized_push.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_lora_adapter_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_lora_adapter_quantized_push",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_lora_adapter_quantized_push"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_optimizer_state_compress/damer_cxl_switch_hwjit_qwen27b_lora_optimizer_state_compress.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_optimizer_state_compress/damer_cxl_switch_hwjit_qwen27b_lora_optimizer_state_compress.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_lora_adapter_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_lora_optimizer_state_compress",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_lora_optimizer_state_compress"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_lora_decode_kv_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_lora_decode_kv_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_lora_adapter_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_lora_decode_kv_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_lora_decode_kv_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_adapter_replica_refresh/damer_cxl_switch_hwjit_qwen27b_lora_adapter_replica_refresh.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_adapter_replica_refresh/damer_cxl_switch_hwjit_qwen27b_lora_adapter_replica_refresh.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_lora_adapter_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_lora_adapter_replica_refresh",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_lora_adapter_replica_refresh"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_lora_checkpoint_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_lora_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_lora_checkpoint_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_lora_adapter_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_lora_checkpoint_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_lora_checkpoint_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_stage_activation_send/damer_cxl_switch_hwjit_qwen27b_pp_stage_activation_send.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_stage_activation_send/damer_cxl_switch_hwjit_qwen27b_pp_stage_activation_send.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_pipeline_parallel_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_pp_stage_activation_send",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_pp_stage_activation_send"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_activation_compress_spill/damer_cxl_switch_hwjit_qwen27b_pp_activation_compress_spill.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_activation_compress_spill/damer_cxl_switch_hwjit_qwen27b_pp_activation_compress_spill.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_pipeline_parallel_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_pp_activation_compress_spill",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_pp_activation_compress_spill"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_pp_tensor_allreduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_pp_tensor_allreduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_pipeline_parallel_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_pp_tensor_allreduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_pp_tensor_allreduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_weight_stream_quantize/damer_cxl_switch_hwjit_qwen27b_pp_weight_stream_quantize.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_weight_stream_quantize/damer_cxl_switch_hwjit_qwen27b_pp_weight_stream_quantize.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_pipeline_parallel_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_pp_weight_stream_quantize",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_pp_weight_stream_quantize"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_microbatch_scatter/damer_cxl_switch_hwjit_qwen27b_pp_microbatch_scatter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_microbatch_scatter/damer_cxl_switch_hwjit_qwen27b_pp_microbatch_scatter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_pipeline_parallel_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_pp_microbatch_scatter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_pp_microbatch_scatter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_pp_checkpoint_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_pp_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_pp_checkpoint_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_pipeline_parallel_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_pp_checkpoint_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_pp_checkpoint_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_2gpu_decode_kv_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_2gpu_decode_kv_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_2gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_2gpu_decode_kv_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_2gpu_decode_kv_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_allreduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_allreduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_2gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_allreduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_2gpu_tensor_allreduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_scatter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_scatter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_2gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_2gpu_tensor_scatter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_2gpu_tensor_scatter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_2gpu_kv_replica_refresh.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_2gpu_kv_replica_refresh.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_2gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_2gpu_kv_replica_refresh",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_2gpu_kv_replica_refresh"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_2gpu_remote_kv_redirect.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_2gpu_remote_kv_redirect.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_2gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_2gpu_remote_kv_redirect",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_2gpu_remote_kv_redirect"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_2gpu_checkpoint_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_2gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_2gpu_checkpoint_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_2gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_2gpu_checkpoint_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_2gpu_checkpoint_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_4gpu_decode_kv_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_4gpu_decode_kv_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_4gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_4gpu_decode_kv_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_4gpu_decode_kv_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_allreduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_allreduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_4gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_allreduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_4gpu_tensor_allreduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_scatter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_scatter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_4gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_4gpu_tensor_scatter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_4gpu_tensor_scatter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_4gpu_kv_replica_refresh.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_4gpu_kv_replica_refresh.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_4gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_4gpu_kv_replica_refresh",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_4gpu_kv_replica_refresh"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_4gpu_remote_kv_redirect.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_4gpu_remote_kv_redirect.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_4gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_4gpu_remote_kv_redirect",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_4gpu_remote_kv_redirect"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_4gpu_checkpoint_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_4gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_4gpu_checkpoint_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_4gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_4gpu_checkpoint_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_4gpu_checkpoint_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_8gpu_decode_kv_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_8gpu_decode_kv_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_8gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_8gpu_decode_kv_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_8gpu_decode_kv_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_allreduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_allreduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_8gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_allreduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_8gpu_tensor_allreduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_scatter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_scatter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_8gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_8gpu_tensor_scatter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_8gpu_tensor_scatter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_8gpu_kv_replica_refresh.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_8gpu_kv_replica_refresh.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_8gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_8gpu_kv_replica_refresh",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_8gpu_kv_replica_refresh"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_8gpu_remote_kv_redirect.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_8gpu_remote_kv_redirect.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_8gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_8gpu_remote_kv_redirect",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_8gpu_remote_kv_redirect"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_8gpu_checkpoint_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_8gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_8gpu_checkpoint_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_8gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_8gpu_checkpoint_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_8gpu_checkpoint_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_16gpu_decode_kv_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_16gpu_decode_kv_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_16gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_16gpu_decode_kv_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_16gpu_decode_kv_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_allreduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_allreduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_16gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_allreduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_16gpu_tensor_allreduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_scatter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_scatter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_16gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_16gpu_tensor_scatter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_16gpu_tensor_scatter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_16gpu_kv_replica_refresh.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_16gpu_kv_replica_refresh.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_16gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_16gpu_kv_replica_refresh",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_16gpu_kv_replica_refresh"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_16gpu_remote_kv_redirect.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_16gpu_remote_kv_redirect.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_16gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_16gpu_remote_kv_redirect",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_16gpu_remote_kv_redirect"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_16gpu_checkpoint_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_16gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_16gpu_checkpoint_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_16gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_16gpu_checkpoint_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_16gpu_checkpoint_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_32gpu_decode_kv_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_decode_kv_fetch/damer_cxl_switch_hwjit_qwen27b_32gpu_decode_kv_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_32gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_32gpu_decode_kv_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_32gpu_decode_kv_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_allreduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_allreduce/damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_allreduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_32gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_allreduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_32gpu_tensor_allreduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_scatter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_scatter/damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_scatter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_32gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_32gpu_tensor_scatter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_32gpu_tensor_scatter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_32gpu_kv_replica_refresh.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_kv_replica_refresh/damer_cxl_switch_hwjit_qwen27b_32gpu_kv_replica_refresh.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_32gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_32gpu_kv_replica_refresh",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_32gpu_kv_replica_refresh"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_32gpu_remote_kv_redirect.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_remote_kv_redirect/damer_cxl_switch_hwjit_qwen27b_32gpu_remote_kv_redirect.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_32gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_32gpu_remote_kv_redirect",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_32gpu_remote_kv_redirect"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_32gpu_checkpoint_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_qwen27b_32gpu_checkpoint_persist/damer_cxl_switch_hwjit_qwen27b_32gpu_checkpoint_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "qwen27b_scaleout_32gpu_workload.json",
+      "module": "damer_cxl_switch_hwjit_qwen27b_32gpu_checkpoint_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "qwen27b_32gpu_checkpoint_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_critical_expert_tokens/damer_cxl_switch_hwjit_moe_critical_expert_tokens.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_critical_expert_tokens/damer_cxl_switch_hwjit_moe_critical_expert_tokens.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "moe_alltoall_workload.json",
+      "module": "damer_cxl_switch_hwjit_moe_critical_expert_tokens",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "moe_critical_expert_tokens"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_background_expert_tokens/damer_cxl_switch_hwjit_moe_background_expert_tokens.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_background_expert_tokens/damer_cxl_switch_hwjit_moe_background_expert_tokens.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "moe_alltoall_workload.json",
+      "module": "damer_cxl_switch_hwjit_moe_background_expert_tokens",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "moe_background_expert_tokens"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_expert_replica_redirect/damer_cxl_switch_hwjit_moe_expert_replica_redirect.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_expert_replica_redirect/damer_cxl_switch_hwjit_moe_expert_replica_redirect.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "moe_alltoall_workload.json",
+      "module": "damer_cxl_switch_hwjit_moe_expert_replica_redirect",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "moe_expert_replica_redirect"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_expert_output_reduce/damer_cxl_switch_hwjit_moe_expert_output_reduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_expert_output_reduce/damer_cxl_switch_hwjit_moe_expert_output_reduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "moe_alltoall_workload.json",
+      "module": "damer_cxl_switch_hwjit_moe_expert_output_reduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "moe_expert_output_reduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_routing_table_filter/damer_cxl_switch_hwjit_moe_routing_table_filter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_moe_routing_table_filter/damer_cxl_switch_hwjit_moe_routing_table_filter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "moe_alltoall_workload.json",
+      "module": "damer_cxl_switch_hwjit_moe_routing_table_filter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "moe_routing_table_filter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_decode_kv_deadline_fetch/damer_cxl_switch_hwjit_colocate_decode_kv_deadline_fetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_decode_kv_deadline_fetch/damer_cxl_switch_hwjit_colocate_decode_kv_deadline_fetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "prefill_decode_colocation_workload.json",
+      "module": "damer_cxl_switch_hwjit_colocate_decode_kv_deadline_fetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "colocate_decode_kv_deadline_fetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_decode_logits_move/damer_cxl_switch_hwjit_colocate_decode_logits_move.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_decode_logits_move/damer_cxl_switch_hwjit_colocate_decode_logits_move.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "prefill_decode_colocation_workload.json",
+      "module": "damer_cxl_switch_hwjit_colocate_decode_logits_move",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "colocate_decode_logits_move"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_prefill_activation_spill/damer_cxl_switch_hwjit_colocate_prefill_activation_spill.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_prefill_activation_spill/damer_cxl_switch_hwjit_colocate_prefill_activation_spill.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "prefill_decode_colocation_workload.json",
+      "module": "damer_cxl_switch_hwjit_colocate_prefill_activation_spill",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "colocate_prefill_activation_spill"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_prefill_kv_pack/damer_cxl_switch_hwjit_colocate_prefill_kv_pack.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_prefill_kv_pack/damer_cxl_switch_hwjit_colocate_prefill_kv_pack.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "prefill_decode_colocation_workload.json",
+      "module": "damer_cxl_switch_hwjit_colocate_prefill_kv_pack",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "colocate_prefill_kv_pack"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_training_allreduce/damer_cxl_switch_hwjit_colocate_training_allreduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_training_allreduce/damer_cxl_switch_hwjit_colocate_training_allreduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "prefill_decode_colocation_workload.json",
+      "module": "damer_cxl_switch_hwjit_colocate_training_allreduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "colocate_training_allreduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_checkpoint_throttle/damer_cxl_switch_hwjit_colocate_checkpoint_throttle.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_colocate_checkpoint_throttle/damer_cxl_switch_hwjit_colocate_checkpoint_throttle.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "prefill_decode_colocation_workload.json",
+      "module": "damer_cxl_switch_hwjit_colocate_checkpoint_throttle",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "colocate_checkpoint_throttle"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_page_fault_prefetch/damer_cxl_switch_hwjit_remote_kv_page_fault_prefetch.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_page_fault_prefetch/damer_cxl_switch_hwjit_remote_kv_page_fault_prefetch.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "remote_kv_cache_workload.json",
+      "module": "damer_cxl_switch_hwjit_remote_kv_page_fault_prefetch",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "remote_kv_page_fault_prefetch"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_block_reuse_pack/damer_cxl_switch_hwjit_remote_kv_block_reuse_pack.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_block_reuse_pack/damer_cxl_switch_hwjit_remote_kv_block_reuse_pack.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "remote_kv_cache_workload.json",
+      "module": "damer_cxl_switch_hwjit_remote_kv_block_reuse_pack",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "remote_kv_block_reuse_pack"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_replica_selection/damer_cxl_switch_hwjit_remote_kv_replica_selection.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_replica_selection/damer_cxl_switch_hwjit_remote_kv_replica_selection.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "remote_kv_cache_workload.json",
+      "module": "damer_cxl_switch_hwjit_remote_kv_replica_selection",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "remote_kv_replica_selection"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_failed_server_redirect/damer_cxl_switch_hwjit_remote_kv_failed_server_redirect.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_failed_server_redirect/damer_cxl_switch_hwjit_remote_kv_failed_server_redirect.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "remote_kv_cache_workload.json",
+      "module": "damer_cxl_switch_hwjit_remote_kv_failed_server_redirect",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "remote_kv_failed_server_redirect"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_compact_persist/damer_cxl_switch_hwjit_remote_kv_compact_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_compact_persist/damer_cxl_switch_hwjit_remote_kv_compact_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "remote_kv_cache_workload.json",
+      "module": "damer_cxl_switch_hwjit_remote_kv_compact_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "remote_kv_compact_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_sequence_filter/damer_cxl_switch_hwjit_remote_kv_sequence_filter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_remote_kv_sequence_filter/damer_cxl_switch_hwjit_remote_kv_sequence_filter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "remote_kv_cache_workload.json",
+      "module": "damer_cxl_switch_hwjit_remote_kv_sequence_filter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "remote_kv_sequence_filter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_gradient_bucket_reduce/damer_cxl_switch_hwjit_train_gradient_bucket_reduce.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_gradient_bucket_reduce/damer_cxl_switch_hwjit_train_gradient_bucket_reduce.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "training_checkpoint_workload.json",
+      "module": "damer_cxl_switch_hwjit_train_gradient_bucket_reduce",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "train_gradient_bucket_reduce"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_optimizer_shard_exchange/damer_cxl_switch_hwjit_train_optimizer_shard_exchange.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_optimizer_shard_exchange/damer_cxl_switch_hwjit_train_optimizer_shard_exchange.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "training_checkpoint_workload.json",
+      "module": "damer_cxl_switch_hwjit_train_optimizer_shard_exchange",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "train_optimizer_shard_exchange"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_activation_checkpoint_compress/damer_cxl_switch_hwjit_train_activation_checkpoint_compress.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_activation_checkpoint_compress/damer_cxl_switch_hwjit_train_activation_checkpoint_compress.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "training_checkpoint_workload.json",
+      "module": "damer_cxl_switch_hwjit_train_activation_checkpoint_compress",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "train_activation_checkpoint_compress"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_parameter_broadcast/damer_cxl_switch_hwjit_train_parameter_broadcast.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_parameter_broadcast/damer_cxl_switch_hwjit_train_parameter_broadcast.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "training_checkpoint_workload.json",
+      "module": "damer_cxl_switch_hwjit_train_parameter_broadcast",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "train_parameter_broadcast"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_step_checkpoint_persist/damer_cxl_switch_hwjit_train_step_checkpoint_persist.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_step_checkpoint_persist/damer_cxl_switch_hwjit_train_step_checkpoint_persist.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "training_checkpoint_workload.json",
+      "module": "damer_cxl_switch_hwjit_train_step_checkpoint_persist",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "train_step_checkpoint_persist"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_data_loader_filter/damer_cxl_switch_hwjit_train_data_loader_filter.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_train_data_loader_filter/damer_cxl_switch_hwjit_train_data_loader_filter.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 1,
+      "edges": 1,
+      "errors": 0,
+      "handshakes": 4,
+      "input": "training_checkpoint_workload.json",
+      "module": "damer_cxl_switch_hwjit_train_data_loader_filter",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 12,
+      "switchlet": "train_data_loader_filter"
+    },
+    {
+      "build": {
+        "returncode": 0,
+        "stderr": "/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_fetch_evict_two_write/damer_cxl_switch_hwjit_fetch_evict_two_write.sv:52: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n/workspaces/repository/workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z/build/damer_cxl_switch_hwjit_fetch_evict_two_write/damer_cxl_switch_hwjit_fetch_evict_two_write.sv:91: vvp.tgt sorry: Case unique/unique0 qualities are ignored.\n"
+      },
+      "commands_expected": 2,
+      "edges": 2,
+      "errors": 0,
+      "handshakes": 8,
+      "input": "two-write input",
+      "module": "damer_cxl_switch_hwjit_fetch_evict_two_write",
+      "policy_ok": true,
+      "simulation": {
+        "errors": [],
+        "returncode": 0
+      },
+      "stalled": 24,
+      "switchlet": "fetch_evict_two_write"
+    }
+  ],
+  "edges": 88,
+  "expected_handshakes": 352,
+  "expected_stalled_samples": 1056,
+  "field_errors": 0,
+  "fields_compared": 16,
+  "measurement_source": "Icarus Verilog simulation of generated modules; counts read from each testbench",
+  "modules": 87,
+  "observed_handshakes": 352,
+  "observed_stalled_samples": 1056,
+  "offers_per_module": 4,
+  "ok": true,
+  "rejected_module": {
+    "commands": 0,
+    "errors": 0,
+    "policy_ok": false,
+    "switchlet": "rejected_retry_zero_ttl"
+  },
+  "stall_cycles": [
+    0,
+    1,
+    3,
+    8
+  ],
+  "timestamp_utc": "2026-12-01T05:51:10.919967+00:00",
+  "tool": [
+    "Icarus Verilog version 12.0 (stable) ()",
+    "Copyright (c) 2000-2021 Stephen Williams (steve@icarus.com)"
+  ]
+}
