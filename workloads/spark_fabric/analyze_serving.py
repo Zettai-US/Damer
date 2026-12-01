@@ -7,49 +7,53 @@ from pathlib import Path
 import statistics
 
 
+def analyze_point(path, placement):
+    points=[]
+    config=json.loads((path/'bench-manifest.json').read_text())['parameters']
+    raw=path/'raw.jsonl'
+    rows=[json.loads(line) for line in raw.read_text().splitlines()] if raw.exists() else []
+    for concurrency in map(int,config['concurrency'].split(',')):
+        samples=[r for r in rows if r['concurrency']==concurrency]
+        valid=[r for r in samples if r['valid']]
+        checkpoint=path/f'point-{concurrency}.json'
+        wall=json.loads(checkpoint.read_text())['wall_ns'] if checkpoint.exists() else None
+        point=dict(placement=placement,input_target=config['input_tokens'],concurrency=concurrency,
+                   expected=int(config['requests']),observed=len(samples),successful=len(valid),
+                   failed=len(samples)-len(valid),complete=wall is not None and len(samples)==int(config['requests']),
+                   wall_ns=wall,primary_usage_valid=0,reasoning_detail_inconsistent=0)
+        metrics={k:[] for k in ('ttft_ms','tpot_ms','delta_tpot_ms','e2e_ms','prompt_tokens','completion_tokens')}
+        generated=0
+        for row in valid:
+            metrics['ttft_ms'].append(row['ttft_ns']/1e6)
+            metrics['e2e_ms'].append(row['end_to_end_ns']/1e6)
+            usage=row.get('usage') or {}
+            prompt=usage.get('prompt_tokens');tokens=usage.get('completion_tokens')
+            primary=(type(prompt) is int and prompt>=0 and type(tokens) is int and
+                     0<tokens<=row['request']['max_tokens'] and usage.get('total_tokens')==prompt+tokens)
+            detail=(usage.get('completion_tokens_details') or {}).get('reasoning_tokens')
+            point['reasoning_detail_inconsistent']+=int(type(tokens) is int and type(detail) is int and detail>tokens)
+            if not primary:
+                continue
+            point['primary_usage_valid']+=1
+            generated+=tokens
+            metrics['prompt_tokens'].append(prompt);metrics['completion_tokens'].append(tokens)
+            if tokens>1:
+                metrics['tpot_ms'].append((row['end_to_end_ns']-row['ttft_ns'])/(tokens-1)/1e6)
+                metrics['delta_tpot_ms'].append((row['last_generation_ns']-row['ttft_ns'])/(tokens-1)/1e6)
+        point['output_tokens_per_second']=generated*1e9/wall if wall and point['complete'] and valid and point['primary_usage_valid']==len(valid) else None
+        for key,values in metrics.items():
+            point[key+'_median']=statistics.median(values) if values else None
+            point[key+'_min']=min(values) if values else None
+            point[key+'_max']=max(values) if values else None
+        points.append(point)
+    return points
+
+
 def analyze(root):
     points=[]
     for placement in ('clean','partial','stress','isolated'):
-        base=root/placement
-        for manifest in sorted(base.glob('input-target-*/bench-manifest.json')):
-            path=manifest.parent
-            config=json.loads(manifest.read_text())['parameters']
-            raw=path/'raw.jsonl'
-            rows=[json.loads(line) for line in raw.read_text().splitlines()] if raw.exists() else []
-            for concurrency in map(int,config['concurrency'].split(',')):
-                samples=[r for r in rows if r['concurrency']==concurrency]
-                valid=[r for r in samples if r['valid']]
-                checkpoint=path/f'point-{concurrency}.json'
-                wall=json.loads(checkpoint.read_text())['wall_ns'] if checkpoint.exists() else None
-                point=dict(placement=placement,input_target=config['input_tokens'],concurrency=concurrency,
-                           expected=int(config['requests']),observed=len(samples),successful=len(valid),
-                           failed=len(samples)-len(valid),complete=wall is not None and len(samples)==int(config['requests']),
-                           wall_ns=wall,primary_usage_valid=0,reasoning_detail_inconsistent=0)
-                metrics={k:[] for k in ('ttft_ms','tpot_ms','delta_tpot_ms','e2e_ms','prompt_tokens','completion_tokens')}
-                generated=0
-                for row in valid:
-                    metrics['ttft_ms'].append(row['ttft_ns']/1e6)
-                    metrics['e2e_ms'].append(row['end_to_end_ns']/1e6)
-                    usage=row.get('usage') or {}
-                    prompt=usage.get('prompt_tokens');tokens=usage.get('completion_tokens')
-                    primary=(type(prompt) is int and prompt>=0 and type(tokens) is int and
-                             0<tokens<=row['request']['max_tokens'] and usage.get('total_tokens')==prompt+tokens)
-                    detail=(usage.get('completion_tokens_details') or {}).get('reasoning_tokens')
-                    point['reasoning_detail_inconsistent']+=int(type(tokens) is int and type(detail) is int and detail>tokens)
-                    if not primary:
-                        continue
-                    point['primary_usage_valid']+=1
-                    generated+=tokens
-                    metrics['prompt_tokens'].append(prompt);metrics['completion_tokens'].append(tokens)
-                    if tokens>1:
-                        metrics['tpot_ms'].append((row['end_to_end_ns']-row['ttft_ns'])/(tokens-1)/1e6)
-                        metrics['delta_tpot_ms'].append((row['last_generation_ns']-row['ttft_ns'])/(tokens-1)/1e6)
-                point['output_tokens_per_second']=generated*1e9/wall if wall and point['complete'] and valid and point['primary_usage_valid']==len(valid) else None
-                for key,values in metrics.items():
-                    point[key+'_median']=statistics.median(values) if values else None
-                    point[key+'_min']=min(values) if values else None
-                    point[key+'_max']=max(values) if values else None
-                points.append(point)
+        for manifest in sorted((root/placement).glob('input-target-*/bench-manifest.json')):
+            points.extend(analyze_point(manifest.parent, placement))
     return points
 
 
