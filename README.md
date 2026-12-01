@@ -317,6 +317,21 @@ The harness checks that a verifier-approved policy emits the expected bounded
 number of commands, each command carries a nonzero TTL, and the max-operation
 bound is preserved in the generated hardware command.
 
+Command backpressure is checked separately, over the full example suite:
+
+```bash
+tools/run_switch_protocol_check.py --output-dir out/rtl-backpressure
+```
+
+It compiles the 86 single-edge events from `examples/`, one two-write
+fetch/eviction input and one rejected retry input into SystemVerilog, then
+drives four event offers through each module with 0, 1, 3 and 8 cycles of
+command stall, comparing all 16 command fields at acceptance and on every
+stalled cycle. The archived run in
+`workloads/switch_protocol/results/rtl-backpressure-20261201T055110Z` records
+87 modules, 88 edges, 352 handshakes, 1,056 stalled samples, no field
+mismatch and no command from the rejected module.
+
 ## Qwen 27B DPU E2E
 
 The Qwen 27B E2E test exercises the complete Damer middleware path for a
